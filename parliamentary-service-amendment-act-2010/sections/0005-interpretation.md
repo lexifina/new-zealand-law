@@ -6,11 +6,11 @@ Section 3 is amended by inserting the following definitions in their appropriate
 
 **electioneering** means—
 
-- **(a)** a communication of the kind described in section 3B(2)(a); and
+- **(a)** a communication of the kind described in section 3B(2)﻿(a); and
 
-- **(b)** an advertisement of the kind described in section 3B(2)(b); and
+- **(b)** an advertisement of the kind described in section 3B(2)﻿(b); and
 
-- **(c)** an advertisement of the kind described in section 3B(2)(c)
+- **(c)** an advertisement of the kind described in section 3B(2)﻿(c)
 
 **funding entitlements for parliamentary purposes** has the meaning given to it by section 3B
 
@@ -21,5 +21,3 @@ Section 3 is amended by inserting the following definitions in their appropriate
 **regulated period**, in relation to a general election, has the meaning given to it by section 3B(2) and (3) of the Electoral Act 1993 (as inserted by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010)
 
 **regulated period**, in relation to a government initiated referendum, means the period (if any) specified in an enactment as being the regulated period for the referendum
-
-.

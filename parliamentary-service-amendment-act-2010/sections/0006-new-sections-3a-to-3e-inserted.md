@@ -70,7 +70,7 @@ In sections 3B and 3C, **publish**, in relation to an election advertisement or 
 
   - **(d)** the provision of travel, accommodation, and communications services in accordance with any determination made by the Speaker of the House of Representatives under section 20A of the Civil List Act 1979 in respect of members of Parliament participating in the official inter-parliamentary travel programme.
 
-- **(3)** Subsection (2)(b) and (c) are subject to section 3C.
+- **(3)** Subsection (2)﻿(b) and (c) are subject to section 3C.
 
 ## 3C: Apportionment of funding for election advertisement or referendum advertisement published both before and during regulated period
 
@@ -92,13 +92,13 @@ In sections 3B and 3C, **publish**, in relation to an election advertisement or 
 
   - **(a)** the expenses for the publication of the advertisement must be apportioned so that only a fair proportion of the expenses is attributed to the publication of the advertisement during the regulated period; and
 
-  - **(b)** only expenses attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a) are excluded from funding entitlements for parliamentary purposes under section 3B(2)(b) and (c); and
+  - **(b)** only expenses attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a) are excluded from funding entitlements for parliamentary purposes under section 3B(2)﻿(b) and (c); and
 
   - **(c)** expenditure under Vote Parliamentary Service in respect of the publication of the advertisement is invalid only to the extent, and from the date, that expenses are attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a).
 
 ## 3D: Opinion given by Electoral Commission may be taken into account in determining whether advertisement is election advertisement
 
-An opinion given to any person by the Electoral Commission under section 204I(3) of the Electoral Act 1993 (as inserted by section 7 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010) may be taken into account in determining whether an advertisement is an election advertisement for the purposes of section 3B(2)(b) of this Act.
+An opinion given to any person by the Electoral Commission under section 204I(3) of the Electoral Act 1993 (as inserted by section 7 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010) may be taken into account in determining whether an advertisement is an election advertisement for the purposes of section 3B(2)﻿(b) of this Act.
 
 ## 3E: Interpretation of determinations under section 20A of Civil List Act 1979
 
