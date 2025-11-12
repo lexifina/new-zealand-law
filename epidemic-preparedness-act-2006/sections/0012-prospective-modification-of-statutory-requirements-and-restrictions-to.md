@@ -26,7 +26,7 @@
 
   - **(b)** a modification of a restriction on keeping a person in custody or detention; or
 
-  - **(c)** a modification of a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicial Review Procedure Act 2016, the New Zealand Bill of Rights Act 1990, or the Parliamentary Privilege Act 2014, or by this Act.
+  - **(c)** a modification of a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicial Review Procedure Act 2016, the New Zealand Bill of Rights Act 1990, or Part 2 of the Parliament Act 2025, or by this Act.
 
 - **(4)** Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have stayed.
 
@@ -46,6 +46,7 @@
 
 ## History
 
+- Section 12(3)﻿(c): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 12(3)﻿(c): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 12(3)﻿(c): amended, on 8 August 2014, by section 35(2) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 12(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42):
 Schedule 6 Part 3
 
