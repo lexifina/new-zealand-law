@@ -36,8 +36,13 @@
 
 - **(6)** In this section,—
 
-  **communication** has the meaning given to it by section 5(1) of the Parliamentary Privilege Act 2014
+  **communication** has the meaning given to it by section 12 of the Parliament Act 2025
 
-  **proceedings in Parliament** has the meaning given to it by section 10 of the Parliamentary Privilege Act 2014
+  **proceedings in Parliament** has the meaning given to it by section 13 of the Parliament Act 2025
 
   **relevant Minister** means the Minister responsible for the intelligence and security agency to which the complaint or inquiry relates.
+
+## History
+
+- Section 191(6) *communication*: amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 191(6) *proceedings in Parliament*: amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).

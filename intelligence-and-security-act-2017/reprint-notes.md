@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): section 57
 
 Inspector-General of Defence Act 2023 (2023 No 42): section 56
