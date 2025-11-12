@@ -30,7 +30,7 @@ The Chief of Navy
 
 The Chief Parliamentary Counsel
 
-The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives
+The Clerk of the House of Representatives
 
 The Commissioner of Police and the Deputy Commissioner of Police
 
@@ -105,6 +105,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 > Schedule 4: amended, on 1 August 2025, by section 14 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 

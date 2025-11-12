@@ -4,7 +4,7 @@
 
   - **(a)** to consider and determine the following matters:
 
-    - **(i)** the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the Members of Parliament (Remuneration and Services) Act 2013:
+    - **(i)** the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to Part 4 of the Parliament Act 2025:
 
     - **(ii)**
 
@@ -47,7 +47,7 @@
 - Section 12: replaced, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 12 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12(1)﻿(a)﻿(i): amended, on 16 December 2013, by section 60(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 12(1)﻿(a)﻿(i): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 12(1)﻿(a)﻿(i): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)﻿(a)﻿(ii): repealed, on 8 December 2009, by section 6 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 12(1)﻿(a)﻿(iii): repealed, on 19 December 1989, by section 32(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
