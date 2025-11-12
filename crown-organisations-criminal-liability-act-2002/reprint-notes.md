@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): section 43
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
