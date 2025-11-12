@@ -1893,6 +1893,8 @@ GST) the sum of the following amounts, as applicable:
 
 **electronic format** means the format and the electronic means by which a return or particulars that are filed electronically are provided
 
+**eligible candidate** means an eligible candidate as defined in section 67 of the Parliament Act 2025
+
 **eligible hedge** is defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
 **eligible research and development expenditure** is defined in section LY 5 (Eligible research and development expenditure)
@@ -2329,7 +2331,7 @@ GST) the sum of the following amounts, as applicable:
 
 **family credit abatement** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MG and MZ (which relate to tax credits for families)
 
-**family member** means a family member as defined in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
+**family member** means a family member as defined in section 68 of the Parliament Act 2025
 
 **family plus**
 
@@ -5962,7 +5964,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(f)** a debenture issued by a Maori investment company to a shareholder of the company or a trustee for a shareholder
 
-**qualifying electoral candidate** means a qualifying electoral candidate as defined in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
+**qualifying electoral candidate**
 
 **qualifying event**
 
@@ -8260,6 +8262,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *election day worker* paragraph (c): amended, on 1 April 2022, by section 171(16)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 *elective attributing CFC*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *elective attributing FIF*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 *eligible candidate*: inserted, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section YA 1 *eligible hedge*: inserted, on 17 July 2013, by section 98(16) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *eligible research and development expenditure*: inserted, on 1 April 2019, by section 21(7) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *emergency event*: inserted, on 1 April 2025, by section 134(28) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -8370,6 +8373,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *FamilyBoost tax credit*: inserted, on 1 July 2024, by section 16(4) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section YA 1 *family credit abatement*: amended, on 1 July 2018, by section 23(11) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *family member*: inserted, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section YA 1 *family member*: amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section YA 1 *family plus*: repealed, on 1 April 2008, by section 550(17) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *family scheme*: replaced, on 1 July 2018, by section 23(12) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *family scheme income*: amended, on 1 July 2018, by section 23(13) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -9090,7 +9094,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *QCP transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(37) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *QCST transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(38) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *qualifying debenture* paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 *qualifying electoral candidate*: inserted, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section YA 1 *qualifying electoral candidate*: repealed, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section YA 1 *qualifying event*: repealed, on 6 October 2009, by section 557(173) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *qualifying non-transaction shares*: inserted (with effect on 1 July 2022), on 28 March 2024, by section 118(38) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *qualifying resident foreign trustee*: repealed, on 30 March 2025, by section 134(47) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
