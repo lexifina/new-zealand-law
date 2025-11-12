@@ -1,6 +1,6 @@
 # Section 10: Proceedings in Parliament defined
 
-- **(1)** **Proceedings in Parliament**, for the purposes of Article 9 of the Bill of Rights 1688, and for the purposes of this Act, means all words spoken and acts done in the course of, or for purposes of or incidental to, the transacting of the business of the House or of a committee.
+- **(1)** **Proceedings in Parliament**, for the purposes of Article 9 of the Bill of Rights 1688, and for the purposes of this Act, means all words spoken and acts done in the course of, or for purposes of or incidental to, the transacting of the business of the House or of a committee.
 
 - **(2)** The definition in subsection (1) must be taken to include the following:
 

@@ -10,7 +10,7 @@
 
 - **(3)** The Clerk of the House must ensure a copy of a resolution under subsection (1) is sent to the Registrar of the District Court at Wellington—
 
-  - **(a)** for service on the person under the Summary Proceedings Act 1957 (as if it contained the same information, except appeals information, as a notice of fine under section 84(2) of that Act); and
+  - **(a)** for service on the person under the Summary Proceedings Act 1957 (as if it contained the same information, except appeals information, as a notice of fine under section 84(2) of that Act); and
 
   - **(b)** for enforcement against the person under that Act.
 
@@ -20,4 +20,4 @@
 
 ### Power to fine is for avoidance of doubt
 
-- **(5)** Subsection (1) (except for the $1,000 maximum) declares and enacts, for the avoidance of doubt, part of the effect that section 242 of the Legislature Act 1908 had, on its true construction, before this Act's commencement.
+- **(5)** Subsection (1) (except for the $1,000 maximum) declares and enacts, for the avoidance of doubt, part of the effect that section 242 of the Legislature Act 1908 had, on its true construction, before this Act's commencement.

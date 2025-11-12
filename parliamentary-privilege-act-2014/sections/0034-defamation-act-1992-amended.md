@@ -10,6 +10,6 @@
 
 - **(5)** After section 13(3), insert:
 
-  - **(4)** **Proceedings in Parliament**, in this section, has the same meaning as in section 10 of the Parliamentary Privilege Act 2014.
+  - **(4)** **Proceedings in Parliament**, in this section, has the same meaning as in section 10 of the Parliamentary Privilege Act 2014.
 
 - **(6)** In Schedule 1, Part 1, repeal clauses 1 to 3.

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 52(e)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 16
