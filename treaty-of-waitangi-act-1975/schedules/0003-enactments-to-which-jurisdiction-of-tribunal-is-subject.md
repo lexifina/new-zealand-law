@@ -66,6 +66,8 @@ Ngāti Mutunga Claims Settlement Act 2006, section 15(2) and (3)
 
 Ngāti Pāhauwera Treaty Claims Settlement Act 2012, section 14(4) and (5)
 
+Ngāti Pāoa Claims Settlement Act 2025, section 15(4) and (5)
+
 Ngati Porou Claims Settlement Act 2012, section 13(4) and (5)
 
 Ngāti Pūkenga Claims Settlement Act 2017, section 15(4) and (5)
@@ -143,6 +145,8 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
 Whakatōhea Claims Settlement Act 2024, section 15(4) to (6)
+
+> Schedule 3: amended, on 13 November 2025, by section 16(2) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 
 > Schedule 3: amended, on 22 May 2025, by section 15(2) of the Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025 (2025 No 24).
 
