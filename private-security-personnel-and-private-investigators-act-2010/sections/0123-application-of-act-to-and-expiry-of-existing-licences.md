@@ -10,4 +10,4 @@
 
   - **(a)** on the date an application for a licence under this Act is determined, if the licensee applies for the licence before the close of 1 June 2011; or
 
-  - **(b)** in every other case, on 2 June 2011.
+  - **(b)** in every other case, on 2 June 2011.

@@ -4,6 +4,6 @@
 
 - **(2)** The certificate of approval expires—
 
-  - **(a)** on the date an application for a certificate of approval under this Act is determined, if the certificate holder applies for the certificate before the close of 1 June 2011; or
+  - **(a)** on the date an application for a certificate of approval under this Act is determined, if the certificate holder applies for the certificate before the close of 1 June 2011; or
 
-  - **(b)** in every other case, on 2 June 2011.
+  - **(b)** in every other case, on 2 June 2011.

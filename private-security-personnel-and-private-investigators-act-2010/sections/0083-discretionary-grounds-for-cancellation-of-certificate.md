@@ -28,4 +28,4 @@ This section applies (and, under section 81, an Authority may cancel the certifi
 
 - Section 83: amended, on 14 November 2018, by section 209(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 83(ab): inserted, on 29 October 2019, by section 209(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(ab): inserted, on 29 October 2019, by section 209(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
