@@ -25,5 +25,5 @@
 - Section 14(1): replaced, on 16 December 2013, by section 56(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 14(1)﻿(c): replaced, on 17 December 2016, by section 75 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 14(2): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 14(4)﻿(b): amended, on 16 December 2013, by section 56(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 14(4)﻿(c): inserted, on 16 December 2013, by section 56(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 14(4)﻿(b): amended, on 16 December 2013, by section 56(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 14(4)﻿(c): inserted, on 16 December 2013, by section 56(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
