@@ -286,10 +286,15 @@
 | *73.08* |  |  | *Structures (excluding prefabricated buildings of heading 94.06) and parts of structures (for example, bridges and bridge-sections, lock-gates, towers, lattice masts, roofs, roofing frame-works, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns), of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel:* |  |  |  |  |  |  |  |  |
 | 7308.10.00 |  | 00H | – | Bridges and bridge-sections |  |  |  |  |  |  |  |
 |  |  |  | – | Other |  |  |  |  |  |  |  |
+| 7308.90.05 |  | 00J | – | – | Parts specially designed for wind turbine towers |  |  |  |  |  |  |
 | 7308.90.90 |  |  | – | – | Other |  |  |  |  |  |  |
 |  |  | 10C | . | . | . | Channels, joists, girders, beams and columns |  |  |  |  |  |
 |  |  | 15D | . | . | . | Tubes and the like, prepared for use in structures |  |  |  |  |  |
-|  |  | 29D | . | . | . | Other |  |  |  |  |  |
+|  |  | 31F | . | . | . | Other |  |  |  |  |  |
+
+> Schedule 2: amended, on 13 November 2025, by clause 4(1) of the Heavy Engineering Research Levy Act Amendment Order 2025 (SL 2025/224).
+
+> Schedule 2: amended, on 13 November 2025, by clause 4(2) of the Heavy Engineering Research Levy Act Amendment Order 2025 (SL 2025/224).
 
 > Schedule 2: amended, on 29 June 2025, by section 132 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
