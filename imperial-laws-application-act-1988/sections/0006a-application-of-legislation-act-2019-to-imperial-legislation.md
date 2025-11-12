@@ -10,7 +10,7 @@
 
   - **(b)** if the Imperial enactment or Imperial subordinate legislation ceases to have effect, as part of the laws of New Zealand, the cessation must be treated as a repeal or revocation:
 
-  - **(c)** an order made under section 82 of the Legislation Act 2019 in respect of any Imperial subordinate legislation—
+  - **(c)** an order made under section 82 of the Legislation Act 2019 in respect of any Imperial subordinate legislation—
 
     - **(i)** does not revoke it; but
 

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): sections 8, 9
@@ -29,16 +31,16 @@ Parliamentary Privilege Act 2014 (2014 No 58): section 36
 
 Royal Succession Act 2013 (2013 No 149): section 13
 
-Property Law Act 2007 (2007 No 91): section 365(4)
+Property Law Act 2007 (2007 No 91): section 365(4)
 
-Wills Act 2007 (2007 No 36): section 39
+Wills Act 2007 (2007 No 36): section 39
 
-Supreme Court Act 2003 (2003 No 53): section 48(1)
+Supreme Court Act 2003 (2003 No 53): section 48(1)
 
-Habeas Corpus Act 2001 (2001 No 31): section 22(2)
+Habeas Corpus Act 2001 (2001 No 31): section 22(2)
 
-Interpretation Act 1999 (1999 No 85): section 37
+Interpretation Act 1999 (1999 No 85): section 37
 
-Extradition Act 1999 (1999 No 55): section 111
+Extradition Act 1999 (1999 No 55): section 111
 
-Ship Registration Act 1992 (1992 No 89): section 88(2)
+Ship Registration Act 1992 (1992 No 89): section 88(2)
