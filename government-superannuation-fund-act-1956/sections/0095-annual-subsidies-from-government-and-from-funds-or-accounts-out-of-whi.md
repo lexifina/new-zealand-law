@@ -2,7 +2,7 @@
 
 - **(1)** During each financial year the Minister of Finance shall pay into the Fund out of public money, without further appropriation than this Act, the amount by which the amounts of the benefits estimated to be payable out of the Fund during that year in respect of contributors who are—
 
-  - **(a)** employees or former employees of departments, Crown entities, or Offices of Parliament (as those terms are defined in the Public Finance Act 1989); or
+  - **(a)** employees or former employees of departments, Crown entities, Offices of Parliament, or parliamentary agencies (as those terms are defined in the Public Finance Act 1989); or
 
   - **(b)** employees or former employees of such other entities as the Minister may direct—
 
@@ -27,6 +27,7 @@
 - Section 95: replaced, on 1 August 1990, by section 11(1) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 - Section 95 heading: amended, on 8 September 2018, by section 57 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 95(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 95(1)﻿(a): amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 95(1)﻿(a): amended, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 95(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 95(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

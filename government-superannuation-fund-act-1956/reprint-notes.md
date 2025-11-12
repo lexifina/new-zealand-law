@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -44,8 +46,6 @@ Senior Courts Act 2016 (2016 No 48): section 183(b)
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
-
-Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
