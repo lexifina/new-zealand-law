@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Medicines Amendment Act 2025
+
 Medicines (Deferral of Expiry of Part 7A) Order 2025
 
 Coroners Amendment Act 2023 (2023 No 8): section 36

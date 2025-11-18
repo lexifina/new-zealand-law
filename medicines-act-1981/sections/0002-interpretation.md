@@ -80,6 +80,8 @@
 
   **carrier** includes every person engaged in carrying goods for hire or reward by any mode of transport, whether by land, water, or air
 
+  **consent by verification** means consent granted under section 22D allowing the sale, distribution, and advertising of a new medicine
+
   **container**, in relation to a medicine or medical device, means the bottle, jar, box, packet, or other receptacle that contains or is to contain it, not being a capsule, cachet, or other article in which the medicine or device is or is to be administered; and where any such receptacle is or is to be contained in another such receptacle, includes the former but does not include the latter receptacle
 
   **controlled drug** has the same meaning as in section 2(1) of the Misuse of Drugs Act 1975
@@ -292,6 +294,7 @@
 - Section 2(1) *approved laboratory*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *associate coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *authorised prescriber*: replaced, on 1 July 2014, by section 4(1) of the Medicines Amendment Act 2013 (2013 No 141).
+- Schedule 2(1) *consent by verification*: inserted, on 19 November 2025, by section 4 of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *Coroner*: inserted, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

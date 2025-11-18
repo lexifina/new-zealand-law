@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsections (2) and (3), any person who is aggrieved by—
 
-  - **(a)** a decision of the Minister refusing, revoking, or suspending any consent or approval, or imposing, varying, or adding to any conditions, under any of sections 20, 23, 24, and 35; or
+  - **(a)** a decision of the Minister refusing, revoking, or suspending any consent or approval, or imposing, varying, or adding to any conditions, under any of sections 20, 22D, 23, 24, and 35; or
 
   - **(b)** a decision to issue a notice under section 36(3) or section 37(1), or the imposition, variation, or addition of conditions under that section; or
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 89(1)﻿(a): amended, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 89(4): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).

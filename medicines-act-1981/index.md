@@ -51,10 +51,17 @@
 - [Section 20: Restrictions on sale or supply of new medicines](sections/0020-restrictions-on-sale-or-supply-of-new-medicines.md)
 - [Section 21: Applications for Minister's consent](sections/0021-applications-for-minister-s-consent.md)
 - [Section 22: Procedure in respect of applications for Minister's consent](sections/0022-procedure-in-respect-of-applications-for-minister-s-consent.md)
+- [Section 22A: Interpretation](sections/0022a-interpretation.md)
+- [Section 22B: Recognised regulatory authorities](sections/0022b-recognised-regulatory-authorities.md)
+- [Section 22C: Application for Minister’s consent by verification](sections/0022c-application-for-ministers-consent-by-verification.md)
+- [Section 22D: Minister’s consent by verification](sections/0022d-ministers-consent-by-verification.md)
+- [Section 22E: Rules for Minister’s consent by verification](sections/0022e-rules-for-ministers-consent-by-verification.md)
+- [Section 22F: Powers of Minister after grant of consent](sections/0022f-powers-of-minister-after-grant-of-consent.md)
 - [Section 23: Minister may give provisional consent](sections/0023-minister-may-give-provisional-consent.md)
 - [Section 23A: Interpretation](sections/0023a-interpretation.md)
 - [Section 23B: Protection of confidential supporting information about innovative medicines](sections/0023b-protection-of-confidential-supporting-information-about-innovative-med.md)
-- [Section 23C: Circumstances where protection under section 23B does not apply](sections/0023c-circumstances-where-protection-under-section-23b-does-not-apply.md)
+- [Section 23BA: Protection of confidential supporting information supplied in application for consent by verification](sections/0023ba-protection-of-confidential-supporting-information-supplied-in-applicat.md)
+- [Section 23C: Circumstances where protection under section 23B or 23BA does not apply](sections/0023c-circumstances-where-protection-under-section-23b-or-23ba-does-not-appl.md)
 - [Section 24: Distribution of changed medicines restricted](sections/0024-distribution-of-changed-medicines-restricted.md)
 
 *Qualifying new medicines*
@@ -76,13 +83,16 @@
 - [Section 26: Exemptions for pharmacists](sections/0026-exemptions-for-pharmacists.md)
 - [Section 27: Exemptions for veterinarians and certain registered health practitioners](sections/0027-exemptions-for-veterinarians-and-certain-registered-health-practitione.md)
 - [Section 28: Exemptions in respect of herbal remedies](sections/0028-exemptions-in-respect-of-herbal-remedies.md)
-- [Section 29: Exemption for medicine required by medical practitioner](sections/0029-exemption-for-medicine-required-by-medical-practitioner.md)
+- [Section 29: Exemption for medicine required by specified practitioners](sections/0029-exemption-for-medicine-required-by-specified-practitioners.md)
+- [Section 29A: Exemption for funded alternative medicine](sections/0029a-exemption-for-funded-alternative-medicine.md)
+- [Section 29B: Reporting sale or supply of new medicine exempted under section 29 or 29A](sections/0029b-reporting-sale-or-supply-of-new-medicine-exempted-under-section-29-or.md)
 - [Section 30: Exemption for clinical trial](sections/0030-exemption-for-clinical-trial.md)
 - [Section 31: Exemptions for agents and employees](sections/0031-exemptions-for-agents-and-employees.md)
 - [Section 32: Exemptions for natural therapists and others](sections/0032-exemptions-for-natural-therapists-and-others.md)
 - [Section 32A: Exemptions in respect of importation by the Crown](sections/0032a-exemptions-in-respect-of-importation-by-the-crown.md)
 - [Section 33: Exemptions in respect of procuring and exporting medicines](sections/0033-exemptions-in-respect-of-procuring-and-exporting-medicines.md)
 - [Section 34: Exemption for sale by wholesale of medicines that are not prescription, restricted, or pharmacy-only medicines](sections/0034-exemption-for-sale-by-wholesale-of-medicines-that-are-not-prescription.md)
+- [Section 34AA: Exemption for advertising medicines at medical conferences](sections/0034aa-exemption-for-advertising-medicines-at-medical-conferences.md)
 
 *COVID-19 vaccines*
 
@@ -103,7 +113,7 @@
 
 - [Section 42A: Every pharmacy must be under supervision of pharmacist](sections/0042a-every-pharmacy-must-be-under-supervision-of-pharmacist.md)
 - [Section 42B: Security of pharmacies](sections/0042b-security-of-pharmacies.md)
-- [Section 42C: Restriction on authorised prescribers and delegated prescribers holding interest in pharmacies](sections/0042c-restriction-on-authorised-prescribers-and-delegated-prescribers-holdin.md)
+- [Section 42C: Restriction on authorised prescribers and delegated prescribers holding interest in pharmacies](sections/0042c-restriction-on-authorised-prescribers-and-delegated-prescribers-holdin.md) *(repealed)*
 
 *Miscellaneous provisions*
 

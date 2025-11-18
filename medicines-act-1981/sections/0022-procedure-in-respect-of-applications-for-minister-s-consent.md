@@ -10,6 +10,10 @@
 
 - **(3)** On receipt of the recommendation of the appropriate committee under subsection (2), the Minister shall, before making his decision, if the recommendation is to refuse consent to the distribution of the medicine, notify the applicant for consent of the terms of the recommendation, and of the reasons for it.
 
-- **(4)** The applicant for consent may, within 28 days after being notified under subsection (3) of the recommendation of the appropriate committee, object to the recommendation in writing to the Minister.
+- **(4)** The applicant for consent may, within 20 working days after being notified under subsection (3) of the recommendation of the appropriate committee, object to the recommendation in writing to the Minister.
 
 - **(5)** On receipt of an objection under subsection (4), the Minister shall, before making his decision, refer the matter to the Medicines Review Committee, which shall convene such meeting or meetings as may be necessary for it to consider the matter, and shall report on it to the Minister with a recommendation as to the decision that the Minister should make.
+
+## History
+
+- Section 22(4): amended, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).

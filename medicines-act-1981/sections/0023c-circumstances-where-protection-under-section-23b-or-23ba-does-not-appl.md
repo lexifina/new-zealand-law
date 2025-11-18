@@ -1,6 +1,6 @@
-# Section 23C: Circumstances where protection under section 23B does not apply
+# Section 23C: Circumstances where protection under section 23B or 23BA does not apply
 
-- **(1)** Notwithstanding section 23B, the Minister may, during the protected period in relation to confidential supporting information,—
+- **(1)** Despite sections 23B and 23BA, the Minister may, during the protected period or verification protected period in relation to confidential supporting information,—
 
   - **(a)** disclose that confidential supporting information, or use that confidential supporting information for the purposes of determining whether to grant any application other than the application to which it relates or related, as the case may be,—
 
@@ -43,3 +43,6 @@
 ## History
 
 - Section 23C: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23C heading: amended, on 19 November 2025, by section 10(1) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 23C(1): amended, on 19 November 2025, by section 10(2) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 23C(1): amended, on 19 November 2025, by section 10(3) of the Medicines Amendment Act 2025 (2025 No 66).

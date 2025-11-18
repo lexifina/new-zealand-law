@@ -38,7 +38,7 @@
 
   - **(g)** the names and addresses of the institutions or laboratories where the medicines will be used by approved persons, and a description of the facilities that will be available to those persons.
 
-- **(4)** The Director-General shall determine every application for his approval under this section within 45 days after the receipt of the application, and shall notify the applicant of his decision and (where he declines the application) the reasons for his decision.
+- **(4)** The Director-General shall determine every application for his approval under this section within 32 working days after the receipt of the application, and shall notify the applicant of his decision and (where he declines the application) the reasons for his decision.
 
 - **(5)** At any time after a clinical trial has been approved by the Director-General, the applicant may apply to the Director-General for the approval of an investigator, notwithstanding that the name of that person did not appear in the application for approval of the clinical trial; and paragraphs (a) to (c) of subsection (2), and paragraphs (c), (d), and (g) of subsection (3), shall apply in respect of every such application.
 
@@ -66,3 +66,4 @@
 
 - Section 30(1): amended, on 1 October 1990, by section 57 of the Health Research Council Act 1990 (1990 No 68).
 - Section 30(2)﻿(ca): inserted, on 8 August 1990, by section 5 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 30(4): amended, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).

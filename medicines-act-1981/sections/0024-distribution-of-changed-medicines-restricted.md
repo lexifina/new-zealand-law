@@ -22,9 +22,9 @@
 
   - **(b)** supply any such medicine by way of gift or loan or sample, or in any other way—
 
-  until after the expiry of at least 90 days after the date on which such notice is deposited with the Director-General.
+  until after the expiry of at least 64 working days after the date on which such notice is deposited with the Director-General.
 
-- **(4)** Within 45 days after the receipt of any notice in accordance with subsection (1), the Director-General may, by written notice to the importer or manufacturer, require the importer or manufacturer to supply such further information or particulars, or such samples, as the Director-General may require with respect to any matter set out in the importer's or manufacturer's notice.
+- **(4)** Within 32 working days after the receipt of any notice in accordance with subsection (1), the Director-General may, by written notice to the importer or manufacturer, require the importer or manufacturer to supply such further information or particulars, or such samples, as the Director-General may require with respect to any matter set out in the importer's or manufacturer's notice.
 
 - **(5)** If the Director-General, after considering the particulars, information, or samples required by or under subsection (1) or subsection (4), is of the opinion, at any time within the period specified in subsection (3),—
 
@@ -57,4 +57,6 @@
 ## History
 
 - Section 24(1A): inserted, on 8 August 1990, by section 4 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 24(3): amended, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 24(4): amended, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 24(7): added, on 19 May 1998, by section 12 of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).

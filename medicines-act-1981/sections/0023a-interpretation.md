@@ -10,6 +10,8 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
 **application** means an application for the consent of the Minister under section 20, or for the provisional consent of the Minister under section 23, in relation to a medicine
 
+**application for consent by verification** means an application for consent to be granted under section 22D allowing the sale, distribution, and advertising of a new medicine
+
 **commencement date** means the date this section and sections 23B and 23C come into force
 
 **confidential information** includes—
@@ -22,7 +24,7 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
 - **(a)** in, or in relation to, an innovative medicine application; and
 
-- **(b)** about the medicine that is or was, as the case may be, the subject of that application
+- **(b)** about the medicine that is or was, as the case may be, the subject of that application or an application for consent by verification
 
 **ingredient** includes a chemical or biological entity
 
@@ -66,13 +68,26 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
   - **(ii)** in any other case, on the date 5 years after the innovative medicine application to which that information related was received by the Minister
 
+**verification protected period** means, in relation to confidential supporting information relating to an application for consent by verification, a period—
+
+- **(a)** commencing on the date that information was received by the Minister; and
+
+- **(b)** ending on the date 5 years after the date of—
+
+  - **(i)** notification of consent; or
+
+  - **(ii)** refusal of consent
+
 **WTO country** means a country that is a party to the Agreement establishing the World Trade Organization adopted at Marrakesh on 15 April 1994.
 
 ## History
 
 - Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23A *application for consent by verification*: inserted, on 19 November 2025, by section 8(1) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 23A *confidential information*: replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 23A *confidential supporting information* paragraph (b): amended, on 19 November 2025, by section 8(2) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 23A(a)﻿(i)﻿(A) *protected period*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(a)﻿(i)﻿(B) *protected period*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(b)﻿(i)﻿(A) *protected period*: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(b)﻿(i)﻿(B) *protected period*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A *verification protected period*: inserted, on 19 November 2025, by section 8(1) of the Medicines Amendment Act 2025 (2025 No 66).

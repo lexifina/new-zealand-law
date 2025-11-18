@@ -4,30 +4,28 @@
 
 - **(2)** The Committee shall also consider and report to the Minister on such other matters in relation to any of the purposes of this Act as may from time to time be referred to it by the Minister.
 
-- **(3)** The Committee shall consist of—
+- **(3)** The Minister must appoint at least 7 members to the Committee.
 
-  - **(a)** 2 persons, to be nominated by the New Zealand Medical Association:
+- **(3A)** The Minister must not appoint a person to the Committee unless they are satisfied that the person is suitably qualified to be a member.
 
-  - **(b)** 2 persons, to be nominated by the Pharmaceutical Society of New Zealand:
-
-  - **(c)** 2 persons, being officers of the Ministry of Health, one of whom shall be appointed as chairman.
-
-- **(4)** The members of the Committee shall hold office—
-
-  - **(a)** in the case of any member appointed under subsection (3)﻿(c), during the pleasure of the Minister:
-
-  - **(b)** in the case of any other member, for a term of 3 years, subject to subsection (5), but any such member may be reappointed for 1 further term.
+- **(4)** The members of the Committee hold office for a term of 3 years, subject to subsection (5), but any member may be reappointed for 1 further term.
 
 - **(5)** Any member of the Committee may at any time be removed from office by the Minister for disability, neglect of duty, or misconduct proved to the satisfaction of the Minister, or may at any time resign his office by writing addressed to the Minister.
 
-- **(6)** If any member of the Committee dies, resigns, or is removed from office, the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made, and in the case of a vacancy in the office of a nominated member, every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
+- **(6)** The quorum for a meeting of the Committee is half of the membership of the Committee plus 1, rounded down to the nearest whole number.
 
-- **(7)** Unless he sooner vacates his office under subsection (6), every nominated member of the Committee shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
+- **(7)**
 
-- **(8)** The powers of the Committee shall not be affected by any vacancy in its membership.
+- **(8)**
 
-- **(9)** At any meeting of the Committee, 4 members shall form a quorum.
+- **(9)**
 
 ## History
 
-- Section 9(3)﻿(c): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 9(3): replaced, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(3A): inserted, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(4): replaced, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(6): replaced, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(7): repealed, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(8): repealed, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(9): repealed, on 19 November 2025, by section 15 of the Medicines Amendment Act 2025 (2025 No 66).
