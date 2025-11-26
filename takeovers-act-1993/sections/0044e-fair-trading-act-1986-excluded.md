@@ -4,4 +4,4 @@ The Fair Trading Act 1986 does not apply to conduct in relation to any transacti
 
 ## History
 
-- Section 44E: inserted, on 29 February 2008, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44E: inserted, on 29 February 2008, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).

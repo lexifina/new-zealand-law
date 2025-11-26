@@ -6,11 +6,11 @@
 
 - **(3)** Nothing in subsections (1) and (2) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
+  - **(a)** an offence against section 78 or section 78AAA or section 78AAB or section 78AA or section 78A or section 105 or section 105A of the Crimes Act 1961; or
 
-  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78AAA or section 78AAB or section 78AA or section 78A or section 105 or section 105A of the Crimes Act 1961; or
 
-  - **(c)** the offence of attempting to commit an offence against section 78 or section 78A or section 105 or section 105A of the Crimes Act 1961.
+  - **(c)** the offence of attempting to commit an offence against section 78 or section 78AAA or section 78AAB or section 78AA or section 78A or section 105 or section 105A of the Crimes Act 1961.
 
 - **(3A)** Section 59(3) of the Crown Entities Act 2004 (which provides that a statutory entity may bring an action against a member for breach of an individual duty) does not apply, unless it is shown that the person acted in bad faith.
 
@@ -38,6 +38,9 @@
 
 - Section 11 heading: replaced, on 1 December 2002, by section 13(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 11(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3)﻿(a): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 11(3)﻿(b): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 11(3)﻿(c): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 11(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3C): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

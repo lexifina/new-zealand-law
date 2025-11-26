@@ -55,7 +55,7 @@
 
 ### Part 3: Investigation and enforcement
 
-> Part 3: inserted, as Part 2A, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
+> Part 3: inserted, as Part 2A, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
 
 > Part 3 Part number and heading: replaced, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
 

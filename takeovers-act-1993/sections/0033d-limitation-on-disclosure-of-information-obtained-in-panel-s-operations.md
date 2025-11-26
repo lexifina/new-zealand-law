@@ -14,17 +14,20 @@
 
   - **(c)** proceedings in respect of—
 
-    - **(i)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+    - **(i)** an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-    - **(ii)** the offence of conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+    - **(ii)** the offence of conspiring to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-    - **(iii)** the offence of attempting to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
+    - **(iii)** the offence of attempting to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
 
 - **(3)** This section does not limit the application of the Official Information Act 1982.
 
 ## History
 
 - Section 33D: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 33D(2)﻿(c)﻿(i): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 33D(2)﻿(c)﻿(i): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33D(2)﻿(c)﻿(ii): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 33D(2)﻿(c)﻿(ii): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33D(2)﻿(c)﻿(iii): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 33D(2)﻿(c)﻿(iii): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

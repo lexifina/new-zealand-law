@@ -8,4 +8,4 @@ An appeal under section 31G must be made—
 
 ## History
 
-- Section 31H: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 31H: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).

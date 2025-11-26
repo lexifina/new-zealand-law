@@ -4,4 +4,4 @@ The court must determine the appeal by either dismissing the appeal or giving su
 
 ## History
 
-- Section 31J: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 31J: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).

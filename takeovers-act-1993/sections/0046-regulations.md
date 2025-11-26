@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 46(1)﻿(a): repealed, on 1 June 2001, by section 11(1) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(1)﻿(c): replaced, on 1 June 2001, by section 11(2) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(1)﻿(ca): inserted, on 1 June 2001, by section 11(2) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(1)﻿(cb): inserted, on 1 June 2001, by section 11(2) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)﻿(a): repealed, on 1 June 2001, by section 11(1) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)﻿(c): replaced, on 1 June 2001, by section 11(2) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)﻿(ca): inserted, on 1 June 2001, by section 11(2) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(1)﻿(cb): inserted, on 1 June 2001, by section 11(2) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 46(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

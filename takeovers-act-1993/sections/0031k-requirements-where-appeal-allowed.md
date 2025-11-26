@@ -8,6 +8,6 @@ To the extent that an appeal in respect of an act or decision of the Panel or Re
 
 ## History
 
-- Section 31K: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 31K: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 31K: amended, on 1 December 2002, by section 32 of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 31K(a): amended, on 1 December 2002, by section 32 of the Takeovers Amendment Act 2002 (2002 No 45).

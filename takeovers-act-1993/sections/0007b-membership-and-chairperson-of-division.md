@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 7B: inserted, on 1 June 2001, by section 5(1) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 7B: inserted, on 1 June 2001, by section 5(1) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 7B(1): replaced, on 1 December 2002, by section 9(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7B(1A): inserted, on 1 December 2002, by section 9(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7B(2): amended, on 1 December 2002, by section 9(2) of the Takeovers Amendment Act 2002 (2002 No 45).

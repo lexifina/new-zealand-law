@@ -10,6 +10,6 @@ While any appeal made under section 31G is pending,—
 
 ## History
 
-- Section 31I: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 31I: inserted, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 31I(a): amended, on 1 December 2002, by section 31(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 31I(a): amended, on 1 December 2002, by section 31(2) of the Takeovers Amendment Act 2002 (2002 No 45).
