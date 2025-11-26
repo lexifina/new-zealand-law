@@ -25,4 +25,4 @@
 ## History
 
 - Section 47A: inserted, on 31 October 2006, by section 21 of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 47A(1)﻿(c)﻿(iv): substituted, on 27 March 2008, by section 4 of the Radiocommunications Amendment Act 2008 (2008 No 16).
+- Section 47A(1)﻿(c)﻿(iv): substituted, on 27 March 2008, by section 4 of the Radiocommunications Amendment Act 2008 (2008 No 16).

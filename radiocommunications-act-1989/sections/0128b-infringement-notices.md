@@ -8,9 +8,15 @@
 
   - **(b)** by delivering it personally to the person who appears to have committed the infringement offence; or
 
-  - **(c)** by sending it by post addressed to that person at that person's last known place of residence or business.
+  - **(c)** by sending it by post addressed to that person at that person's last known place of residence or business; or
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under subsection (2)﻿(c) is deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+  - **(d)** by sending it to an electronic address of the person in any case where the person does not have a known place of residence or business in New Zealand.
+
+- **(3)** For the purposes of the Summary Proceedings Act 1957, unless the contrary is shown,—
+
+  - **(a)** an infringement notice sent to a person by post under subsection (2)﻿(c) is to be treated as having been served on the person when it would have been delivered in the ordinary course of post; and
+
+  - **(b)** an infringement notice sent to a valid electronic address under subsection (2)﻿(d) is to be treated as having been served at the time the electronic communication first enters an information system that is outside the control of the Secretary or the authorised person.
 
 - **(4)** Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -35,3 +41,5 @@
 ## History
 
 - Section 128B: inserted, on 12 October 2001, by section 44 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 128B(2)﻿(d): inserted, on 27 November 2025, by section 137(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 128B(3): replaced, on 27 November 2025, by section 137(2) of the Statutes Amendment Act 2025 (2025 No 74).

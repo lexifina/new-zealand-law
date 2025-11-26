@@ -7,4 +7,4 @@
 ## History
 
 - Section 37 heading: amended, on 31 October 2006, by section 14(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 37(2): substituted, on 31 October 2006, by section 14(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 37(2): substituted, on 31 October 2006, by section 14(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

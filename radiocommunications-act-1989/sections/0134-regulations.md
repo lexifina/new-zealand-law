@@ -85,9 +85,9 @@
 - Section 134(1A): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1B): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1C): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 134(1D): inserted, on 29 July 2008, by section 5(1) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(1D): inserted, on 29 July 2008, by section 5(1) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 134(3): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
-- Section 134(4): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
-- Section 134(5): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(3): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(4): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(5): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

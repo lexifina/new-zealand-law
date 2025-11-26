@@ -1,6 +1,6 @@
 # Section 28: Register to be open for search
 
-- **(1)** Any person may, upon payment of the prescribed fee, have access to the register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
+- **(1)** Any person may, upon payment of the prescribed fee (if any), have access to the register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
 
 - **(2)** The register must be so arranged that it may be searched by—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 28: substituted, on 12 October 2001, by section 12 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 28(1): amended, on 27 November 2025, by section 134 of the Statutes Amendment Act 2025 (2025 No 74).

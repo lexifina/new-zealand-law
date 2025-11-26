@@ -15,4 +15,4 @@
 
 ## History
 
-- Schedule 8: added, on 29 July 2008, by section 6 of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Schedule 8: added, on 29 July 2008, by section 6 of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).

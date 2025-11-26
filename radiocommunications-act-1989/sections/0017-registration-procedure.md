@@ -14,6 +14,6 @@ On receipt of an application that complies with section 16, and is completed to 
 
 ## History
 
-- Section 17(c): substituted, on 15 December 2005, by section 7 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
-- Section 17(d): substituted, on 15 December 2005, by section 7 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
-- Section 17(e): repealed, on 15 December 2005, by section 7 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 17(c): substituted, on 15 December 2005, by section 7 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 17(d): substituted, on 15 December 2005, by section 7 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 17(e): repealed, on 15 December 2005, by section 7 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).

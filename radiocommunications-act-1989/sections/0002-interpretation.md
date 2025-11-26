@@ -172,6 +172,6 @@
 - Section 2(1) *interference*: substituted, on 31 October 2006, by section 5(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *Radio New Zealand*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *record of management rights*: substituted, on 31 October 2006, by section 5(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Radiocommunications Amendment Act 2007 (2007 No 75).
+- Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Radiocommunications Amendment Act 2007 (2007 No 75).
 - Section 2(1) *Secretary*: substituted, on 31 October 2006, by section 5(6) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *successive management rights*: inserted, on 31 October 2006, by section 5(7) of the Radiocommunications Amendment Act 2006 (2006 No 54).
