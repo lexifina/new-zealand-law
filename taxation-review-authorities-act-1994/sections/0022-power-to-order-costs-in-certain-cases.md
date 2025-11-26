@@ -4,7 +4,7 @@
 
   - **(a)** the Commissioner or an objector or a disputant fails to appear at the time fixed for any hearing of an objection or challenge before an Authority, or fails to give adequate notice of the abandonment or settlement of the objection or challenge; or
 
-  - **(b)** an Authority strikes out a proceeding under sections 21 and 21A,—
+  - **(b)** an Authority dismisses a proceeding under section 21, or strikes out a proceeding under section 21A,—
 
   the Authority may order the Commissioner or the objector or a disputant, as the case may require, to pay to the Crown such sum in respect of the costs of the Authority as the Authority considers reasonable.
 
@@ -24,5 +24,6 @@
 - Section 22(1)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(1)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(1)﻿(b): replaced, on 14 November 2018, by section 318 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 22(1)﻿(b): amended, on 27 November 2025, by section 155 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 22(2)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

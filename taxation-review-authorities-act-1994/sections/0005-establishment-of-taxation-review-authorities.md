@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 5(5): editorial change made by the PCO, on 25 July 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 5(5): editorial change made by the PCO, on 25 July 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 5(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

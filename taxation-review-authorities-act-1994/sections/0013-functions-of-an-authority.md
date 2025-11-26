@@ -13,4 +13,4 @@
 ## History
 
 - Section 13: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 13(2): inserted, on 5 July 2024, by section 35 of the Charities Amendment Act 2023 ( 2024 No 34).
+- Section 13(2): inserted, on 5 July 2024, by section 35 of the Charities Amendment Act 2023 (2024 No 34).

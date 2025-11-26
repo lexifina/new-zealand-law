@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 2(1): replaced, on 5 July 2024, by section 34 of the Charities Amendment Act 2023 ( 2024 No 34).
+- Section 2(1): replaced, on 5 July 2024, by section 34 of the Charities Amendment Act 2023 (2024 No 34).
