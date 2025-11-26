@@ -1,6 +1,6 @@
-# Clause 1: Guardians and New Zealand Venture Investment Fund Limited must make reasonable efforts to ensure contract or other arrangement is entered into
+# Clause 1: Guardians and New Zealand Growth Capital Partners Limited must make reasonable efforts to ensure contract or other arrangement is entered into
 
-- **(1)** The Guardians and NZVIF must make reasonable efforts to ensure that a contract or other arrangement referred to in clause 2 is entered into before—
+- **(1)** The Guardians and NZGCP must make reasonable efforts to ensure that a contract or other arrangement referred to in clause 2 is entered into before—
 
   - **(a)** the expiry of the 2-month period that starts on the date on which the first policy statement is given under section 19; or
 
@@ -18,4 +18,10 @@
 
 - **(4)** This clause applies despite sections 16 to 23.
 
-- **(5)** In this schedule, **NZVIF** means New Zealand Venture Investment Fund Limited.
+- **(5)** In this schedule, **NZGCP** means New Zealand Growth Capital Partners Limited.
+
+## History
+
+- Schedule 1 clause 1 heading: replaced, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 clause 1(1): amended, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 clause 1(5): replaced, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).

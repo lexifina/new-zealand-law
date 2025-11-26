@@ -2,11 +2,11 @@
 
 - **(1)** This clause applies if a contract or other arrangement has not been entered into in accordance with clause 1.
 
-- **(2)** The Minister may, by written notice to the Guardians and to NZVIF, specify a contract or other arrangement referred to in clause 2 that is binding on—
+- **(2)** The Minister may, by written notice to the Guardians and to NZGCP, specify a contract or other arrangement referred to in clause 2 that is binding on—
 
   - **(a)** the Guardians or a VCF investment vehicle (or both); and
 
-  - **(b)** NZVIF.
+  - **(b)** NZGCP.
 
 - **(3)** The contract or other arrangement—
 
@@ -27,3 +27,8 @@
   - **(b)** by agreement between the parties; or
 
   - **(c)** in accordance with section 36 or 37(1)﻿(b) or (c) of the Contract and Commercial Law Act 2017.
+
+## History
+
+- Schedule 1 clause 3(2): amended, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 clause 3(2)﻿(b): amended, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
