@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 12
+
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -33,7 +36,7 @@ Children's Amendment Act 2018 (2018 No 58): section 10(1)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): section 39
 
-Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): section 24
+Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): section 24
 
 Land Transport Amendment Act 2017 (2017 No 34): section 110(1)
 

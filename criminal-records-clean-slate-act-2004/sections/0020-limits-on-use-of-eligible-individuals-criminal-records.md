@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 20(1): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
-- Section 20(2): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 20(1): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 20(2): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).

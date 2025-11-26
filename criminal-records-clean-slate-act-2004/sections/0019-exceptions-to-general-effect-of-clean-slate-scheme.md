@@ -36,11 +36,11 @@
 
 ## History
 
-- Section 19(2): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 19(2): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 19(3)﻿(a)﻿(iii): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 19(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 19(3)﻿(d)﻿(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)﻿(d)﻿(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)﻿(da): inserted, on 28 February 2019, by section 149(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 19(3)﻿(f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(3)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 19(3)﻿(g): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 19(3)﻿(g): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).

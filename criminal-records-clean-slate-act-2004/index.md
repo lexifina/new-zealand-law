@@ -15,7 +15,7 @@
 
 ### Part 2: Clean slate scheme
 
-> Heading: amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+> Heading: amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 
 - [Section 6: Application of clean slate scheme](sections/0006-application-of-clean-slate-scheme.md)
 - [Section 7: Who is eligible under clean slate scheme](sections/0007-who-is-eligible-under-clean-slate-scheme.md)
