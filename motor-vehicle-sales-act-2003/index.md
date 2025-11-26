@@ -225,6 +225,7 @@
 *Panel*
 
 - [Section 88: Panel of persons who may be appointed as assessors](sections/0088-panel-of-persons-who-may-be-appointed-as-assessors.md)
+- [Section 88A: Continuation of approval of assessors](sections/0088a-continuation-of-approval-of-assessors.md)
 
 *Jurisdiction*
 

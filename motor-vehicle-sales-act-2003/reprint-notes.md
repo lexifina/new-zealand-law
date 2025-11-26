@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 27
+
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 15
 

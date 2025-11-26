@@ -24,7 +24,7 @@
 
   - **(d)** the person requests by writing addressed to the Minister that the person's name be removed.
 
-- **(5)** If subsection (4)﻿(c) or (d) applies, the person may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+- **(5)**
 
 ## History
 
@@ -33,4 +33,4 @@
 - Section 88(1B): inserted, on 14 November 2018, by section 166(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(3): repealed, on 14 November 2018, by section 166(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(4)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 88(5): replaced, on 14 November 2018, by section 166(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 88(5): repealed, on 27 November 2025, by section 98 of the Statutes Amendment Act 2025 (2025 No 74).
