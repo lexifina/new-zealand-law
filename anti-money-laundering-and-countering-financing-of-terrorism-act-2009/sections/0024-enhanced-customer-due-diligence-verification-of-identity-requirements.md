@@ -4,7 +4,11 @@
 
   - **(a)** conduct the verification of identity requirements for standard customer due diligence set out in section 16; and
 
-  - **(b)** according to the level of risk involved, take reasonable steps to verify the information obtained under section 23(1)﻿(a); and
+  - **(b)** according to the level of risk involved, take reasonable steps to verify the information obtained under—
+
+    - **(i)** section 15(d); and
+
+    - **(ii)** section 23(1)﻿(a); and
 
   - **(c)** verify any other information prescribed by regulations.
 
@@ -20,5 +24,6 @@
 
 ## History
 
+- Section 24(1)﻿(b): replaced, on 27 November 2025, by section 11 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 24(2): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(3)﻿(b): amended, on 11 August 2017, by section 16 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

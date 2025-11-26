@@ -2,7 +2,7 @@
 
 - **(1)** A reporting entity must—
 
-  - **(a)** take reasonable steps to satisfy itself that the information obtained under section 15 is correct; and
+  - **(a)** take reasonable steps to satisfy itself that the information obtained under section 15 (other than the information obtained under section 15(d)) is correct; and
 
   - **(b)** according to the level of risk involved, take reasonable steps to verify any beneficial owner's identity so that the reporting entity is satisfied that it knows who the beneficial owner is; and
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 16(1)﻿(a): amended, on 27 November 2025, by section 10 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 16(1)﻿(a): amended, on 5 December 2013, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 16(2): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 16(3)﻿(b): amended, on 11 August 2017, by section 11 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

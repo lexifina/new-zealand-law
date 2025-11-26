@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 2
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 4
 

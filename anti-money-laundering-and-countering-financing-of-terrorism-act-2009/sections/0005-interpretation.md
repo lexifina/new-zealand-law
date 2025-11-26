@@ -444,7 +444,7 @@
 
   - **(c)** excludes—
 
-    - **(i)** cheque deposits; and
+    - **(i)** cheque deposits made at a registered bank or non-bank deposit taker; and
 
     - **(ii)** a transaction or class of transactions declared by regulations not to be an occasional transaction for the purposes of this Act
 
@@ -678,6 +678,7 @@
 - Section 5(1) *non-bank deposit taker*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *occasional activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *occasional transaction* paragraph (a): amended, on 11 August 2017, by section 5(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *occasional transaction* paragraph (c)﻿(i): amended, on 27 November 2025, by section 9 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 5(1) *occasional transaction or activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *prescribed transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *prescribed transaction* paragraph (a): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
