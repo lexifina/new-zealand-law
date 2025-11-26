@@ -287,7 +287,7 @@
 
 #### Subpart 3: Compliance orders
 
-- [Section 120: Power to issue compliance order](sections/0120-power-to-issue-compliance-order.md)
+- [Section 120: Power to serve compliance order](sections/0120-power-to-serve-compliance-order.md)
 - [Section 121: Compliance with compliance order](sections/0121-compliance-with-compliance-order.md)
 - [Section 122: Form and content of compliance order](sections/0122-form-and-content-of-compliance-order.md)
 - [Section 123: Chief executive may vary or cancel order](sections/0123-chief-executive-may-vary-or-cancel-order.md)

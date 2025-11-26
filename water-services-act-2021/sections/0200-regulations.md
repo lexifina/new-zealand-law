@@ -64,7 +64,7 @@
 
   - **(b)** prescribe different fees and charges for different classes of person; and
 
-  - **(c)** prescribe the manner in which fees or changes must be calculated; and
+  - **(c)** prescribe the manner in which fees or charges must be calculated; and
 
   - **(d)** prescribe the circumstances and way in which fees or charges can be refunded, waived, or reduced.
 
@@ -76,10 +76,11 @@
 - Section 200(1)﻿(a)﻿(iii): repealed, on 31 August 2023, by section 172 of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 - Section 200(1)﻿(b): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 200(1)﻿(c): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
-- Section 200(1)﻿(c): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 200(1)﻿(c): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1)﻿(ca): inserted, on 27 August 2025, by section 168(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1)﻿(cb): inserted, on 27 August 2025, by section 168(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 200(1)﻿(e): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 200(1)﻿(e): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1)﻿(g): amended, on 27 August 2025, by section 168(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1A): inserted, on 27 August 2025, by section 168(3) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1B): inserted, on 27 August 2025, by section 168(3) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 200(2)﻿(c): amended, on 27 November 2025, by section 163 of the Statutes Amendment Act 2025 (2025 No 74).

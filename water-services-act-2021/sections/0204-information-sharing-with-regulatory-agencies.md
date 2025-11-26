@@ -66,9 +66,9 @@
 
 ## History
 
-- Section 204(1)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 204(1)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 204(1)﻿(b)﻿(ii): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 204(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(1)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(1)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(1)﻿(b)﻿(ii): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(5) *regulatory agency* paragraph (la): inserted, on 27 August 2025, by section 170 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(5) *regulatory agency* paragraph (m): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

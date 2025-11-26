@@ -29,6 +29,6 @@ In this subpart and in section 205,—
 ## History
 
 - Section 140 *drinking water network*: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
-- Section 140 *drinking water network* paragraph (a): amended, on 27 August 2025, by section 162(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No  43).
+- Section 140 *drinking water network* paragraph (a): amended, on 27 August 2025, by section 162(1) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 140 *drinking water network operator* paragraph (a): amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
-- Section 140 *drinking water network operator* paragraph (a)﻿(i): amended, on 27 August 2025, by section 162(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No  43).
+- Section 140 *drinking water network operator* paragraph (a)﻿(i): amended, on 27 August 2025, by section 162(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

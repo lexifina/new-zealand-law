@@ -1,4 +1,4 @@
-# Section 120: Power to issue compliance order
+# Section 120: Power to serve compliance order
 
 - **(1)** The chief executive may serve a compliance order on any person—
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section 120 heading: amended, on 27 November 2025, by section 161 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 120(1A): inserted, on 27 August 2025, by section 151 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

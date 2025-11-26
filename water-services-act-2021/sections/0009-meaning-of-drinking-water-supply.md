@@ -32,7 +32,7 @@
 
   - **(b)** may take into account the extent of the infrastructure providing the water and the level of risk to consumers that would follow from making the declaration.
 
-- **(4)** A declaration made under this section that applies to a class of persons is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+- **(4)** A declaration made under this section that applies to a class of persons is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 

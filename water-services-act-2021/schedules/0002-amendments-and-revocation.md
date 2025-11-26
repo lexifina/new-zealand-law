@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to Acts
 
-### Building Act 2004 (2004 No 72)
+### Building Act 2004 (2004 No 72)
 
 In section 7, insert in their appropriate alphabetical order:
 
@@ -16,7 +16,7 @@ In section 7, insert in their appropriate alphabetical order:
 
 - **(b)** complies with the drinking water standards
 
-### Civil Defence Emergency Management Act 2002 (2002 No 33)
+### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 In section 4, definition of **emergency services**, after Fire and Emergency New Zealand,, insert Taumata Arowai,.
 
@@ -24,7 +24,7 @@ In section 4, insert in its appropriate alphabetical order:
 
 **Taumata Arowai** means Taumata Arowai established under section 8 of the Taumata Arowai–the Water Services Regulator Act 2020
 
-### Gore District Council (Otama Rural Water Supply) Act 2019 (2019 No 1) (L)
+### Gore District Council (Otama Rural Water Supply) Act 2019 (2019 No 1) (L)
 
 In section 4, insert in its appropriate alphabetical order:
 
@@ -32,7 +32,7 @@ In section 4, insert in its appropriate alphabetical order:
 
 In section 8(3), replace the Medical Officer of Health with Taumata Arowai.
 
-### Health Act 1956 (1956 No 65)
+### Health Act 1956 (1956 No 65)
 
 In section 2(1), insert in their appropriate alphabetical order:
 
@@ -50,7 +50,7 @@ Repeal Part 2A.
 
 Repeal section 129(6).
 
-### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 Repeal section 44A(2)﻿(ba).
 
@@ -60,11 +60,11 @@ After section 44A(2)﻿(bb)﻿(iii), insert:
 
 - **(iv)** any exemption that has been notified by Taumata Arowai to the territorial authority under section 57 of the Water Services Act 2021:
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, Part 2, delete Drinking-water assessors appointed under section 69ZK of the Health Act 1956.
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 After section 104(2C), insert:
 
@@ -94,7 +94,7 @@ Replace section 108AA(1)﻿(b) with:
 
   - **(iii)** a wastewater environmental performance standard made under section 138 of the Water Services Act 2021; or
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 In the Schedule, insert in its appropriate alphabetical order:
 
@@ -104,7 +104,7 @@ In the Schedule, insert in its appropriate alphabetical order:
 |  |  | 110 |  | Compliance officer may direct drinking water supplier to answer questions |  | Subpart 4 |
 |  |  | 112 |  | Compliance officer may, without warrant, enter and search place and may exercise powers under sections 104 to 110 of that Act if officer believes, on reasonable grounds, that is required in relation to serious risk to public health |  | All (except subparts 2, 3, 6, and 8 and sections 118 and 119) |
 
-### Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52)
+### Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52)
 
 In section 4, replace the definition of **domestic dwelling** with:
 
@@ -206,7 +206,7 @@ In section 11, insert as subsection (2):
 
   - **(c)** if a drinking water supplier is not properly performing the supplier’s functions or duties under an enactment that relates to drinking water, appoint, or require the drinking water supplier to appoint, an alternative operator of the supplier’s drinking water supply.
 
-### Urban Development Act 2020 (2020 No 42)
+### Urban Development Act 2020 (2020 No 42)
 
 Replace section 161(3)﻿(d)﻿(iii) with:
 

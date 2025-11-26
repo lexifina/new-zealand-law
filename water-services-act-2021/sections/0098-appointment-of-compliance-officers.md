@@ -4,9 +4,9 @@
 
   - **(a)** an employee of the Water Services Authority:
 
-  - **(b)** an employee of a department (within the meaning of the State Sector Act 1988):
+  - **(b)** an employee of a department (within the meaning of the Public Service Act 2020):
 
-  - **(c)** an employee of the State services (within the meaning of the State Sector Act 1988):
+  - **(c)** an employee of the State services (within the meaning of the Public Service Act 2020):
 
   - **(d)** any other person who the Water Services Authority is satisfied—
 
@@ -22,4 +22,6 @@
 
 - Section 98(1): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 98(1)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 98(1)﻿(b): amended, on 27 November 2025, by section 160 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 98(1)﻿(c): amended, on 27 November 2025, by section 160 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 98(1)﻿(d): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

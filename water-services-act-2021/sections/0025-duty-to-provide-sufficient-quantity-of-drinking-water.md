@@ -10,7 +10,7 @@
 
 - **(3)** Subsection (1) does not prevent a drinking water supplier restricting or interrupting the provision of drinking water to a point of supply if, in the opinion of the supplier, the action is necessary because of—
 
-  - **(a)** maintenance, improvement, or repairs to the drinking water supply or related infrastructure; or
+  - **(a)** maintenance, improvement, or repairs to a drinking water supply or related infrastructure; or
 
   - **(b)** risks to public health; or
 
@@ -22,7 +22,7 @@
 
 > Examples
 >
-> A drinking water supplier may need to restrict or interrupt the supply of drinking water where infrastructure such as a pipeline or treatment plant is damaged.
+> A drinking water supplier may need to restrict or interrupt supply of drinking water where infrastructure such as a pipeline or treatment plant is damaged.
 >
 > A drinking water supplier may need to restrict or interrupt supply of drinking water where contamination of the supply occurs and public health is at risk.
 >
@@ -63,6 +63,8 @@
 ## History
 
 - Section 25(2)﻿(a): amended, on 31 August 2023, by section 236(1) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(3)﻿(a): amended, on 27 November 2025, by section 159(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 25(3) example: amended, on 27 November 2025, by section 159(2) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 25(4)﻿(a)﻿(i): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(5)﻿(a): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(9): repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

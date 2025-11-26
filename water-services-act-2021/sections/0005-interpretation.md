@@ -220,7 +220,7 @@ In this Act, unless the context otherwise requires,—
 
 **water**—
 
-- **(a)** has the same meaning as in section 2(1) of the Resource Management Act 1991; but
+- **(a)** has the same meaning as in section 2(1) of the Resource Management Act 1991; but
 
 - **(b)** includes water in any form while in any pipe, tank, or cistern
 
