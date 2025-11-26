@@ -8,8 +8,12 @@
 
   - **(a)** an offence against section 219; or
 
-  - **(b)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+  - **(b)** an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
   - **(c)** an offence of conspiring to commit an offence against any of those sections of the Crimes Act 1961; or
 
   - **(d)** an offence of attempting to commit an offence against any of those sections of the Crimes Act 1961.
+
+## History
+
+- Schedule 3 clause 12(3)﻿(b): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
