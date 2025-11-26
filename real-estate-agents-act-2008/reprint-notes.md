@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 34
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 51
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

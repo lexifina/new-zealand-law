@@ -10,7 +10,7 @@
 
 - **(3)** The Registrar may determine that—
 
-  - **(a)** the complaint discloses only an inconsequential matter, and for that reason need not be pursued:
+  - **(a)** the complaint is not sufficiently serious to warrant further action, and for that reason need not be pursued:
 
   - **(b)** the complaint is frivolous or vexatious or not made in good faith, and for that reason need not be pursued:
 
@@ -22,3 +22,4 @@
 
 - Section 74(2): replaced, on 14 November 2018, by section 231 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 74(3): inserted, on 14 November 2018, by section 231 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(3)﻿(a): replaced, on 27 November 2025, by section 139 of the Statutes Amendment Act 2025 (2025 No 74).

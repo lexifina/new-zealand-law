@@ -184,6 +184,7 @@
 - [Section 103: Services for Tribunal](sections/0103-services-for-tribunal.md)
 - [Section 104: Further provisions in relation to Tribunal and its proceedings](sections/0104-further-provisions-in-relation-to-tribunal-and-its-proceedings.md)
 - [Section 105: Proceeding before Tribunal](sections/0105-proceeding-before-tribunal.md)
+- [Section 105A: Manner of giving documents to Tribunal](sections/0105a-manner-of-giving-documents-to-tribunal.md)
 - [Section 106: Representation before Disciplinary Tribunal](sections/0106-representation-before-disciplinary-tribunal.md)
 - [Section 107: Hearings](sections/0107-hearings.md)
 - [Section 107A: Hearing on papers](sections/0107a-hearing-on-papers.md)
