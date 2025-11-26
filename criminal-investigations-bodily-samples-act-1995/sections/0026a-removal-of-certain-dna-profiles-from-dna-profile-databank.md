@@ -70,7 +70,7 @@
 - Section 26A(3)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26A(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 26A(4): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 26A(4): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26A(5)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26A(5)﻿(c): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 26A(6): added, on 5 December 2011, by section 46 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

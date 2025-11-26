@@ -63,9 +63,11 @@
 | Sexual intercourse with girl between 12 and 16 |  | section 134(1) |
 | Indecency with girl between 12 and 16 |  | section 134(2) |
 | Indecent assault on woman or girl |  | section 135 |
-| Sexual intercourse with severely subnormal woman or girl |  | section 138 |
+| Sexual intercourse with certain persons |  | section 138 |
 | Abduction of woman or girl |  | section 208 |
 | Abduction of child under 16 |  | section 210 |
+
+> Schedule 1 Part 1: amended, on 27 November 2025, by section 38 of the Statutes Amendment Act 2025 (2025 No 74).
 
 > Schedule 1 Part 1: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 
