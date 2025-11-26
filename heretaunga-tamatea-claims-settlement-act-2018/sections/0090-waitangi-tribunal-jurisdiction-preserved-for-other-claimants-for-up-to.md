@@ -10,7 +10,7 @@
 
   - **(a)** any shareholder in the licensed land entity is entitled to appear and be heard by the Waitangi Tribunal in relation to the historical Treaty claim; and
 
-  - **(b)** the licensed land must be treated as if it were licensed land as defined in section 2(1) of the Crown Forest Assets Act 1989; and
+  - **(b)** the licensed land must be treated as if it were licensed land as defined in section 2(1) of the Crown Forest Assets Act 1989; and
 
   - **(c)** the Waitangi Tribunal must not, under section 8HB(1)﻿(a) of the Treaty of Waitangi Act 1975, recommend the return to Māori ownership of a proportion of the area of the licensed land that is greater than the proportion of shares in the licensed land entity that are class B shares.
 
@@ -28,7 +28,7 @@
 
 - **(5)** In this section,—
 
-  **Ahuriri Hapū deed of settlement** means the deed of settlement dated 2 November 2016 between Ahuriri Hapū, the Mana Ahuriri Trust, and the Crown
+  **Ahuriri Hapū deed of settlement** means the deed of settlement dated 2 November 2016 between Ahuriri Hapū, the Mana Ahuriri Trust, and the Crown
 
   **class B shares** means shares in the licensed land entity that—
 

@@ -163,6 +163,12 @@
 - [Section 85: Authorised person may grant covenant for later creation of computer freehold register](sections/0085-authorised-person-may-grant-covenant-for-later-creation-of-computer-fr.md)
 - [Section 86: Application of other enactments](sections/0086-application-of-other-enactments.md)
 
+#### Subpart 1A: Subdivision of transferred deferred selection property
+
+> Subpart 1A: inserted, on 27 November 2025, by section 63 of the Statutes Amendment Act 2025 (2025 No 74).
+
+- [Section 86A: 14 Mangarau Crescent marginal strip ceases if subdivision proceeds](sections/0086a-14-mangarau-crescent-marginal-strip-ceases-if-subdivision-proceeds.md)
+
 #### Subpart 2: Licensed land
 
 - [Section 87: Licensed land ceases to be Crown forest land](sections/0087-licensed-land-ceases-to-be-crown-forest-land.md)

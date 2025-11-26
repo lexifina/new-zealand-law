@@ -12,7 +12,7 @@ In subparts 1 to 3,—
 
 **Crown forestry rental trust** means the forestry rental trust referred to in section 34 of the Crown Forest Assets Act 1989
 
-**Crown forestry rental trust deed** means the trust deed made on 30 April 1990 establishing the Crown forestry rental trust
+**Crown forestry rental trust deed** means the trust deed made on 30 April 1990 establishing the Crown forestry rental trust
 
 **deferred selection property** means a property described in part 4 of the property redress schedule for which the requirements for transfer under the deed of settlement have been satisfied
 

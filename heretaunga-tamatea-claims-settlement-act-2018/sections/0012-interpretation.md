@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **deed of settlement**—
 
-- **(a)** means the deed of settlement dated 26 September 2015 and signed—
+- **(a)** means the deed of settlement dated 26 September 2015 and signed—
 
   - **(i)** by the Honourable Christopher Finlayson, Minister for Treaty of Waitangi Negotiations, and the Honourable Simon William English, Minister of Finance, for and on behalf of the Crown; and
 
@@ -62,9 +62,9 @@ In this Act, unless the context otherwise requires,—
 
 **effective date** means the date that is 6 months after the settlement date
 
-**He Toa Takitini** means the representative group that was mandated by Heretaunga Tamatea and unconditionally recognised by the Crown on 4 February 2011 and that was incorporated under the Incorporated Societies Act 1908 on 23 December 2013
+**He Toa Takitini** means the representative group that was mandated by Heretaunga Tamatea and unconditionally recognised by the Crown on 4 February 2011 and that was incorporated under the Incorporated Societies Act 1908 on 23 December 2013
 
-**Heretaunga Tamatea Settlement Trust** means the trust of that name established by a trust deed dated 30 June 2015
+**Heretaunga Tamatea Settlement Trust** means the trust of that name established by a trust deed dated 30 June 2015
 
 **historical claims** has the meaning given in section 14
 
@@ -120,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
+- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the days observed as the anniversaries of the provinces of Hawke’s Bay and Wellington.
 
