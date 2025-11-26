@@ -217,7 +217,7 @@
 - [Section 90A: Chief executive may write off rates that cannot be recovered](sections/0090a-chief-executive-may-write-off-rates-that-cannot-be-recovered.md)
 - [Section 90B: Chief executive may write off rates of deceased owners of Māori freehold land](sections/0090b-chief-executive-may-write-off-rates-of-deceased-owners-of-maori-freeho.md)
 - [Section 90C: Chief executive may delegate power to write off rates](sections/0090c-chief-executive-may-delegate-power-to-write-off-rates.md)
-- [Section 90D: Amount of rates written off to be included in notes to financial statements](sections/0090d-amount-of-rates-written-off-to-be-included-in-notes-to-financial-state.md)
+- [Section 90D: Amount of rates written off to be included in notes to financial statements](sections/0090d-amount-of-rates-written-off-to-be-included-in-notes-to-financial-state.md) *(repealed)*
 
 ### Part 4: Rating of Māori freehold land
 
