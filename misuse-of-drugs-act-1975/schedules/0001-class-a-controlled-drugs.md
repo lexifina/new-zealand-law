@@ -42,6 +42,8 @@
 
 **Etorphine** (7,8-dihydro-7 α-[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo*ethenomorphine)
 
+**p*-fluoro-butyrfentanyl*
+
 **4-Fluoroisobutyrfentanyl** (4-FIBF)
 
 **Furanylfentanyl**
@@ -62,6 +64,8 @@
 
 **Methoxyacetylfentanyl**
 
+**p*-methoxy-butyrfentanyl*
+
 **5-methoxydimethyltryptamine** (5-methoxy-*N*,*N*-dimethyltryptamine)
 
 **2-methoxy-4,5-methylenedioxyamphetamine** (2-amino-1-(2-methoxy-4,5-methylenedioxyphenyl) propane) (also known as MMDA or MMDA-2)
@@ -71,6 +75,8 @@
 **MPTP** (1-methyl-4-phenyl-1,2,5,6-tetrahydropyridine)
 
 **Ocfentanil**
+
+*Orthofluorofentanyl*
 
 **Parahexyl** (3-hexyl-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6*H*-dibenzo [*b*,*d*] pyran)
 
@@ -136,6 +142,8 @@
 
 > Schedule 1 clause 1 *DOB*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 1 clause 1 **p*-fluoro-butyrfentanyl*: inserted, on 27 November 2025, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
 > Schedule 1 clause 1 *4-Fluoroisobutyrfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 > Schedule 1 clause 1 *Furanylfentanyl*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
@@ -148,6 +156,8 @@
 
 > Schedule 1 clause 1 *4-methoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)﻿(c) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 1 clause 1 **p*-methoxy-butyrfentanyl*: inserted, on 27 November 2025, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
 > Schedule 1 clause 1 *2-methoxy-4,5-methylenedioxyamphetamine*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 1 clause 1 *3-methoxy-4,5-methylenedioxyamphetamine*: replaced, on 2 September 1996, by section 6(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -155,6 +165,8 @@
 > Schedule 1 clause 1 *MPTP*: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 > Schedule 1 clause 1 *Ocfentanil*: inserted, on 15 December 2022, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 1 clause 1 *Orthofluorofentanyl*: inserted, on 27 November 2025, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 > Schedule 1 clause 1 *PCE*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 

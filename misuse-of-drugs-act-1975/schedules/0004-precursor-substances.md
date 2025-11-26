@@ -10,6 +10,10 @@
 
 **N-acetylanthranilic acid**
 
+*APAA*
+
+*APAAN*
+
 **Ergometrine**
 
 **Ergotamine**
@@ -18,7 +22,13 @@
 
 **Lysergic acid**
 
+*MAPA*
+
 **3, 4,-methylenedioxyphenyl-2-propanone**
+
+*P2P methyl glycidate*
+
+*P2P methyl glycidic acid*
 
 **Norfentanyl** and its salts
 
@@ -44,7 +54,17 @@
 
 > Schedule 4 Part 1 clause 1 *Acetic anhydride*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
+> Schedule 4 Part 1 clause 1 *APAA*: inserted, on 27 November 2025, by clause 7 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 4 Part 1 clause 1 *APAAN*: inserted, on 27 November 2025, by clause 7 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
 > Schedule 4 Part 1 clause 1 *Ephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
+> Schedule 4 Part 1 clause 1 *MAPA*: inserted, on 27 November 2025, by clause 7 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 4 Part 1 clause 1 *P2P methyl glycidate*: inserted, on 27 November 2025, by clause 7 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 4 Part 1 clause 1 *P2P methyl glycidic acid*: inserted, on 27 November 2025, by clause 7 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 > Schedule 4 Part 1 clause 1 *Norfentanyl*: inserted, on 15 December 2022, by clause 7(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 

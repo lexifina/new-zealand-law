@@ -2,7 +2,7 @@
 
 *Made under ss 2(1A), 6(1)﻿(f)*
 
-## **1**
+## *1*
 
 The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.
 
@@ -37,6 +37,48 @@ The controlled drugs listed in the first column are presumed to be for supply at
 | Para-methoxymethylamphetamine (PMMA) |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Synthetic cannabinoids specified in Part 1 of Schedule 2 |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, except when contained in plant material, and 28 grams for plant material containing any of the specified synthetic cannabinoids |
 | Synthetic opioids specified in Schedule 1 |  | 0.5 grams whether or not contained in a substance, preparation, or mixture |
+| ADB-5Br-INACA |  | 250 milligrams or 100 cigarettes, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| MDMB-5Br-INACA |  | 250 milligrams or 100 cigarettes, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| MDMB-INACA |  | 250 milligrams or 100 cigarettes, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| ADB-CHMINACA |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| ADB-FUBINACA |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| CUMYL-4CN-BINACA |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| 5F-MDMB-PICA |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| NM-2201 |  | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| 4-chloromethcathinone |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Dimethylpentylone |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Eutylone |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Orthofluorofentanyl |  | 0.5 grams or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+| *p*-fluoro-butyrfentanyl |  | 0.5 grams or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+| *p*-methoxy-butyrfentanyl |  | 0.5 grams or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+
+> Schedule 5 clause 1 ADB-5Br-INACA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 MDMB-5Br-INACA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 MDMB-INACA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 ADB-CHMINACA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 ADB-FUBINACA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 CUMYL-4CN-BINACA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 5F-MDMB-PICA: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 NM-2201: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 4-chloromethcathinone: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 Dimethylpentylone: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 Eutylone: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 Orthofluorofentanyl: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 p-fluoro-butyrfentanyl: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 5 clause 1 p-methoxy-butyrfentanyl: inserted, on 27 November 2025, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 > Schedule 5 clause 1 Ethylone and N-ethyl pentylone: inserted, on 15 December 2022, by clause 8 of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 

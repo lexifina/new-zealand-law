@@ -38,9 +38,21 @@ The following substances:
 
 **Flubromazolam**.
 
+*ADB-5Br-INACA*
+
+*MDMB-5Br-INACA*
+
+*MDMB-INACA*
+
 > Schedule 3 Part 1 clause 2: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 > Schedule 3 Part 1 clause 2 *Flubromazolam*: inserted, on 15 December 2022, by clause 6(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+
+> Schedule 3 Part 1 clause 2 *ADB-5Br-INACA*: inserted, on 27 November 2025, by clause 6(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 3 Part 1 clause 2 *MDMB-5Br-INACA*: inserted, on 27 November 2025, by clause 6(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 3 Part 1 clause 2 *MDMB-INACA*: inserted, on 27 November 2025, by clause 6(1) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 ## *3*
 
@@ -74,7 +86,7 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 **Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in clause 5A of Part 5
 
-**Tramadol**.
+**Tramadol**; its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation, or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt
 
 > Schedule 3 Part 2 *Dihydrocodeine*: inserted, on 2 September 1996, by section 8(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
@@ -82,7 +94,7 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 > Schedule 3 Part 2 *Propoxyphene*: replaced, on 20 December 1984, by clause 2(1) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
-> Schedule 3 Part 2 *Tramadol*: inserted, on 1 October 2023, by clause 6(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+> Schedule 3 Part 2 *Tramadol*: replaced, on 27 November 2025, by clause 6(2) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 ### Part 3
 
@@ -204,6 +216,8 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Bromazepam**
 
+*Bromazolam*
+
 **Brotizolam**
 
 **Camazepam**
@@ -231,6 +245,10 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 **Ethinamate** (1-ethynylcyclohexanol carbamate)
 
 **Ethyl loflazepate**
+
+*Etizolam*
+
+*Flualprazolam*
 
 **Fludiazepam**
 
@@ -302,6 +320,8 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 5 clause 1 *Bromazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
+> Schedule 3 Part 5 clause 1 *Bromazolam*: inserted, on 27 November 2025, by clause 6(3) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
 > Schedule 3 Part 5 clause 1 *Brotizolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
 > Schedule 3 Part 5 clause 1 *Camazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -327,6 +347,10 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 > Schedule 3 Part 5 clause 1 *Estazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
 > Schedule 3 Part 5 clause 1 *Ethyl loflazepate*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
+
+> Schedule 3 Part 5 clause 1 *Etizolam*: inserted, on 27 November 2025, by clause 6(3) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+
+> Schedule 3 Part 5 clause 1 *Flualprazolam*: inserted, on 27 November 2025, by clause 6(3) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 > Schedule 3 Part 5 clause 1 *Fludiazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
