@@ -21,13 +21,16 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 21
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Contempt of Court Act 2019 (2019 No 44): section 29
+Contempt of Court Act 2019 (2019 No 44): section 29
 
 Social Security Act 2018 (2018 No 32): section 459
 

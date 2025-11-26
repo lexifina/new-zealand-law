@@ -2,7 +2,7 @@
 
 *Made under s 39*
 
-### Commissions of Inquiry Act 1908 (1908 No 25)
+### Commissions of Inquiry Act 1908 (1908 No 25)
 
 New section 2A: insert after section 2:
 
@@ -14,19 +14,19 @@ This Act applies to—
 
 - **(b)** any commission of inquiry or Royal commission appointed under this Act that has not completed its functions and obligations before the commencement of the Inquiries Act 2013.
 
-### Copyright Act 1994 (1994 No 143)
+### Copyright Act 1994 (1994 No 143)
 
 Section 27(1): add ; or and the following paragraph:
 
 - **(i)** reports of any inquiry established under section 6 of the Inquiries Act 2013.
 
-### Coroners Act 2006 (2006 No 38)
+### Coroners Act 2006 (2006 No 38)
 
 Definition of *other investigating authority* in section 9: add:
 
 - **(o)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
+### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
 Definition of *investigation* in section 53: insert after paragraph (a):
 
@@ -36,7 +36,7 @@ Section 61(1): add:
 
 - **(c)** for the purposes of an inquiry to which section 6 of the Inquiries Act 2013 applies.
 
-### Maori Language Act 1987 (1987 No 176)
+### Maori Language Act 1987 (1987 No 176)
 
 Paragraph (c) of the definition of *legal proceedings* in section 2: repeal and substitute:
 
@@ -48,13 +48,13 @@ Paragraph (c) of the definition of *legal proceedings* in section 2: repeal and 
 
   - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-### New Zealand Public Health and Disability Act 2000 (2000 No 91)
+### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 Clause 6(1) of Schedule 5: add:
 
 - **(c)** for the purposes of an inquiry to which section 6 of the Inquiries Act 2013 applies.
 
-### New Zealand Sign Language Act 2006 (2006 No 18)
+### New Zealand Sign Language Act 2006 (2006 No 18)
 
 Paragraph (c) of the definition of *legal proceedings* in section 4: repeal and substitute:
 
@@ -66,7 +66,7 @@ Paragraph (c) of the definition of *legal proceedings* in section 4: repeal and 
 
   - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-### Official Information Act 1982 (1982 No 156)
+### Official Information Act 1982 (1982 No 156)
 
 Definition of *official information* in section 2(1): insert after paragraph (h):
 
@@ -80,7 +80,7 @@ Section 2(6): insert after paragraph (e):
 
 - **(ea)** an inquiry to which section 6 of the Inquiries Act 2013 applies; or
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Paragraph (b) of the definition of *agency* in section 2(1): add:
 
@@ -98,7 +98,7 @@ Section 55(b): repeal and substitute:
 
   at any time before the report of the Royal Commission, commission of inquiry, or inquiry, as the case may be, has been published or, in the case of evidence given or submissions made in the course of a public hearing, at any time before the report has been presented to the Governor-General or appointing Minister, as the case may be; or
 
-### Transport Accident Investigation Commission Act 1990 (1990 No 99)
+### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 Definition of **proceedings** in section 14A: add ; and and the following paragraph:
 
