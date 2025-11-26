@@ -1,6 +1,6 @@
 # Schedule 4: Land that may be protected area
 
-*Made under s 46*
+*Made under s 63*
 
 | *Land* |  | *Category A or B* |  | *Proposed purpose* |  | *Boundary documents* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -75,3 +75,4 @@
 
 - Schedule 4: added, on 13 March 1996, by section 46 of the Conservation Amendment Act 1996 (1996 No 1).
 - Schedule 4 heading: substituted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Schedule 4 heading: editorial change made by the PCO, on 12 March 2026, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).

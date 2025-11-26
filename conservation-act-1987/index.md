@@ -380,6 +380,7 @@
 
 - [Section 51B: Taking sports fish in contravention of Anglers Notice](sections/0051b-taking-sports-fish-in-contravention-of-anglers-notice.md)
 - [Section 51C: Taking sports fish without licence](sections/0051c-taking-sports-fish-without-licence.md)
+- [Section 51CA: Taking indigenous freshwater fish without authority](sections/0051ca-taking-indigenous-freshwater-fish-without-authority.md)
 - [Section 51D: Possessing sports fish taken unlawfully](sections/0051d-possessing-sports-fish-taken-unlawfully.md)
 - [Section 51E: Establishing, managing, or operating fish hatchery in breach of regulations](sections/0051e-establishing-managing-or-operating-fish-hatchery-in-breach-of-regulati.md)
 - [Section 51F: Offences relating to spawning fish](sections/0051f-offences-relating-to-spawning-fish.md)
