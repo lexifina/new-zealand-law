@@ -17,7 +17,7 @@
 
 - **(4)** Any certificate, consent, or order to which subsection (3) relates shall, upon presentation for registration, be registered by the Registrar-General of Land as if it were an easement certificate.
 
-- **(5)** A registration fee of 1 pound shall be payable on any certificate, consent, or order which may be registered under this section.
+- **(5)** A registration fee prescribed under the Land Transfer Act 2017 is payable on any certificate, consent, or order which may be registered under this section.
 
 - **(6)** Notwithstanding any rule of law or enactment to the contrary, any easement certificate registered under this section shall be deemed to be binding on any prior or subsequent mortgagee of any of the land or of any interest in any of the land affected by the certificate, and no consent under the Local Government Act 2002 or otherwise shall be necessary to the issue or registration thereof.
 
@@ -36,6 +36,7 @@
 - Section 29(3)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(3)﻿(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 29(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(5): amended, on 27 November 2025, by section 65 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 29(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 29(7): repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(8): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
