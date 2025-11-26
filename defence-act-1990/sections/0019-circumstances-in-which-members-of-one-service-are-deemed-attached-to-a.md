@@ -1,6 +1,6 @@
 # Section 19: Circumstances in which members of one Service are deemed attached to another Service
 
-- **(1)** Except when provided in orders issued by or under the authority of the Chief of Defence Force, an officer or soldier of the Army or an officer or airman of the Air Force shall, for the purposes of this Act and of the Armed Forces Discipline Act 1971, be deemed to be attached to the Navy—
+- **(1)** Except when provided in orders issued by or under the authority of the Chief of Defence Force, an officer or soldier of the Army or an officer or aviator of the Air Force shall, for the purposes of this Act and of the Armed Forces Discipline Act 1971, be deemed to be attached to the Navy—
 
   - **(a)** when he or she is serving in any naval ship or naval establishment; or
 
@@ -16,9 +16,9 @@
 
   - **(g)** when he or she is serving a sentence of imprisonment or detention in a naval detention quarter.
 
-- **(2)** When any order is given under paragraph (b) or paragraph (d) of subsection (1), the officer, soldier, or airman to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
+- **(2)** When any order is given under paragraph (b) or paragraph (d) of subsection (1), the officer, soldier, or aviator to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
 
-- **(3)** Except as provided in orders issued by or under the authority of the Chief of Defence Force, an officer or rating of the Navy or an officer or airman of the Air Force shall, for the purposes of this Act and of the Armed Forces Discipline Act 1971, be deemed to be attached to the Army—
+- **(3)** Except as provided in orders issued by or under the authority of the Chief of Defence Force, an officer or rating of the Navy or an officer or aviator of the Air Force shall, for the purposes of this Act and of the Armed Forces Discipline Act 1971, be deemed to be attached to the Army—
 
   - **(a)** when he or she is serving in a unit or formation of the Army; or
 
@@ -34,7 +34,7 @@
 
   - **(g)** when he or she is serving a sentence of imprisonment or detention in an army detention quarter.
 
-- **(4)** When any order is given under paragraph (b) or paragraph (d) of subsection (3), the officer, rating, or airman to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
+- **(4)** When any order is given under paragraph (b) or paragraph (d) of subsection (3), the officer, rating, or aviator to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
 
 - **(5)** Except as provided in orders issued by or under the authority of the Chief of Defence Force, an officer or rating of the Navy or an officer or soldier of the Army shall, for the purposes of this Act and of the Armed Forces Discipline Act 1971, be deemed to be attached to the Air Force—
 
@@ -53,3 +53,10 @@
   - **(g)** when he or she is serving a sentence of imprisonment or detention in an air force detention quarter.
 
 - **(6)** When any order is given under paragraph (b) or paragraph (d) of subsection (5), the officer, rating, or soldier to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
+
+## History
+
+- Section 19(1): amended, on 27 November 2025, by section 55 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 19(2): amended, on 27 November 2025, by section 55 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 19(3): amended, on 27 November 2025, by section 55 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 19(4): amended, on 27 November 2025, by section 55 of the Statutes Amendment Act 2025 (2025 No 74).

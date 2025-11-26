@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 49(1): amended, on 1 July 2009, by section 4(1) of the Defence Amendment Act (No 2) 2007 (2007 No 100).
+- Section 49(1): amended, on 1 July 2009, by section 4(1) of the Defence Amendment Act (No 2) 2007 (2007 No 100).

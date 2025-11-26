@@ -16,14 +16,6 @@
 
   **air force base** means any area of land or water (either in New Zealand or elsewhere) used or set aside for the purposes of the Air Force; and includes any building or other premises, tents, structures, or works on any such land, and any structures or works in any such water
 
-  **airman** means any person duly attested for service in the Air Force, or declared by or under this or any other enactment to belong to the Air Force; and includes—
-
-  - **(a)** a non-commissioned officer of the Air Force; and
-
-  - **(b)** a rating of the Navy and a soldier of the Army attached to the Air Force;—
-
-  but does not include an officer
-
   **allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
 
   **Armed Forces** means the Navy, the Army, and the Air Force collectively; and includes any branch, corps, command, formation, unit, or other part of the Armed Forces; but does not include any part of the cadet forces
@@ -31,6 +23,20 @@
   **Army** means the New Zealand Army constituted under section 11(4)
 
   **Army camp** means any area of land or water (either in New Zealand or elsewhere) used or set aside for the purposes of the Army; and includes any building or other premises, tents, structures, or works on any such land, and any structures or works in any such water
+
+  **aviator**—
+
+  - **(a)** means any person duly attested for service in the Air Force or declared by or under this or any other enactment to belong to the Air Force; and
+
+  - **(b)** includes—
+
+    - **(i)** a non-commissioned officer of the Air Force; and
+
+    - **(ii)** a rating of the Navy attached to the Air Force; and
+
+    - **(iii)** a soldier of the Army attached to the Air Force; but
+
+  - **(c)** does not include an officer
 
   **cadet forces** means the Sea Cadet Corps, the New Zealand Cadet Corps, and the Air Training Corps collectively; and includes any part of those forces
 
@@ -70,11 +76,11 @@
 
   **land** includes any estate or interest in land
 
-  **leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
+  **leading aviator classification** includes an aviator classification, a general service hand, and an air force cadet
 
   **member of the Defence Force** means—
 
-  - **(a)** an officer, a rating, a soldier, or an airman; and
+  - **(a)** an officer, a rating, a soldier, or an aviator; and
 
   - **(b)** a member of the Civil Staff
 
@@ -106,7 +112,7 @@
 
     - **(ii)** a person duly attached or lent as a non-commissioned officer to or seconded for service or appointed for duty as a non-commissioned officer with the Army:
 
-  - **(c)** in relation to the Air Force, an airman above the rank of leading aircraftman but below the rank of officer cadet; and includes a warrant officer; and also includes—
+  - **(c)** in relation to the Air Force, an aviator above the rank of leading aviator classification but below the rank of officer cadet; and includes a warrant officer; and also includes—
 
     - **(i)** a non-commissioned officer of the Navy or the Army attached to the Air Force; and
 
@@ -144,7 +150,7 @@
 
   - **(a)** a non-commissioned officer of the Navy; and
 
-  - **(b)** a soldier of the Army and an airman of the Air Force attached to the Navy;—
+  - **(b)** a soldier of the Army and an aviator of the Air Force attached to the Navy;—
 
   but does not include an officer
 
@@ -164,7 +170,7 @@
 
   - **(a)** a non-commissioned officer of the Army; and
 
-  - **(b)** a rating of the Navy and an airman of the Air Force attached to the Army;—
+  - **(b)** a rating of the Navy and an aviator of the Air Force attached to the Army;—
 
   but does not include an officer
 
@@ -200,12 +206,21 @@
 
 ## History
 
+- Section 2(1) *airman*: repealed, on 27 November 2025, by section 51(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) *aviator*: inserted, on 27 November 2025, by section 51(2) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *Civil Staff*: amended, on 28 July 1997, by section 3(2)﻿(a) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *defence area*: amended, on 28 July 1997, by section 2(1) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *defence area* paragraph (c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *intellectual property*: inserted, on 28 July 1997, by section 2(2) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) *leading aircraftman*: repealed, on 27 November 2025, by section 51(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) *leading aviator classification*: inserted, on 27 November 2025, by section 51(2) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *naval ship*: editorial change made by the PCO, on 4 November 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) *member of the Defence Force* paragraph (a): amended, on 27 November 2025, by section 51(3) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *New Zealand force*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 2(1) *non-commissioned officer* paragraph (c): amended, on 27 November 2025, by section 51(4)﻿(a) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) *non-commissioned officer* paragraph (c): amended, on 27 November 2025, by section 51(4)﻿(b) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) *rating*: amended, on 27 November 2025, by section 51(5) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *relative rank*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) *ship*: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *soldier* paragraph (b): amended, on 27 November 2025, by section 51(6) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

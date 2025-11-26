@@ -16,6 +16,7 @@
 - [Section 7: Power of Minister of Defence](sections/0007-power-of-minister-of-defence.md)
 - [Section 8: Chief of Defence Force](sections/0008-chief-of-defence-force.md)
 - [Section 9: Use of Armed Forces to provide public service or assist civil power](sections/0009-use-of-armed-forces-to-provide-public-service-or-assist-civil-power.md)
+- [Section 9A: Use of Armed Forces to perform work of Civil Staff](sections/0009a-use-of-armed-forces-to-perform-work-of-civil-staff.md)
 - [Section 10: Powers of requisition](sections/0010-powers-of-requisition.md)
 
 ### Part 2: The New Zealand Defence Force

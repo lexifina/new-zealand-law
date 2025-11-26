@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74) Part 14
+
+Defence (Workforce) Amendment Act 2025
+
 Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): section 7(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -35,7 +39,7 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
-Criminal Procedure Act 2011 (2011 No 81): section 413
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
