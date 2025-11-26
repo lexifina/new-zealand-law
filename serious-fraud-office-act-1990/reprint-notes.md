@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 37
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
@@ -33,14 +36,14 @@ Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
-Income Tax Act 1994 (1994 No 164): section YB 1
+Income Tax Act 1994 (1994 No 164): section YB 1
 
 Statistics Amendment Act 1994 (1994 No 159): section 2(7)
 
-Privacy Act 1993 (1993 No 28): section 129(2)
+Privacy Act 1993 (1993 No 28): section 129(2)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

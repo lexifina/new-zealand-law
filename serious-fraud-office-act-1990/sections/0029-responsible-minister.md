@@ -1,7 +1,7 @@
 # Section 29: Responsible Minister
 
-For the purposes of the Public Service Act 2020, the Attorney-General shall be responsible for the Serious Fraud Office.
+*[repealed]*
 
 ## History
 
-- Section 29: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 29: repealed, on 27 November 2025, by section 152 of the Statutes Amendment Act 2025 (2025 No 74).

@@ -64,7 +64,7 @@
 
 *Provisions relating to Public Service Act 2020 and other matters*
 
-- [Section 29: Responsible Minister](sections/0029-responsible-minister.md)
+- [Section 29: Responsible Minister](sections/0029-responsible-minister.md) *(repealed)*
 - [Section 30: Independence in matters relating to investigations](sections/0030-independence-in-matters-relating-to-investigations.md)
 - [Section 31: Chief executive of Serious Fraud Office](sections/0031-chief-executive-of-serious-fraud-office.md)
 - [Section 32: Judicial notice of signature of Director](sections/0032-judicial-notice-of-signature-of-director.md)
