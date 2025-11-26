@@ -19,7 +19,7 @@
 - [Section 6: Application of this Part](sections/0006-application-of-this-part.md)
 - [Section 7: Rules as to granting bail](sections/0007-rules-as-to-granting-bail.md)
 - [Section 8: Consideration of just cause for continued detention](sections/0008-consideration-of-just-cause-for-continued-detention.md)
-- [Section 9: Restriction on bail if defendant charged with treason or espionage](sections/0009-restriction-on-bail-if-defendant-charged-with-treason-or-espionage.md)
+- [Section 9: Restriction on bail if defendant charged with certain offences](sections/0009-restriction-on-bail-if-defendant-charged-with-certain-offences.md)
 - [Section 9A: Restriction on bail if defendant charged with murder](sections/0009a-restriction-on-bail-if-defendant-charged-with-murder.md)
 - [Section 10: Restriction on bail if defendant with previous conviction for specified offence charged with further specified offence](sections/0010-restriction-on-bail-if-defendant-with-previous-conviction-for-specifie.md)
 - [Section 11: Restriction on bail if defendant with previous conviction for specified offence found guilty or pleads guilty to further specified offence](sections/0011-restriction-on-bail-if-defendant-with-previous-conviction-for-specifie.md)
