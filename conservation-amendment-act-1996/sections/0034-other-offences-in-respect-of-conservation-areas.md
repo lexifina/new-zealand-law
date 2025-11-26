@@ -4,9 +4,9 @@
 
 - **(2)** This subsection amended s 39(1) of the principal Act.
 
-- **(3)** This subsection inserted s 39(1)(ba) of the principal Act.
+- **(3)** This subsection inserted s 39(1)﻿(ba) of the principal Act.
 
-- **(4)** This subsection inserted s 39(1)(ca) of the principal Act.
+- **(4)** This subsection inserted s 39(1)﻿(ca) of the principal Act.
 
 - **(5)** This subsection amended s 39 of the principal Act.
 

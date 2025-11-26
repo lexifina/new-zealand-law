@@ -27,7 +27,7 @@
 - [Section 21: Term of office of members of Fish and Game Council](sections/0021-term-of-office-of-members-of-fish-and-game-council.md)
 - [Section 22: No remuneration payable to members](sections/0022-no-remuneration-payable-to-members.md)
 - [Section 23: Application of Part](sections/0023-application-of-part.md)
-- [Section 24: New sections inserted](sections/0024-new-sections-inserted.md)
+- [Section 24: New sections 26ZIA and 26ZIB inserted](sections/0024-new-sections-26zia-and-26zib-inserted.md)
 - [Section 25: Restrictions on fishing](sections/0025-restrictions-on-fishing.md)
 - [Section 26: Transfer or release of live aquatic life](sections/0026-transfer-or-release-of-live-aquatic-life.md)
 - [Section 27: Fishing rights not to be sold or let](sections/0027-fishing-rights-not-to-be-sold-or-let.md)
