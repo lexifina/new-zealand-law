@@ -2,7 +2,7 @@
 
 - **(1)** Despite section 71, subsections (2) to (12) apply with respect to evidence in all proceedings under this Act or the 1971 Act.
 
-- **(2)** The attestation paper purporting to be signed by a person on his or her being attested as a rating, soldier, or airman in the Armed Forces of New Zealand or in any Commonwealth force, and the declaration purporting to be made by any person upon his or her re-engagement in any of the Armed Forces of New Zealand or in any Commonwealth force, is evidence of that person having given the answers to questions that he or she is represented as having given in the paper or declaration.
+- **(2)** The attestation paper purporting to be signed by a person on his or her being attested as a rating, soldier, or aviator in the Armed Forces of New Zealand or in any Commonwealth force, and the declaration purporting to be made by any person upon his or her re-engagement in any of the Armed Forces of New Zealand or in any Commonwealth force, is evidence of that person having given the answers to questions that he or she is represented as having given in the paper or declaration.
 
 - **(3)** The enlistment of a person in any of the Armed Forces of New Zealand or in a Commonwealth force may be proved by the production of a copy of his or her attestation paper purporting to be certified to be a true copy by the officer or record officer having the custody of the attestation paper without proof of the handwriting of that officer, or of his or her having the custody of the paper.
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section 72(2): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 72(12): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).

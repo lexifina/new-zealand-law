@@ -6,7 +6,7 @@
 
   - **(b)** 3 officers to be military members in any other case.
 
-- **(2)** In any proceedings in the Court Martial where the accused is a rating, soldier, or airman, the Registrar may assign—
+- **(2)** In any proceedings in the Court Martial where the accused is a rating, soldier, or aviator, the Registrar may assign—
 
   - **(a)** any of the following to be military members if the proceedings relate to a serious offence:
 
@@ -37,3 +37,7 @@
     - **(i)** from the same ship or unit as the accused; or
 
     - **(ii)** from 1 ship or unit.
+
+## History
+
+- Section 24(2): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
