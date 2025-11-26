@@ -21,7 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
+Statutes Amendment Act 2025 (2025 No 74):
+Part 30
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
 Part 2 subpart 8
 
 Coroners Amendment Act 2023 (2023 No 8): section 36

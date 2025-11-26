@@ -8,4 +8,4 @@ So help me God.
 
 ## History
 
-- Section 17: editorial changes made by the PCO, on 13 November 2024, under sections 86(1) and 87(d) and (q) of the Legislation Act 2019 (2019 No 58).
+- Section 17: editorial changes made by the PCO, on 13 November 2024, under sections 86(1) and 87(d) and (q) of the Legislation Act 2019 (2019 No 58).

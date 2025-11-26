@@ -9,6 +9,12 @@
 
 ### Part 1: Oaths, affirmations, and declarations in general
 
+> Heading: inserted, on 27 November 2025, by section 115 of the Statutes Amendment Act 2025 (2025 No 74).
+
+
+*Use of audiovisual links*
+
+- [Section 2A: Requirements relating to oaths, affirmations, and declarations may be met by audiovisual link](sections/0002a-requirements-relating-to-oaths-affirmations-and-declarations-may-be-me.md)
 
 *Oaths and affirmations*
 

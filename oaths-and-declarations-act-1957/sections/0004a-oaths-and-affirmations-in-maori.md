@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 4A: inserted, on 19 December 2002, by section 3 of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
+- Section 4A: inserted, on 19 December 2002, by section 3 of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
