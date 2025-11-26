@@ -26,8 +26,6 @@
 
   - **(e)** any fuel used for the propulsion of aircraft and any material used as a lubricant for aircraft or aircraft material
 
-  **airman** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
-
   **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
   **Allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
@@ -43,6 +41,8 @@
   **Army camp** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
   **Authority** means the Reconsidering Authority established under section 151
+
+  **aviator** has the meaning given by section 2(1) of the Defence Act 1990
 
   **basic pay**, in relation to a member of the Armed Forces, means the daily amount payable to the member as determined by the Chief of Defence Force, but excluding allowances
 
@@ -150,7 +150,7 @@
 
   **lawyer** means a person who holds a current practising certificate as a barrister or as a barrister and solicitor
 
-  **leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
+  **leading aviator classification** includes an aviator classification, a general service hand, and an air force cadet
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -330,11 +330,12 @@
 - Section 2(1) *Air Force*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Air Force base*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *aircraft*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
-- Section 2(1) *airman*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *airman*: repealed, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *alcohol*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *Army*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Army camp*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Authority*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *aviator*: inserted, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *basic pay*: substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) *cadet forces*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Chief Judge*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -373,7 +374,8 @@
 - Section 2(1) *joint force*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) *Judge*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *lawyer*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 2(1) *leading aircraftman*: substituted, on 1 January 1986, by section 2(5) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) *leading aircraftman*: repealed, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) *leading aviator classification*: inserted, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member of the Armed Forces*: inserted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) *member of the Court Martial*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

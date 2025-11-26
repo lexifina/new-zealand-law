@@ -4,9 +4,9 @@
 
   - **(a)** if the accused holds a rank in an armed force, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused held the corresponding rank in the Armed Forces of New Zealand:
 
-  - **(b)** in any other case, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aircraftman in the Air Force, as the case may be.
+  - **(b)** in any other case, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aviator classification in the Air Force, as the case may be.
 
-- **(2)** If the accused is a midshipman or an officer cadet, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aircraftman in the Air Force, as the case may be.
+- **(2)** If the accused is a midshipman or an officer cadet, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aviator classification in the Air Force, as the case may be.
 
 - **(3)** If the accused is a chaplain, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused,—
 
@@ -21,3 +21,5 @@
 ## History
 
 - Section 117ZJ: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 117ZJ(1)﻿(b): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 117ZJ(2): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).

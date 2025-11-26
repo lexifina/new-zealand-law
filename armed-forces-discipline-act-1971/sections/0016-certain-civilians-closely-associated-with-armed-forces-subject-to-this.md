@@ -8,11 +8,11 @@
 
   - **(c)** every person who accompanies the force or any part of it—
 
-  shall, while so employed or while accompanying the force or part of the force, as the case may be, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or airman, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as if he were an officer for the purposes of any proceedings against him for an offence against this Act.
+  shall, while so employed or while accompanying the force or part of the force, as the case may be, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or aviator, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as if he were an officer for the purposes of any proceedings against him for an offence against this Act.
 
 - **(2)** Every person who is subject to this Act by virtue of subsection (1) shall be deemed to be on active service.
 
-- **(3)** Without limiting the provisions of subsection (1), but subject to subsections (4) to (7), any member of a class of persons specified in Schedule 1 who is for the time being within the limits of the command of any officer commanding any New Zealand force outside New Zealand shall, while within those limits, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or airman, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as an officer for the purposes of any proceedings against him for an offence against this Act.
+- **(3)** Without limiting the provisions of subsection (1), but subject to subsections (4) to (7), any member of a class of persons specified in Schedule 1 who is for the time being within the limits of the command of any officer commanding any New Zealand force outside New Zealand shall, while within those limits, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or aviator, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as an officer for the purposes of any proceedings against him for an offence against this Act.
 
 - **(4)** The provisions of Parts 2 and 3 shall not apply to persons who are subject to this Act by virtue only of subsection (3) except—
 
@@ -60,6 +60,8 @@
 
 ## History
 
+- Section 16(1): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 16(3): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 16(4)﻿(c): amended, on 1 December 1983, by section 4 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
 - Section 16(6): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 16(7)﻿(a): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).

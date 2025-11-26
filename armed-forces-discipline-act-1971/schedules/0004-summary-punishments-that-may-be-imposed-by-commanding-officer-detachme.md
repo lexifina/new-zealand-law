@@ -20,7 +20,7 @@
 |  |  | Stoppage of leave, not exceeding 21 days |  | Stoppage of leave, not exceeding 21 days |
 |  |  | Extra duty for a period not exceeding 21 days |  | Extra duty for a period not exceeding 21 days |
 |  |  | A caution |  | A caution |
-| 4A rating of able rank, a private, or a leading aircraftman, or a rating, soldier, or airman of lower rank |  | Detention for a period not exceeding 60 days (this punishment may be of an offence committed on active service or sea service) |  |  |
+| 4A rating of able rank, a private, or a leading aviator classification, or a rating, soldier, or aviator of lower rank |  | Detention for a period not exceeding 60 days (this punishment may be of an offence committed on active service or sea service) |  |  |
 |  |  | Detention for a period not exceeding 28 days |  |  |
 |  |  | A fine, not exceeding 28 days’ basic pay |  | A fine, not exceeding 7 days’ basic pay |
 |  |  | A reprimand |  | A reprimand |
@@ -51,6 +51,8 @@ For the purposes of clause 3, a junior non-commissioned officer is one who is—
 - **(c)** a corporal in the Air Force.
 
 For the purposes of this schedule, a person is on sea service if that person is a member of the crew of a ship that is at sea or of a ship whose commanding officer has been ordered to keep the ship at less than 48 hours’ notice for sea.
+
+> Schedule 4 clause 4: amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 
 ## History
 

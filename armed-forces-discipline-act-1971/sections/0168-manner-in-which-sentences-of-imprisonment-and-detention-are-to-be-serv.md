@@ -12,7 +12,7 @@
 
   - **(b)** in service custody; or
 
-  - **(c)** in the case of a detainee who is for the time being attached to any part of the Army or Air Force which is on active service or who is a soldier or airman on active service, as field punishment if so ordered by the Court Martial or disciplinary officer that sentenced him—
+  - **(c)** in the case of a detainee who is for the time being attached to any part of the Army or Air Force which is on active service or who is a soldier or an aviator on active service, as field punishment if so ordered by the Court Martial or disciplinary officer that sentenced him—
 
   or partly in one way and partly in another:
 
@@ -27,4 +27,5 @@
 - Section 168(2A): amended, on 1 July 2009, by section 45(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 168(2A): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 168(3): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 168(3)﻿(c): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 168(3)﻿(c): amended, on 1 July 2009, by section 45(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

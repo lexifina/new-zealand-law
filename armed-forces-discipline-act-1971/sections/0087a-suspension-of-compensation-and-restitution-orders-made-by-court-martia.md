@@ -12,7 +12,7 @@
 
   as may be so prescribed.
 
-- **(2)** Without limiting section 160 of this Act or section 19 of the Court Martial Appeals Act 1953, where the operation of any such order or the operation of the said provisions is so suspended, the order or provisions shall not take effect if the conviction is quashed on review or appeal.
+- **(2)** Without limiting section 19 of the Court Martial Appeals Act 1953, where the operation of any such order or the operation of the said provisions is so suspended, the order or provisions shall not take effect if the conviction is quashed on review or appeal.
 
 - **(3)** Subsection (1), with any necessary modifications, applies to—
 
@@ -30,6 +30,7 @@
 - Section 87A heading: amended, on 1 July 2009, by section 32(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(1): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 87A(1): amended, on 1 July 2009, by section 32(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 87A(2): amended, on 27 November 2025, by section 15 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 87A(2): amended, on 1 July 2009, by section 32(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(3): added, on 1 July 2009, by section 32(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(3)﻿(a): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

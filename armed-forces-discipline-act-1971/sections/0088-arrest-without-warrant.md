@@ -10,7 +10,7 @@
 
   - **(a)** an officer is empowered to arrest—
 
-    - **(i)** a rating, soldier, or airman; or
+    - **(i)** a rating, soldier, or aviator; or
 
     - **(ii)** an officer who is not his superior officer; or
 
@@ -18,9 +18,9 @@
 
   - **(b)** a non-commissioned officer is empowered to arrest—
 
-    - **(i)** a rating, soldier, or airman who is not his superior officer; or
+    - **(i)** a rating, soldier, or aviator who is not his superior officer; or
 
-    - **(ii)** any rating, soldier, or airman (though of higher rank) if the offence or suspected offence is mutiny or the rating, soldier, or airman is behaving in a disorderly or violent manner:
+    - **(ii)** any rating, soldier, or aviator (though of higher rank) if the offence or suspected offence is mutiny or the rating, soldier, or aviator is behaving in a disorderly or violent manner:
 
   - **(c)** a provost officer, or a person lawfully exercising authority under or on behalf of a provost officer, is empowered to arrest any person subject to this Act:
 
@@ -41,5 +41,8 @@
 ## History
 
 - Section 88(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 88(2)﻿(a)﻿(i): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 88(2)﻿(b)﻿(i): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 88(2)﻿(b)﻿(ii): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 88(3): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 88(4): added, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).

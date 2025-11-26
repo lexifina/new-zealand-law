@@ -6,9 +6,10 @@
 
   - **(a)** if the person holds a rank in an armed force, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a person holding the corresponding rank in the Armed Forces:
 
-  - **(b)** in any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aircraftman.
+  - **(b)** in any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aviator classification.
 
 ## History
 
 - Section 10(1): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 10(2): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 10(2)﻿(b): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).

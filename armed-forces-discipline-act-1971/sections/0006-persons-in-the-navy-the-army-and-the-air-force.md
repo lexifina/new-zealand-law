@@ -64,9 +64,9 @@
 
   - **(a)** all officers of the Regular Air Force, the Territorial Air Force, or the Air Force Reserve, or of any additional air force raised in accordance with section 11(5)﻿(d) of the Defence Act 1990:
 
-  - **(b)** all airmen of the Regular Air Force:
+  - **(b)** all aviators of the Regular Air Force:
 
-  - **(c)** all airmen of the Territorial Air Force or the Air Force Reserve who for the time being are—
+  - **(c)** all aviators of the Territorial Air Force or the Air Force Reserve who for the time being are—
 
     - **(i)** undergoing or required to undergo training, whether in uniform or not; or
 
@@ -88,7 +88,7 @@
 
     - **(x)** in uniform:
 
-  - **(d)** all airmen of any additional air force raised in accordance with section 11(5)﻿(d) of the Defence Act 1990.
+  - **(d)** all aviators of any additional air force raised in accordance with section 11(5)﻿(d) of the Defence Act 1990.
 
 ## History
 
@@ -99,5 +99,8 @@
 - Section 6(2)﻿(c)﻿(vi): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 6(2)﻿(d): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 6(3)﻿(a): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 6(3)﻿(b): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 6(3)﻿(c): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 6(3)﻿(c)﻿(vi): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 6(3)﻿(d): amended, on 27 November 2025, by section 57 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 6(3)﻿(d): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
