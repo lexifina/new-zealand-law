@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 6
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
@@ -31,7 +34,7 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 End of Life Choice Act 2019 (2019 No 67): section 41
 

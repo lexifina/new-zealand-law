@@ -30,7 +30,7 @@
 
   - **(a)** the death—
 
-    - **(i)** must be reported to the New Zealand Police because section 13 (except subsection (1)﻿(b)) of the Coroners Act 2006 applies; or
+    - **(i)** must be reported to the New Zealand Police because section 14(2) (except paragraph (f)) of the Coroners Act 2006 applies; or
 
     - **(ii)** has been reported to a coroner under section 15(2) of that Act; and
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 46B: replaced, on 31 January 2018, by section 7 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46B(6)﻿(a)﻿(i): amended, on 27 November 2025, by section 24 of the Statutes Amendment Act 2025 (2025 No 74).

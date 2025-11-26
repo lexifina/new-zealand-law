@@ -1,6 +1,6 @@
 # Section 29A: Financial statements
 
-- **(1)** Trustees must ensure that, within 5 months after the end of the financial year ending on 31 March, financial statements are—
+- **(1)** Trustees must ensure that, within 5 months after the end of the financial year ending on 31 March, financial statements are—
 
   - **(a)** completed in relation to the trustees and that financial year; and
 
