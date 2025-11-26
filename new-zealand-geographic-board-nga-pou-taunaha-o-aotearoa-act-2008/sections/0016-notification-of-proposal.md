@@ -6,7 +6,7 @@
 
   - **(b)** made by the Board under section 10(1)﻿(a) to (d) (unless the exceptions provided for under subpart 2 apply).
 
-- **(2)** Before the Board assigns, approves, or alters an official geographic name or recorded name, or discontinues the use of an official geographic name or recorded name, the Board must give public notice of the proposal—
+- **(2)** Subject to section 24, before the Board assigns, approves, or alters an official geographic name or recorded name, or discontinues the use of an official geographic name or recorded name, the Board must give public notice of the proposal—
 
   - **(a)** in the *Gazette*; and
 
@@ -25,3 +25,7 @@
   - **(c)** the manner in which submissions must be given; and
 
   - **(d)** the contact details of the Board.
+
+## History
+
+- Section 16(2): amended, on 27 November 2025, by section 107 of the Statutes Amendment Act 2025 (2025 No 74).

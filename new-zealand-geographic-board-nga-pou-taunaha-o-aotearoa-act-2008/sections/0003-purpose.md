@@ -12,7 +12,7 @@ The purposes of this Act are to—
 
 - **(b)** establish the jurisdiction of the Board; and
 
-- **(c)** set out the Board’s powers, functions, and duties, in particular providing for the Board to assign, approve, alter, or discontinue the use of official geographic names for geographic features within its jurisdiction, so as to achieve a co-ordinated and standardised approach to official geographic names; and
+- **(c)** set out the Board’s powers, functions, and duties, in particular providing for the Board to assign, approve, alter, adopt, validate, or discontinue the use of official geographic names for geographic features within its jurisdiction, so as to achieve a co-ordinated and standardised approach to official geographic names; and
 
 - **(d)** provide effective notification, consultation, and decision-making procedures for naming geographic features; and
 
@@ -25,3 +25,7 @@ The purposes of this Act are to—
 - **(h)** ensure the provision of, and public access to, an authoritative record of official geographic names; and
 
 - **(i)** repeal the New Zealand Geographic Board Act 1946.
+
+## History
+
+- Section 3(c): amended, on 27 November 2025, by section 102 of the Statutes Amendment Act 2025 (2025 No 74).

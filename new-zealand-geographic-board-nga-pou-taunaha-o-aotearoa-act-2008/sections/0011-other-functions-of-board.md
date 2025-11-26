@@ -14,7 +14,7 @@
 
   - **(f)** seek advice from Te Taura Whiri i te Reo Māori (the Māori Language Commission) on the correct orthography of any Māori name:
 
-  - **(g)** undertake research into any proposal to name or alter the name of a geographic feature:
+  - **(g)** undertake research into any proposal to assign, alter, or approve the official geographic name or recorded name of a geographic feature:
 
   - **(h)** undertake other functions necessary to enable it to act effectively under this Act or any other enactment.
 
@@ -25,3 +25,7 @@
   - **(b)** requests the alteration.
 
 - **(3)** If the Board carries out the function provided for by subsection (2), the provisions of sections 16 to 20 apply as if the district or region affected were a geographic feature.
+
+## History
+
+- Section 11(1)﻿(g): amended, on 27 November 2025, by section 105 of the Statutes Amendment Act 2025 (2025 No 74).

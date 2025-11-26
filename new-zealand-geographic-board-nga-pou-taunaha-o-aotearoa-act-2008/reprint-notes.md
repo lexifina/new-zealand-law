@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 28
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Public Finance Amendment Act 2013 (2013 No 50): section 104

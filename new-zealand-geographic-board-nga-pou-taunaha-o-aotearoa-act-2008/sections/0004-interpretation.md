@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**alternative official geographic names**means any 2 or more alternative official geographic names for the same geographic feature or Crown protected area
+**alternative official geographic names** means any 2 or more alternative official geographic names for the same geographic feature or Crown protected area
 
 **Antarctica** has the same meaning as in section 2(1) of the Antarctica Act 1960
 
