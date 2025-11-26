@@ -16,10 +16,14 @@
 
     - **(i)** an offence under section 51 or 61; or
 
-    - **(ii)** an offence against section 78, 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+    - **(ii)** an offence against section 78, 78AAA, 78AAB, 78AA, 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
     - **(iii)** the offence of conspiring to commit an offence against any of those sections of the Crimes Act 1961; or
 
     - **(iv)** the offence of attempting to commit an offence against any of those sections of the Crimes Act 1961.
 
 - **(3)** This section does not limit the application of the Official Information Act 1982.
+
+## History
+
+- Section 65(2)﻿(c)﻿(ii): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).

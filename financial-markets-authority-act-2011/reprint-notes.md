@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): section 106(1)
 
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): section 25
