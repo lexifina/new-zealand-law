@@ -10,7 +10,7 @@
 
   - **(d)** otherwise prevented or excused from serving on a jury by this Act or by order of a Judge; or
 
-  - **(da)** an applicant for deferral of jury service, under section 14B, whose application has been accepted but who has not yet been issued with a replacement summons under section 14C(1)﻿(d); or
+  - **(da)** an applicant for deferral of jury service, under section 14B, whose application has been accepted but who has not yet been issued with a replacement summons; or
 
   - **(e)** dead.
 
@@ -20,3 +20,4 @@
 
 - Section 12A: inserted, on 30 July 2000, by section 7 of the Juries Amendment Act 2000 (2000 No 2).
 - Section 12A(1)﻿(da): inserted, on 25 December 2008, by section 8 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 12A(1)﻿(da): amended, on 27 November 2025, by section 79 of the Statutes Amendment Act 2025 (2025 No 74).

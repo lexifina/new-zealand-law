@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 22
+
 COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): section 3
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
