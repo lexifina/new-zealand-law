@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023
 
 Deposit Takers Act 2023 (2023 No 35): sections 479(3), 484, 495(1)
