@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 29
+
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
 
 Fast-track Approvals Act 2024 (2024 No 56): section 121
