@@ -14,6 +14,9 @@
 
 - **(3)** A coroner who decides under this section not to hold an inquest must comply with section 77.
 
+- **(4)** This section does not apply to an associate coroner except to the extent set out in section 77A(1)﻿(a).
+
 ## History
 
 - Section 80: replaced, on 21 July 2016, by section 49 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 80(4): inserted, on 27 November 2025, by section 32 of the Statutes Amendment Act 2025 (2025 No 74).

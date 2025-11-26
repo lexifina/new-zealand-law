@@ -28,7 +28,7 @@
 
   - **(e)** a death in official custody or care:
 
-  - **(f)** a death in relation to which no doctor has given a doctor's certificate (as defined in section 2(1) of the Burial and Cremation Act 1964).
+  - **(f)** a death in relation to which there has not been given a certificate of cause of death (as defined in section 2(1) of the Burial and Cremation Act 1964).
 
 - **(3)** For the purposes of subsection (2)﻿(b) and (c), a death is **medically unexpected** if it would not reasonably have been expected by a health practitioner who—
 
@@ -40,3 +40,4 @@
 
 - Section 14: replaced, on 21 July 2016, by section 10 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 14(1)﻿(a): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14(2)﻿(f): amended, on 27 November 2025, by section 31 of the Statutes Amendment Act 2025 (2025 No 74).

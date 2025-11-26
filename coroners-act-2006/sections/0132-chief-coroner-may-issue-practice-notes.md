@@ -14,6 +14,10 @@
 
     - **(iv)** co-ordinating with other investigating authorities, official bodies, and statutory officers who investigate deaths:
 
+    - **(v)** co-ordinating with other coroners or associate coroners over a death:
+
+    - **(vi)** determining whether a person is appropriately regarded as an expert in a particular area:
+
   - **(b)** to which coroners must have regard when—
 
     - **(i)** recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* section 83(2)):
@@ -22,9 +26,9 @@
 
     - **(iii)** managing the disclosure of evidence to witnesses appearing at a hearing:
 
-    - **(iv)** determining whether to hold a pre-hearing:
+    - **(iv)** determining whether to hold a pre-hearing.
 
-    - **(v)** determining whether a person is appropriately regarded as an expert in a particular area.
+    - **(v)**
 
 - **(3)** Subsection (2) does not limit subsection (1).
 
@@ -35,3 +39,6 @@
 ## History
 
 - Section 132: replaced, on 5 April 2023, by section 25 of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 132(2)﻿(a)﻿(v): inserted, on 27 November 2025, by section 33(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 132(2)﻿(a)﻿(vi): inserted, on 27 November 2025, by section 33(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 132(2)﻿(b)﻿(v): repealed, on 27 November 2025, by section 33(2) of the Statutes Amendment Act 2025 (2025 No 74).
