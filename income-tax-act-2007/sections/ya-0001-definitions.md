@@ -4681,6 +4681,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **New Zealand emissions unit** means a New Zealand unit as defined in section 4(1) of the Climate Change Response Act 2002
 
+**New Zealand Growth Capital Partners Limited** means the company called New Zealand Growth Capital Partners Limited that is listed in Schedule 2 of the Crown Entities Act 2004
+
 **New Zealand net equity**, for a New Zealand banking group is the amount referred to in section FE 21 (Banking group’s New Zealand net equity) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
 **New Zealand-new asset** is defined in section EZ 25 (Meaning of New Zealand-new asset)
@@ -7751,7 +7753,7 @@ and **trustee** has a corresponding meaning and includes—
 
 **venture investment agreement** is defined in section CW 13(6) (Proceeds from share or option acquired under venture investment agreement)
 
-**Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in Schedule 2 of the Crown Entities Act 2004
+**Venture Investment Fund**
 
 **veteran’s pension** means any of the following:
 
@@ -8801,6 +8803,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *new tax rate person*: repealed, on 1 October 2010, by section 30(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *New Zealand banking group*: amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(27) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *New Zealand emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(127) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *New Zealand Growth Capital Partners Limited*: inserted, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section YA 1 *New Zealand partnership*: inserted, on 1 April 2008, by section 23(10) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *New Zealand repatriation amount*: repealed, on 24 February 2016, by section 235(36) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *New Zealand resident* paragraph (a)﻿(ii): amended, on 23 March 2020, by section 185(13) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -9432,7 +9435,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *valuation premiums*: inserted, on 1 July 2010, by section 557(218) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *VCF*: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 *venture investment agreement*: amended, on 1 April 2008, by section 550(67) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *Venture Investment Fund*: amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section YA 1 *Venture Investment Fund*: repealed, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section YA 1 *veteran’s pension*: replaced (with effect on 20 April 2020), on 30 April 2020, by section 15(15) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *veteran’s pension equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(16) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *volunteer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(219) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

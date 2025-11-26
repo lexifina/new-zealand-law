@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74): section 49
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 41
@@ -235,8 +237,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):
 Part 1, section 172
-
-Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 

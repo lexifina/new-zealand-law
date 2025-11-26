@@ -20,7 +20,7 @@
 
   - **(b)** another share or option that confers the same rights and imposes the same obligations as the first interest—
 
-    - **(i)** on behalf of the Venture Investment Fund or a company owned by the Venture Investment Fund; and
+    - **(i)** on behalf of New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited; and
 
     - **(ii)** under a venture investment agreement.
 
@@ -50,7 +50,7 @@
 
   - **(a)** the venture capital manager must have complied with the venture capital manager’s obligations under the venture investment agreement; and
 
-  - **(b)** the non-resident must have complied with the non-resident’s obligations under any agreement between the non-resident and the Venture Investment Fund or a company owned by the Venture Investment Fund; and
+  - **(b)** the non-resident must have complied with the non-resident’s obligations under any agreement between the non-resident and New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited; and
 
   - **(c)** no person who is resident in New Zealand and no group of associated persons who are resident in New Zealand has a direct or indirect interest of more than 10% in the share or option.
 
@@ -62,7 +62,7 @@
 
     - **(i)** a venture capital manager; and
 
-    - **(ii)** the Venture Investment Fund or a company owned by the Venture Investment Fund; and
+    - **(ii)** New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited; and
 
   - **(b)** provides for investments under the agreement to be managed by the venture capital manager; and
 
@@ -73,3 +73,9 @@
     - **(ii)** more than 50% in number of the company’s employees.
 
 *Defined in this Act: employee, income, interest, non-resident, pay, resident in New Zealand, share, venture investment agreement, Venture Investment Fund*
+
+## History
+
+- Section CW 13(3)﻿(b)﻿(i): amended, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section CW 13(5)﻿(b): amended, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section CW 13(6)﻿(a)﻿(ii): amended, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
