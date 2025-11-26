@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 39(2): amended, on 12 March 1987, by section 3 of the Summary Offences Amendment Act 1987 (1987 No 2).
+- Section 39(2): amended, on 12 March 1987, by section 3 of the Summary Offences Amendment Act 1987 (1987 No 2).

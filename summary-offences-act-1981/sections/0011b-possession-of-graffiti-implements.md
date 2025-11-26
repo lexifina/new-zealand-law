@@ -4,4 +4,4 @@ A person is liable to a sentence of community work or a fine not exceeding $500,
 
 ## History
 
-- Section 11B: inserted, on 26 June 2008, by section 4(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 11B: inserted, on 26 June 2008, by section 4(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).

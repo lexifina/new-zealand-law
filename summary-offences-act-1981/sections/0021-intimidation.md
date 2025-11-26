@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 21: substituted, on 1 January 1998, by section 5 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 21: substituted, on 1 January 1998, by section 5 of the Summary Offences Amendment Act 1997 (1997 No 97).

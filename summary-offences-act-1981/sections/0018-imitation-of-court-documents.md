@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 18(1)﻿(a): amended, on 30 June 1998, by section 2 of the Summary Offences Amendment Act 1998 (1998 No 80).
-- Section 18(3)﻿(b)﻿(i): amended, on 30 June 1998, by section 2 of the Summary Offences Amendment Act 1998 (1998 No 80).
+- Section 18(1)﻿(a): amended, on 30 June 1998, by section 2 of the Summary Offences Amendment Act 1998 (1998 No 80).
+- Section 18(3)﻿(b)﻿(i): amended, on 30 June 1998, by section 2 of the Summary Offences Amendment Act 1998 (1998 No 80).

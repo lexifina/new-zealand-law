@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 14B: inserted, on 25 September 2008, by section 6(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 14B: inserted, on 25 September 2008, by section 6(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).

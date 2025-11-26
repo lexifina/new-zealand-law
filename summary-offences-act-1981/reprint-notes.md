@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education and Training Act 2020 (2020 No 38): section 668
@@ -41,23 +43,23 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Crimes Amendment Act (No 3) 2011 (2011 No 79): section 10
 
-Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): section 11(2)
+Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): section 11(2)
 
-Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 127, 128, 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 127, 128, 130(1)
 
 Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Corrections Act 2004 (2004 No 50): section 206
+Corrections Act 2004 (2004 No 50): section 206
 
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
-Crimes Amendment Act 2003 (2003 No 39): section 34
+Crimes Amendment Act 2003 (2003 No 39): section 34
 
-Prostitution Reform Act 2003 (2003 No 28): sections 48(1)﻿(b), 50(1)
+Prostitution Reform Act 2003 (2003 No 28): sections 48(1)﻿(b), 50(1)
 
-Sale of Liquor Amendment Act 1999 (1999 No 92): sections 119, 126
+Sale of Liquor Amendment Act 1999 (1999 No 92): sections 119, 126
 
 Summary Offences Amendment Act 1999
 
@@ -65,28 +67,28 @@ Summary Offences Amendment Act 1998
 
 Summary Offences Amendment Act 1997
 
-Penal Institutions Amendment Act 1994 (1994 No 120): section 28(1)
+Penal Institutions Amendment Act 1994 (1994 No 120): section 28(1)
 
-Films, Videos, and Publications Classification Act 1993 (1993 No 94): section 150(1)
+Films, Videos, and Publications Classification Act 1993 (1993 No 94): section 150(1)
 
-Sale of Liquor Act 1989 (1989 No 63): section 230(1)
+Sale of Liquor Act 1989 (1989 No 63): section 230(1)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)
 
-Children, Young Persons, and Their Families Act 1989 (1989 No 24): sections 453, 456(1)
+Children, Young Persons, and Their Families Act 1989 (1989 No 24): sections 453, 456(1)
 
-Summary Offences Amendment Act 1989 (1989 No 19)
+Summary Offences Amendment Act 1989 (1989 No 19)
 
-Summary Offences Amendment Act (No 2) 1987 (1987 No 171)
+Summary Offences Amendment Act (No 2) 1987 (1987 No 171)
 
-Official Information Amendment Act 1987 (1987 No 8): section 25(1)
+Official Information Amendment Act 1987 (1987 No 8): section 25(1)
 
-Summary Offences Amendment Act 1987 (1987 No 2)
+Summary Offences Amendment Act 1987 (1987 No 2)
 
-Summary Offences Amendment Act 1986 (1986 No 72)
+Summary Offences Amendment Act 1986 (1986 No 72)
 
-Machinery Amendment Act 1986 (1986 No 15): section 10(c)
+Machinery Amendment Act 1986 (1986 No 15): section 10(c)
 
-Summary Offences Amendment Act (No 2) 1982 (1982 No 159)
+Summary Offences Amendment Act (No 2) 1982 (1982 No 159)
 
-Summary Offences Amendment Act 1982 (1982 No 102)
+Summary Offences Amendment Act 1982 (1982 No 102)

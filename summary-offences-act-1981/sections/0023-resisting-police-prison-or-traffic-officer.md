@@ -10,7 +10,7 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 ## History
 
-- Section 23: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 23(a): amended, on 1 October 2008, by section 128(1) of the Policing Act 2008 (2008 No 72).
-- Section 23(b): amended, on 1 October 2008, by section 128(2) of the Policing Act 2008 (2008 No 72).
-- Section 23(c): added, on 1 October 2008, by section 128(3) of the Policing Act 2008 (2008 No 72).
+- Section 23: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 23(a): amended, on 1 October 2008, by section 128(1) of the Policing Act 2008 (2008 No 72).
+- Section 23(b): amended, on 1 October 2008, by section 128(2) of the Policing Act 2008 (2008 No 72).
+- Section 23(c): added, on 1 October 2008, by section 128(3) of the Policing Act 2008 (2008 No 72).

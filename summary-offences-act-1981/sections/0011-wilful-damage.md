@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 11(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 11(2): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 11(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 11(2): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).

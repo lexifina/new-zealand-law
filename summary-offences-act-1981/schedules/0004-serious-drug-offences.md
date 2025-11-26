@@ -13,4 +13,4 @@
 
 ## History
 
-- Schedule 4: added, on 1 January 1998, by section 6 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Schedule 4: added, on 1 January 1998, by section 6 of the Summary Offences Amendment Act 1997 (1997 No 97).

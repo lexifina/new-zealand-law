@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 38E: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 38E: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 38E(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

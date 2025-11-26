@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 38B: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 38B: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 38B(1)﻿(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

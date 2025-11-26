@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 8(1): amended, on 7 May 1999, by section 2(1) of the Summary Offences Amendment Act 1999 (1999 No 48).
-- Section 8(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 8(1): amended, on 7 May 1999, by section 2(1) of the Summary Offences Amendment Act 1999 (1999 No 48).
+- Section 8(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

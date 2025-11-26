@@ -8,4 +8,4 @@ In section 38B to 38E,—
 
 ## History
 
-- Section 38A: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 38A: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

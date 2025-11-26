@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 26: repealed, on 28 June 2003, by section 48(1)﻿(b) of the Prostitution Reform Act 2003 (2003 No 28).
+- Section 26: repealed, on 28 June 2003, by section 48(1)﻿(b) of the Prostitution Reform Act 2003 (2003 No 28).

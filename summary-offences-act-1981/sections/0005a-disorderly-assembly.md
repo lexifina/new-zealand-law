@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 5A: inserted, on 5 June 1989, by section 2 of the Summary Offences Amendment Act 1989 (1989 No 19).
-- Section 5A(2): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 5A: inserted, on 5 June 1989, by section 2 of the Summary Offences Amendment Act 1989 (1989 No 19).
+- Section 5A(2): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

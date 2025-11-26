@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 22(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 22(1)﻿(b): amended, on 23 November 1982, by section 2 of the Summary Offences Amendment Act 1982 (1982 No 102).
+- Section 22(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 22(1)﻿(b): amended, on 23 November 1982, by section 2 of the Summary Offences Amendment Act 1982 (1982 No 102).

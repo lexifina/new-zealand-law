@@ -4,4 +4,4 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 ## History
 
-- Section 14: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 14: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 6C: inserted, on 1 January 1998, by section 4 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 6C: inserted, on 1 January 1998, by section 4 of the Summary Offences Amendment Act 1997 (1997 No 97).

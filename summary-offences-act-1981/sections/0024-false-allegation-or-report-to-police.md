@@ -12,5 +12,5 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 ## History
 
-- Section 24: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 24(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 24: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 24(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

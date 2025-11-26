@@ -56,22 +56,22 @@
 
 ## History
 
-- Section 2(1) *authorised officer*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 2(1) *constable*: substituted, on 1 October 2008, by section 127(2) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *authorised officer*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) *constable*: substituted, on 1 October 2008, by section 127(2) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *crime*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *crime involving dishonesty*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *crime involving violence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *intoxicating liquor*: replaced, on 18 December 2013, by section 4 of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
 - Section 2(1) *is liable*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *offence involving violence*: inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2(1) *Police dog*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *Police dog handler*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *prison officer*: substituted, on 1 March 1995, by section 28(1) of the Penal Institutions Amendment Act 1994 (1994 No 120).
-- Section 2(1) *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 2(1) *serious drug offence*: inserted, on 1 January 1998, by section 2 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 2(1) *shop*: inserted, on 25 September 2008, by section 6(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
-- Section 2(1) *spraycan*: inserted, on 26 June 2008, by section 5(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
-- Section 2(1) *unlawful weapon*: repealed, on 7 May 1999, by section 2(2) of the Summary Offences Amendment Act 1999 (1999 No 48).
+- Section 2(1) *Police dog*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *Police dog handler*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *prison officer*: substituted, on 1 March 1995, by section 28(1) of the Penal Institutions Amendment Act 1994 (1994 No 120).
+- Section 2(1) *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) *serious drug offence*: inserted, on 1 January 1998, by section 2 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 2(1) *shop*: inserted, on 25 September 2008, by section 6(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 2(1) *spraycan*: inserted, on 26 June 2008, by section 5(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 2(1) *unlawful weapon*: repealed, on 7 May 1999, by section 2(2) of the Summary Offences Amendment Act 1999 (1999 No 48).

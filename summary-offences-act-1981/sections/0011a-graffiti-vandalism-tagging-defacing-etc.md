@@ -8,4 +8,4 @@ A person is liable to a community-based sentence (within the meaning of section 
 
 ## History
 
-- Section 11A: inserted, on 26 June 2008, by section 4(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 11A: inserted, on 26 June 2008, by section 4(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).

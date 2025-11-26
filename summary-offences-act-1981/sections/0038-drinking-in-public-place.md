@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 38(1): amended, on 12 March 1987, by section 2 of the Summary Offences Amendment Act 1987 (1987 No 2).
+- Section 38(1): amended, on 12 March 1987, by section 2 of the Summary Offences Amendment Act 1987 (1987 No 2).
 - Section 38(3): amended, on 18 December 2013, by section 5 of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
-- Section 38(3): amended, on 1 December 1999, by section 119 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 38(3): amended, on 12 March 1987, by section 2 of the Summary Offences Amendment Act 1987 (1987 No 2).
-- Section 38(4): substituted, on 1 April 1990, by section 230(1) of the Sale of Liquor Act 1989 (1989 No 63).
+- Section 38(3): amended, on 1 December 1999, by section 119 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 38(3): amended, on 12 March 1987, by section 2 of the Summary Offences Amendment Act 1987 (1987 No 2).
+- Section 38(4): substituted, on 1 April 1990, by section 230(1) of the Sale of Liquor Act 1989 (1989 No 63).

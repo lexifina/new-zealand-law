@@ -49,9 +49,9 @@
 - [Section 19: Imitation of official documents](sections/0019-imitation-of-official-documents.md)
 - [Section 20: False claim of qualifications](sections/0020-false-claim-of-qualifications.md)
 
-*Official information*
+*Relevant information*
 
-- [Section 20A: Unauthorised disclosure of certain official information](sections/0020a-unauthorised-disclosure-of-certain-official-information.md)
+- [Section 20A: Unauthorised disclosure of certain relevant information](sections/0020a-unauthorised-disclosure-of-certain-relevant-information.md)
 
 *Intimidation, obstruction, and hindering Police*
 

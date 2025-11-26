@@ -32,7 +32,7 @@
 | 267 |  | Arson |
 | 269 |  | Intentional damage |
 
-> Schedule 3 Part 1: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+> Schedule 3 Part 1: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 
 ### Part 2: Offences in Arms Act 1983
 
@@ -43,5 +43,5 @@
 
 ## History
 
-- Schedule 3: added, on 1 January 1998, by section 6 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Schedule 3: added, on 1 January 1998, by section 6 of the Summary Offences Amendment Act 1997 (1997 No 97).
 - Schedule 3 heading: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

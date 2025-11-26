@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 50: repealed, on 1 November 1989, pursuant to section 456(1) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 50: repealed, on 1 November 1989, pursuant to section 456(1) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 13A: inserted, on 28 October 1986, by section 2 of the Summary Offences Amendment Act 1986 (1986 No 72).
-- Section 13A(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 13A(2): inserted, on 1 August 1987, by section 2 of the Summary Offences Amendment Act (No 2) 1987 (1987 No 171).
+- Section 13A: inserted, on 28 October 1986, by section 2 of the Summary Offences Amendment Act 1986 (1986 No 72).
+- Section 13A(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 13A(2): inserted, on 1 August 1987, by section 2 of the Summary Offences Amendment Act (No 2) 1987 (1987 No 171).

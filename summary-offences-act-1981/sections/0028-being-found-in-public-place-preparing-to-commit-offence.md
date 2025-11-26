@@ -14,6 +14,6 @@
 
 - Section 28 heading: amended, on 1 July 2013, by section 4(1) of the Summary Offences Amendment Act 2013 (2013 No 33).
 - Section 28(1): amended, on 1 July 2013, by section 4(2) of the Summary Offences Amendment Act 2013 (2013 No 33).
-- Section 28(2)﻿(a): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
-- Section 28(2)﻿(b): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 28(2)﻿(a): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 28(2)﻿(b): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
 - Section 28(3): amended, on 1 July 2013, by section 4(3) of the Summary Offences Amendment Act 2013 (2013 No 33).
