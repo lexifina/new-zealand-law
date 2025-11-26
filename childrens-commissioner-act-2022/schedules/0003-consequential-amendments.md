@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to Acts
 
-### Children’s Act 2014 (2014 No 40)
+### Children’s Act 2014 (2014 No 40)
 
 In section 5(1), repeal the definition of **Children’s Commissioner**.
 
@@ -16,37 +16,37 @@ In section 5(1), definition of **UNCROC**, replace Schedule 2 of the Children’
 
 In section 6D(1)﻿(b), replace Children’s Commissioner with Children and Young People’s Commission.
 
-### Coroners Act 2006 (2006 No 38)
+### Coroners Act 2006 (2006 No 38)
 
 In section 9, definition of **other investigating authority**, repeal paragraph (a).
 
-### Corrections Act 2004 (2004 No 50)
+### Corrections Act 2004 (2004 No 50)
 
 In section 114(2)﻿(c)﻿(vii), replace the Children’s Commissioner with a board member of the Children and Young People’s Commission.
 
-### Crimes of Torture Act 1989 (1989 No 106)
+### Crimes of Torture Act 1989 (1989 No 106)
 
 In section 16, definition of **National Preventive Mechanism**, paragraph (c), replace Children’s Commissioner with Children and Young People’s Commission.
 
-### Crown Entities Act 2004 (2004 No 115)
+### Crown Entities Act 2004 (2004 No 115)
 
 In Schedule 1, Part 3, replace Children’s Commissioner with Children and Young People’s Commission.
 
-### Health and Disability Commissioner Act 1994 (1994 No 88)
+### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 In section 14(2)﻿(b), replace Children’s Commissioner with Children and Young People’s Commission.
 
 In section 23(b), replace Children’s Commissioner with Children and Young People’s Commission.
 
-### Human Assisted Reproductive Technology Act 2004 (2004 No 92)
+### Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 
 In section 34(5), replace hold the office of Children’s Commissioner or be a representative or employee of the person who holds that office with be a board member, representative, or employee of the Children and Young People’s Commission.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, Part 2, replace Children’s Commissioner with Children and Young People’s Commission.
 
-### Oranga Tamariki Act 1989 (1989 No 24)
+### Oranga Tamariki Act 1989 (1989 No 24)
 
 In section 2(1), replace the definition of **Commissioner** with:
 
@@ -56,11 +56,11 @@ In section 66M(1)﻿(b), replace Children’s Commissioner with Children and You
 
 In section 447(1)﻿(ga), replace Children’s Commissioner with Children and Young People’s Commission.
 
-### Public Safety (Public Protection Orders) Act 2014 (2014 No 68)
+### Public Safety (Public Protection Orders) Act 2014 (2014 No 68)
 
 In section 53(2)﻿(c)﻿(vii), replace the Children’s Commissioner with a board member of the Children and Young People’s Commission.
 
-### Remuneration Authority Act 1977 (1977 No 110)
+### Remuneration Authority Act 1977 (1977 No 110)
 
 In Schedule 4, repeal the item relating to the Children’s Commissioner.
 
@@ -68,7 +68,7 @@ In Schedule 4, insert in its appropriate alphabetical order:
 
 The board members of the Children and Young People’s Commission
 
-### Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4)
+### Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4)
 
 In section 63(2)﻿(g), replace the Children’s Commissioner with a board member of the Children and Young People’s Commission.
 

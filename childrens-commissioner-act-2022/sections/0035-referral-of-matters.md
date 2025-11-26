@@ -46,5 +46,5 @@
 - Section 35(2): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 35(3): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 35(3)﻿(b): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
-- Section 35(4)﻿(g): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 35(4)﻿(g): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 35(4)﻿(n): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

@@ -6,7 +6,7 @@
 
 - **(3)** Nothing in subsection (1) or (2) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
   - **(b)** the offence of conspiring to commit or attempting to commit an offence against any of the provisions specified in paragraph (a).
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 36(3)﻿(a): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 36(4): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 36(7): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 36(8): amended, on 1 August 2025, by section 24 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
