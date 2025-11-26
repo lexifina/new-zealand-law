@@ -1,6 +1,6 @@
 # Section 60: Section 378 amended (Special directions)
 
-- **(1)** Before 378(2)﻿(a), insert:
+- **(1)** Before section 378(2)﻿(a), insert:
 
   - **(aaa)** varying or cancelling conditions of resident visas in relation to any class of persons, in accordance with section 50(4A):
 
@@ -13,3 +13,7 @@
 - **(2)** After section 378(2)﻿(d), insert:
 
   - **(e)** extending temporary entry class visas and transit visas in relation to any class of persons, in accordance with section 91A(1).
+
+## History
+
+- Section 60(1): editorial change made by the PCO, on 20 March 2026, under sections 86(1) and 87(l)﻿(i) and (iii) of the Legislation Act 2019 (2019 No 58).
