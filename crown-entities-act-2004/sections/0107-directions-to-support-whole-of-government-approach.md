@@ -1,6 +1,6 @@
 # Section 107: Directions to support whole of government approach
 
-- **(1)** The Minister of State Services and the Minister of Finance may jointly direct Crown entities to support a whole of government approach by complying with specified requirements for any of the following purposes:
+- **(1)** The Minister for the Public Service and the Minister of Finance may jointly direct Crown entities to support a whole of government approach by complying with specified requirements for any of the following purposes:
 
   - **(a)** to improve (directly or indirectly) public services:
 
@@ -36,6 +36,7 @@
 
 - Section 107 heading: replaced, on 18 July 2013, by section 21(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(1): replaced, on 18 July 2013, by section 21(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(1): amended, on 27 November 2025, by section 42 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 107(2)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 107(2)﻿(b): amended, on 18 July 2013, by section 21(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2)﻿(c): inserted, on 18 July 2013, by section 21(4) of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -23,7 +23,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Kāinga Ora–Homes and Communities |  |  |  |  |  |  |  |
 | Maritime New Zealand |  |  |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
-| New Zealand Blood Service |  |  |  |  |  |  |  |
+| New Zealand Blood and Organ Service |  |  |  |  |  |  |  |
 | New Zealand Qualifications Authority |  |  |  |  |  |  | ✓ |
 | New Zealand Tourism Board |  |  |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |  |  |
@@ -79,6 +79,10 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to section 11(1)﻿(a) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+
+> Schedule 1 Part 1 New Zealand Blood and Organ Service: inserted, on 27 November 2025, by section 45 of the Statutes Amendment Act 2025 (2025 No 74).
+
+> Schedule 1 Part 1 New Zealand Blood Service: repealed, on 27 November 2025, by section 45 of the Statutes Amendment Act 2025 (2025 No 74).
 
 > Schedule 1 Part 1 New Zealand Fire Service Commission: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 

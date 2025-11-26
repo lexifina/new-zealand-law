@@ -377,7 +377,7 @@
 *Miscellaneous*
 
 - [Section 177: Application of liquidation provisions of Companies Act 1993 to statutory entities](sections/0177-application-of-liquidation-provisions-of-companies-act-1993-to-statuto.md)
-- [Section 178: Application of Archives Act 1957](sections/0178-application-of-archives-act-1957.md)
+- [Section 178: Application of Public Records Act 2005](sections/0178-application-of-public-records-act-2005.md)
 - [Section 179: Public Bodies Contracts Act 1959 does not apply to Crown entities](sections/0179-public-bodies-contracts-act-1959-does-not-apply-to-crown-entities.md)
 - [Section 180: Local Authorities (Members' Interests) Act 1968 does not apply to Crown entities](sections/0180-local-authorities-members-interests-act-1968-does-not-apply-to-crown-e.md)
 - [Section 181: Administration of Crown entity provisions](sections/0181-administration-of-crown-entity-provisions.md)

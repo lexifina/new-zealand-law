@@ -27,8 +27,10 @@
 | Section 168(1) and (2) |  | Accounting records |
 | Sections 171(1)﻿(b) and (2) and 172 |  | Offences and penalties |
 | Section 176 |  | Application of provisions of the Public Finance Act 1989 |
-| Section 178 |  | Application of Archives Act 1957 |
+| Section 178 |  | Application of Public Records Act 2005 |
 | Sections 181, 188, 191, 193, 194, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
+
+> Schedule 4 Part 1: amended, on 27 November 2025, by section 48 of the Statutes Amendment Act 2025 (2025 No 74).
 
 > Schedule 4 Part 1: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 

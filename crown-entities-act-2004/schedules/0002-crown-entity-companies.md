@@ -11,11 +11,13 @@ A tick alongside the name of a Crown entity company means that the Crown entity 
 | Auckland Light Rail Limited |  |  |  |  |  |  |  |
 | Crown Irrigation Investments Limited |  | ✓ |  |  |  |  |  |
 | Crown Research Institutes |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
-| New Zealand Venture Investment Fund Limited |  | ✓ | ✓ | ✓ |  |  |  |
+| New Zealand Growth Capital Partners Limited |  | ✓ | ✓ | ✓ |  |  |  |
 | Radio New Zealand Limited |  |  |  |  |  |  | ✓ |
 | Television New Zealand Limited |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 
 > Schedule 2 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 2: amended, on 27 November 2025, by section 46 of the Statutes Amendment Act 2025 (2025 No 74).
 
 > Schedule 2: amended, on 6 October 2022, by clause 4 of the Crown Entities (Auckland Light Rail Limited) Order 2022 (SL 2022/271).
 
