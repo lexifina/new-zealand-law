@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 19
+
 Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10):
 Part 5
 
