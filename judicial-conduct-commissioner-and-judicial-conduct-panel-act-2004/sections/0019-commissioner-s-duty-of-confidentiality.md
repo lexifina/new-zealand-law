@@ -8,7 +8,7 @@
 
 - **(2)** The Commissioner and every person employed in the office of the Commissioner—
 
-  - **(a)** are officers of a department for the purposes of sections 78 and 78A of the Crimes Act 1961 and section 20A of the Summary Offences Act 1981:
+  - **(a)** are officers of a public service agency for the purposes of sections 78, 78AA, and 78A of the Crimes Act 1961 and section 20A of the Summary Offences Act 1981:
 
   - **(b)** are officials for the purposes of sections 105 and 105A of the Crimes Act 1961.
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 19(2)﻿(a): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 19(3): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

@@ -8,9 +8,9 @@
 
 - **(4)** Nothing in subclause (2) or subclause (3) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961 or against section 20A of the Summary Offences Act 1981; or
+  - **(a)** an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961 or against section 20A of the Summary Offences Act 1981; or
 
-  - **(b)** the offence of attempting or conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961 or against section 20A of the Summary Offences Act 1981.
+  - **(b)** the offence of attempting or conspiring to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961 or against section 20A of the Summary Offences Act 1981.
 
 - **(5)** Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by, or proceedings before, the Commissioner or the Deputy Commissioner under this Act is privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -20,7 +20,9 @@
 
 - Schedule 2 clause 4 heading: amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 4(1): substituted, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Schedule 2 clause 4(4)﻿(a): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Schedule 2 clause 4(4)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 2 clause 4(4)﻿(b): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Schedule 2 clause 4(4)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 2 clause 4(5): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 4(6): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).

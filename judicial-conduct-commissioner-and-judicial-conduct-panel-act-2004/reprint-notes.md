@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
 Part 2 subpart 6
 
