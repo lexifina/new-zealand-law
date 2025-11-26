@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 199: inserted, on 5 April 2025, by section 478 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 199: inserted, on 5 April 2025, by section 478 of the Civil Aviation Act 2023 (2023 No 10).

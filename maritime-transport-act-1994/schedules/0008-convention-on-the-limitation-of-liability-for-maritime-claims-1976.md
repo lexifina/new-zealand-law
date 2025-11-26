@@ -52,7 +52,7 @@ The rules of this Convention shall not apply to:
 
 - **(a)** claims for salvage or contribution in general average;
 
-- **(b)** claims for oil pollution damage within the meaning of the International Convention on Civil Liability for Oil Pollution Damage, dated 29 November 1969 or of any amendment or Protocol thereto which is in force;
+- **(b)** claims for oil pollution damage within the meaning of the International Convention on Civil Liability for Oil Pollution Damage, dated 29 November 1969 or of any amendment or Protocol thereto which is in force;
 
 - **(c)** claims subject to any international convention or national legislation governing or prohibiting limitation of liability for nuclear damage;
 
@@ -282,7 +282,7 @@ A State Party which makes use of the option provided for in this paragraph shall
 
 - **(3.)** For any State which subsequently becomes a Party to this Convention, the Convention shall enter into force on the first day of the month following the expiration of ninety days after the date when such State deposited its instrument.
 
-- **(4.)** In respect of the relations between States which ratify, accept, or approve this Convention or accede to it, this Convention shall replace and abrogate the International Convention relating to the Limitation of the Liability of Owners of Sea-going Ships, done at Brussels on 10 October 1957, and the International Convention for the Unification of certain Rules relating to the Limitation of Liability of the Owners of Sea-going Vessels, signed at Brussels on 25 August 1924.
+- **(4.)** In respect of the relations between States which ratify, accept, or approve this Convention or accede to it, this Convention shall replace and abrogate the International Convention relating to the Limitation of the Liability of Owners of Sea-going Ships, done at Brussels on 10 October 1957, and the International Convention for the Unification of certain Rules relating to the Limitation of Liability of the Owners of Sea-going Vessels, signed at Brussels on 25 August 1924.
 
 ### Article 18: Reservations
 

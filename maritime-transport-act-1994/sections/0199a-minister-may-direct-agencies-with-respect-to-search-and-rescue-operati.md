@@ -12,4 +12,4 @@ The Minister may direct the Civil Aviation Authority or Maritime New Zealand, or
 
 ## History
 
-- Section 199A: inserted, on 5 April 2025, by section 478 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 199A: inserted, on 5 April 2025, by section 478 of the Civil Aviation Act 2023 (2023 No 10).

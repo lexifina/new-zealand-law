@@ -78,7 +78,7 @@ In this Part, unless the context otherwise requires,—
 
 **seafarer** means a master, an officer, a member of the watch personnel, or a crew member of a vessel, who is subject to the STCW Convention
 
-**STCW Convention** means the International Convention on Standards of Training, Certification and Watchkeeping for Seafarers done at London on 7 July 1978 (as amended on 7 July 1995 and 25 June 2010).
+**STCW Convention** means the International Convention on Standards of Training, Certification and Watchkeeping for Seafarers done at London on 7 July 1978 (as amended on 7 July 1995 and 25 June 2010).
 
 ## History
 
