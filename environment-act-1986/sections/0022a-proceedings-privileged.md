@@ -14,11 +14,11 @@
 
 - **(3)** Nothing in subsection (2) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(b)** the offence of conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(c)** the offence of attempting to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
+  - **(c)** the offence of attempting to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
 
 - **(4)** Anything said or information supplied or any document or thing produced by any person in the course of any inquiry by or proceedings before the Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -27,6 +27,9 @@
 ## History
 
 - Section 22A: inserted, on 1 April 1996, by section 6 of the Environment Amendment Act 1996 (1996 No 11).
+- Section 22A(3)﻿(a): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 22A(3)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 22A(3)﻿(b): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 22A(3)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 22A(3)﻿(c): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 22A(3)﻿(c): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
