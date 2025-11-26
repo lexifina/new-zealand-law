@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 41: added, on 29 November 2007, by section 25 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 41: added, on 29 November 2007, by section 25 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

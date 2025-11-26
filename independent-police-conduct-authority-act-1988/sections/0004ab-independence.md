@@ -8,4 +8,4 @@ Except as expressly provided in this or any other Act, the Authority must act in
 
 ## History
 
-- Section 4AB: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4AB: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

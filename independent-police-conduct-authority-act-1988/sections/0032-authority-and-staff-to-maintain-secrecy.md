@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 32(1): amended, on 29 November 2007, by section 22(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 32(3): repealed, on 29 November 2007, by section 22(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 32(4): added, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 32(1): amended, on 29 November 2007, by section 22(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 32(3): repealed, on 29 November 2007, by section 22(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 32(4): added, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
 - Section 32(4): amended, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

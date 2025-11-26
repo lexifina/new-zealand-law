@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 6: substituted, on 29 November 2007, by section 10 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 6: substituted, on 29 November 2007, by section 10 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

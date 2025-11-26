@@ -30,10 +30,10 @@
 
 ## History
 
-- Section 17(1)﻿(ab): inserted, on 29 November 2007, by section 17(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 17(1)﻿(b): amended, on 29 November 2007, by section 17(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 17(1)﻿(ca): inserted, on 29 November 2007, by section 17(3) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 17(2): substituted, on 1 July 1994, by section 2 of the Police Complaints Authority Amendment Act 1994 (1994 No 53).
-- Section 17(2A): inserted, on 1 July 1994, by section 2 of the Police Complaints Authority Amendment Act 1994 (1994 No 53).
-- Section 17(2A)﻿(b): amended, on 29 November 2007, by section 17(4) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 17(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 17(1)﻿(ab): inserted, on 29 November 2007, by section 17(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(1)﻿(b): amended, on 29 November 2007, by section 17(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(1)﻿(ca): inserted, on 29 November 2007, by section 17(3) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(2): substituted, on 1 July 1994, by section 2 of the Police Complaints Authority Amendment Act 1994 (1994 No 53).
+- Section 17(2A): inserted, on 1 July 1994, by section 2 of the Police Complaints Authority Amendment Act 1994 (1994 No 53).
+- Section 17(2A)﻿(b): amended, on 29 November 2007, by section 17(4) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

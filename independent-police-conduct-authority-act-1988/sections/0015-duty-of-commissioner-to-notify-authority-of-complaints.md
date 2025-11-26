@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 15(1): amended, on 29 November 2007, by section 16(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 15(2): added, on 29 November 2007, by section 16(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 15(1): amended, on 29 November 2007, by section 16(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 15(2): added, on 29 November 2007, by section 16(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

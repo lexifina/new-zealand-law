@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 25(5): amended, on 29 November 2007, by section 20 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 25(5): amended, on 29 November 2007, by section 20 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 25(5)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

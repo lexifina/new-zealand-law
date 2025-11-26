@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 12(1)﻿(a)﻿(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 12(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 12(2A): inserted, on 29 November 2007, by section 13 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 12(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 12(1)﻿(a)﻿(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 12(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 12(2A): inserted, on 29 November 2007, by section 13 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 12(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

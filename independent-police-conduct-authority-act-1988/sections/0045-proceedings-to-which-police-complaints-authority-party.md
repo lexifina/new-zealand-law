@@ -4,4 +4,4 @@ Any proceedings to which the Police Complaints Authority was a party or that the
 
 ## History
 
-- Section 45: added, on 29 November 2007, by section 25 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 45: added, on 29 November 2007, by section 25 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

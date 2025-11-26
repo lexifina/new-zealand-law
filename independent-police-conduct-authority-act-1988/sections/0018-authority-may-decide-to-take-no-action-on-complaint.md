@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 18(1)﻿(b)﻿(i): amended, on 29 November 2007, by section 18(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 18(1)﻿(b)﻿(v): substituted, on 29 November 2007, by section 18(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 18(1)﻿(b)﻿(i): amended, on 29 November 2007, by section 18(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 18(1)﻿(b)﻿(v): substituted, on 29 November 2007, by section 18(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

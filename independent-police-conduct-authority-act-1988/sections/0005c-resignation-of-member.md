@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 5C: inserted, on 29 November 2007, by section 9 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 5C: inserted, on 29 November 2007, by section 9 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

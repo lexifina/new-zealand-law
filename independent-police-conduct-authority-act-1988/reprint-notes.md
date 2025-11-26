@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
@@ -33,7 +35,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): section 19
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Policing Act 2008 (2008 No 72): section 130(1)
 
 Independent Police Conduct Authority Amendment Act 2007
 
@@ -43,9 +45,9 @@ Public Records Act 2005 (2005 No 40): section 67(1)
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
-Police Complaints Authority Amendment Act 1994 (1994 No 53)
+Police Complaints Authority Amendment Act 1994 (1994 No 53)
 
-Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130): section 4
+Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130): section 4
 
 Defamation Act 1992 (1992 No 105): section 56(1)
 

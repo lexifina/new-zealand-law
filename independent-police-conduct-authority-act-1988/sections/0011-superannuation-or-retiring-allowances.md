@@ -4,6 +4,6 @@ For the purpose of providing a superannuation fund or retiring allowance for mem
 
 ## History
 
-- Section 11: substituted (with effect on 1 July 1992), on 18 December 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
+- Section 11: substituted (with effect on 1 July 1992), on 18 December 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
 - Section 11: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 11: amended, on 29 November 2007, by section 12 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 11: amended, on 29 November 2007, by section 12 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

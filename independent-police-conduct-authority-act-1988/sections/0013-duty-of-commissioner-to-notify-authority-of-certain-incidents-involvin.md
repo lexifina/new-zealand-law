@@ -4,5 +4,5 @@ Where a Police employee acting in the execution of his or her duty causes, or ap
 
 ## History
 
-- Section 13: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 13: amended, on 29 November 2007, by section 14 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 13: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 13: amended, on 29 November 2007, by section 14 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

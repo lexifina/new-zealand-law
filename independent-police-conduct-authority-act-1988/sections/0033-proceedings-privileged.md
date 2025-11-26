@@ -8,11 +8,11 @@
 
 - **(2)** Nothing in subsection (1) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, or 105A of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, or 105A of the Crimes Act 1961; or
 
-  - **(b)** the offence of conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, or 105A of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, or 105A of the Crimes Act 1961; or
 
-  - **(c)** the offence of attempting to commit an offence against section 78, 78AA(1), 78A(1), 105, or 105A of the Crimes Act 1961; or
+  - **(c)** the offence of attempting to commit an offence against section 78, 78AAA, 78AAB, 78AA(1), 78A(1), 105, or 105A of the Crimes Act 1961; or
 
   - **(d)** an offence against section 37.
 
@@ -32,11 +32,14 @@
 
 ## History
 
-- Section 33(1)﻿(a): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 33(1)﻿(b): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(1)﻿(a): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(1)﻿(b): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(2)﻿(a): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 33(2)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33(2)﻿(b): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 33(2)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33(2)﻿(c): amended, on 27 November 2025, by section 17 of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 33(2)﻿(c): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 33(4): amended, on 1 February 1993, by section 56(1) of the Defamation Act 1992 (1992 No 105).
-- Section 33(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 33(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 33(4): amended, on 1 February 1993, by section 56(1) of the Defamation Act 1992 (1992 No 105).
+- Section 33(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 33(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

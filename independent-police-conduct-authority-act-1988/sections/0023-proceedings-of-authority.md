@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 23(3)﻿(ba): inserted, on 29 November 2007, by section 19(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 23(4): added, on 1 July 1994, by section 3 of the Police Complaints Authority Amendment Act 1994 (1994 No 53).
-- Section 23(5): added, on 29 November 2007, by section 19(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 23(6): added, on 29 November 2007, by section 19(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 23(7): added, on 29 November 2007, by section 19(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 23(3)﻿(ba): inserted, on 29 November 2007, by section 19(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 23(4): added, on 1 July 1994, by section 3 of the Police Complaints Authority Amendment Act 1994 (1994 No 53).
+- Section 23(5): added, on 29 November 2007, by section 19(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 23(6): added, on 29 November 2007, by section 19(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 23(7): added, on 29 November 2007, by section 19(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
