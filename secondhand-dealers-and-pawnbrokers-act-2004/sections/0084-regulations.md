@@ -20,7 +20,7 @@
 
   - **(fa)** providing for the exemption from fees, in whole or in part:
 
-  - **(g)** prescribing the size or form of the photograph that is required to accompany an application, and prescribing the manner in which it is to be authenticated:
+  - **(g)** prescribing the size or form of the photograph that is required to accompany an application:
 
   - **(h)** prescribing alternative places in which, or arrangements under which, employee records, dealers records, pawnbrokers records, promoters records, and Internet auction providers records may be kept:
 
@@ -63,5 +63,6 @@
 - Section 84(1)﻿(f): replaced, on 14 November 2018, by section 303 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 84(1)﻿(fa): inserted, on 14 November 2018, by section 303 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 84(1)﻿(g): replaced, on 14 November 2018, by section 303 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 84(1)﻿(g): amended, on 27 November 2025, by section 147 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 84(1)﻿(p): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 84(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

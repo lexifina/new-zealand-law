@@ -4,7 +4,7 @@
 
   - **(a)** be made to a Licensing Authority on a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 
-  - **(b)** be accompanied by a photograph of the applicant, authenticated in the prescribed manner; and
+  - **(b)** be accompanied by a photograph of the applicant, authenticated in the manner required under section 77AA; and
 
   - **(c)**
 
@@ -23,6 +23,7 @@
 ## History
 
 - Section 21(1)﻿(a): replaced, on 29 October 2019, by section 281(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)﻿(b): amended, on 27 November 2025, by section 145 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 21(1)﻿(b): amended, on 29 October 2019, by section 281(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 21(1)﻿(c): repealed, on 29 October 2019, by section 281(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 21(1)﻿(d): amended, on 29 October 2019, by section 281(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
