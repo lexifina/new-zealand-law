@@ -21,4 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 20
+
 Charities Amendment Act 2023 (2023 No 34): section 38

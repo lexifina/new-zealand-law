@@ -64,7 +64,7 @@
 
     - **(vi)** circumstances in which amendments must be made to the register:
 
-  - **(u)** specifying Acts for the purposes of section 257 and Schedule 3 (which allow an entity formed or incorporated by or under a specified Act to apply to be reregistered as an incorporated society):
+  - **(u)** specifying Acts and Provincial Ordinances for the purposes of section 257 and Schedule 3 (which allow an entity formed or incorporated by or under a specified Act or Provincial Ordinance to apply to be reregistered as an incorporated society):
 
   - **(v)** specifying the preconditions that must be met for a body corporate or other association (an **entity**) to be reregistered as an incorporated society under section 257 and Schedule 3:
 
@@ -109,3 +109,8 @@
 - **(6)** Different matters for the purposes of this Act may be prescribed by the regulations for different classes of persons or different classes of circumstances.
 
 - **(7)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 254(1)﻿(u): amended, on 27 November 2025, by section 70(a) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 254(1)﻿(u): amended, on 27 November 2025, by section 70(b) of the Statutes Amendment Act 2025 (2025 No 74).
