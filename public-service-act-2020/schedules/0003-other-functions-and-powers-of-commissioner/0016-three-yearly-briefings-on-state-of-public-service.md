@@ -1,6 +1,6 @@
 # Clause 16: Three-yearly briefings on state of public service
 
-- **(1)** The Commissioner must give a briefing to the Minister on the state of the public service at least once every 3 years.
+- **(1)** The Commissioner must give a briefing to the Minister on the state of the public service at least once in every 3-year period after 7 August 2020.
 
 - **(2)** The purpose of a briefing is to promote stewardship of the public service.
 
@@ -25,3 +25,7 @@
   - **(c)** any other matter that the Commissioner thinks is relevant.
 
 - **(5)** The Minister must present a copy of a briefing to the House of Representatives as soon as reasonably practicable after receiving it.
+
+## History
+
+- Schedule 3 clause 16(1): amended, on 27 November 2025, by section 130(2) of the Statutes Amendment Act 2025 (2025 No 74).

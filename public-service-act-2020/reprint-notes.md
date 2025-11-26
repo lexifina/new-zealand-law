@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 32
+
 Public Service (National Emergency Management Agency) Order 2025
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 14

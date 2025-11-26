@@ -1,6 +1,6 @@
 # Clause 8: Long-term insights briefings
 
-- **(1)** A chief executive of a department must give a long-term insights briefing to the appropriate Minister at least once every 3 years and must do so independently of Ministers.
+- **(1)** A chief executive of a department must give a long-term insights briefing to the appropriate Minister at least once in every 3-year period after 7 August 2020 and must do so independently of Ministers.
 
 - **(2)** The purpose of a briefing is to make available into the public domain—
 
@@ -20,4 +20,9 @@
 
 - **(6)** Any agency in the State services may contribute to a briefing by a department or departments on subject matter relevant to the operation of their agency.
 
-- **(7)** The Minister must present a copy of a briefing to the House of Representatives as soon as is reasonably practicable after receiving it.
+- **(7)** The appropriate Minister must present a copy of a briefing to the House of Representatives as soon as is reasonably practicable after receiving it.
+
+## History
+
+- Schedule 6 clause 8(1): amended, on 27 November 2025, by section 131(1) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 6 clause 8(7): amended, on 27 November 2025, by section 131(2) of the Statutes Amendment Act 2025 (2025 No 74).

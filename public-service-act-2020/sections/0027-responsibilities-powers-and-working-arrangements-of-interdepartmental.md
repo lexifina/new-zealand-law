@@ -16,6 +16,10 @@
 
   - **(g)** other provisions in this Act that expressly apply.
 
-- **(2)** A board may delegate administrative tasks to its servicing department, and clauses 2 to 4 of Schedule 6 apply to a delegation.
+- **(2)** A board may delegate administrative tasks to its servicing department.
 
 - **(3)** *See* section 52(4) and (5), which relates to the responsibilities of the chief executive of the servicing department of an interdepartmental executive board for the performance of functions and duties, and the exercise of powers, of the board.
+
+## History
+
+- Section 27(2): amended, on 27 November 2025, by section 129 of the Statutes Amendment Act 2025 (2025 No 74).
