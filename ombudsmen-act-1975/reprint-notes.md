@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74): section 49
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 45
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 111(2), 172

@@ -535,6 +535,8 @@ New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 
 New Zealand geographical indications committees established under the Geographical Indications Registration Act 2006
 
+New Zealand Growth Capital Partners Limited
+
 New Zealand Horticulture Export Authority
 
 New Zealand Infrastructure Commission/Te Waihanga
@@ -556,8 +558,6 @@ New Zealand Tourism Board
 New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
 
 New Zealand Transport Agency
-
-New Zealand Venture Investment Fund Limited
 
 New Zealand Walking Access Commission
 
@@ -1079,6 +1079,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand geographical indications committees established under the Geographical Indications Registration Act 2006: inserted, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
+> Schedule 1 Part 2 New Zealand Growth Capital Partners Limited: inserted, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
+
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
@@ -1127,9 +1129,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Schedule 1 Part 2 New Zealand Venture Investment Fund: inserted, on 1 January 2003, by clause 4(4) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
-
-> Schedule 1 Part 2 New Zealand Venture Investment Fund: amended, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Part 2 New Zealand Venture Investment Fund Limited: repealed, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
 
 > Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
