@@ -12,7 +12,7 @@
 
 - **(4)** As soon as practicable after the draft notice is approved by the Minister, the New Zealand Fish and Game Council must arrange for it to be published under the Legislation Act 2019.
 
-- **(5)** At any time during an open game season declared under subsection (4), the notice published in respect of that season may in like manner—
+- **(5)** At any time before or during an open game season declared under subsection (4), the notice published in respect of that season may in like manner—
 
   - **(a)** be amended; or
 
@@ -33,6 +33,7 @@
 - Section 15: replaced, on 13 March 1996, by section 4 of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 15(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(5): amended, on 27 November 2025, by section 165 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 15(6): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 15(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

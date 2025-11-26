@@ -14,7 +14,11 @@
 
   - **(b)** produce the evidence as soon as practicable.
 
-- **(3)** A person who contravenes subsection (2) commits an offence and is liable on conviction to the penalty set out in section 67F(5).
+- **(3)** A person commits an offence and is liable on conviction to the penalty set out in section 67F(5) if the person—
+
+  - **(a)** contravenes subsection (2); or
+
+  - **(b)** wilfully gives false information or provides false evidence under subsection (2).
 
 - **(4)** In this section,—
 
@@ -29,3 +33,4 @@
 - Section 66A: inserted, on 13 March 2017, by section 9 of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 66A(1) table: amended, on 21 December 2018, by section 66(1) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 66A(2)﻿(b): amended, on 21 December 2018, by section 66(2) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 66A(3): replaced, on 27 November 2025, by section 166 of the Statutes Amendment Act 2025 (2025 No 74).
