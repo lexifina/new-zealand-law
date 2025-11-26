@@ -12,7 +12,7 @@
 
     - **(i)** consents to its destruction; or
 
-    - **(ii)** does not within 30 days consent to its destruction; or
+    - **(ii)** does not within 30 days object to its destruction; or
 
   - **(b)** the person to whom the notice would otherwise be given under paragraph (a) cannot be located after reasonable inquiries have been made; or
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 160A: inserted, on 5 April 2023, by section 23 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 160A(2)﻿(a)﻿(ii): amended, on 27 November 2025, by section 142 of the Statutes Amendment Act 2025 (2025 No 74).

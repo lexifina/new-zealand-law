@@ -21,6 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74):
+Part 35
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
+
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): section 78
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39):
