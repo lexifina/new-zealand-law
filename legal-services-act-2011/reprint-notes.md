@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Legal Services (Distribution of Special Fund) Amendment Act 2025
+
 Gangs Act 2024 (2024 No 36): section 35
 
 Legal Services Amendment Act 2024
