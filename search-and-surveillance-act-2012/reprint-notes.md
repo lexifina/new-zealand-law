@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75): section 69
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 35
 

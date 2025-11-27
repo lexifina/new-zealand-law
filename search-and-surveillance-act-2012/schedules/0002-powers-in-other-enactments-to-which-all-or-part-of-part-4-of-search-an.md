@@ -157,6 +157,7 @@
 |  |  | 72 |  | Property seized may be forfeited to Crown on conviction |  | Subpart 6 |
 | Immigration Act 2009 |  | 285A |  | Immigration officer may perform search of person coming into New Zealand from another country |  | Sections 123 to 126 and subpart 7 |
 |  |  | 293A |  | Immigration officer may apply for and execute search warrant |  | All (except that sections 118 and 119 apply only if warrant is executed by constable) |
+|  |  | 293B |  | Immigration officer may apply for and execute warrant to enter a dwelling or marae and search for a person |  | Section 98 |
 | Immigration Advisers Licensing Act 2007 |  | 57(1)﻿(e) |  | Person authorised by Registrar who enters premises for purposes of administering licensing regime may retain certain documents if there are grounds for believing they are evidence of commission of offence |  | Subparts 1, 5, 6, 7, 9, and 10 |
 |  |  | 61(1) |  | Person may obtain entry warrant for dwellinghouse if there are reasonable grounds to believe that immigration adviser, former immigration adviser, or applicant for licence as immigration adviser has worked there, and obtaining entry warrant is only practicable way in which to obtain entry |  | Subparts 1, 3, and 9 |
 |  |  | 61A |  | Registrar may apply for a search warrant in relation to an offence under the Act |  | Section 6 |
@@ -258,6 +259,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule 2: amended, on 28 November 2025, by section 69 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 > Schedule 2: amended, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 
