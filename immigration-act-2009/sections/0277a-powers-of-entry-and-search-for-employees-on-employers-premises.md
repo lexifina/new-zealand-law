@@ -4,7 +4,7 @@
 
   **premises** means any premises, including a dwellinghouse and any ship or other vessel or vehicle
 
-  **specified employee** means a person who an immigration officer believes on reasonable grounds is or may be an employee of an employer who the immigration officer has good cause to suspect is committing an offence under section 350 or 351
+  **specified employee** means a person who an immigration officer believes on reasonable grounds is or may be an employee of an employer who the immigration officer has good cause to suspect is committing an offence under section 350, 351, or 351A
 
   **specified person** means a person who an immigration officer believes on reasonable grounds is or may be a person who—
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 277A: inserted, on 6 May 2016, by section 66 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277A(1) *specified employee*: amended, on 28 November 2025, by section 30 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

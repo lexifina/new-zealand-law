@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025
+
 Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48):
 Part 2 subpart 3
 

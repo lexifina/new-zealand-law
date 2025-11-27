@@ -1,6 +1,6 @@
 # Section 355: Penalties: general
 
-- **(1)** A person convicted of an offence against section 342(1)﻿(b), 343(1)﻿(a), 345, or 348 is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both.
+- **(1)** A person convicted of an offence against section 342(1)﻿(b), 343(1)﻿(a), 345, 348, or 351A is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both.
 
 - **(2)** A person convicted of an offence against section 343(1)﻿(b) or (c)﻿(i) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both, for each person in respect of whom the offence was committed.
 
@@ -24,5 +24,6 @@
 
 ## History
 
+- Section 355(1): amended, on 28 November 2025, by section 58 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 355(4A): inserted, on 14 November 2018, by section 105 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 355(5): replaced, on 7 May 2015, by section 87 of the Immigration Amendment Act 2015 (2015 No 48).

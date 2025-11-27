@@ -22,7 +22,7 @@
 
   - **(b)** that no exceptional circumstances exist that would warrant release.
 
-- **(3)** If the Judge is not so satisfied, the Judge must order the person’s release on conditions under section 320.
+- **(3)** If the Judge is not so satisfied, the Judge must order the person’s release on conditions under section 324F.
 
 - **(4)** An application for a further warrant of commitment in a case to which this section applies—
 
@@ -55,3 +55,7 @@
   - **(a)** the period of time that a person has already been detained under this Part; or
 
   - **(b)** the possibility that the person's deportation or departure may continue to be prevented by some action or inaction of the person.
+
+## History
+
+- Section 323(3): amended, on 28 November 2025, by section 44 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

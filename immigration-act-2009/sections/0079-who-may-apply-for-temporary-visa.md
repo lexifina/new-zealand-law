@@ -6,7 +6,9 @@
 
   - **(b)** a person arriving in New Zealand and to whom a visa waiver applies:
 
-  - **(c)** a person who is onshore, is the holder of a temporary visa, and is either—
+  - **(c)** a person who is onshore, is the holder of a temporary visa, and is—
+
+    - **(iaaa)** a person to whom section 75A(2) applies; or
 
     - **(i)** a person to whom section 150(1) and (2) do not apply; or
 
@@ -32,4 +34,6 @@
 
 ## History
 
+- Section 79(1)﻿(c): amended, on 28 November 2025, by section 14(a) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 79(1)﻿(c)﻿(iaaa): inserted, on 28 November 2025, by section 14(b) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 79(1)﻿(d): inserted, on 5 June 2024, by section 5 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).

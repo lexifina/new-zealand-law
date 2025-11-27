@@ -110,7 +110,9 @@
 - [Section 59: Applications by minors](sections/0059-applications-by-minors.md)
 - [Section 60: Biometric information may be required from visa applicant](sections/0060-biometric-information-may-be-required-from-visa-applicant.md)
 - [Section 61: Grant of visa in special case](sections/0061-grant-of-visa-in-special-case.md)
+- [Section 61A: Grant of visa to individual](sections/0061a-grant-of-visa-to-individual.md)
 - [Section 61A: Grant of visas by special direction](sections/0061a-grant-of-visas-by-special-direction.md) *(repealed)*
+- [Section 61B: Grant of visas to class of persons by special direction](sections/0061b-grant-of-visas-to-class-of-persons-by-special-direction.md)
 - [Section 62: Form of visa](sections/0062-form-of-visa.md)
 - [Section 63: Expiry of visa](sections/0063-expiry-of-visa.md)
 - [Section 64: Cancellation of visa on triggering event](sections/0064-cancellation-of-visa-on-triggering-event.md)
@@ -125,6 +127,10 @@
 
 #### Subpart 2: Classes of visa
 
+> Heading: inserted, on 28 November 2025, by section 15 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+> Heading: inserted, on 28 November 2025, by section 15 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
 - [Section 70: Classes of visa](sections/0070-classes-of-visa.md)
 
 *Residence class visas*
@@ -134,6 +140,7 @@
 - [Section 73: Currency and nature of permanent resident visa](sections/0073-currency-and-nature-of-permanent-resident-visa.md)
 - [Section 74: Currency and nature of resident visa](sections/0074-currency-and-nature-of-resident-visa.md)
 - [Section 75: Former New Zealand citizens deemed to hold resident visa](sections/0075-former-new-zealand-citizens-deemed-to-hold-resident-visa.md)
+- [Section 75A: Cancellation of residence class visa of person threatening security](sections/0075a-cancellation-of-residence-class-visa-of-person-threatening-security.md)
 
 *Temporary entry class visas: provisions applying to all types*
 
@@ -167,6 +174,14 @@
 - [Section 89: Limitations on holders of transit visa](sections/0089-limitations-on-holders-of-transit-visa.md)
 - [Section 90: Cancellation of transit visa](sections/0090-cancellation-of-transit-visa.md)
 - [Section 91: Expiry of transit period](sections/0091-expiry-of-transit-period.md)
+
+*Special directions to extend temporary entry class visas and transit visas*
+
+- [Section 91A: Extension of temporary entry class visas and transit visas by special direction](sections/0091a-extension-of-temporary-entry-class-visas-and-transit-visas-by-special.md)
+
+*Reporting to Minister about grant of visas by special direction*
+
+- [Section 91B: Departmental annual report to record exercise of power to make special directions (class of persons)](sections/0091b-departmental-annual-report-to-record-exercise-of-power-to-make-special.md)
 
 *Invitation to apply for visa*
 
@@ -518,6 +533,8 @@
 - [Section 292: Immigration officer may have assistance](sections/0292-immigration-officer-may-have-assistance.md)
 - [Section 293: Police to have powers of immigration officers](sections/0293-police-to-have-powers-of-immigration-officers.md)
 - [Section 293A: Warrant to enter and search](sections/0293a-warrant-to-enter-and-search.md)
+- [Section 293B: Application for warrant to enter and search relating to deportation](sections/0293b-application-for-warrant-to-enter-and-search-relating-to-deportation.md)
+- [Section 293C: Departmental annual report to record exercise of power to issue warrant to enter and search relating to deportation](sections/0293c-departmental-annual-report-to-record-exercise-of-power-to-issue-warran.md)
 
 *Disclosure of information to or by other agencies, bodies, or persons*
 
@@ -542,6 +559,8 @@
 
 ### Part 9: Detention and monitoring
 
+> Heading: amended, on 28 November 2025, by section 36 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
 - [Section 307: Purpose of Part](sections/0307-purpose-of-part.md)
 - [Section 308: This Part code for detention and monitoring of person if detention and monitoring under this Act](sections/0308-this-part-code-for-detention-and-monitoring-of-person-if-detention-and.md)
 
@@ -555,7 +574,7 @@
 - [Section 314: Persons arrested and detained pending making of deportation order](sections/0314-persons-arrested-and-detained-pending-making-of-deportation-order.md)
 - [Section 315: Person may instead agree to residence and reporting requirements](sections/0315-person-may-instead-agree-to-residence-and-reporting-requirements.md)
 
-*Warrants of commitment*
+*Warrants of commitment and release on conditions*
 
 - [Section 316: Application for warrant of commitment](sections/0316-application-for-warrant-of-commitment.md)
 - [Section 317: Decision on application for warrant of commitment](sections/0317-decision-on-application-for-warrant-of-commitment.md)
@@ -567,12 +586,20 @@
 - [Section 317E: Application for further warrant of commitment in respect of mass arrival group](sections/0317e-application-for-further-warrant-of-commitment-in-respect-of-mass-arriv.md)
 - [Section 318: Decision on application for warrant if threat or risk to security](sections/0318-decision-on-application-for-warrant-if-threat-or-risk-to-security.md)
 - [Section 319: Warrant of commitment](sections/0319-warrant-of-commitment.md)
-- [Section 320: Court may instead release person on conditions](sections/0320-court-may-instead-release-person-on-conditions.md)
+- [Section 320: Court may instead release person on conditions](sections/0320-court-may-instead-release-person-on-conditions.md) *(repealed)*
 - [Section 321: Special conditions where threat or risk to security](sections/0321-special-conditions-where-threat-or-risk-to-security.md)
 - [Section 322: Persons detained under warrant of commitment or released on conditions pending making of deportation order](sections/0322-persons-detained-under-warrant-of-commitment-or-released-on-conditions.md)
 - [Section 323: Decisions on warrants of commitment where detention beyond 6 months](sections/0323-decisions-on-warrants-of-commitment-where-detention-beyond-6-months.md)
 - [Section 324: Review of warrant of commitment or release on conditions](sections/0324-review-of-warrant-of-commitment-or-release-on-conditions.md)
 - [Section 324A: Review of mass arrival warrant](sections/0324a-review-of-mass-arrival-warrant.md)
+- [Section 324B: Application for release on conditions (non-claimant)](sections/0324b-application-for-release-on-conditions-non-claimant.md)
+- [Section 324C: Application for release on conditions (claimant)](sections/0324c-application-for-release-on-conditions-claimant.md)
+- [Section 324D: Decision on application for release on conditions (non-claimant)](sections/0324d-decision-on-application-for-release-on-conditions-non-claimant.md)
+- [Section 324E: Decision on application for release on conditions (claimant)](sections/0324e-decision-on-application-for-release-on-conditions-claimant.md)
+- [Section 324F: Release on conditions](sections/0324f-release-on-conditions.md)
+- [Section 324G: Variation of conditions imposed under section 324F](sections/0324g-variation-of-conditions-imposed-under-section-324f.md)
+- [Section 324H: Circumstances in which person released on conditions may later be detained](sections/0324h-circumstances-in-which-person-released-on-conditions-may-later-be-deta.md)
+- [Section 324I: Lapse of conditions of release](sections/0324i-lapse-of-conditions-of-release.md)
 
 *Applications under this Part involving classified information*
 
@@ -603,7 +630,7 @@
 - [Section 337: During epidemic District Court may deal with certain matters on basis of documents only](sections/0337-during-epidemic-district-court-may-deal-with-certain-matters-on-basis.md)
 - [Section 338: Modification during epidemic of requirements to bring people before District Court Judge](sections/0338-modification-during-epidemic-of-requirements-to-bring-people-before-di.md)
 - [Section 339: During epidemic certain warrants to have effect for 28 days](sections/0339-during-epidemic-certain-warrants-to-have-effect-for-28-days.md)
-- [Section 340: Application of section 320 during epidemic](sections/0340-application-of-section-320-during-epidemic.md)
+- [Section 340: Application of section 324F during epidemic](sections/0340-application-of-section-324f-during-epidemic.md)
 - [Section 341: Calculation of consecutive period of detention for purposes of section 323](sections/0341-calculation-of-consecutive-period-of-detention-for-purposes-of-section.md)
 
 ### Part 10: Offences, penalties, and proceedings
@@ -623,6 +650,7 @@
 - [Section 349: Offences relating to carriers, and persons in charge, of craft](sections/0349-offences-relating-to-carriers-and-persons-in-charge-of-craft.md)
 - [Section 350: Offences by employers](sections/0350-offences-by-employers.md)
 - [Section 351: Exploitation of unlawful employees and temporary workers](sections/0351-exploitation-of-unlawful-employees-and-temporary-workers.md)
+- [Section 351A: Exploitation of victims by charging premium for employment](sections/0351a-exploitation-of-victims-by-charging-premium-for-employment.md)
 - [Section 352: Offences by education providers](sections/0352-offences-by-education-providers.md)
 - [Section 353: Offences in relation to Tribunal](sections/0353-offences-in-relation-to-tribunal.md)
 - [Section 354: Failure to maintain confidentiality in relation to refugee or protection matters](sections/0354-failure-to-maintain-confidentiality-in-relation-to-refugee-or-protecti.md)
@@ -731,6 +759,9 @@
 - [Section 397: Refund or forfeiture of bond](sections/0397-refund-or-forfeiture-of-bond.md)
 - [Section 398: Costs of deportation or repatriation](sections/0398-costs-of-deportation-or-repatriation.md)
 - [Section 399: Immigration levy](sections/0399-immigration-levy.md)
+- [Section 399AA: Immigration levy: consultation and review](sections/0399aa-immigration-levy-consultation-and-review.md)
+- [Section 399AB: Extended immigration levy](sections/0399ab-extended-immigration-levy.md)
+- [Section 399AC: Extended immigration levy: consultation and review](sections/0399ac-extended-immigration-levy-consultation-and-review.md)
 - [Section 399A: International visitor conservation and tourism levy](sections/0399a-international-visitor-conservation-and-tourism-levy.md)
 - [Section 399B: International visitor conservation and tourism levy: consultation and review](sections/0399b-international-visitor-conservation-and-tourism-levy-consultation-and-r.md)
 

@@ -25,6 +25,12 @@
 
 - [Clause 5: Power to access employment documents](0005-power-to-access-employment-documents.md)
 
+### Part 4: Provision relating to Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025
+
+> Schedule 1AA Part 4: inserted, on 28 November 2025, by section 68 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+- [Clause 6: Persons released on conditions before commencement date](0006-persons-released-on-conditions-before-commencement-date.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 16 May 2020, by section 17 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).

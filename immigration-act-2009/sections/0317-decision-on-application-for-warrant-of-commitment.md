@@ -8,7 +8,7 @@
 
     - **(i)** issue a warrant of commitment in the prescribed form authorising the person’s detention, in a place named in the warrant, for a period of up to 28 days, if satisfied of the matters in subsections (2) and (3) (and having taken into account the matters in subsections (4) and (5)); or
 
-    - **(ii)** order the person’s release from custody on conditions under section 320, if the Judge is not satisfied that detention is warranted.
+    - **(ii)** order the person’s release from custody on conditions under section 324F, if the Judge is not satisfied that detention is warranted.
 
 - **(2)** A Judge may issue a warrant of commitment if satisfied on the balance of probabilities that the person in custody is the person named in the application and that any 1 or more of the following applies:
 
@@ -20,7 +20,7 @@
 
   - **(d)** the person has not supplied satisfactory evidence of his or her identity.
 
-- **(3)** If subsection (2) does not apply, the Judge may, nevertheless, make a warrant of commitment if it is, in all the circumstances, in the public interest to do so.
+- **(3)** If subsection (2) does not apply, the Judge may, nevertheless, issue a warrant of commitment if it is, in all the circumstances, in the public interest to do so.
 
 - **(4)** In determining whether to issue a warrant of commitment, or whether to order the person’s release on conditions, the Judge must have regard to, among other things, the need to seek an outcome that maximises compliance with this Act.
 
@@ -34,14 +34,12 @@
 
     - **(i)** served with a deportation liability notice; or
 
-    - **(ii)** arrested and detained for the purpose of deportation or turnaround; or
+    - **(ii)** arrested and detained for the purpose of deportation or turnaround.
 
-  - **(d)** the person claimed refugee or protection status only after the person was—
-
-    - **(i)** served with a deportation liability notice or deportation order or with a removal order under the former Act; or
-
-    - **(ii)** arrested and detained for the purposes of deportation or turnaround.
+  - **(d)**
 
 ## History
 
-- Section 317(5)﻿(d)﻿(i): amended, on 7 May 2015, by section 77 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 317(1)﻿(b)﻿(ii): amended, on 28 November 2025, by section 38(4) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(3): amended, on 28 November 2025, by section 38(5) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(5)﻿(d): repealed, on 28 November 2025, by section 38(6) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

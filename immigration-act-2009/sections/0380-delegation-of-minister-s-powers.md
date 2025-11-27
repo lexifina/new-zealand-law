@@ -8,7 +8,19 @@
 
   - **(c)** the powers referred to in section 33(1) and (2) (which relate to the use of classified information); and
 
-  - **(ca)**
+  - **(ca)** the power to make a special direction under—
+
+    - **(i)** section 50(4A) (in relation to conditions on resident visas):
+
+    - **(ii)** section 52 (in relation to conditions on temporary entry class visas (other than those subject to restricted temporary entry instructions)):
+
+    - **(iii)** section 53(4A) (in relation to conditions on temporary entry class visas subject to restricted temporary entry instructions):
+
+    - **(iv)** section 57 (in relation to applications for visas):
+
+    - **(v)** section 61B (in relation to grant of visas):
+
+    - **(vi)** section 91A (in relation to extension of temporary entry class visas and transit visas); and
 
   - **(cb)**
 
@@ -42,7 +54,7 @@
 
 ## History
 
-- Section 380(1)﻿(ca): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1)﻿(ca): inserted, on 28 November 2025, by section 61 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 380(1)﻿(cb): repealed, on the close of 15 May 2023, by section 380(1A).
 - Section 380(1)﻿(cc): repealed, on the close of 15 May 2023, by section 380(1A).
 - Section 380(1)﻿(cd): repealed, on the close of 15 May 2023, by section 380(1A).

@@ -10,9 +10,10 @@ Where a person is liable to arrest and detention under this Part,—
 
 - **(d)** the person may be detained in custody under a warrant of commitment:
 
-- **(e)** the person may be released on conditions under section 320.
+- **(e)** the person may be released on conditions under section 324F.
 
 ## History
 
 - Section 311(b): amended, on 5 June 2024, by section 7 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 311(d): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 311(e): amended, on 28 November 2025, by section 35 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

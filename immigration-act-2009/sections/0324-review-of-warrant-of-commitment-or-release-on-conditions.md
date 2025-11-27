@@ -10,11 +10,11 @@
 
   - **(a)** a variation of the warrant of commitment; or
 
-  - **(b)** an order that the person who is detained under the warrant be released on conditions under section 320; or
+  - **(b)** an order that the person who is detained under the warrant be released on conditions under section 324F; or
 
   - **(c)** an order that the person be released from custody.
 
-- **(2)** At any stage when a person is released on conditions under section 320 an immigration officer may apply to a District Court Judge for—
+- **(2)** At any stage when a person is released on conditions under section 324F an immigration officer may apply to a District Court Judge for—
 
   - **(a)** an order that the person who is released on conditions be detained under a warrant of commitment; or
 
@@ -24,7 +24,7 @@
 
   - **(a)** a variation of the warrant of commitment; or
 
-  - **(b)** an order that the person be released on conditions under section 320.
+  - **(b)** an order that the person be released on conditions under section 324F.
 
 - **(4)** Subject to subsection (5), a person released on conditions may apply to a District Court Judge seeking a variation of those conditions.
 
@@ -39,4 +39,7 @@
 ## History
 
 - Section 324(1AA): inserted, on 19 June 2013, by section 13(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 324(1)﻿(b): amended, on 28 November 2025, by section 45(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324(2): amended, on 28 November 2025, by section 45(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324(3)﻿(b): amended, on 28 November 2025, by section 45(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(6): amended, on 19 June 2013, by section 13(2) of the Immigration Amendment Act 2013 (2013 No 39).

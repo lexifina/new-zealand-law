@@ -40,7 +40,7 @@
 
   - **(a)** a warrant of commitment for the individual as an individual; or
 
-  - **(b)** an order that the individual be released on conditions under section 320; or
+  - **(b)** an order that the individual be released on conditions under section 324F; or
 
   - **(c)** an order that the individual be released.
 
@@ -64,3 +64,4 @@
 
 - Section 324A: inserted, on 19 June 2013, by section 14 of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 324A(4A): inserted, on 5 June 2024, by section 13 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Secrtion 324A(6)﻿(b): amended, on 28 November 2025, by section 46(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

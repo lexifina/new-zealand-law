@@ -14,6 +14,10 @@
 
   - **(a)** a person who was released from custody pursuant to a warrant of commitment must be returned to the custody of the person to whom the warrant of commitment was addressed, and for that purpose the warrant remains in full force and effect:
 
-  - **(b)** a person who has been subject to residence and reporting conditions under section 315, or released on conditions under section 320, may once again be released on those conditions:
+  - **(b)** a person who has been subject to residence and reporting conditions under section 315, or released on conditions under section 324F, may once again be released on those conditions:
 
   - **(c)** in any other case, an application may be made under section 316 for a warrant of commitment authorising the further detention of the person.
+
+## History
+
+- Section 336(2)﻿(b): amended, on 28 November 2025, by section 55 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

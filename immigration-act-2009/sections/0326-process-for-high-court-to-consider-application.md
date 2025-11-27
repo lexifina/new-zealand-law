@@ -4,8 +4,12 @@
 
 - **(2)** In determining the application,—
 
-  - **(a)** sections 317, 318, 320, 321, 323, and 324 apply as appropriate, with the necessary modifications; and
+  - **(a)** sections 317, 318, 324F, 321, 323, and 324 apply as appropriate, with the necessary modifications; and
 
   - **(b)** it is not the role of the nominated Judge to determine the matters described in section 243(1); and
 
   - **(c)** the classified information must be treated as accurate.
+
+## History
+
+- Section 326(2)﻿(a): amended, on 28 November 2025, by section 54(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

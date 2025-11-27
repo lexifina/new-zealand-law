@@ -14,7 +14,7 @@
 
 - **(3)** If the person is subject to residence or reporting requirements under section 315, an immigration officer must immediately notify, in writing, the person and the person's guarantor (if applicable) that the person's liability for deportation is suspended, and the person ceases to be subject to those requirements.
 
-- **(4)** If the person has been released on conditions under section 320, an immigration officer must immediately notify, in writing, the person that his or her liability for deportation is suspended, and the person ceases to be subject to those conditions.
+- **(4)** If the person has been released on conditions under section 324F, an immigration officer must immediately notify, in writing, the person that his or her liability for deportation is suspended, and the person ceases to be subject to those conditions.
 
 - **(5)** If the Minister determines that a person has met any conditions imposed by the Tribunal under section 212(1) for the duration of the suspension, the Minister must cancel the person's liability for deportation and notify the Tribunal accordingly.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 213(1)﻿(d): amended, on 26 November 2024, by section 15 of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+- Section 213(4): amended, on 28 November 2025, by section 27 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

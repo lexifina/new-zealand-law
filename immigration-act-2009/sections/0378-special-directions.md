@@ -8,13 +8,13 @@
 
 - **(2)** The Minister may give in writing a special direction—
 
-  - **(aaa)**
+  - **(aaa)** varying or cancelling conditions of resident visas in relation to any class of persons, in accordance with section 50(4A):
 
-  - **(aab)**
+  - **(aab)** imposing, varying, or cancelling conditions of temporary entry class visas in relation to any class of persons, in accordance with section 52(4A) or 53(4A):
 
-  - **(aac)**
+  - **(aac)** waiving 1 or more prescribed requirements for applying for a visa in relation to any class of persons, in accordance with section 57(3):
 
-  - **(aad)**
+  - **(aad)** granting, at any time and of the Minister’s own volition, visas of any type to any class of persons, in accordance with section 61B(1):
 
   - **(a)** waiving the requirement to hold a visa permitting travel to New Zealand in relation to any class of persons, in accordance with section 69(2)﻿(a):
 
@@ -24,7 +24,9 @@
 
   - **(c)** classifying persons to whom a transit visa waiver applies, in accordance with section 86(4)﻿(a):
 
-  - **(d)** suspending, under section 86(4)﻿(b), a transit visa waiver made in accordance with section 86(2)﻿(a).
+  - **(d)** suspending, under section 86(4)﻿(b), a transit visa waiver made in accordance with section 86(2)﻿(a):
+
+  - **(e)** extending temporary entry class visas and transit visas in relation to any class of persons, in accordance with section 91A(1).
 
 - **(2A)**
 
@@ -44,10 +46,11 @@
 
 ## History
 
-- Section 378(2)﻿(aaa): repealed, on the close of 15 May 2023, by section 378(2A).
-- Section 378(2)﻿(aab): repealed, on the close of 15 May 2023, by section 378(2A).
-- Section 378(2)﻿(aac): repealed, on the close of 15 May 2023, by section 378(2A).
-- Section 378(2)﻿(aad): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)﻿(aaa): inserted, on 28 November 2025, by section 60(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 378(2)﻿(aab): inserted, on 28 November 2025, by section 60(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 378(2)﻿(aac): inserted, on 28 November 2025, by section 60(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 378(2)﻿(aad): inserted, on 28 November 2025, by section 60(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 378(2)﻿(ba): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)﻿(e): inserted, on 28 November 2025, by section 60(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 378(2A): repealed, on the close of 15 May 2023, by section 378(2A).
 - Section 378(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

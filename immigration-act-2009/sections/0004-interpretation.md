@@ -158,6 +158,8 @@ In this Act, unless the context otherwise requires,—
 
 **disembarkation** means the process of physically leaving a craft, whether onto land or otherwise
 
+**dwelling** has the meaning given in section 286(3)
+
 **education provider** means a provider of a course of study, and—
 
 - **(a)** in relation to any institution controlled by a board constituted under subpart 5 of Part 3 of the Education and Training Act 2020, means that board:
@@ -187,6 +189,24 @@ In this Act, unless the context otherwise requires,—
 **exclusive economic zone of New Zealand** has the same meaning as in section 9 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **execute**, in relation to a deportation order, has the meaning described in section 178(2)
+
+**first available craft** means the first craft that is available to place a person on after they meet the following criteria:
+
+- **(a)** the person is liable for deportation or turnaround; and
+
+- **(b)** the person has—
+
+  - **(i)** applied for leave to bring judicial review proceedings within 28 days after being notified of the Tribunal’s determination in respect of the decision or matter to which the review proceedings relate, or within any further time allowed by the High Court, but leave has been refused; or
+
+  - **(ii)** applied for leave to bring judicial review proceedings after the prescribed time; or
+
+  - **(iii)** not applied for leave to bring judicial review proceedings; and
+
+- **(c)** the person has no further rights of appeal under this Act; and
+
+- **(d)** there are no impediments to the deportation or turnaround of the person; and
+
+- **(e)** the deportation or turnaround of the person from New Zealand will not contravene section 164
 
 **former Act** means the Immigration Act 1987
 
@@ -238,6 +258,20 @@ In this Act, unless the context otherwise requires,—
 
 **invitation to apply** means an invitation to apply for a visa, as described in section 94
 
+**irregular entry into New Zealand** includes, without limitation, entry into New Zealand by a person if—
+
+- **(a)** the identity of the person is unknown; or
+
+- **(b)** in the circumstances referred to in section 324E(6)﻿(a), the person’s identity has not been established to the satisfaction of a District Court Judge; or
+
+- **(c)** the person has used false or fraudulently obtained documents, or other deceptive or fraudulent means, to gain entry; or
+
+- **(d)** the person has failed to observe border control or other immigration formalities; or
+
+- **(e)** the person has used a deceptive or clandestine method of entry (for example, as a stowaway or by entering outside of official points of entry, including closed or unauthorised entry points); or
+
+- **(f)** the person has been assisted to enter by smugglers
+
 **leave New Zealand** means, except in the circumstances specified in section 121, leave New Zealand for a destination in another country
 
 **mass arrival group** has the meaning given to it by section 9A
@@ -271,6 +305,8 @@ In this Act, unless the context otherwise requires,—
   - **(i)** an airport authority within the meaning of the Airport Authorities Act 1966 that operates or manages the airport; and
 
   - **(ii)** an airport operator registered under Part 7 of the Civil Aviation Act 2023 in relation to the airport
+
+**out of hours** has the meaning given in section 286(3)
 
 **passenger**, in relation to a craft,—
 
@@ -482,19 +518,23 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *departure hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *deportation order*: replaced, on 24 October 2019, by section 65 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4 *dwelling*: inserted, on 28 November 2025, by section 4(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 *education provider* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *education provider* paragraph (b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *employment infringement offence*: inserted, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 4 *first available craft*: inserted, on 28 November 2025, by section 4(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 *government agency* paragraph (a)﻿(i): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *infringement fee*: replaced, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+- Section 4 *irregular entry into New Zealand*: inserted, on 28 November 2025, by section 4(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(a) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(b) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *operator* paragraph (b): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 *out of hours*: inserted, on 28 November 2025, by section 4(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 *passenger*: replaced, on 5 June 2024, by section 4 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 4 *review proceedings* paragraph (a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 *scheduled international service*: inserted, on 28 September 2017, by section 267(2) of the Intelligence and Security Act 2017 (2017 No 10).

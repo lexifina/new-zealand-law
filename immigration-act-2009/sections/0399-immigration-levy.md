@@ -1,6 +1,14 @@
 # Section 399: Immigration levy
 
-- **(1)** Any regulations made under section 400 may provide for the imposition and collection of an immigration levy on applicants for a visa.
+- **(1)** Regulations made under section 400 may provide for the imposition and collection of an immigration levy on the following persons:
+
+  - **(a)** applicants for a visa:
+
+  - **(b)** employers who hold, or have applied for, permission to employ migrants who are (or who, on grant of the employer’s application, could be) temporary entry class work visa holders:
+
+  - **(c)** education providers that are signatory providers (within the meaning of section 10 of the Education and Training Act 2020) that provide education to international fee-paying students:
+
+  - **(d)** any persons by whom a fee or charge is payable under regulations made under sections 393 and 400 of this Act.
 
 - **(2)** The purpose of the levy is to fund, or contribute to the funding of,—
 
@@ -33,6 +41,12 @@
   - **(d)** provide for exemptions from or refunds of the levy, in whole or in part, in any class of case:
 
   - **(e)** provide for the manner of collection of the levy, including provision for the relevant amount of levy to be deposited with the chief executive.
+
+- **(3AA)** The Minister must not recommend that regulations be made for the imposition and collection of a levy referred to in subsection (1) unless the Minister—
+
+  - **(a)** has had regard to the effect that the obligation to pay the levy is likely to have on levy payers; and
+
+  - **(b)** is satisfied that there is a direct or indirect justifiable relationship between the benefit, cost, or risk that the persons required to pay the levy derive from, or introduce into, the immigration system and the purposes for which the levy is to be used.
 
 - **(3A)** The Minister may, by special direction,—
 
@@ -71,7 +85,7 @@
 ## History
 
 - Section 399 heading: amended, on 7 December 2015, by section 102(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 399(1): amended, on 7 December 2015, by section 102(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 399(1): replaced, on 28 November 2025, by section 65(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 399(2)﻿(b): amended, on 7 December 2015, by section 102(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(2)﻿(c): inserted, on 7 December 2015, by section 102(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(2)﻿(d): inserted, on 7 December 2015, by section 102(4) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -79,6 +93,7 @@
 - Section 399(3)﻿(a): replaced, on 7 December 2015, by section 102(5) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(3)﻿(c): amended, on 7 December 2015, by section 102(6) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(3)﻿(e): amended, on 7 December 2015, by section 102(7) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 399(3AA): inserted, on 28 November 2025, by section 65(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 399(3A): inserted, on 7 December 2015, by section 102(8) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(5)﻿(a): amended, on 7 December 2015, by section 102(9) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(5)﻿(b): amended, on 7 December 2015, by section 102(9) of the Immigration Amendment Act 2015 (2015 No 48).
