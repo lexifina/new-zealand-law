@@ -2,15 +2,17 @@
 
 - **(1)** An enforcement officer may require the following persons to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential blood test when required to do so by the officer:
 
-  - **(a)** a person who fails or refuses to undergo an oral fluid test without delay after having been required to do so by the officer under any of sections 71A to 71C:
+  - **(a)** a person who, after having been required to undergo an oral fluid screening test by the officer under any of sections 71A to 71C, is unable to provide an oral fluid sample that is sufficient to carry out an oral fluid screening test:
 
-  - **(b)** a person who has undergone a first oral fluid test and a second oral fluid test that have produced positive results if—
+  - **(aa)** a person who, after having been required to provide an oral fluid sample by the officer under section 71DE, is unable to provide an oral fluid sample that is sufficient for an approved analyst to carry out analysis in accordance with this Act:
+
+  - **(b)** a person who has undergone a first oral fluid screening test and a second oral fluid screening test that have produced positive results if—
 
     - **(i)** the person was the driver of a motor vehicle at the time an accident occurred involving the motor vehicle or an enforcement officer has good cause to suspect that the person was in the motor vehicle at the time of the accident; and
 
     - **(ii)** the enforcement officer has good cause to suspect that another person has been injured or killed as a result of the accident:
 
-  - **(c)** a person who has elected to have a blood test under section 71D:
+  - **(c)**
 
   - **(d)** a person who fails to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person is required to do so by an enforcement officer under section 71F.
 
@@ -27,3 +29,7 @@
 ## History
 
 - Section 71E: inserted, on 11 March 2023, by section 21 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71E(1)﻿(a): replaced, on 15 December 2025, by section 25(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71E(1)﻿(aa): inserted, on 15 December 2025, by section 25(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71E(1)﻿(b): amended, on 15 December 2025, by section 25(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71E(1)﻿(c): repealed, on 15 December 2025, by section 25(3) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).

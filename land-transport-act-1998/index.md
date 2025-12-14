@@ -31,7 +31,7 @@
 *Responsibilities concerning use of alcohol or drugs*
 
 - [Section 11: Drivers not to exceed specified alcohol limits](sections/0011-drivers-not-to-exceed-specified-alcohol-limits.md)
-- [Section 11A: Persons not to drive or attempt to drive while blood contains evidence of, or oral fluid indicates, use of qualifying drug](sections/0011a-persons-not-to-drive-or-attempt-to-drive-while-blood-contains-evidence.md)
+- [Section 11A: Persons not to drive or attempt to drive while blood contains evidence of use of qualifying drug or concentration level of qualifying drug in oral fluid equals or exceeds specified concentration level](sections/0011a-persons-not-to-drive-or-attempt-to-drive-while-blood-contains-evidence.md)
 - [Section 12: Persons not to drive while under influence of alcohol or drugs](sections/0012-persons-not-to-drive-while-under-influence-of-alcohol-or-drugs.md)
 
 *Responsibilities of drivers and other road users concerning enforcement officers*
@@ -237,6 +237,11 @@
 
 ### Part 6: Driving offences involving drink or drugs, and penalties and procedures
 
+
+#### Subpart 1: Offences, defences, penalties, and blood test fee
+
+> Subpart 1 heading: inserted, on 15 December 2025, by section 7 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
 > Heading: replaced, on 1 July 2018, by section 24 of the Land Transport Amendment Act 2017 (2017 No 34).
 
 > Heading: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -245,23 +250,20 @@
 
 > Heading: repealed, on 5 March 2012, pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 
-> Heading: inserted, on 11 March 2023, by section 21 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-
-> Heading: inserted, on 11 March 2023, by section 21 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-
 
 *Offences and penalties*
 
 - [Section 56: Contravention of specified breath or blood-alcohol limit](sections/0056-contravention-of-specified-breath-or-blood-alcohol-limit.md)
 - [Section 57: Contravention of specified breath or blood-alcohol limit by person younger than 20](sections/0057-contravention-of-specified-breath-or-blood-alcohol-limit-by-person-you.md)
 - [Section 57AA: Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence](sections/0057aa-contravention-of-specified-breath-or-blood-alcohol-limit-by-holder-of.md)
-- [Section 57A: Driving with blood that contains evidence of, or oral fluid that indicates, use of 1 qualifying drug](sections/0057a-driving-with-blood-that-contains-evidence-of-or-oral-fluid-that-indica.md)
-- [Section 57B: Driving while blood contains evidence of, or oral fluid indicates, use of 2 or more qualifying drugs](sections/0057b-driving-while-blood-contains-evidence-of-or-oral-fluid-indicates-use-o.md)
-- [Section 57C: Driving while blood or breath contains alcohol and blood contains evidence of, or oral fluid indicates, use of 1 qualifying drug](sections/0057c-driving-while-blood-or-breath-contains-alcohol-and-blood-contains-evid.md)
+- [Section 57A: Driving offence: 1 qualifying drug](sections/0057a-driving-offence-1-qualifying-drug.md)
+- [Section 57B: Driving offence: 2 or more qualifying drugs](sections/0057b-driving-offence-2-or-more-qualifying-drugs.md)
+- [Section 57C: Driving offence: alcohol and 1 qualifying drug](sections/0057c-driving-offence-alcohol-and-1-qualifying-drug.md)
 - [Section 57D: Penalties for offences against sections 57A(1), 57B(1), and 57C(1)](sections/0057d-penalties-for-offences-against-sections-57a-1-57b-1-and-57c-1.md)
 - [Section 58: Contravention of section 12](sections/0058-contravention-of-section-12.md)
 - [Section 59: Failure or refusal to remain at specified place or to accompany enforcement officer](sections/0059-failure-or-refusal-to-remain-at-specified-place-or-to-accompany-enforc.md)
 - [Section 60: Failure or refusal to permit blood specimen to be taken or to undergo compulsory impairment test](sections/0060-failure-or-refusal-to-permit-blood-specimen-to-be-taken-or-to-undergo.md)
+- [Section 60A: Failure or refusal to undergo oral fluid screening test or provide oral fluid sample](sections/0060a-failure-or-refusal-to-undergo-oral-fluid-screening-test-or-provide-ora.md)
 - [Section 61: Person in charge of motor vehicle causing injury or death](sections/0061-person-in-charge-of-motor-vehicle-causing-injury-or-death.md)
 - [Section 62: Causing injury or death in circumstances to which section 61 does not apply](sections/0062-causing-injury-or-death-in-circumstances-to-which-section-61-does-not.md)
 - [Section 63: Further penalty in certain cases where person driving vehicle used in transport service](sections/0063-further-penalty-in-certain-cases-where-person-driving-vehicle-used-in.md)
@@ -300,6 +302,13 @@
 
 - [Section 67: Blood test fee](sections/0067-blood-test-fee.md)
 
+#### Subpart 2: Enforcement procedures for offences involving intoxication
+
+> Subpart 2 heading: inserted, on 15 December 2025, by section 16 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: repealed, on 15 December 2025, by section 16 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+
 *Enforcement procedures for offences involving intoxication*
 
 - [Section 68: Who must undergo breath screening test](sections/0068-who-must-undergo-breath-screening-test.md)
@@ -308,15 +317,84 @@
 - [Section 70A: Who has right to elect blood test after positive evidential breath test](sections/0070a-who-has-right-to-elect-blood-test-after-positive-evidential-breath-tes.md)
 - [Section 71: Meaning of apparently younger than 20](sections/0071-meaning-of-apparently-younger-than-20.md)
 
+#### Subpart 3: Enforcement procedures for offences involving use of qualifying drugs
+
+> Subpart 3 heading: inserted, on 15 December 2025, by section 18 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: repealed, on 15 December 2025, by section 18 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 19 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 23 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 23 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 23 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 23 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 23 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 24 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 26 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: inserted, on 15 December 2025, by section 28 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+
 *Enforcement procedures for offences involving use of qualifying drugs*
 
-- [Section 71A: Who must undergo first oral fluid test](sections/0071a-who-must-undergo-first-oral-fluid-test.md)
-- [Section 71B: Who must undergo second oral fluid test](sections/0071b-who-must-undergo-second-oral-fluid-test.md)
-- [Section 71C: Person must undergo further oral fluid test if either first or second oral fluid test fails to produce result](sections/0071c-person-must-undergo-further-oral-fluid-test-if-either-first-or-second.md)
-- [Section 71D: Person has right to elect blood test after 2 positive oral fluid tests](sections/0071d-person-has-right-to-elect-blood-test-after-2-positive-oral-fluid-tests.md)
+- [Section 71AAA: Interpretation of this subpart](sections/0071aaa-interpretation-of-this-subpart.md)
+- [Section 71AAB: Requirements for handling oral fluid samples](sections/0071aab-requirements-for-handling-oral-fluid-samples.md)
+
+*Oral fluid screening tests*
+
+- [Section 71A: Who must undergo first oral fluid screening test](sections/0071a-who-must-undergo-first-oral-fluid-screening-test.md)
+- [Section 71B: Who must undergo second oral fluid screening test](sections/0071b-who-must-undergo-second-oral-fluid-screening-test.md)
+- [Section 71C: Person must undergo further oral fluid screening test if either first or second oral fluid screening test fails to produce result](sections/0071c-person-must-undergo-further-oral-fluid-screening-test-if-either-first.md)
+
+*Process if first oral fluid screening test is positive*
+
+- [Section 71D: Process followed if first oral fluid screening test is positive](sections/0071d-process-followed-if-first-oral-fluid-screening-test-is-positive.md)
+
+*Process A: sample sufficient for both laboratory and private testing obtained*
+
+- [Section 71DA: Process if sample sufficient for both laboratory and private testing obtained from oral fluid screening test](sections/0071da-process-if-sample-sufficient-for-both-laboratory-and-private-testing-o.md)
+
+*Process B: sample sufficient only for laboratory testing obtained*
+
+- [Section 71DB: Process if sample obtained from oral fluid screening test is sufficient only for laboratory testing](sections/0071db-process-if-sample-obtained-from-oral-fluid-screening-test-is-sufficien.md)
+- [Section 71DC: Obtaining elective oral fluid sample](sections/0071dc-obtaining-elective-oral-fluid-sample.md)
+
+*Process C: sufficient sample not obtained*
+
+- [Section 71DD: Process if sufficient sample not obtained from oral fluid screening test](sections/0071dd-process-if-sufficient-sample-not-obtained-from-oral-fluid-screening-te.md)
+- [Section 71DE: Obtaining oral fluid sample that is required to be provided](sections/0071de-obtaining-oral-fluid-sample-that-is-required-to-be-provided.md)
+
+*Provisions following application of process A, B, or C*
+
+- [Section 71DF: Person may apply to have oral fluid sample analysed by private analyst](sections/0071df-person-may-apply-to-have-oral-fluid-sample-analysed-by-private-analyst.md)
+- [Section 71DG: Requirements for approved analyst or private analyst in respect of oral fluid sample](sections/0071dg-requirements-for-approved-analyst-or-private-analyst-in-respect-of-ora.md)
+
+*Who may be required to undergo blood test*
+
 - [Section 71E: Person may be required to accompany enforcement officer to undergo blood test](sections/0071e-person-may-be-required-to-accompany-enforcement-officer-to-undergo-blo.md)
+
+*Who may be required to undergo compulsory impairment test*
+
 - [Section 71F: Who must undergo compulsory impairment test](sections/0071f-who-must-undergo-compulsory-impairment-test.md)
-- [Section 71G: Approval of oral fluid tests and oral fluid testing devices](sections/0071g-approval-of-oral-fluid-tests-and-oral-fluid-testing-devices.md)
+
+*Minister’s powers to make notices*
+
+- [Section 71G: Minister may approve oral fluid screening devices for use in oral fluid screening tests](sections/0071g-minister-may-approve-oral-fluid-screening-devices-for-use-in-oral-flui.md)
+- [Section 71GA: Minister may specify listed qualifying drugs and concentration level to be tested for by approved analyst](sections/0071ga-minister-may-specify-listed-qualifying-drugs-and-concentration-level-t.md)
+
+#### Subpart 4: Enforcement procedures involving taking of blood specimens
+
+> Subpart 4 heading: inserted, on 15 December 2025, by section 29 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: repealed, on 15 December 2025, by section 29 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
 
 *Enforcement procedures involving taking of blood specimens*
 
@@ -324,6 +402,13 @@
 - [Section 73: Who must give blood specimen in hospital or medical centre](sections/0073-who-must-give-blood-specimen-in-hospital-or-medical-centre.md)
 - [Section 73A: Purposes for which blood specimen taken under section 72 or 73 may be used as evidence](sections/0073a-purposes-for-which-blood-specimen-taken-under-section-72-or-73-may-be.md)
 - [Section 74: Procedure for dealing with blood specimens](sections/0074-procedure-for-dealing-with-blood-specimens.md)
+
+#### Subpart 5: Evidential provisions
+
+> Subpart 5 heading: inserted, on 15 December 2025, by section 32 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+> Heading: repealed, on 15 December 2025, by section 32 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
 
 *Evidential provisions*
 
@@ -397,6 +482,8 @@
 
 > Heading: inserted, on 11 March 2023, by section 27 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 
+> Heading: amended, on 15 December 2025, by section 34 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
 > Heading: inserted, on 1 December 2009, by section 26 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 
@@ -454,9 +541,9 @@
 - [Section 93: Court may order compulsory driving test](sections/0093-court-may-order-compulsory-driving-test.md)
 - [Section 94: Substitution of community-based sentences](sections/0094-substitution-of-community-based-sentences.md)
 
-*Mandatory prohibition from driving following 2 positive oral fluid tests*
+*Mandatory prohibition from driving following 2 positive oral fluid screening tests*
 
-- [Section 94A: Mandatory prohibition from driving for 12-hour period if results of 2 oral fluid tests are positive](sections/0094a-mandatory-prohibition-from-driving-for-12-hour-period-if-results-of-2.md)
+- [Section 94A: Mandatory prohibition from driving for 12-hour period if results of 2 oral fluid screening tests are positive or person fails or refuses oral fluid screening test](sections/0094a-mandatory-prohibition-from-driving-for-12-hour-period-if-results-of-2.md)
 
 *Mandatory suspension of driver licence*
 

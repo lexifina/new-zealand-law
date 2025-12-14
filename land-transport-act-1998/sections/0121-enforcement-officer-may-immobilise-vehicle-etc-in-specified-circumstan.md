@@ -12,7 +12,7 @@
 
       - **(C)** has failed or refused to undergo a compulsory impairment test when required to do so under section 71F; or
 
-      - **(D)** has failed or refused to permit a blood specimen to be taken when required to do so by an enforcement officer under section 72(1)﻿(a) or (e); or
+      - **(D)** has failed or refused to permit a blood specimen to be taken when required to do so by an enforcement officer under section 72(1)﻿(a), (e), or (f); or
 
     - **(ii)** the requirements of any enactment concerning work time or rest time are not being complied with; and
 
@@ -39,5 +39,6 @@
 - Section 121(1)﻿(a)﻿(i)﻿(B): amended, on 11 March 2023, by section 35(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 121(1)﻿(a)﻿(i)﻿(C): amended, on 11 March 2023, by section 35(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 121(1)﻿(a)﻿(i)﻿(D): inserted, on 11 March 2023, by section 35(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 121(1)﻿(a)﻿(i)﻿(D): amended, on 15 December 2025, by section 36 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 121(1)﻿(a)﻿(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 121(3): amended, on 1 December 2014, by section 14 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

@@ -76,8 +76,10 @@
 
 ### Part 6: Provision relating to Land Transport (Drug Driving) Amendment Act 2022
 
-- [Clause 24: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022](0024-review-of-amendments-made-by-land-transport-drug-driving-amendment-act.md)
-- [Clause 25: Order for review to not consider matters](0025-order-for-review-to-not-consider-matters.md)
+> Schedule 1 Part 6: repealed, on 15 December 2025, by section 39(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+- [Clause 24: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022](0024-review-of-amendments-made-by-land-transport-drug-driving-amendment-act.md) *(repealed)*
+- [Clause 25: Order for review to not consider matters](0025-order-for-review-to-not-consider-matters.md) *(repealed)*
 
 ### Part 7: Provisions relating to Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023
 
@@ -91,6 +93,12 @@
 > Schedule 1 Part 8: inserted, on 1 March 2024, by section 38(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 - [Clause 28: Increased penalty for second offence under section 52A](0028-increased-penalty-for-second-offence-under-section-52a.md)
+
+### Part 9: Provisions relating to Land Transport (Drug Driving) Amendment Act 2025
+
+> Schedule 1 Part 9: inserted, on 15 December 2025, by section 39(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+- [Clause 29: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2025](0029-review-of-amendments-made-by-land-transport-drug-driving-amendment-act.md)
 
 ## History
 

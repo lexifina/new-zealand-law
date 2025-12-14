@@ -18,15 +18,11 @@
 
     - **(ii)** the person has refused to be examined by a health practitioner for the purposes of this paragraph; or
 
-  - **(e)** the person fails or refuses to undergo without delay an oral fluid test after having been required to do so by an enforcement officer under any of sections 71A to 71C; or
+  - **(e)** the person is unable to provide an oral fluid sample that is sufficient to carry out an oral fluid screening test after having been required to undergo an oral fluid screening test by an enforcement officer under any of sections 71A to 71C; or
 
-  - **(f)** the person has undergone a second oral fluid test under section 71B and—
+  - **(f)** the person is unable, after having been required to provide an oral fluid sample by an enforcement officer under section 71DE, to provide an oral fluid sample that is sufficient for an approved analyst to carry out analysis in accordance with this Act; or
 
-    - **(i)** it appears to the officer that the test is positive; and
-
-    - **(ii)** within 10 minutes of being advised by an enforcement officer of the matters specified in section 77A(3)﻿(a) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
-
-  - **(g)** the person has undergone 2 oral fluid tests under any of sections 71A to 71C and the person has accompanied an enforcement officer to a place where the person can undergo an evidential blood test under section 71E(1)﻿(b) or (2); or
+  - **(g)** the person has undergone 2 oral fluid screening tests under any of sections 71A to 71C and the person has accompanied an enforcement officer to a place where the person can undergo an evidential blood test under section 71E(1)﻿(b) or (2); or
 
   - **(h)** the person fails to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person is required to do so by an enforcement officer under section 71F.
 
@@ -34,9 +30,9 @@
 
 - **(1A)** Subsection (1)﻿(h) only applies if an enforcement officer has good cause to suspect that the person has consumed a drug or drugs.
 
-- **(1B)** Subsection (1)﻿(h) applies regardless of whether the person has failed any breath screening tests under section 68, evidential breath tests under section 69, or oral fluid tests under any of sections 71A to 71C and regardless of the outcome of any such tests.
+- **(1B)** Subsection (1)﻿(h) applies regardless of whether the person has failed any breath screening tests under section 68, evidential breath tests under section 69, or oral fluid screening tests under any of sections 71A to 71C and regardless of the outcome of any such tests.
 
-- **(1C)** An enforcement officer may exercise the powers in subsections (1) and (2) in addition to any breath screening tests under section 68, evidential breath tests under section 69, or oral fluid tests under any of sections 71A to 71C.
+- **(1C)** An enforcement officer may exercise the powers in subsections (1) and (2) in addition to any breath screening tests under section 68, evidential breath tests under section 69, or oral fluid screening tests under any of sections 71A to 71C.
 
 - **(1D)** An enforcement officer who advises a person of the matters specified in section 77(3)﻿(a) (which sets out the conditions of the admissibility of an evidential breath test) must also, without delay, advise the person that if the person elects to have a blood test the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of that blood test establishes that the person has committed an offence against this Act.
 
@@ -71,17 +67,20 @@
 - Section 72(1)﻿(d)﻿(ii): amended, on 7 November 2018, by section 11(2) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(1)﻿(d)﻿(ii): amended, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1)﻿(d)﻿(ii): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(1)﻿(e): replaced, on 11 March 2023, by section 22(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 72(1)﻿(f): inserted, on 11 March 2023, by section 22(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 72(1)﻿(e): replaced, on 15 December 2025, by section 30(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 72(1)﻿(f): replaced, on 15 December 2025, by section 30(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1)﻿(g): inserted, on 11 March 2023, by section 22(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 72(1)﻿(g): amended, on 15 December 2025, by section 30(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1)﻿(h): inserted, on 11 March 2023, by section 22(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1AA): inserted, on 1 December 2014, by section 11(1) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1A): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1A): amended, on 11 March 2023, by section 22(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1B): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1B): amended, on 15 December 2025, by section 30(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1B): amended, on 11 March 2023, by section 22(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1B): amended, on 11 March 2023, by section 22(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1C): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1C): amended, on 15 December 2025, by section 30(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1C): amended, on 11 March 2023, by section 22(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1D): inserted, on 1 December 2014, by section 11(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1E): inserted, on 1 December 2014, by section 11(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

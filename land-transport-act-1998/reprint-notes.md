@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport (Drug Driving) Amendment Act 2025
+
 Land Transport (Clean Vehicle Standard) Amendment Act 2024
 
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): section 14

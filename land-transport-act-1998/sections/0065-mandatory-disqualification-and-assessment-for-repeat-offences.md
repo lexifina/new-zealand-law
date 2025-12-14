@@ -16,7 +16,7 @@
 
     - **(ii)** the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen, exceeded 200 milligrams of alcohol per 100 millilitres of blood; or
 
-  - **(b)** an offence against section 59 or section 60 (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
+  - **(b)** an offence against section 59(1) or section 60 (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
 - **(3A)** The mandatory disqualification in subsection (2) is replaced by any alcohol interlock sentence ordered under section 65AC(1) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (2)).
 
@@ -36,6 +36,7 @@
 - Section 65(2): substituted, on 10 May 2011, by section 29(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 65(2): amended, on 1 April 2021, by section 61 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 65(3): amended, on 10 May 2011, by section 29(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 65(3)﻿(b): amended, on 15 December 2025, by section 14 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 65(3A): inserted, on 1 July 2018, by section 25(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(4): substituted, on 16 January 2006, by section 36 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 65(4): amended, on 1 April 2021, by section 61 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

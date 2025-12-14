@@ -14,7 +14,7 @@
 
   - **(b)** because it was administered by a health practitioner, provided that the person complied with the instructions (if any) that the health practitioner has given.
 
-- **(1AB)** It is a defence to proceedings for an offence against section 57A(3), 57B(3), or 57C(3) or (4) if the person’s oral fluid indicates use of a qualifying drug and—
+- **(1AB)** It is a defence to proceedings for an offence against section 57A(3), 57B(3), or 57C(3) or (4) if—
 
   - **(a)** the person—
 
@@ -52,7 +52,7 @@
 
 - **(3A)** It is no defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) that—
 
-  - **(a)** there was or may have been an error in the result of the breath screening test, evidential breath test, or oral fluid test; or
+  - **(a)** there was or may have been an error in the result of the breath screening test, evidential breath test, or oral fluid screening test; or
 
   - **(b)** the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
 
@@ -68,11 +68,7 @@
 
   - **(b)** that the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
 
-- **(6)** It is no defence to proceedings for an offence against this Act in respect of the proportion of a qualifying drug in a person’s blood—
-
-  - **(a)** that there was or may have been an error in the result of the first oral fluid test or second oral fluid test; or
-
-  - **(b)** that the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require a second oral fluid test or a blood test.
+- **(6)** It is no defence to proceedings for an offence against this Act in respect of the proportion of a qualifying drug in a person’s blood that there was or may have been an error in the result of an oral fluid screening test undergone by the person.
 
 ## History
 
@@ -84,6 +80,7 @@
 - Section 64(1A): amended, on 1 November 2009, by section 15(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1A)﻿(a)﻿(ii): amended, on 1 November 2009, by section 15(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1AB): inserted, on 11 March 2023, by section 16(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 64(1AB): amended, on 15 December 2025, by section 13(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 64(1B): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 11 March 2023, by section 16(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
@@ -91,6 +88,7 @@
 - Section 64(3)﻿(a)﻿(iii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3)﻿(b)﻿(iii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 64(3A)﻿(a): amended, on 15 December 2025, by section 13(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 64(3A)﻿(a): amended, on 11 March 2023, by section 16(4) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 64(4)﻿(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 64(6): inserted, on 11 March 2023, by section 16(5) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 64(6): replaced, on 15 December 2025, by section 13(3) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).

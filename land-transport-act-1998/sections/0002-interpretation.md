@@ -32,7 +32,11 @@
 
   **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209
 
-  **approved laboratory** means a laboratory approved by the Science Minister, by notice (*see* subsection (6)), for the purposes of analysing blood specimens taken for the purposes of this Act
+  **approved laboratory** means a laboratory approved by the Science Minister, by notice (*see* subsection (6)), for either or both of the following purposes:
+
+  - **(a)** analysing blood specimens taken for the purposes of this Act:
+
+  - **(b)** analysing oral fluid samples taken for the purposes of this Act
 
   **approved provider**, in relation to alcohol interlock devices, means a person approved by the Director to install, maintain, or remove alcohol interlock devices
 
@@ -138,6 +142,8 @@
 
   **driver licence stop order** means an order imposed under section 91E
 
+  **elective oral fluid sample** means a sample of oral fluid taken from a person under section 71DC(2)
+
   **electronic address** includes an email address
 
   **enforcement authority**, in relation to an infringement offence, means (except in relation to Part 17)—
@@ -192,6 +198,12 @@
 
   **facilitator** means a person who facilitates a small passenger service
 
+  **family of qualifying drugs** means a group of qualifying drugs that—
+
+  - **(a)** share a substantially similar chemical structure (for example, benzodiazepines and amphetamine); or
+
+  - **(b)** have a similar effect, including a pharmacological effect, if consumed, smoked, snorted, or injected by any person, or used in any other manner intended to have a pharmacological effect on the user (for example, opiates)
+
   **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
   **fire brigade** includes—
@@ -202,7 +214,7 @@
 
   - **(c)** employees, volunteers, and contractors of Fire and Emergency New Zealand who are operational personnel delivering designated services (as those terms are defined in section 6 of the Fire and Emergency New Zealand Act 2017)
 
-  **first oral fluid test** means an oral fluid test carried out under section 71A
+  **first oral fluid screening test** means an oral fluid screening test carried out under section 71A
 
   **former enactment** means a provision of the Transport Act 1962, or of Part 2 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
 
@@ -452,13 +464,19 @@
 
   **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
 
-  **oral fluid test** means a test that is carried out—
+  **oral fluid sample** means a sample of oral fluid taken from a person—
 
-  - **(a)** by means of an oral fluid testing device; and
+  - **(a)** by means of an oral fluid screening test that the person undergoes under any of sections 71A to 71C; or
 
-  - **(b)** in a manner approved for that device by the Minister of Police under section 71G
+  - **(b)** as an oral fluid sample under section 71DE(2)
 
-  **oral fluid testing device** means a device of a kind approved by the Minister of Police under section 71G for the purpose of testing oral fluid for the presence of the qualifying drugs specified in a notice made under that section
+  **oral fluid screening device** means a device of a kind approved by the Minister of Police under section 71G for the purpose of screening oral fluid for the presence of either or both of the following:
+
+  - **(a)** 1 or more qualifying drugs specified in a notice made under that section:
+
+  - **(b)** 1 or more families of qualifying drugs specified in a notice made under that section
+
+  **oral fluid screening test** means a test that is carried out by means of an oral fluid screening device
 
   **organised criminal activity** means an activity that—
 
@@ -556,7 +574,17 @@
 
     - **(iii)** in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 250 micrograms of alcohol per litre of breath:
 
-  - **(b)** in relation to the result of an oral fluid test, means the result of the test indicates that the concentration level of a qualifying drug in the oral fluid of the person who underwent the test equals or exceeds the level specified for the drug in a notice made under section 71G
+  - **(b)** in relation to the result of an oral fluid screening test, means the result of the test indicates either or both of the following:
+
+    - **(i)** that the concentration level of a qualifying drug in the oral fluid of the person who underwent the test equals or exceeds the concentration level specified for that qualifying drug in a notice made under section 71G:
+
+    - **(ii)** that the concentration level of a family of qualifying drugs in the oral fluid of the person who underwent the test equals or exceeds the concentration level specified for that family of qualifying drugs in a notice made under section 71G:
+
+  - **(c)** in relation to the result of analysis of a person’s oral fluid sample by an approved analyst, means the result of the analysis indicates that the concentration level of a listed qualifying drug in the oral fluid sample equals or exceeds the concentration level specified for that listed qualifying drug in a notice made under section 71GA
+
+  **positive evidential threshold** has the meaning given in section 71GA(1)﻿(b)
+
+  **positive screening threshold** has the meaning given in section 71G(2)﻿(b)
 
   **premises**, in sections 130 and 131, includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part 17 of Te Ture Whenua Maori Act 1993
 
@@ -607,6 +635,8 @@
   **Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of the District Court, as the case may require, and includes a Deputy Registrar
 
   **the regulations** means regulations made under this Act and the regulations referred to in section 218
+
+  **relevant standard** has the meaning given in section 71G(8)
 
   **rental service** means the letting of a motor vehicle on hire for the carriage of passengers (including the driver) or of goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include—
 
@@ -660,7 +690,7 @@
 
   **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Research, Science, and Technology Act 2010
 
-  **second oral fluid test** means an oral fluid test carried out under section 71B
+  **second oral fluid screening test** means an oral fluid screening test carried out under section 71B
 
   **Secretary** means the chief executive of the Ministry
 
@@ -693,6 +723,10 @@
   **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
   **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004
+
+  **specified family of qualifying drugs** has the meaning given in section 71G(2)﻿(a)﻿(ii)
+
+  **specified qualifying drug** has the meaning given in section 71G(2)﻿(a)﻿(i)
 
   **speed limit** means a speed limit set under—
 
@@ -902,7 +936,15 @@
 
 - **(1A)** If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
-- **(2)**
+- **(2)** Subsection (2A) applies to a reference in this Act to—
+
+  - **(a)** the use of a family of qualifying drugs (or a specified family of qualifying drugs) by a person; or
+
+  - **(b)** the presence of a family of qualifying drugs (or a specified family of qualifying drugs) in a person’s oral fluid; or
+
+  - **(c)** the concentration level of a family of qualifying drugs (or a specified family of qualifying drugs) in a person’s oral fluid.
+
+- **(2A)** A reference of a kind set out in subsection (2) must be read as referring to 1 or more qualifying drugs from the relevant family of qualifying drugs (or specified family of qualifying drugs).
 
 - **(3)** A notice under subsection (1) that is given by the Minister of Police for the purposes of approving a kind of device or a test may—
 
@@ -942,7 +984,7 @@
 - Section 2(1) *alcohol interlock licence*: amended, on 1 July 2018, by section 5(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *alcohol interlock sentence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *approved analyst* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) *approved laboratory*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) *approved laboratory*: replaced, on 15 December 2025, by section 4(3) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved provider*: amended, on 1 April 2021, by section 24(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *approved taxi organisation*: repealed, on 1 October 2017, by section 61(1) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -987,6 +1029,7 @@
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *doctor’s surgery*: repealed, on 7 November 2018, by section 4(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *driver licence stop order*: inserted, on 1 November 2013, by section 4 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 2(1) *elective oral fluid sample*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *electronic address*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -1006,9 +1049,12 @@
 - Section 2(1) *facilitated cost-sharing arrangement*: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by clause 3 of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
 - Section 2(1) *facilitated cost-sharing arrangement* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *facilitator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *family of qualifying drugs*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *fire brigade*: replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 2(1) *first oral fluid test*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) *first oral fluid screening test* (previously *first oral fluid test*): inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) *first oral fluid screening test* (previously *first oral fluid test*): amended, on 15 December 2025, by section 4(4)﻿(a) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *first oral fluid screening test* (previously *first oral fluid test*): amended, on 15 December 2025, by section 4(4)﻿(b) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service* paragraph (a): amended, on 11 August 2017, by section 46(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *goods service* paragraph (b): amended, on 11 August 2017, by section 46(1) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1074,8 +1120,11 @@
 - Section 2(1) *non-serviced area*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *optometrist*: repealed, on 7 November 2018, by section 4(5) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 2(1) *oral fluid test*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 2(1) *oral fluid testing device*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) *oral fluid test*: repealed, on 15 December 2025, by section 4(1)﻿(a) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *oral fluid testing device*: repealed, on 15 December 2025, by section 4(1)﻿(b) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *oral fluid sample*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *oral fluid screening device*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *oral fluid screening test*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *outputs*: repealed, on 1 September 2020, by section 24(11) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *over-dimension offence*: inserted, on 11 August 2017, by section 46(7) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1094,7 +1143,11 @@
 - Section 2(1) *permanent speed limit*: replaced, on 1 September 2020, by section 24(12) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *point-to-point average speed system*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *positive*: replaced, on 11 March 2023, by section 4(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) *positive* paragraph (b): replaced, on 15 December 2025, by section 4(5) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *positive* paragraph (c): inserted, on 15 December 2025, by section 4(5) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *positive evidential threshold*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *positive screening threshold*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *proceedings*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1117,6 +1170,7 @@
 - Section 2(1) *registered optometrist*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Registrar*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 2(1) *relevant standard*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service* paragraph (b): amended, on 11 August 2017, by section 46(8) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1125,7 +1179,9 @@
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *road* paragraph (e): amended, on 10 May 2011, by section 4(11) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *Science Minister*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Section 2(1) *second oral fluid test*: inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) *second oral fluid screening test* (previously *second oral fluid test*): inserted, on 11 March 2023, by section 4(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) *second oral fluid screening test* (previously *second oral fluid test*): amended, on 15 December 2025, by section 4(6)﻿(a) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *second oral fluid screening test* (previously *second oral fluid test*): amended, on 15 December 2025, by section 4(6)﻿(b) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *secondary legislation*: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
@@ -1134,6 +1190,8 @@
 - Section 2(1) *small passenger service operator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 2(1) *specified family of qualifying drugs*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) *specified qualifying drug*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *speed limit*: replaced, on 1 September 2020, by section 24(13) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *stationary vehicle offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *stationary vehicle offence* paragraph (a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1171,7 +1229,9 @@
 - Section 2(1) *zero alcohol licence*: added, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *zero alcohol licence* paragraph (a): amended, on 1 July 2018, by section 5(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(2): inserted, on 15 December 2025, by section 4(7) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(2A): inserted, on 15 December 2025, by section 4(7) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(5): added, on 10 May 2011, by section 4(22) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

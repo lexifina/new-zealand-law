@@ -2,7 +2,7 @@
 
 - **(1)** A person may, for statistical or research purposes related to the use of drugs or alcohol, analyse or re-analyse in an approved laboratory—
 
-  - **(a)** an oral fluid sample taken from a person under any of sections 71A to 71C:
+  - **(a)** an oral fluid sample taken from a person under any of sections 71A to 71C and 71DE:
 
   - **(b)** a blood specimen from a person taken under section 72 or 73.
 
@@ -19,6 +19,7 @@
 - Section 209A: inserted, on 1 November 2009, by section 26 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 209A heading: amended, on 11 March 2023, by section 39(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209A(1): replaced, on 11 March 2023, by section 39(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 209A(1)﻿(a): amended, on 15 December 2025, by section 38 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 209A(3): amended, on 11 March 2023, by section 39(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209A(4): replaced, on 11 March 2023, by section 39(4) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209A(5): inserted, on 11 March 2023, by section 39(4) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).

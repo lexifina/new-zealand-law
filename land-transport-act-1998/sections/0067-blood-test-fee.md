@@ -10,9 +10,9 @@
 
   - **(aa)** any person who—
 
-    - **(i)** elects or is required to undergo a blood test under section 71D or 72(1)﻿(e), (f), (g), or (h); and
+    - **(i)** is required to undergo a blood test under section 72(1)﻿(e), (f), (g), or (h); and
 
-    - **(ii)** is advised in accordance with section 71A(5)﻿(c), 71D(2), or 72(1F) before undergoing the blood test; and
+    - **(ii)** is advised in accordance with section 72(1F) before undergoing the blood test; and
 
     - **(iii)** commits an offence against section 57A(1) or (2), 57B(1) or (2), or 57C(1) or (2):
 
@@ -51,6 +51,8 @@
 - Section 67(1): replaced, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1)﻿(a)﻿(i): amended, on 11 March 2023, by section 18(1) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 67(1)﻿(aa): inserted, on 11 March 2023, by section 18(2) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 67(1)﻿(aa)﻿(i): replaced, on 15 December 2025, by section 15(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 67(1)﻿(aa)﻿(ii): amended, on 15 December 2025, by section 15(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 67(1A): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1B): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1B)﻿(a): amended, on 11 March 2023, by section 18(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).

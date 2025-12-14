@@ -1,4 +1,4 @@
-# Section 57A: Driving with blood that contains evidence of, or oral fluid that indicates, use of 1 qualifying drug
+# Section 57A: Driving offence: 1 qualifying drug
 
 ### Offence: driving while blood contains evidence of use of 1 qualifying drug
 
@@ -16,14 +16,13 @@
 
   - **(b)** contains evidence of use of 1 unlisted qualifying drug and the person was not required to undergo a compulsory impairment test under section 71F before the blood specimen was taken.
 
-### Infringement offence: driving while oral fluid indicates use of qualifying drug
+### Infringement offence: driving while oral fluid contains evidence of use of 1 listed qualifying drug
 
-- **(3)** A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if—
-
-  - **(a)** the results of a first oral fluid test and second oral fluid test subsequently undergone by the person are positive and indicate the use of the same qualifying drug; and
-
-  - **(b)** the person does not elect to have a blood test in accordance with section 71D.
+- **(3)** A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if analysis carried out by an approved analyst indicates that the person’s oral fluid sample is positive for 1 listed qualifying drug.
 
 ## History
 
 - Section 57A: replaced, on 11 March 2023, by section 10 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 57A heading: replaced, on 15 December 2025, by section 8(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57A(3) heading: replaced, on 15 December 2025, by section 8(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57A(3): replaced, on 15 December 2025, by section 8(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).

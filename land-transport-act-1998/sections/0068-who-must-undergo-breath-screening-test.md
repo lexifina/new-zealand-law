@@ -20,9 +20,10 @@
 
 - **(5)** The use or non-use of a passive breath-testing device does not of itself affect the validity of a breath screening test.
 
-- **(6)** An enforcement officer may require a person to undergo a breath screening test whether or not a person has already undergone an oral fluid test under any of sections 71A to 71C and regardless of the result (or failure to produce a result) of any such oral fluid test or tests.
+- **(6)** An enforcement officer may require a person to undergo a breath screening test whether or not a person has already undergone an oral fluid screening test under any of sections 71A to 71C and regardless of the result (or failure to produce a result) of any such oral fluid screening test or tests.
 
 ## History
 
 - Section 68(2): amended, on 7 November 2018, by section 9 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 68(6): inserted, on 11 March 2023, by section 19 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 68(6): amended, on 15 December 2025, by section 17 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).

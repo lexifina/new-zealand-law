@@ -62,6 +62,14 @@
 
   - **(l)** prescribing forms for the purposes of this Act:
 
+  - **(la)** prescribing the procedure for taking—
+
+    - **(i)** an elective oral fluid sample, for the purposes of section 71DC(2)﻿(b); and
+
+    - **(ii)** an oral fluid sample, for the purposes of section 71DE(2)﻿(b):
+
+  - **(lb)** prescribing, for the purposes of sections 71AAB and 71DG(2)﻿(c) and (3), the procedure for handling, retaining, transferring, or disposing of an oral fluid sample:
+
   - **(m)** specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of section 97 with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
 
     - **(i)** the investigations that may be carried out by the Commissioner or an authorised officer for the purposes of the arrangement:
@@ -128,6 +136,8 @@
 - Section 167(1)﻿(ib): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ib): amended, on 1 April 2021, by section 118(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)﻿(j): amended, on 1 September 2020, by section 118(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 167(1)﻿(la): inserted, on 15 December 2025, by section 37 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 167(1)﻿(lb): inserted, on 15 December 2025, by section 37 of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 167(1)﻿(ma): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(mba): inserted, on 1 April 2021, by section 10 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

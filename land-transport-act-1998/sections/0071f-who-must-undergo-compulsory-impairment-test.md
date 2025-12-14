@@ -28,20 +28,15 @@
 
   - **(b)** any evidential breath test, regardless of the result of the test (or a failure of the test to produce a result):
 
-  - **(c)** a first oral fluid test that—
+  - **(c)** a first oral fluid screening test, regardless of the result of the test (or a failure of the test to produce a result):
 
-    - **(i)** does not produce a positive result; or
+  - **(d)** a second oral fluid screening test that does not produce a positive result.
 
-    - **(ii)** produces a positive result that indicates the use of more than 1 qualifying drug:
-
-  - **(d)** a second oral fluid test that does not produce a positive result.
-
-- **(6)** An enforcement officer must not exercise the powers in subsection (1) and (2) in addition to either of the following:
-
-  - **(a)** a first oral fluid test that produces a positive result that indicates the use of only 1 qualifying drug:
-
-  - **(b)** a second oral fluid test that produces a positive result.
+- **(6)** An enforcement officer must not exercise the powers in subsections (1) and (2) in relation to a person who has undergone a second oral fluid screening test that produces a positive result.
 
 ## History
 
 - Section 71F: inserted, on 11 March 2023, by section 21 of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71F(5)﻿(c): replaced, on 15 December 2025, by section 27(1) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71F(5)﻿(d): amended, on 15 December 2025, by section 27(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71F(6): replaced, on 15 December 2025, by section 27(3) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
