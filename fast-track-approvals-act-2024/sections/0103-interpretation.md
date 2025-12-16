@@ -2,7 +2,7 @@
 
 In subpart 2 and sections 104 to 112, unless the context otherwise requires,—
 
-**administering agency** has the meaning given in section 4(1), and also includes the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
+**administering agency** has the meaning given in section 4(1), and also includes the Ministry for the Environment, the Ministry for Culture and Heritage, the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
 
 **agency** means the EPA, the responsible agency, an administering agency, or a relevant local authority
 
@@ -39,3 +39,7 @@ In subpart 2 and sections 104 to 112, unless the context otherwise requires,—
   - **(iii)** provides information to a panel in response to a request to do so; and
 
 - **(b)** any other class of persons specified as a third party by regulations.
+
+## History
+
+- Section 103 *administering agency*: amended, on 17 December 2025, by section 46 of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

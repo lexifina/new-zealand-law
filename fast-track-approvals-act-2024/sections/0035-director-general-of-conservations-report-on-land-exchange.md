@@ -10,15 +10,19 @@
 
   - **(c)** any persons or groups specified by the Minister under section 27(3)﻿(c)﻿(iii); and
 
-  - **(d)** any groups with recognised negotiation mandates for, or current negotiations for, Treaty settlements in the area of the proposed land exchange.
+  - **(d)** any groups with recognised negotiation mandates for, or current negotiations for, Treaty settlements in the area of the proposed land exchange; and
 
-- **(2)** For the purposes of subsection (1), sections 53(3), 54, and 55, including the time frames for comments and responses, apply—
+  - **(e)** any other person the Director-General of Conservation considers appropriate.
+
+- **(2)** For the purposes of subsection (1), sections 54 and 55, including the time frames for comments and responses, apply—
 
   - **(a)** as if references in those sections to a panel or the EPA were references to the Director-General of Conservation; and
 
   - **(b)** as if references in those sections to the area to which the substantive application relates were references to the area of the land exchange; and
 
   - **(c)** with any other necessary modifications.
+
+- **(2A)** Any comments made by a relevant local authority or a relevant administering agency must be relevant to the proposed land exchange and the report that the Director-General is required to prepare under this section.
 
 ### Director-General of Conservation prepares report
 
@@ -55,3 +59,9 @@
 ### Applicant may lodge substantive application after receiving report
 
 - **(9)** The applicant must not lodge the substantive application for the project until they receive the report.
+
+## History
+
+- Section 35(1)﻿(e): inserted, on 17 December 2025, by section 18(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 35(2): amended, on 17 December 2025, by section 18(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 35(2A): inserted, on 17 December 2025, by section 18(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

@@ -4,7 +4,7 @@
 
   **administering agency**—
 
-  - **(a)** means the chief executive of a department that, with the authority of the Prime Minister, is responsible for the administration of a specified Act; and
+  - **(a)** means the chief executive of a department that, with the authority of the Prime Minister, is responsible for the administration of a specified Act (other than the chief executives of the departments that, with the authority of the Prime Minister, are responsible for the administration of the Heritage New Zealand Pouhere Taonga Act 2014 and the Resource Management Act 1991); and
 
   - **(b)** includes,—
 
@@ -46,11 +46,13 @@
 
   **compensation declaration** has the meaning given in section 186ZD of the Fisheries Act 1996
 
-  **competing application**, in relation to a substantive application (**application A**), means a substantive application or an application for an approval under a specified Act (**application B**) if the approval sought or applied for by application B—
+  **competing application**, in relation to a substantive application (**application A**), means a substantive application or an application for an approval under a specified Act (**application B**) if—
 
-  - **(a)** relates to the same natural and physical resources as an approval sought by application A; and
+  - **(a)** the approval sought or applied for by application B relates to the same natural and physical resources as an approval sought by application A; and
 
-  - **(b)** could not be fully exercised (if at all) if the approval referred to in paragraph (a) were granted
+  - **(b)** the approval sought or applied for by application B could not be fully exercised (if at all) if the approval referred to in paragraph (a) were granted; and
+
+  - **(c)** application B was lodged by someone other than the person who lodged application A
 
   **complex freshwater fisheries activity** means an activity that includes construction of any of the following:
 
@@ -62,9 +64,9 @@
 
     - **(i)** that require disturbance to a water body, including diversions, in-stream operations, and removal of gravel, that persists for more than 3 months; or
 
-    - **(ii)** that are within 500 m of the coast and occur during the whitebaiting season; or
+    - **(ii)** that require disturbance of any duration during the whitebaiting season to a water body within 500 m of the coast; or
 
-    - **(iii)** that are in an area known to be used for trout, salmon, or native fish spawning and occur during the spawning season; or
+    - **(iii)** that require disturbance of any duration during the relevant spawning season to a water body that is known for the spawning of trout, salmon, or native fish; or
 
     - **(iv)** that require repeated disturbance to a water body and are temporary works for which there is a period of 6 months or less between each period of work
 
@@ -105,6 +107,8 @@
   **Game Animal Council** means the council established under section 6 of the Game Animal Council Act 2013
 
   **General land owned by Māori** has the meaning given in section 4 of Te Ture Whenua Maori Act 1993
+
+  **Government policy statement** means a Government policy statement issued under section 10A
 
   **identified Māori land** means any of the following:
 
@@ -272,6 +276,16 @@
 
   - **(b)** if a proposed approval in the referral application or an approval sought in the substantive application is one described in section 42(4)﻿(k) (marine consent), includes any local authority whose region or district is adjacent to the site where the relevant activity would be undertaken
 
+  **relevant portfolio Minister** means a Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for,—
+
+  - **(a)** in relation to a proposed Government policy statement, a portfolio that is directly related to the subject of the proposed Government policy statement; or
+
+  - **(b)** in relation to a project, either or both of the following:
+
+    - **(i)** a portfolio that is directly related to the nature of the project (for example, the Minister responsible for energy, in the case of a project to construct a solar farm):
+
+    - **(ii)** the administration of a specified Act that relates to a proposed approval for the project or to an approval being sought in the substantive application (for example, the Minister responsible for the administration of the Heritage New Zealand Pouhere Taonga Act 2014, in the case of a project that requires an archaeological authority)
+
   **reservation**, in relation to an approval described in section 42(4)﻿(a) or (b) regarding aquaculture activities to be undertaken in the coastal marine area, means a decision by a panel or a recommendation by the relevant chief executive that they are not satisfied that the aquaculture activities authorised by the approval will not have an undue adverse effect on fishing
 
   **responsible agency** means the Secretary for the Environment
@@ -304,9 +318,9 @@
 
     - **(i)** that require active disturbance to a water body, including diversions, in-stream operations, and removal of gravel, that does not persist for more than 3 months; or
 
-    - **(ii)** that are within 500 m of the coast and do not occur during the whitebaiting season; or
+    - **(ii)** that require disturbance of any duration outside the whitebaiting season to a water body within 500 m of the coast; or
 
-    - **(iii)** that are in an area known to be used for trout, salmon, or native fish spawning and do not occur during the spawning season; or
+    - **(iii)** that require disturbance of any duration outside the relevant spawning season to a water body that is known for the spawning of trout, salmon, or native fish; or
 
     - **(iv)** that require repeated disturbance to a water body and are temporary works for which there is a period of more than 6 months between each period of work
 
@@ -373,3 +387,14 @@
   - **(b)** the relevant specified Act, if they are not defined in the Resource Management Act 1991 and are defined in the specified Act.
 
 - **(3)** A reference in a schedule of this Act to an application for a particular approval, when used in relation to a substantive application, means the part of the substantive application that relates to that approval.
+
+## History
+
+- Section 4(1) *administering agency* paragraph (a): amended, on 17 December 2025, by section 4(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *competing application*: replaced, on 17 December 2025, by section 4(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *complex freshwater fisheries activity* paragraph (c)﻿(ii): replaced, on 17 December 2025, by section 4(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *complex freshwater fisheries activity* paragraph (c)﻿(iii): replaced, on 17 December 2025, by section 4(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *Government policy statement*: inserted, on 17 December 2025, by section 4(5) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *relevant portfolio Minister*: inserted, on 17 December 2025, by section 4(5) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *standard freshwater fisheries activity* paragraph (c)﻿(ii): replaced, on 17 December 2025, by section 4(4) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) *standard freshwater fisheries activity* paragraph (c)﻿(iii): replaced, on 17 December 2025, by section 4(4) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

@@ -8,7 +8,7 @@
 
   - **(c)** the Attorney-General:
 
-  - **(d)** any person or group that provided comments in response to an invitation given under this Act.
+  - **(d)** any person or group that provided comments in response to an invitation given under section 17(1) or 53(2) or any of section 35(1)﻿(a) to (d).
 
 - **(2)** No appeal may be made to the Court of Appeal against a determination of the High Court under this section.
 
@@ -33,3 +33,7 @@
     - **(i)** an aquaculture decision made by a panel in relation to the approval:
 
     - **(ii)** a decision made by a panel on an application under clause 7 of Schedule 8 (application for approval of person to carry out activity).
+
+## History
+
+- Section 99(1)﻿(d): replaced, on 17 December 2025, by section 45 of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

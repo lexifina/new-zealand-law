@@ -20,7 +20,7 @@
 
   - **(b)** may consider any conservation management strategy, conservation management plan, or reserve management plan (other than a strategy or plan referred to in paragraph (a)﻿(vii)).
 
-- **(2)** The panel must not grant the approval unless the panel is satisfied that the land exchange (including any money that may be received under clause 30 and any conditions that the panel may impose in accordance with clause 32) will enhance the conservation values of land managed by the Department of Conservation.
+- **(2)** The panel must not grant the approval unless the panel is satisfied that the land exchange (including any money that may be received under clause 30 and any conditions that the panel may impose in accordance with clause 32) will enhance the conservation values of conservation areas and Crown-owned reserves considered as a whole.
 
 - **(3)** The panel must not grant the approval if—
 
@@ -43,3 +43,7 @@
   - **(a)** a declaration under section 18 of the Conservation Act 1987; or
 
   - **(b)** the classification of land under section 61 or 62 of that Act as land deemed to be held for specified purposes under those sections.
+
+## History
+
+- Schedule 6 clause 29(2): amended, on 17 December 2025, by section 55(11) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

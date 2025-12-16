@@ -17,6 +17,7 @@
 - [Section 8: Te Ture Whaimana](sections/0008-te-ture-whaimana.md)
 - [Section 9: Act binds the Crown](sections/0009-act-binds-the-crown.md)
 - [Section 10: Procedural principles](sections/0010-procedural-principles.md)
+- [Section 10A: Government policy statements](sections/0010a-government-policy-statements.md)
 
 ### Part 2: Fast-track approvals process
 
@@ -77,7 +78,8 @@
 
 *Preliminary steps for application for land exchange*
 
-- [Section 32: Sections 33 to 36 apply to land exchange](sections/0032-sections-33-to-36-apply-to-land-exchange.md)
+- [Section 32: Sections 32A to 36 apply to land exchange](sections/0032-sections-32a-to-36-apply-to-land-exchange.md)
+- [Section 32A: Pre-lodgement consultation with Director-General of Conservation](sections/0032a-pre-lodgement-consultation-with-director-general-of-conservation.md)
 - [Section 33: Land exchange application lodged with Director-General of Conservation](sections/0033-land-exchange-application-lodged-with-director-general-of-conservation.md)
 - [Section 34: Director-General of Conservation decides whether application is complete and within scope](sections/0034-director-general-of-conservation-decides-whether-application-is-comple.md)
 - [Section 35: Director-General of Conservation’s report on land exchange](sections/0035-director-general-of-conservations-report-on-land-exchange.md)
@@ -134,7 +136,7 @@
 
 - [Section 60: When processing of substantive application may be suspended](sections/0060-when-processing-of-substantive-application-may-be-suspended.md)
 - [Section 61: EPA may direct suspension in processing substantive application](sections/0061-epa-may-direct-suspension-in-processing-substantive-application.md)
-- [Section 62: Minister may direct suspension in processing substantive application](sections/0062-minister-may-direct-suspension-in-processing-substantive-application.md)
+- [Section 62: Panel convener may direct suspension in processing substantive application](sections/0062-panel-convener-may-direct-suspension-in-processing-substantive-applica.md)
 - [Section 63: Resumption in processing substantive application following suspension under section 62](sections/0063-resumption-in-processing-substantive-application-following-suspension.md)
 - [Section 64: Applicant may request suspension of processing substantive application](sections/0064-applicant-may-request-suspension-of-processing-substantive-application.md)
 - [Section 65: Resumption in processing of substantive application following suspension under section 64](sections/0065-resumption-in-processing-of-substantive-application-following-suspensi.md)
@@ -169,6 +171,7 @@
 - [Section 82: Effect of Treaty settlements and other obligations on decision making](sections/0082-effect-of-treaty-settlements-and-other-obligations-on-decision-making.md)
 - [Section 83: Conditions must be no more onerous than necessary](sections/0083-conditions-must-be-no-more-onerous-than-necessary.md)
 - [Section 84: Conditions relating to Treaty settlements and recognised customary rights](sections/0084-conditions-relating-to-treaty-settlements-and-recognised-customary-rig.md)
+- [Section 84A: Conditions relating to infrastructure](sections/0084a-conditions-relating-to-infrastructure.md)
 - [Section 85: When panel must or may decline approvals](sections/0085-when-panel-must-or-may-decline-approvals.md)
 - [Section 86: Decision on land exchange is conditional](sections/0086-decision-on-land-exchange-is-conditional.md)
 
@@ -184,6 +187,7 @@
 - [Section 91: Information held by relevant administering agencies and local authorities that is sensitive to iwi or hapū](sections/0091-information-held-by-relevant-administering-agencies-and-local-authorit.md)
 - [Section 92: EPA powers to make certain decisions](sections/0092-epa-powers-to-make-certain-decisions.md)
 - [Section 93: EPA must publish notices and other documents](sections/0093-epa-must-publish-notices-and-other-documents.md)
+- [Section 93A: Directions to EPA](sections/0093a-directions-to-epa.md)
 
 #### Subpart 4: Other provisions relating to approvals
 
@@ -229,6 +233,7 @@
 
 - [Section 116: Regulations](sections/0116-regulations.md)
 - [Section 117: Order in Council to amend authorised person in Schedule 2](sections/0117-order-in-council-to-amend-authorised-person-in-schedule-2.md)
+- [Section 117A: Order in Council to amend description in Schedule 2](sections/0117a-order-in-council-to-amend-description-in-schedule-2.md)
 - [Section 118: Order in Council to amend Schedule 4](sections/0118-order-in-council-to-amend-schedule-4.md)
 
 *Amendments*
@@ -240,7 +245,7 @@
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Listed projects](schedules/0002-listed-projects.md)
+- [Schedule 2: Listed projects with significant regional or national benefits](schedules/0002-listed-projects-with-significant-regional-or-national-benefits.md)
 - [Schedule 3: Expert panel](schedules/0003-expert-panel/index.md)
 - [Schedule 4: Land on which non-mining activities are ineligible](schedules/0004-land-on-which-non-mining-activities-are-ineligible.md)
 - [Schedule 5: Approvals relating to Resource Management Act 1991](schedules/0005-approvals-relating-to-resource-management-act-1991/index.md)

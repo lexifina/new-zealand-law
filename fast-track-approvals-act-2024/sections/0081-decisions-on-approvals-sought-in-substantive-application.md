@@ -8,6 +8,10 @@
 
 - **(2)** For the purpose of making the decision, the panel—
 
+  - **(aaa)** must, if the substantive application relates to an unlisted project, consider the Minister’s reasons for accepting the referral application that are stated in the notice given by the responsible agency under section 28(1):
+
+  - **(aab)** must consider a relevant Government policy statement:
+
   - **(a)** must consider the substantive application and any advice, report, comment, or other information received by the panel under section 51, 52, 53, 55, 58, 67, 68, 69, 70, 72, or 90:
 
   - **(b)** must apply the applicable clauses set out in subsection (3) (*see* those clauses in relation to the weight to be given to the purpose of this Act when making the decision):
@@ -17,6 +21,8 @@
   - **(d)** must comply with section 83 in setting conditions:
 
   - **(e)** may impose conditions under section 84:
+
+  - **(ea)** may impose conditions under section 84A:
 
   - **(f)** may decline the approval only in accordance with section 85.
 
@@ -54,7 +60,7 @@
 
 - **(4)** When taking the purpose of this Act into account under a clause referred to in subsection (3), the panel must consider the extent of the project's regional or national benefits.
 
-- **(5)** For the purposes of subsection (4), if the substantive application was made under section 42(1)﻿(b), the panel—
+- **(5)** For the purposes of subsection (4), if the substantive application was made under section 42(1)﻿(aa) or (b), the panel—
 
   - **(a)** must treat the stage of the project to which the application relates as constituting the project; but
 
@@ -67,3 +73,10 @@
   - **(b)** may, in its discretion, consider the information as long as the panel has not made its decision under this section on the approval.
 
 - **(7)** To avoid doubt, nothing in this section or section 82 or 85 limits section 7.
+
+## History
+
+- Section 81(2)﻿(aaa): inserted, on 17 December 2025, by section 40(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 81(2)﻿(aab): inserted, on 17 December 2025, by section 40(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 81(2)﻿(ea): inserted, on 17 December 2025, by section 40(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 81(5): amended, on 17 December 2025, by section 40(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

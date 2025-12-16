@@ -1,4 +1,4 @@
-# Clause 7: Status of wildlife approval and variation of wildlife approval
+# Clause 7: Status of wildlife approval and variation, replacement, or transfer of wildlife approval
 
 - **(1)** A wildlife approval granted under this Act—
 
@@ -6,7 +6,7 @@
 
   - **(b)** is treated as if it were granted under that Act.
 
-- **(2)** The Director-General of Conservation may at any time vary or replace a wildlife approval referred to in subclause (1) on application by the holder of the approval.
+- **(2)** The Director-General of Conservation may at any time vary, replace, or transfer a wildlife approval referred to in subclause (1) on application by the holder of the approval.
 
 - **(3)** For the purposes of subclause (2),—
 
@@ -19,3 +19,8 @@
 - **(4)** The Director-General may revoke a wildlife approval granted under this Act.
 
 - **(5)** Section 53(7) of the Wildlife Act 1953 applies to a wildlife approval as if it were an approval granted under section 53 of that Act.
+
+## History
+
+- Schedule 7 clause 7 heading: amended, on 17 December 2025, by section 56(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 7 clause 7(2): amended, on 17 December 2025, by section 56(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

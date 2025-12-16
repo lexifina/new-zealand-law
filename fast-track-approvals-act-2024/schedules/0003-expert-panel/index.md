@@ -22,4 +22,4 @@
 - [Clause 10: Procedures of panel](0010-procedures-of-panel.md)
 - [Clause 11: Protection of sensitive information](0011-protection-of-sensitive-information.md)
 - [Clause 12: Support and advice available to panels](0012-support-and-advice-available-to-panels.md)
-- [Clause 13: Liability of members](0013-liability-of-members.md)
+- [Clause 13: Liability of panel convener, associate panel convener, and members](0013-liability-of-panel-convener-associate-panel-convener-and-members.md)

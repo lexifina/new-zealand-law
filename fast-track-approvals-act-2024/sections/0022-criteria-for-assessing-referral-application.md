@@ -10,6 +10,8 @@
 
     - **(ii)** is unlikely to materially affect the efficient operation of the fast-track approvals process.
 
+- **(1A)** For the purposes of subsection (1)﻿(a), the Minister must consider a relevant Government policy statement.
+
 - **(2)** For the purposes of subsection (1)﻿(a), the Minister may consider—
 
   - **(a)** whether the project—
@@ -31,6 +33,8 @@
     - **(viii)** will support climate change adaptation, reduce risks arising from natural hazards, or support recovery from events caused by natural hazards:
 
     - **(ix)** will address significant environmental issues:
+
+    - **(ixa)** will promote competition in the grocery industry:
 
     - **(x)** is consistent with local or regional planning documents, including spatial strategies:
 
@@ -69,3 +73,8 @@
   - **(b)** for which the applicant who is proposed to hold an approval described in section 42(4)﻿(a) (resource consent) is authorised to apply for a coastal permit under the Resource Management Act 1991.
 
 - **(8)** Subsections (4) and (6) do not limit subsection (2)﻿(b).
+
+## History
+
+- Section 22(1A): inserted, on 17 December 2025, by section 12(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 22(2)﻿(a)﻿(ixa): inserted, on 17 December 2025, by section 12(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fast-track Approvals Amendment Act 2025
+
 Fast-track Approvals (Genesis Energy Limited) Order 2025
 
 Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025

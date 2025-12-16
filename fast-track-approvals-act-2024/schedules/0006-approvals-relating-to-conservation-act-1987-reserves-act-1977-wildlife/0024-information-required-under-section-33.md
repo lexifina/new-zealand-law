@@ -12,4 +12,14 @@ The information provided for the purposes of section 33 must include—
 
 - **(e)** if the land exchange would trigger a right of first refusal or a right of offer or return, a copy of the written agreement from the holder of the right of first refusal or right of offer or return to waive that right for the purpose of the land exchange:
 
+- **(ea)** a summary of—
+
+  - **(i)** the consultation undertaken for the purposes of section 32A; and
+
+  - **(ii)** how the consultation has informed the project:
+
 - **(f)** full details of any consultation undertaken by the applicant with relevant iwi, and any others with rights or interests in the land to be exchanged by the Crown.
+
+## History
+
+- Schedule 6 clause 24(ea): inserted, on 17 December 2025, by section 55(9) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
