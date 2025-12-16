@@ -50,9 +50,12 @@
 
 - **(11)** If a person does or omits to do anything in reliance on regulations made under subsection (2) that would otherwise be a contravention of, or failure to comply with, any provision of Part 1 or 2, the person has a defence to a prosecution for an offence under this Act in respect of the act or omission if the court is satisfied that the act or omission was authorised by the regulations.
 
+- **(11A)** *See* section 204(2), which provides that subsection (6) does not apply to regulations 26 and 27 of the Animal Welfare (Care and Procedures) Regulations 2018.
+
 - **(12)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 183A: inserted, on 10 May 2015, by section 67 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183A(11A): inserted, on 17 December 2025, by section 7 of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 - Section 183A(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

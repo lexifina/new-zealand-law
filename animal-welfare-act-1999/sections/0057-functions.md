@@ -28,5 +28,5 @@ The functions of the National Animal Welfare Advisory Committee are—
 
 ## History
 
-- Section 57(b): replaced, on 9 May 2021, by section 29(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 57(b): replaced, on 9 May 2021, by section 29(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 57(f): amended, on 10 May 2015, by section 29(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

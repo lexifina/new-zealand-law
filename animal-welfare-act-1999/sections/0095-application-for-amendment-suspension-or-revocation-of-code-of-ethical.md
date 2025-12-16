@@ -8,4 +8,4 @@
 
 - **(4)** Despite subsections (1) to (3), nothing in this section prevents a code holder from making minor amendments to a code of ethical conduct (being minor amendments that would not materially affect the purposes of the code) without the approval of the Director-General.
 
-- **(5)** Where, in any year ending with 31 December, a code holder makes minor amendments to a code of ethical conduct, that code holder must, as soon as practicable after the end of that year but not later than 31 March in the succeeding year, give to the Director-General in writing particulars of those minor amendments.
+- **(5)** Where, in any year ending with 31 December, a code holder makes minor amendments to a code of ethical conduct, that code holder must, as soon as practicable after the end of that year but not later than 31 March in the succeeding year, give to the Director-General in writing particulars of those minor amendments.

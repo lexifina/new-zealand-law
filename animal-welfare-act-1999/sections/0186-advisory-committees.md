@@ -4,7 +4,7 @@
 
   - **(a)** throughout the period beginning on 1 July 1995 and ending with the close of 28 February 1998, it had been appointed, and its functions had been defined, by the Minister of Agriculture under section 21(1) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995; and
 
-  - **(b)** throughout the period beginning on 1 March 1998 and ending with the commencement of this Act, it had been appointed, and its functions had been defined, by the Minister of Agriculture under section 18(1) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997.
+  - **(b)** throughout the period beginning on 1 March 1998 and ending with the commencement of this Act, it had been appointed, and its functions had been defined, by the Minister of Agriculture under section 18(1) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997.
 
 - **(2)** On the commencement of this Act,—
 

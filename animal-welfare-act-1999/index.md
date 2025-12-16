@@ -344,6 +344,8 @@
 
 > Heading: inserted, on 30 November 2022, by section 9 of the Statutes Amendment Act 2022 (2022 No 75).
 
+> Heading: inserted, on 17 December 2025, by section 8 of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
 
 *Exceptions in relation to hunting or killing*
 
@@ -409,6 +411,13 @@
 - [Section 200: Certain bylaws to continue in force](sections/0200-certain-bylaws-to-continue-in-force.md)
 - [Section 201: Saving](sections/0201-saving.md)
 - [Section 202: Expiry of section 201](sections/0202-expiry-of-section-201.md)
+
+*Validation and extension of regulations relating to management of pigs*
+
+- [Section 203: Validation of regulations relating to management of pigs](sections/0203-validation-of-regulations-relating-to-management-of-pigs.md)
+- [Section 204: Extension and revocation of regulations relating to management of pigs](sections/0204-extension-and-revocation-of-regulations-relating-to-management-of-pigs.md)
+- [Section 205: Amendments taking effect on 19 December 2026](sections/0205-amendments-taking-effect-on-19-december-2026.md)
+- [Section 206: Repeals taking effect on 19 December 2035](sections/0206-repeals-taking-effect-on-19-december-2035.md)
 
 ### Schedules
 

@@ -10,7 +10,7 @@
 
   - **(a)** authorises the export of cattle, deer, goats, or sheep by ship; and
 
-  - **(b)** relates to an export by a ship that starts its voyage from a New Zealand port on or after 30 April 2023.
+  - **(b)** relates to an export by a ship that starts its voyage from a New Zealand port on or after 30 April 2023.
 
 ## History
 

@@ -270,7 +270,7 @@
 
 - Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *animal* paragraph (a)﻿(vii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) *controlled surgical procedure*: repealed, on 9 May 2021, by section 5(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *controlled surgical procedure*: repealed, on 9 May 2021, by section 5(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *cosmetic*: inserted, on 10 May 2015, by section 5(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *device*: amended, on 10 May 2015, by section 5(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
@@ -278,8 +278,8 @@
 - Section 2(1) *infringement offence*: replaced, on 9 May 2020, by section 5(5) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *pest* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) *restricted surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 2(1) *significant surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *restricted surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *significant surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *substance*: inserted, on 10 May 2015, by section 5(7) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).

@@ -1,4 +1,4 @@
-# Clause 7: Other instruments published or issued before 30 April 2023
+# Clause 7: Other instruments published or issued before 30 April 2023
 
 - **(1)** This clause applies to any instrument referred to in section 40(2) that—
 
@@ -10,7 +10,7 @@
 
   - **(a)** applies to the export of cattle, deer, goats, or sheep by ship; and
 
-  - **(b)** relates to an export by a ship that starts its voyage from a New Zealand port on or after 30 April 2023.
+  - **(b)** relates to an export by a ship that starts its voyage from a New Zealand port on or after 30 April 2023.
 
 ## History
 

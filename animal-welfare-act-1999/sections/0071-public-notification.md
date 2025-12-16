@@ -48,7 +48,10 @@
 
   - **(f)** the address of the place to which submissions on the draft code may be delivered or sent.
 
+- **(5)** Subsection (1)﻿(b) must be treated as being met in relation to proposed standards and recommendations in a draft code of welfare if the National Animal Welfare Advisory Committee is satisfied that they are needed to give effect to, or for consistency with, any of regulations 25 to 27 of the Animal Welfare (Care and Procedures) Regulations 2018.
+
 ## History
 
 - Section 71(1): replaced, on 10 May 2015, by section 30 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 71(2): replaced, on 10 May 2015, by section 30 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 71(5): inserted, on 17 December 2025, by section 4 of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).

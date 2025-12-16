@@ -23,5 +23,5 @@
 ## History
 
 - Section 9(2)﻿(b): amended, on 10 May 2015, by section 11(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 9(2)﻿(d): replaced, on 9 May 2021, by section 11(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 9(2)﻿(e): replaced, on 9 May 2021, by section 11(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 9(2)﻿(d): replaced, on 9 May 2021, by section 11(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 9(2)﻿(e): replaced, on 9 May 2021, by section 11(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

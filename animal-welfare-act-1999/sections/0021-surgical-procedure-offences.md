@@ -8,4 +8,4 @@ A person commits an offence who, without reasonable excuse, acts in contraventio
 
 ## History
 
-- Section 21: replaced, on 9 May 2021, by section 16 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 21: replaced, on 9 May 2021, by section 16 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

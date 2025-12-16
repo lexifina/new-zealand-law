@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79):
+Part 1
+
 Civil Aviation Act 2023 (2023 No 10): section 486
 
 Statutes Amendment Act 2022 (2022 No 75): section 9

@@ -18,4 +18,4 @@ If any person has to determine whether a procedure carried out on an animal is a
 
 ## History
 
-- Section 16: replaced, on 9 May 2021, by section 14 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 16: replaced, on 9 May 2021, by section 14 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

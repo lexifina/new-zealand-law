@@ -5,7 +5,7 @@
 ## Contents
 
 
-### Part 1: Provisions relating to Animal Welfare Amendment Act (No 2) 2015
+### Part 1: Provisions relating to Animal Welfare Amendment Act (No 2) 2015
 
 > Schedule 4 Part 1 heading: inserted, on 1 October 2022, by section 12(2) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 
@@ -20,7 +20,13 @@
 
 - [Clause 5: Animal welfare export certificates issued before 30 April 2023](0005-animal-welfare-export-certificates-issued-before-30-april-2023.md)
 - [Clause 6: Applications for animal welfare export certificates made before 30 April 2023](0006-applications-for-animal-welfare-export-certificates-made-before-30-apr.md)
-- [Clause 7: Other instruments published or issued before 30 April 2023](0007-other-instruments-published-or-issued-before-30-april-2023.md)
+- [Clause 7: Other instruments published or issued before 30 April 2023](0007-other-instruments-published-or-issued-before-30-april-2023.md)
+
+### Part 3: Provision relating to Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025
+
+> Schedule 4 Part 3: inserted, on 17 December 2025, by section 9(a) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+- [Clause 8: Code of welfare for pigs: compliance with certain prerequisites and processes](0008-code-of-welfare-for-pigs-compliance-with-certain-prerequisites-and-pro.md)
 
 ## History
 
