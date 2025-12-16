@@ -8,15 +8,15 @@
 
 - **(2)** The Minister must be satisfied that the limits and price control settings are in accordance with—
 
-  - **(a)** the emissions budget, and the nationally determined contribution for New Zealand under the Paris Agreement, that applies to—
+  - **(a)** the emissions budget that applies to—
 
     - **(i)** the period for which the limits or price control settings are being prescribed; or
 
-    - **(ii)** any period after that, if a budget or contribution exists for that period; and
+    - **(ii)** any period after that, if a budget exists for that period; and
 
   - **(b)** the 2050 target.
 
-- **(3)** However, they need not strictly accord with the budgets or contributions as long as the Minister is satisfied that the discrepancy is justified, after considering the other matters under this section.
+- **(3)** However, they need not strictly accord with the budgets as long as the Minister is satisfied that the discrepancy is justified, after considering the other matters under this section.
 
 - **(4)** The Minister must consider—
 
@@ -59,3 +59,6 @@
 ## History
 
 - Section 30GC: inserted, on 23 June 2020, by section 50 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30GC(2)﻿(a): amended, on 17 December 2025, by section 9(1) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+- Section 30GC(2)﻿(a)﻿(ii): amended, on 17 December 2025, by section 9(2) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+- Section 30GC(3): amended, on 17 December 2025, by section 9(3) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).

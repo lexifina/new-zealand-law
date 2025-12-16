@@ -36,8 +36,11 @@
 
     - **(x)** responses to climate change taken or planned by parties to the Paris Agreement or to the Convention:
 
-    - **(xi)** New Zealand’s relevant obligations under international agreements.
+    - **(xi)** New Zealand’s relevant obligations under international agreements:
+
+    - **(xii)** the implications, or potential implications, for domestic food production.
 
 ## History
 
 - Section 5ZC: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZC(2)﻿(b)﻿(xii): inserted, on 17 December 2025, by section 7 of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).

@@ -61,6 +61,7 @@
 > Subpart 1: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
 - [Section 5Q: Target for 2050](sections/0005q-target-for-2050.md)
+- [Section 5QA: Government to review 2050 target for biogenic methane emissions reduction](sections/0005qa-government-to-review-2050-target-for-biogenic-methane-emissions-reduct.md)
 - [Section 5R: Review of inclusion of emissions from international shipping and aviation in 2050 target](sections/0005r-review-of-inclusion-of-emissions-from-international-shipping-and-aviat.md)
 - [Section 5S: Other 2050 target reviews](sections/0005s-other-2050-target-reviews.md)
 - [Section 5T: Recommendations to amend 2050 target](sections/0005t-recommendations-to-amend-2050-target.md)

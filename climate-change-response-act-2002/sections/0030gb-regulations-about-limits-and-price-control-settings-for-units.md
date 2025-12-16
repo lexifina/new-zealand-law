@@ -64,7 +64,7 @@
 
     - **(i)** a change that has significantly affected any matter that the Minister was required to consider under section 30GC when recommending the limits and price control settings that are to be amended; or
 
-    - **(ii)** a change in the budget or contribution described by section 30GC(2)﻿(a) or (b) that applies to the year to which the amendment applies; or
+    - **(ii)** a change in the budget described by section 30GC(2)﻿(a) or (b) that applies to the year to which the amendment applies; or
 
     - **(iii)** a *force majeure* event.
 
@@ -98,5 +98,6 @@
 
 - Section 30GB: replaced, on 23 June 2020, by section 50 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GB(2)﻿(e)﻿(iii): replaced, on 15 March 2021, by section 5 of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GB(5)﻿(b)﻿(ii): amended, on 17 December 2025, by section 8 of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 - Section 30GB(8) *New Zealand units available by other means*: amended, on 26 November 2024, by section 9 of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 30GB(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

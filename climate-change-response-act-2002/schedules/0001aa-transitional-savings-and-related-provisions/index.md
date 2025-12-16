@@ -153,6 +153,18 @@
 - [Clause 47: Amendment Act does not apply to ETS applications received before commencement date](0047-amendment-act-does-not-apply-to-ets-applications-received-before-comme.md)
 - [Clause 48: Transitional exemptions for LUC class 1–6 land](0048-transitional-exemptions-for-luc-class-16-land.md)
 
+### Part 6: Provisions relating to Climate Change Response (2050 Target and Other Matters) Amendment Act 2025
+
+> Schedule 1AA Part 6: inserted, on 17 December 2025, by section 10(a) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+> Heading: inserted, on 17 December 2025, by section 10(a) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+- [Clause 49: Interpretation](0049-interpretation.md)
+
+*Emissions budget 2036–2040 and revisions to notified emissions budgets*
+
+- [Clause 50: Commission to update advice to Minister on emissions budget and revisions to notified emissions budgets](0050-commission-to-update-advice-to-minister-on-emissions-budget-and-revisi.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

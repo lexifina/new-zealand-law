@@ -12,7 +12,7 @@
 
   - **(c)** for the emissions budget period 2031 to 2035, by 31 May 2022:
 
-  - **(d)** for the emissions budget period 2036 to 2040, by 31 December 2025:
+  - **(d)** for the emissions budget period 2036 to 2040, by 31 December 2027:
 
   - **(e)** for the emissions budget period 2041 to 2045, by 31 December 2030:
 
@@ -31,4 +31,5 @@
 - Section 5X(3)﻿(a): amended, on 3 November 2021, by Schedule 3 clause 2(2) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 5X(3)﻿(b): amended, on 3 November 2021, by Schedule 3 clause 2(2) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 5X(3)﻿(c): amended, on 3 November 2021, by Schedule 3 clause 2(2) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5X(3)﻿(d): amended, on 17 December 2025, by section 6 of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 - Section 5X(5): inserted, on 3 November 2021, by Schedule 3 clause 2(3) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
