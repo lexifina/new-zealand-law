@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025
+
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43):
 Part 10
 

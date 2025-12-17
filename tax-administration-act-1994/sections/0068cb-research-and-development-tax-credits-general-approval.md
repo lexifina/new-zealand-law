@@ -51,7 +51,8 @@
 ## History
 
 - Section 68CB: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section 68CB: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by clause 4(2) (and see clauses 4(1) and 5 for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
+- Section 68CB: deadline to submit application for approval extended to 15 January 2026 (only if made on or before 31 December 2025), on 18 December 2025, by clause 4(1) of the Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025 (SL 2025/259).
+- Section 68CB: deadline to submit application for variation of approval extended to 15 January 2026 (only if made on or before 31 December 2025), on 18 December 2025, by clause 4(2) of the Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025 (SL 2025/259).
 - Section 68CB(1)﻿(c): amended (with effect on 1 April 2020), on 31 March 2023, by section 183(1) (and see section 183(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(1)﻿(d): repealed (with effect on 1 April 2020), on 31 March 2023, by section 183(2) (and see section 183(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(2): amended, on 1 April 2025, by section 173(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
