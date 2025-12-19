@@ -10,11 +10,7 @@
 
 - **(3)** The Electoral Commission must, for each jury district, prepare a jury list containing a random selection of the names of people who, according to the electoral roll, reside in the jury district and are registered as electors.
 
-- **(4)** A jury list must not contain the name of any person—
-
-  - **(a)** who, according to the electoral roll, holds any office, or is engaged in any occupation, referred to in section 8:
-
-  - **(b)** in respect of whom a direction is in force under section 115 of the Electoral Act 1993 that his or her name, residence, and occupation not be published.
+- **(4)** A jury list must not contain the name of any person in respect of whom a direction is in force under section 115 of the Electoral Act 1993 that their name and address not be published.
 
 ## History
 
@@ -22,3 +18,4 @@
 - Section 9(1): amended, on 1 July 2012, by section 57(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(2): amended, on 1 July 2012, by section 57(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(3): amended, on 1 July 2012, by section 57(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 9(4): replaced, on 20 December 2025, by section 141 of the Electoral Amendment Act 2025 (2025 No 82).
