@@ -6,7 +6,7 @@
 
   - **(a)** to design and operate a quota system that—
 
-    - **(i)** operates for up to 3 years (in the period 1 August to 31 December in each of those years); and
+    - **(i)** operates for up to 3 years (in the period 1 August to 31 December in each of those years); and
 
     - **(ii)** enables apples to be exported from New Zealand to the UK free from duty, in accordance with the FTA; and
 

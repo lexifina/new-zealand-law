@@ -22,3 +22,5 @@ See also PCO editorial conventions for consolidations.
 ### 4: Amendments incorporated in this consolidation
 
 Apple Transitional Export Quota Act Commencement Order 2023
+
+Apple Transitional Export Quota Act 2022 (2022 No 60): section 3

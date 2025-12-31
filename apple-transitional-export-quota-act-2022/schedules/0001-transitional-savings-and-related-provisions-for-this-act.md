@@ -8,13 +8,13 @@
 
 - **(2)** The quota year must be treated as the period from the date on which the FTA comes into force until 31 December 2022.
 
-- **(3)** If the FTA comes into force on or before 16 December,—
+- **(3)** If the FTA comes into force on or before 16 December,—
 
   - **(a)** clauses 2 to 5 override Part 2 of this Act (other than sections 18(4) and 19) and section 36; and
 
   - **(b)** the rest of this Act (including sections 18(4) and 19) applies with any necessary modifications.
 
-- **(4)** If the FTA comes into force after 16 December, no quota system for the year is required under this Act.
+- **(4)** If the FTA comes into force after 16 December, no quota system for the year is required under this Act.
 
 ## 2: NZAPI must implement quota system
 

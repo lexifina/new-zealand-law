@@ -26,6 +26,6 @@ In this Act, unless the context otherwise requires,—
 
 **quota system** means a system designed under section 8
 
-**quota year** means the period from 1 August until 31 December in each year that the FTA is in force
+**quota year** means the period from 1 August until 31 December in each year that the FTA is in force
 
 **UK** means the United Kingdom of Great Britain and Northern Ireland.
