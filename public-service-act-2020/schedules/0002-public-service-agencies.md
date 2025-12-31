@@ -116,12 +116,6 @@ The Treasury
 
 | *Interdepartmental executive board* |  | *Departments in board’s remit (*see* section 26(2)﻿(b))* |  | *Servicing department* |
 | --- | --- | --- | --- | --- |
-| Border Executive Board |  | Ministry of Business, Innovation, and Employment |  | New Zealand Customs Service |
-|  |  | Ministry of Foreign Affairs and Trade |  |  |
-|  |  | Ministry of Health |  |  |
-|  |  | Ministry for Primary Industries |  |  |
-|  |  | Ministry of Transport |  |  |
-|  |  | New Zealand Customs Service |  |  |
 | Climate Change Chief Executives Board |  | Department of Conservation |  | Ministry for the Environment |
 |  | Department of Internal Affairs |  |  |  |
 |  | Ministry of Business, Innovation, and Employment |  |  |  |
@@ -148,7 +142,7 @@ The Treasury
 |  |  | Oranga Tamariki—Ministry for Children |  |  |
 |  |  | Public Service Commission |  |  |
 
-> Schedule 2 Part 3 Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
+> Schedule 2 Part 3 Border Executive Board: repealed, on 1 January 2026, by clause 4 of the Public Service (Border Executive Board) Order 2025 (SL 2025/268).
 
 > Schedule 2 Part 3 Climate Change Chief Executives Board: inserted, on 29 July 2022, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 

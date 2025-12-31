@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Statutes Amendment Act 2025 (2025 No 74):
 Part 32
 
+Public Service (Border Executive Board) Order 2025
+
 Public Service (National Emergency Management Agency) Order 2025
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 14
@@ -69,8 +71,6 @@ Public Service (Executive Board for the Elimination of Family Violence and Sexua
 Public Service (Ministry for Ethnic Communities) Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
-
-Public Service (Border Executive Board) Order 2020
 
 Equal Pay Amendment Act 2020 (2020 No 45): sections 30–32
 
