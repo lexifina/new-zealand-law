@@ -446,7 +446,7 @@
 - [Section 74A: Order in Council relating to definitions of prohibited firearm and prohibited magazine, and declaring prohibited ammunition](sections/0074a-order-in-council-relating-to-definitions-of-prohibited-firearm-and-pro.md)
 - [Section 74B: Orders under section 74A are confirmable instruments](sections/0074b-orders-under-section-74a-are-confirmable-instruments.md) *(repealed)*
 - [Section 74C: Regulations providing for transitional matters relating to Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](sections/0074c-regulations-providing-for-transitional-matters-relating-to-arms-prohib.md) *(repealed)*
-- [Section 74D: Regulations providing for transitional matters relating to Arms Legislation Act 2020](sections/0074d-regulations-providing-for-transitional-matters-relating-to-arms-legisl.md)
+- [Section 74D: Regulations providing for transitional matters relating to Arms Legislation Act 2020](sections/0074d-regulations-providing-for-transitional-matters-relating-to-arms-legisl.md) *(repealed)*
 - [Section 75: Consequential amendment to Summary Proceedings Act 1957](sections/0075-consequential-amendment-to-summary-proceedings-act-1957.md)
 - [Section 76: Consequential amendments to Trespass Act 1980](sections/0076-consequential-amendments-to-trespass-act-1980.md)
 - [Section 77: Repeals](sections/0077-repeals.md) *(repealed)*
