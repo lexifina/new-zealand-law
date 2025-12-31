@@ -5165,6 +5165,7 @@
 - [Section OB 6: ICA transfer from tax pooling account](sections/ob-0006-ica-transfer-from-tax-pooling-account.md)
 - [Section OB 7: ICA payment of further income tax](sections/ob-0007-ica-payment-of-further-income-tax.md)
 - [Section OB 7B: ICA payment of qualifying company election tax](sections/ob-0007b-ica-payment-of-qualifying-company-election-tax.md)
+- [Section OB 7BB: ICA payment of multinational top-up tax](sections/ob-0007bb-ica-payment-of-multinational-top-up-tax.md)
 - [Section OB 7C: ICA expenditure on research and development](sections/ob-0007c-ica-expenditure-on-research-and-development.md) *(repealed)*
 - [Section OB 8: ICA resident withholding tax withheld](sections/ob-0008-ica-resident-withholding-tax-withheld.md)
 - [Section OB 9: ICA dividend derived with imputation credit](sections/ob-0009-ica-dividend-derived-with-imputation-credit.md)
@@ -5804,6 +5805,7 @@
 - [Section OP 9: Consolidated ICA transfer from tax pooling account](sections/op-0009-consolidated-ica-transfer-from-tax-pooling-account.md)
 - [Section OP 10: Consolidated ICA allocation from company with overpaid provisional tax](sections/op-0010-consolidated-ica-allocation-from-company-with-overpaid-provisional-tax.md)
 - [Section OP 11: Consolidated ICA payment of further income tax](sections/op-0011-consolidated-ica-payment-of-further-income-tax.md)
+- [Section OP 11BA: Consolidated ICA payment of multinational top-up tax](sections/op-0011ba-consolidated-ica-payment-of-multinational-top-up-tax.md)
 - [Section OP 11B: Consolidated ICA expenditure on research and development](sections/op-0011b-consolidated-ica-expenditure-on-research-and-development.md) *(repealed)*
 - [Section OP 11C: Consolidated ICA credit for research and development tax credit](sections/op-0011c-consolidated-ica-credit-for-research-and-development-tax-credit.md)
 - [Section OP 12: Consolidated ICA dividend derived with imputation credit](sections/op-0012-consolidated-ica-dividend-derived-with-imputation-credit.md)

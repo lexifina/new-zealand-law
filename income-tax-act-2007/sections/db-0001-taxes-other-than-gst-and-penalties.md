@@ -16,11 +16,7 @@
 
     - **(iv)** a qualified domestic minimum top-up tax, as defined in Article 10.1.1 of those model rules:
 
-    - **(v)** substantially the same as the tax that will be imposed by this Act—
-
-      - **(A)** when all the provisions of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (the *amendment Act*) listed in section 2(31) and (33) of the amendment Act have come into force; and
-
-      - **(B)** because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules made by section 123(3) of the amendment Act:
+    - **(v)** substantially the same as multinational top-up tax payable because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules set out in schedule 25B, item 1B (Items modifying global anti-base erosion model rules):
 
   - **(bb)** an amount withheld under section 1471 or 1472 of the Internal Revenue Code of 1986 (USA), as amended from time to time:
 
@@ -52,10 +48,12 @@
 
 - **(3)** This section overrides the general permission.
 
-*Defined in this Act: ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosion model rules, income tax, New Zealand, NRWT, pay, PAYE, RWT, tax*
+*Defined in this Act: ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosion model rules, income tax, multinational top-up tax, New Zealand, NRWT, pay, PAYE, RWT, tax*
 
 ## History
 
 - Section DB 1(1)﻿(b): replaced (with effect on 1 January 2024), on 28 March 2024, by section 35(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DB 1(1)﻿(b)﻿(v): replaced, on 1 January 2026, by section 35(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DB 1(1)﻿(bb): inserted, on 1 July 2014, by section 41 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 1 list of defined terms *global anti-base erosion model rules*: inserted (with effect on 1 January 2024), on 28 March 2024, by section 35(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DB 1 list of defined terms *multinational top-up tax*: inserted, on 1 January 2026, by section 35(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).

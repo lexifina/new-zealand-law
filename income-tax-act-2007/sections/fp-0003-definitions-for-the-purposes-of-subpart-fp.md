@@ -88,7 +88,7 @@ In subpart FP, —
 
 - **(c)** for an affected improvement to land, an improvement to farmland as described in schedule 20, part A (Expenditure on farming, horticultural, aquacultural, and forestry improvements) or a listed horticultural plant located in New Zealand
 
-**suspended recovery income** —
+**suspended recovery income**—
 
 - **(a)** is defined in section FP 6 for the purposes of affected revenue property:
 
