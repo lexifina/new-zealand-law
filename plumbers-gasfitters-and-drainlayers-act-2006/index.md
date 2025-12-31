@@ -371,7 +371,7 @@
 - [Section 154: Annual reports to be presented to House of Representatives](sections/0154-annual-reports-to-be-presented-to-house-of-representatives.md)
 - [Section 155: Power of Minister to require information relating to affairs of Board](sections/0155-power-of-minister-to-require-information-relating-to-affairs-of-board.md)
 - [Section 156: Power of Minister to require output agreement](sections/0156-power-of-minister-to-require-output-agreement.md)
-- [Section 157: Minister may require output agreement to include matters relating to Board’s relationship with industry skills board or workforce development council](sections/0157-minister-may-require-output-agreement-to-include-matters-relating-to-b.md)
+- [Section 157: Minister may require output agreement to include matters relating to Board’s relationship with industry skills board](sections/0157-minister-may-require-output-agreement-to-include-matters-relating-to-b.md)
 - [Section 158: Annual financial statements and statement of responsibility](sections/0158-annual-financial-statements-and-statement-of-responsibility.md)
 - [Section 159: Audit](sections/0159-audit.md)
 - [Section 160: Power to borrow money](sections/0160-power-to-borrow-money.md)
