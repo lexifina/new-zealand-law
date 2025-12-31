@@ -316,12 +316,11 @@ Treasury
 
 | *Interdepartmental executive board* |  | *Servicing department* |  |
 | --- | --- | --- | --- |
-| Border Executive Board |  | New Zealand Customs Service |  |
 | Climate Change Chief Executives Board |  | Ministry for the Environment |  |
 | Digital Executive Board |  | Department of Internal Affairs |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Ministry of Justice |  |
 
-> Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
+> Schedule 1 Part 1B Border Executive Board: repealed, on 1 January 2026, by clause 4 of the Ombudsmen (Border Executive Board) Order 2025 (SL 2025/269).
 
 > Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by clause 4 of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
 
@@ -644,8 +643,6 @@ Vice-Chancellors Committee
 Wānanga established under Part 4A of the Education and Training Act 2020
 
 Water Services Authority—Taumata Arowai
-
-Workforce development councils established under section 363 of the Education and Training Act 2020
 
 WorkSafe New Zealand
 
@@ -1345,7 +1342,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by section 51(d) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
 
-> Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+> Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: repealed, on 1 January 2026, by section 51 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 > Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 

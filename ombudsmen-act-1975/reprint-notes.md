@@ -25,6 +25,8 @@ Statutes Amendment Act 2025 (2025 No 74): section 49
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
 
+Ombudsmen (Border Executive Board) Order 2025
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 45
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 111(2), 172
@@ -100,8 +102,6 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 Ombudsmen (Ministry for Ethnic Communities) Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
-
-Ombudsmen (Border Executive Board) Order 2020
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)
 
