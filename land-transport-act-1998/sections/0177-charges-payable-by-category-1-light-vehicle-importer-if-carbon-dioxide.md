@@ -8,13 +8,19 @@
 
 - **(2)** The charges are,—
 
-  - **(a)** from 1 January 2023,—
+  - **(a)** from 1 January 2025,—
 
-    - **(i)** $22.50 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
+    - **(i)** $33.75 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
 
-    - **(ii)** $45.00 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
+    - **(ii)** $67.50 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
 
-  - **(b)** from 1 January 2025,—
+  - **(b)** from 1 January 2026,—
+
+    - **(i)** $7.50 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
+
+    - **(ii)** $15.00 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
+
+  - **(c)** from 1 January 2028,—
 
     - **(i)** $33.75 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
 
@@ -25,3 +31,4 @@
 ## History
 
 - Section 177: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 177(2): replaced, on 1 January 2026, by section 6 of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).

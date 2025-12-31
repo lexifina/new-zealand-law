@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73):
+Part 1
+
 Land Transport (Drug Driving) Amendment Act 2025
 
 Land Transport (Clean Vehicle Standard) Amendment Act 2024

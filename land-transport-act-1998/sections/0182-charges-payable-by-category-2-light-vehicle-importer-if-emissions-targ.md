@@ -4,13 +4,19 @@
 
 - **(2)** The charges are,—
 
-  - **(a)** from 1 January 2023,—
+  - **(a)** from 1 January 2025,—
 
-    - **(i)** $18.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
+    - **(i)** $27.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
 
-    - **(ii)** $36.00 per gram of carbon dioxide by which a new imported vehicle exceeds its target; and
+    - **(ii)** $54.00 per gram of carbon dioxide by which a new vehicle exceeds its target; and
 
-  - **(b)** from 1 January 2025,—
+  - **(b)** from 1 January 2026,—
+
+    - **(i)** $6.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
+
+    - **(ii)** $12.00 per gram of carbon dioxide by which a new vehicle exceeds its target; and
+
+  - **(c)** from 1 January 2028,—
 
     - **(i)** $27.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
 
@@ -21,3 +27,4 @@
 ## History
 
 - Section 182: inserted, on 23 February 2022, by section 10 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 182(2): replaced, on 1 January 2026, by section 10 of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).

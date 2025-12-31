@@ -812,7 +812,7 @@
 
 *Targets for reducing carbon dioxide emissions*
 
-- [Section 175: Targets for reducing carbon dioxide emissions](sections/0175-targets-for-reducing-carbon-dioxide-emissions.md)
+- [Section 175: Targets for reducing carbon dioxide emissions](sections/0175-targets-for-reducing-carbon-dioxide-emissions.md) *(repealed)*
 - [Section 175A: Minister must review targets](sections/0175a-minister-must-review-targets.md)
 
 *Category 1 light vehicle importers: obligations and ways of complying with targets*

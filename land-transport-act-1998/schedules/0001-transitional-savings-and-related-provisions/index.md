@@ -100,6 +100,13 @@
 
 - [Clause 29: Review of amendments made by Land Transport (Drug Driving) Amendment Act 2025](0029-review-of-amendments-made-by-land-transport-drug-driving-amendment-act.md)
 
+### Part 10: Provisions relating to Land Transport (Clean Vehicle Standard) Amendment Act 2025
+
+> Schedule 1 Part 10: inserted, on 1 January 2026, by section 12 of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+
+- [Clause 30: Interpretation](0030-interpretation.md)
+- [Clause 31: Transitional arrangement for carbon dioxide credits banked in vehicle importer’s carbon dioxide account](0031-transitional-arrangement-for-carbon-dioxide-credits-banked-in-vehicle.md)
+
 ## History
 
 - Schedule 1: inserted, on 11 August 2017, by section 109(1) of the Land Transport Amendment Act 2017 (2017 No 34).
