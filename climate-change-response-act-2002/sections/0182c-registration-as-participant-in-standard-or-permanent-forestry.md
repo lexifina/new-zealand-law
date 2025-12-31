@@ -74,5 +74,6 @@
 
 - Section 182C: inserted, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 182C(1)﻿(c)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 182C(5): replaced, except to the extent that it relates to LUC class 6 land permits, on 31 October 2025, by section 15 (and see section 2(3) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+- Section 182C(5): replaced (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by section 15 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+- Section 182C(5): replaced (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by section 15 (and see section 2(3) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 182C(5A): inserted, on 31 October 2025, by section 15 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).

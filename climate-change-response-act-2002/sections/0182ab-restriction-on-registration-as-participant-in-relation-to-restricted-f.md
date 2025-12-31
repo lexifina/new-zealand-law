@@ -4,4 +4,5 @@ A person may not be registered as a participant under section 57 in respect of a
 
 ## History
 
+- Section 182AB: inserted (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by section 14 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 182AB: inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by section 14 (and see section 2(3) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).

@@ -39,6 +39,7 @@
 - Section 133(1)﻿(c): substituted, on 8 December 2009, by section 44(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 133(1)﻿(c)﻿(ii): repealed, on 23 June 2020, by section 118(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 133(1)﻿(c)﻿(iii): amended, on 23 June 2020, by section 118(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 133(1)﻿(ca): inserted (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by section 9 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 133(1)﻿(ca): inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by section 9 (and see section 2(3) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 133(1)﻿(d): amended, on 23 June 2020, by section 118(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 133(1)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

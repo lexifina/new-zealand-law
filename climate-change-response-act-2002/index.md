@@ -792,6 +792,77 @@
 - [Section 190KD: The 25% allowance is in addition to LUC class 6 land permit](sections/0190kd-the-25-allowance-is-in-addition-to-luc-class-6-land-permit.md)
 - [Section 190KE: The 25% allowance is not increased if LUC class 1–6 land area increases](sections/0190ke-the-25-allowance-is-not-increased-if-luc-class-16-land-area-increases.md)
 
+#### Subpart 4B: LUC class 6 land permits
+
+> Subpart 4B: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+> Heading: inserted, on 1 January 2026, by section 17 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+
+*Application of this subpart*
+
+- [Section 190KF: Application of this subpart](sections/0190kf-application-of-this-subpart.md)
+
+*Ballots for LUC class 6 land permits*
+
+- [Section 190KG: Permit allocation in addition to 25% allowance](sections/0190kg-permit-allocation-in-addition-to-25-allowance.md)
+- [Section 190KH: Annual hectare limit](sections/0190kh-annual-hectare-limit.md)
+- [Section 190KI: Ballots for LUC class 6 land permits](sections/0190ki-ballots-for-luc-class-6-land-permits.md)
+- [Section 190KJ: First ballot](sections/0190kj-first-ballot.md)
+- [Section 190KK: Second ballot](sections/0190kk-second-ballot.md)
+- [Section 190KL: Reallocating unused small applications hectares](sections/0190kl-reallocating-unused-small-applications-hectares.md)
+
+*Ballot process*
+
+- [Section 190KM: Conditions of eligibility](sections/0190km-conditions-of-eligibility.md)
+- [Section 190KN: Application ineligible if current permit includes record of title](sections/0190kn-application-ineligible-if-current-permit-includes-record-of-title.md)
+- [Section 190KO: Multiple applications with same record of title in common](sections/0190ko-multiple-applications-with-same-record-of-title-in-common.md)
+- [Section 190KP: Retention of property-scale assessment records](sections/0190kp-retention-of-property-scale-assessment-records.md)
+- [Section 190KQ: Conducting ballot](sections/0190kq-conducting-ballot.md)
+- [Section 190KR: Review and appeal not available for decisions about entering application into ballot](sections/0190kr-review-and-appeal-not-available-for-decisions-about-entering-applicati.md)
+
+*Issuing permits*
+
+- [Section 190KS: Effect of permit being issued](sections/0190ks-effect-of-permit-being-issued.md)
+- [Section 190KT: EPA may decline application](sections/0190kt-epa-may-decline-application.md)
+- [Section 190KU: Exceeding remaining available hectares](sections/0190ku-exceeding-remaining-available-hectares.md)
+
+*Use of LUC class 6 land permit*
+
+- [Section 190KV: Using LUC class 6 land permit](sections/0190kv-using-luc-class-6-land-permit.md)
+- [Section 190KW: Permit not transferable to other person](sections/0190kw-permit-not-transferable-to-other-person.md)
+- [Section 190KX: Permit not transferable to other land or when land subdivided](sections/0190kx-permit-not-transferable-to-other-land-or-when-land-subdivided.md)
+
+*LUC class 6 land permit duration*
+
+- [Section 190KY: LUC class 6 land permit duration](sections/0190ky-luc-class-6-land-permit-duration.md)
+- [Section 190KZ: Extension of permit duration](sections/0190kz-extension-of-permit-duration.md)
+- [Section 190KZA: Expiry of LUC class 6 land permit through use](sections/0190kza-expiry-of-luc-class-6-land-permit-through-use.md)
+- [Section 190KZB: Holder of LUC class 6 land permit may cancel permit](sections/0190kzb-holder-of-luc-class-6-land-permit-may-cancel-permit.md)
+
+*EPA may report on ballots*
+
+- [Section 190KZC: EPA may report publicly about ballots](sections/0190kzc-epa-may-report-publicly-about-ballots.md)
+
+*Review of annual hectare limit*
+
+- [Section 190KZD: Review of annual hectare limit](sections/0190kzd-review-of-annual-hectare-limit.md)
+- [Section 190KZE: Regulations for changing annual hectare limit](sections/0190kze-regulations-for-changing-annual-hectare-limit.md)
+
 #### Subpart 5: Averaging accounting methodology
 
 > Subpart 5: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

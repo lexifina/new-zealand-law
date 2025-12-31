@@ -54,6 +54,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
   - **(xvia)** section 190F (pecuniary penalty for clear-felling):
 
+  - **(xviab)** section 190KZE (regulations for changing annual hectare limit):
+
   - **(xvib)** section 191I (averaging):
 
   - **(xvic)** section 192U (P89 offsetting):
@@ -110,6 +112,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(b)﻿(xva): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvi): replaced, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvia): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(b)﻿(xviab): inserted, on 1 January 2026, by section 4 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 3A(b)﻿(xvib): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvic): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)﻿(xvid): inserted, on 1 January 2023, by section 233(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

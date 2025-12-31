@@ -16,7 +16,7 @@
 
     - **(i)** starting on the date on which the application is submitted; and
 
-    - **(ii)** ending on the P90 offset date for the land under section 181F(3):
+    - **(ii)** ending on the P90 offset date for the land under section 181F(5):
 
   - **(c)** in the case of post-1989 forest land, the post-1989 forest land that is cleared may not be treated as deforested if the cleared land—
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 179A: replaced, on 1 January 2023, by section 272 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 179A(1)﻿(b)﻿(ii): editorial change made by the PCO, on 11 March 2026, under sections 86(1) and 87(1)﻿(iii) of the Legislation Act 2019 (2019 No 58).

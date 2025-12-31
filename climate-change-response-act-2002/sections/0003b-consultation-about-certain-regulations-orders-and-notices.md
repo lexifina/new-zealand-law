@@ -44,6 +44,8 @@
 
   - **(oa)** section 190F (pecuniary penalty for clear-felling):
 
+  - **(oab)** section 190KZE (regulations for changing annual hectare limit):
+
   - **(ob)** section 191I (averaging):
 
   - **(oc)** section 192U (P89 offsetting):
@@ -103,6 +105,7 @@
 - Section 3B(1)﻿(na): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(o): replaced, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(oa): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(oab): inserted, on 1 January 2026, by section 5 of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 3B(1)﻿(ob): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(oc): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)﻿(od): inserted, on 1 January 2023, by section 234(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

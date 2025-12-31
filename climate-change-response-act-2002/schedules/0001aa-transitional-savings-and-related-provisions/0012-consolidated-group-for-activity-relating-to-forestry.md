@@ -6,7 +6,7 @@
 
   - **(b)** exists immediately before the commencement of this clause.
 
-- **(2)** Sections 150 and 151A do not apply to an existing forestry consolidated group (so that no members or activities may be added to the group).
+- **(2)** Sections 151 and 151A do not apply to an existing forestry consolidated group (so that no members or activities may be added to the group).
 
 - **(3)** The nominated entity of an existing forestry consolidated group—
 
@@ -23,4 +23,5 @@
 ## History
 
 - Schedule 1AA clause 12: inserted, on 23 June 2020, by section 198 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 12(2): editorial change made by the PCO, on 11 March 2026, under sections 86(1) and 87(1)﻿(iii) of the Legislation Act 2019 (2019 No 58).
 - Schedule 1AA clause 12(3)﻿(a): replaced, on 1 January 2023, by section 274(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
