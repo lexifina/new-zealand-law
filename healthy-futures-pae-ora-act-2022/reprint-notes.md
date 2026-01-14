@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Pae Ora (Iwi-Māori Partnership Boards) Order 2025
+
 Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024

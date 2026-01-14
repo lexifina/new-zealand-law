@@ -23,6 +23,9 @@
 | Ātiawa Toa |  | Te Upoko o te Ika Greater Wellington/Hutt |
 | Te Kāhui Hauora o Te Tau Ihu |  | Nelson–Marlborough |
 | Te Tauraki |  | Ngāi Tahu |
+| Te Pūhana Ora |  | Rēkohu/Wharekauri/Chatham Islands |
+
+> Schedule 4 Part 1: amended, on 15 January 2026, by clause 4(1) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
 
 ### Part 2: Descriptions of areas
 
@@ -775,3 +778,19 @@ The Ngāi Tahu area consists of the area identified as the takiwā of Ngāi Tahu
 > Heading: inserted, on 27 July 2023, by clause 4(3) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
 
 The following map is indicative only, and if there is any inconsistency between the map and the description in clause 14, the description in clause 14 prevails.
+
+### Te Pūhana Ora
+
+> Heading: inserted, on 15 January 2026, by clause 4(2) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+## 15: Description of Rēkohu/Wharekauri/Chatham Islands area
+
+The Rēkohu/Wharekauri/Chatham Islands area consists of the area constituted as The Chatham Islands Territory in section 5 of the Chatham Islands Council Act 1995.
+
+> Schedule 4 clause 15: inserted, on 15 January 2026, by clause 4(2) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+### Map of Rēkohu/Wharekauri/Chatham Islands area
+
+> Heading: inserted, on 15 January 2026, by clause 4(2) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in clause 15, the description in clause 15 prevails.
