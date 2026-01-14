@@ -16,6 +16,8 @@
 
 - **(6)** Neither subsection (1) nor section 17 prohibits any person from completing any sanitary plumbing that the person has lawfully commenced.
 
+- **(6A)** However, subsection (1) does not apply in respect of any sanitary plumbing done in connection with a non-consented small stand-alone dwelling.
+
 - **(7)** A determination under subsection (4)—
 
   - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named places; or
@@ -25,4 +27,5 @@
 ## History
 
 - Section 15(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(6A): inserted, on 15 January 2026, by section 41 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 15(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

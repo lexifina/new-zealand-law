@@ -16,9 +16,12 @@
 
   - **(b)** section 17.
 
+- **(4A)** However, subsection (1) does not apply in respect of any sanitary plumbing done in connection with a non-consented small stand-alone dwelling.
+
 - **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 16(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(4A): inserted, on 15 January 2026, by section 42 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 16(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

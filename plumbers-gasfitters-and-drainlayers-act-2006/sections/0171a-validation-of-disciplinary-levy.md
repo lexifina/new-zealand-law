@@ -8,9 +8,9 @@
 
   - **(a)** Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice 2007 (*Gazette* 2007, p 414):
 
-  - **(b)** Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 2) 2007 (*Gazette* 2007, p 575) as amended by the Corrigendum to the Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 2) 2007 (*Gazette* 2007, p 721):
+  - **(b)** Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 2) 2007 (*Gazette* 2007, p 575) as amended by the Corrigendum to the Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 2) 2007 (*Gazette* 2007, p 721):
 
-  - **(c)** Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 3) 2007 (*Gazette* 2007, p 3635):
+  - **(c)** Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 3) 2007 (*Gazette* 2007, p 3635):
 
   - **(d)** Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 936) as amended by the Amendment to the Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 1675):
 
