@@ -46,6 +46,8 @@
 
   **natural hazard** has the meaning given in section 2(1) of the Resource Management Act 1991
 
+  **non-consented small stand-alone dwelling** has the same meaning as in section 7(1) of the Building Act 2004
+
   **official information**—
 
   - **(a)** means any information held by a local authority; but
@@ -124,6 +126,7 @@
 - Section 2(1) *enactment* paragraph (a)﻿(ii): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *Internet site*: inserted, on 21 March 2019, by section 29(1) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *natural hazard*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) *non-consented small stand-alone dwelling*: inserted, on 15 January 2026, by section 36 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

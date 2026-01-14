@@ -16,7 +16,7 @@ Fish and game councils
 
 Provincial Patriotic Councils
 
-Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978
+> Schedule 2 Part 1: editorial change made by the PCO, on 12 March 2026, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).
 
 > Schedule 2 Part 1: amended, on 22 October 2025, by section 43 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 

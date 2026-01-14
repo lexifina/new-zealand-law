@@ -46,6 +46,8 @@
 
   - **(d)** information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the Building Act 2004, or any other Act):
 
+  - **(daa)** information relating to non-consented small stand-alone dwellings:
+
   - **(da)** the information required to be provided to a territorial authority under section 362T(2) of the Building Act 2004:
 
   - **(e)** information concerning any certificate issued by a building certifier pursuant to the Building Act 1991 or the Building Act 2004:
@@ -80,6 +82,7 @@
 - Section 44A(2)﻿(ca): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 44A(2)﻿(cb): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)﻿(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 44A(2)﻿(daa): inserted, on 15 January 2026, by section 37 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 44A(2)﻿(da): inserted, on 28 November 2013, by section 77 of the Building Amendment Act 2013 (2013 No 100).
 - Section 44A(2)﻿(e): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 44A(2)﻿(ea): inserted, on 1 April 2007, by section 127(5) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
