@@ -13,4 +13,8 @@
 > Guidance note
 >
 > Section 94 provides for the Disputes Tribunal’s jurisdiction under this section.
-> In particular, the Disputes Tribunal may hear and determine an application for compensation only if the amount claimed does not exceed $30,000.
+> In particular, the Disputes Tribunal may hear and determine an application for compensation only if the amount claimed does not exceed $60,000.
+
+## History
+
+- Section 78 guidance note: amended, on 24 January 2026, by section 10 of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
