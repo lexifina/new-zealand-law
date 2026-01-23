@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Disputes Tribunal Amendment Act 2025 (2025 No 60):
+Part 1
+
 Customer and Product Data Act 2025 (2025 No 14): section 148
 
 Civil Aviation Act 2023 (2023 No 10): section 486

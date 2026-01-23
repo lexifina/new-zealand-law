@@ -70,17 +70,17 @@
 
 - **(5)** The monetary restrictions that apply for the purposes of subsection (4) are as follows:
 
-  - **(a)** an order under subsection (1)﻿(a) or under section 47(3)﻿(b) shall not require payment of money exceeding $30,000:
+  - **(a)** an order under subsection (1)﻿(a) or under section 47(3)﻿(b) shall not require payment of money exceeding $60,000:
 
-  - **(b)** a declaration under subsection (1)﻿(b) shall not relate to a claim or demand exceeding $30,000:
+  - **(b)** a declaration under subsection (1)﻿(b) shall not relate to a claim or demand exceeding $60,000:
 
-  - **(c)** an order under subsection (1)﻿(c) shall not relate to any property exceeding $30,000 in value:
+  - **(c)** an order under subsection (1)﻿(c) shall not relate to any property exceeding $60,000 in value:
 
-  - **(d)** the work to be done or matters to be attended to under a work order shall not exceed $30,000 in value:
+  - **(d)** the work to be done or matters to be attended to under a work order shall not exceed $60,000 in value:
 
-  - **(e)** an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $30,000.
+  - **(e)** an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $60,000.
 
-- **(6)** Except as provided in subsection (3), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $30,000, and every order so made contrary to this subsection shall be entirely of no effect.
+- **(6)** Except as provided in subsection (3), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $60,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
 - **(7)**
 
@@ -104,13 +104,13 @@
 - Section 19(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 19(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 19(5): amended, on 29 October 2019, by section 40(2)﻿(a) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)﻿(a): amended, on 29 October 2019, by section 40(2)﻿(b) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)﻿(b): amended, on 29 October 2019, by section 40(2)﻿(b) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)﻿(c): amended, on 29 October 2019, by section 40(2)﻿(b) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)﻿(d): amended, on 29 October 2019, by section 40(2)﻿(b) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)﻿(e): amended, on 29 October 2019, by section 40(2)﻿(b) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)﻿(a): amended, on 24 January 2026, by section 6(1) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)﻿(b): amended, on 24 January 2026, by section 6(1) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)﻿(c): amended, on 24 January 2026, by section 6(1) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)﻿(d): amended, on 24 January 2026, by section 6(1) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)﻿(e): amended, on 24 January 2026, by section 6(1) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(6): amended, on 24 January 2026, by section 6(2) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 19(6): amended, on 29 October 2019, by section 40(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(6): amended, on 29 October 2019, by section 40(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 19(7): repealed, on 29 October 2019, by section 40(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
