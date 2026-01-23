@@ -10,15 +10,15 @@
 
   - **(a)** make an order under section 24(2)﻿(a)—
 
-    - **(i)** requiring a person to pay an amount exceeding $30,000:
+    - **(i)** requiring a person to pay an amount exceeding $60,000:
 
-    - **(ii)** requiring a person to incur any expense that exceeds $30,000:
+    - **(ii)** requiring a person to incur any expense that exceeds $60,000:
 
-    - **(iii)** declaring a person not liable to another for an amount exceeding $30,000:
+    - **(iii)** declaring a person not liable to another for an amount exceeding $60,000:
 
-    - **(iv)** requiring a person to remove a fence where the value of the fence exceeds $30,000:
+    - **(iv)** requiring a person to remove a fence where the value of the fence exceeds $60,000:
 
-  - **(b)** enter judgment under section 24(2)﻿(b) for an amount exceeding $30,000—
+  - **(b)** enter judgment under section 24(2)﻿(b) for an amount exceeding $60,000—
 
   and an order or judgment of the Tribunal that exceeds any such restriction shall be entirely of no effect.
 
@@ -31,9 +31,9 @@
 - Section 24A(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 24A(2): amended, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 24A(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 24A(2)﻿(a)﻿(i): amended, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)﻿(a)﻿(ii): amended, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)﻿(a)﻿(iii): amended, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)﻿(a)﻿(iv): amended, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)﻿(b): amended, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(2)﻿(a)﻿(i): amended, on 24 January 2026, by section 10 of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)﻿(a)﻿(ii): amended, on 24 January 2026, by section 10 of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)﻿(a)﻿(iii): amended, on 24 January 2026, by section 10 of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)﻿(a)﻿(iv): amended, on 24 January 2026, by section 10 of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)﻿(b): amended, on 24 January 2026, by section 10 of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 24A(3): repealed, on 29 October 2019, by section 340(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
