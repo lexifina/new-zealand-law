@@ -6,7 +6,7 @@ The code of practice must specify minimum requirements to be given effect to in 
 
 ## 1: Staffing of retirement village
 
-The matters that must be addressed in the code of practice area—
+The matters that must be addressed in the code of practice are—
 
 - **(a)** the qualifications and experience of staff at each retirement village:
 
