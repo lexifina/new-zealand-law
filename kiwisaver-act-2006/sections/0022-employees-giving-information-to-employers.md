@@ -12,6 +12,8 @@
 
     - **(i)** notify his or her employer of their KiwiSaver status; or
 
+    - **(ia)** give or show to his or her employer a copy of a notice given by the Commissioner under section 101N that grants a rate reduction that has not yet ended; or
+
     - **(ii)** give or show to his or her employer a copy of a notice given by the Commissioner under section 105 that grants a savings suspension that has not yet ended; or
 
     - **(iii)** give his or her employer a non-deduction notice.
@@ -26,6 +28,7 @@
 - Section 22(1)﻿(a): replaced, on 1 April 2020, by section 7 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)﻿(ab): inserted, on 1 April 2020, by section 7 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)﻿(c)﻿(i): replaced, on 1 April 2019, by section 376(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 22(1)﻿(c)﻿(ia): inserted, on 1 February 2026, by section 19 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(1)﻿(c)﻿(ii): amended (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(1)﻿(c)﻿(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

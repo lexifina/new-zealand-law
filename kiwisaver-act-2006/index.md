@@ -239,6 +239,35 @@
 - [Section 101J: Failure to pay: Commissioner](sections/0101j-failure-to-pay-commissioner.md) *(repealed)*
 - [Section 101K: Recovered amounts](sections/0101k-recovered-amounts.md) *(repealed)*
 
+#### Subpart 3B: Rate reduction
+
+> Subpart 3B: inserted, on 1 February 2026, by section 23 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+> Heading: inserted, on 1 February 2026, by section 23 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+> Heading: inserted, on 1 February 2026, by section 23 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+> Heading: inserted, on 1 February 2026, by section 23 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+
+*Applications for rate reduction*
+
+- [Section 101L: How to apply for rate reduction](sections/0101l-how-to-apply-for-rate-reduction.md)
+- [Section 101M: Grant of rate reduction](sections/0101m-grant-of-rate-reduction.md)
+- [Section 101N: Commissioner must give notice of grant of rate reduction](sections/0101n-commissioner-must-give-notice-of-grant-of-rate-reduction.md)
+- [Section 101O: Deductions at specified rate](sections/0101o-deductions-at-specified-rate.md)
+
+*End of rate reduction*
+
+- [Section 101P: Commissioner must give notice before rate reduction ends](sections/0101p-commissioner-must-give-notice-before-rate-reduction-ends.md)
+- [Section 101Q: Commissioner must give notice to employer of end of rate reduction](sections/0101q-commissioner-must-give-notice-to-employer-of-end-of-rate-reduction.md)
+- [Section 101R: Deductions at applicable rate](sections/0101r-deductions-at-applicable-rate.md)
+
+*Revocations and refunds*
+
+- [Section 101S: Revocation of rate reduction](sections/0101s-revocation-of-rate-reduction.md)
+- [Section 101T: Refund if person cannot comply](sections/0101t-refund-if-person-cannot-comply.md)
+
 #### Subpart 4: Savings suspension
 
 > Part 3 subpart 4 heading: replaced, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

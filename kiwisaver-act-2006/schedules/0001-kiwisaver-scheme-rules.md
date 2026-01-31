@@ -637,6 +637,12 @@ An employee member may, at any time, take a savings suspension in accordance wit
 
 > Schedule 1 clause 15: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
+## 15B: Rate reduction
+
+An employee member may, at any time, take a rate reduction in accordance with subpart 3B of Part 3.
+
+> Schedule 1 clause 15B: inserted, on 1 February 2026, by section 26 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
 ## 16: Transfer of members
 
 - **(1)** A member may, at any time during that person’s membership of a KiwiSaver scheme, on application to the manager, apply to have the manager transfer the member’s accumulation to another KiwiSaver scheme.

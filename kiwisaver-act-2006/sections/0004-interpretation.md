@@ -256,6 +256,8 @@
 
   - **(c)** a superannuation scheme constituted outside New Zealand that is a qualifying recognised overseas pension scheme for the purposes of the Finance Act 2004 (UK)
 
+  **rate reduction**, for a person, means a period on or after 1 April 2026 for which the deduction of contributions is to be made from their salary or wages at the rate set out in section 64(1)﻿(c) in accordance with subpart 3B of Part 3
+
   **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2 of the Financial Markets Conduct Act 2013
 
   **restricted scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
@@ -389,6 +391,7 @@
 - Section 4(1) *promoter*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *QROPS*: inserted, on 1 April 2025, by section 242(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) *QROPS accumulation*: inserted, on 1 April 2025, by section 242(5) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 4(1) *rate reduction*: inserted, on 1 February 2026, by section 18 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 4(1) *register of managed investment schemes*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *registered superannuation scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *related company*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
