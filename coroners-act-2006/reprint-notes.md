@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85):
+Part 2 Subpart 2
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 9
 

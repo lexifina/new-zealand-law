@@ -10,6 +10,14 @@
 
   - **(b)** in any manner the coroner may direct.
 
-- **(4)** The appointment of a specialist adviser ends when the coroner conducting the inquiry concerned completes and signs a certificate of findings in relation to the death concerned.
+- **(4)** The appointment of a specialist adviser ends when—
+
+  - **(a)** the coroner conducting the inquiry concerned closes the inquiry under section 65A; or
+
+  - **(b)** the coroner conducting the inquiry concerned completes and signs a certificate of findings in relation to the death concerned.
 
 - **(5)** Advice given by a specialist adviser may be given any weight the coroner thinks fit.
+
+## History
+
+- Section 83(4): replaced, on 1 February 2026, by section 21 of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).

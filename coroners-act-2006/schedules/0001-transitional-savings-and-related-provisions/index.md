@@ -22,6 +22,12 @@
 - [Clause 6: Interpretation for this Part](0006-interpretation-for-this-part.md)
 - [Clause 7: Continuation of section 77 if coroner has given notice before commencement date](0007-continuation-of-section-77-if-coroner-has-given-notice-before-commence.md)
 
+### Part 3: Provision relating to Judicature (Timeliness) Legislation Amendment Act 2025
+
+> Schedule 1 Part 3: inserted, on 1 February 2026, by section 25(a) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+- [Clause 8: Application of section 65A to inquiries opened before, on, or after commencement date](0008-application-of-section-65a-to-inquiries-opened-before-on-or-after-comm.md)
+
 ## History
 
 - Schedule 1: replaced, on 21 July 2016, by section 74 of the Coroners Amendment Act 2016 (2016 No 29).

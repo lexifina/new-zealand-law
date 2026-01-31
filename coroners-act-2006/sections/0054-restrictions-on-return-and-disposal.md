@@ -6,4 +6,4 @@
 
   - **(a)** the coroner has first confirmed in writing that the return or disposal (as the case requires) of the part or sample appears unlikely to prejudice the prevention, detection, investigation, prosecution, and punishment of criminal offences relating to the death concerned or its circumstances; and
 
-  - **(b)** the return or disposal is otherwise lawful.
+  - **(b)** the return or disposal is otherwise lawful; and

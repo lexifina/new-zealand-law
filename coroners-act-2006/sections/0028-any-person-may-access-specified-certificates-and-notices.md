@@ -4,6 +4,8 @@
 
   - **(a)** a notice under section 64 of a coroner's decision not to open an inquiry; or
 
+  - **(aa)** a notice under section 65A(5) of a coroner’s decision to close an inquiry that the coroner has opened; or
+
   - **(b)** a notice under section 70(4) of a coroner's decision not to open or resume a postponed or adjourned inquiry; or
 
   - **(c)** a certificate under section 93 of a coroner's interim findings in relation to a death (which includes a written statement of the reasons for those findings); or
@@ -22,4 +24,5 @@
 
 ## History
 
+- Section 28(1)﻿(aa): inserted, on 1 February 2026, by section 18 of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 - Section 28(2): amended, on 21 July 2016, by section 21 of the Coroners Amendment Act 2016 (2016 No 29).

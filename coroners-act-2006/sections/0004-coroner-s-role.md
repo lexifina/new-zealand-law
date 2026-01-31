@@ -16,7 +16,7 @@
 
     - **(ii)** to determine related matters such as whether to prohibit the making public of evidence and whether to authorise the making public of certain particulars of deaths suspected or found to be self-inflicted deaths; and
 
-    - **(iii)** on completing it, to complete and sign a certificate of findings in relation to the death; and
+    - **(iii)** to complete and sign a certificate of findings in relation to the death (if the inquiry is completed and not earlier closed); and
 
   - **(f)** to give members and representatives of the immediate family of the person who is, or of a person who is suspected to be, the dead person concerned, and certain others, notice of significant matters in the carrying out of the duties and processes required by law to be performed or followed in relation to the death.
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section 4(1)﻿(e)﻿(iii): replaced, on 1 February 2026, by section 16 of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 - Section 4(2)﻿(b): amended, on 21 July 2016, by section 5 of the Coroners Amendment Act 2016 (2016 No 29).

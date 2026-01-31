@@ -111,6 +111,7 @@
 - [Section 63: Decision whether to open and conduct inquiry](sections/0063-decision-whether-to-open-and-conduct-inquiry.md)
 - [Section 64: Duties of coroner who decides not to open inquiry](sections/0064-duties-of-coroner-who-decides-not-to-open-inquiry.md)
 - [Section 65: Coroner may decide to open inquiry despite initial decision](sections/0065-coroner-may-decide-to-open-inquiry-despite-initial-decision.md)
+- [Section 65A: Coroner may close inquiry despite initial decision](sections/0065a-coroner-may-close-inquiry-despite-initial-decision.md)
 - [Section 66: Which coroner conducts inquiry](sections/0066-which-coroner-conducts-inquiry.md) *(repealed)*
 - [Section 67: Chief coroner and Secretary to be notified of inquiry](sections/0067-chief-coroner-and-secretary-to-be-notified-of-inquiry.md)
 - [Section 68: Procedure if person charged with offence](sections/0068-procedure-if-person-charged-with-offence.md)
