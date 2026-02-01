@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Gangs (Identified Gangs) Order 2025
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Gangs (Identified Gangs) Order 2024
