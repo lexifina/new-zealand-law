@@ -2,13 +2,13 @@
 
 - **(1)** Where any Maori claims that he or she, or any group of Maoris of which he or she is a member, is or is likely to be prejudicially affected—
 
-  - **(a)** by any ordinance of the General Legislative Council of New Zealand, or any ordinance of the Provincial Legislative Council of New Munster, or any provincial ordinance, or any Act (whether or not still in force), passed at any time on or after 6 February 1840; or
+  - **(a)** by any ordinance of the General Legislative Council of New Zealand, or any ordinance of the Provincial Legislative Council of New Munster, or any provincial ordinance, or any Act (whether or not still in force), passed at any time on or after 6 February 1840; or
 
-  - **(b)** by any regulations, order, proclamation, notice, or other statutory instrument made, issued, or given at any time on or after 6 February 1840 under any ordinance or Act referred to in paragraph (a); or
+  - **(b)** by any regulations, order, proclamation, notice, or other statutory instrument made, issued, or given at any time on or after 6 February 1840 under any ordinance or Act referred to in paragraph (a); or
 
   - **(c)** by any policy or practice (whether or not still in force) adopted by or on behalf of the Crown, or by any policy or practice proposed to be adopted by or on behalf of the Crown; or
 
-  - **(d)** by any act done or omitted at any time on or after 6 February 1840, or proposed to be done or omitted, by or on behalf of the Crown,—
+  - **(d)** by any act done or omitted at any time on or after 6 February 1840, or proposed to be done or omitted, by or on behalf of the Crown,—
 
   and that the ordinance or Act, or the regulations, order, proclamation, notice, or other statutory instrument, or the policy or practice, or the act or omission, was or is inconsistent with the principles of the Treaty, he or she may submit that claim to the Tribunal under this section.
 

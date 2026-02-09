@@ -184,7 +184,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(3)** Subject to subclause (1), the Evidence Act 2006 shall apply to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
 
-> Schedule 2 clause 6(3): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+> Schedule 2 clause 6(3): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 
 ## 7: Right to appear
 
@@ -232,7 +232,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 > Schedule 2 clause 9(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
-> Schedule 2 clause 9(1): amended (with effect on 9 December 1987), on 30 June 1988, by section 6 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9(1): amended (with effect on 9 December 1987), on 30 June 1988, by section 6 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 > Schedule 2 clause 9(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
@@ -248,7 +248,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 The person to whom a claim is referred under clause 9A shall use his or her best endeavours to bring about a settlement of that claim.
 
-> Schedule 2 clause 9B: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9B: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 9C: Settlement of claim referred for mediation
 
@@ -258,7 +258,7 @@ The person to whom a claim is referred under clause 9A shall use his or her best
 
 - **(3)** When the Tribunal has received the terms of settlement, the Tribunal may include those terms in a recommendation under section 6(3).
 
-> Schedule 2 clause 9C: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9C: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 9D: Reference back to Tribunal of unsettled claim
 
@@ -274,7 +274,7 @@ The person to whom a claim is referred under clause 9A shall use his or her best
 
   - **(b)** those matters on which no agreement is reached between the parties.
 
-> Schedule 2 clause 9D: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9D: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 10: Seal of Tribunal
 

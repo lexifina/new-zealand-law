@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ngāti Hāua Claims Settlement Act 2026 (2026 No 2): section 17(2)
+
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): section 16(2)
 
 Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025 (2025 No 24): section 15(2)
@@ -125,7 +127,7 @@ Rongowhakaata Claims Settlement Act 2012 (2012 No 54): section 16
 
 Ngāti Mākino Claims Settlement Act 2012 (2012 No 53): section 12
 
-Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52): section 15
+Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52): section 15
 
 Ngati Porou Claims Settlement Act 2012 (2012 No 31): section 14
 
@@ -173,7 +175,7 @@ Survey Amendment Act 1996 (1996 No 55): section 5
 
 Treaty of Waitangi Amendment Act 1993 (1993 No 92)
 
-Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
+Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 
 Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121): section 40
 
