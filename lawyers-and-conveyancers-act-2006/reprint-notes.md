@@ -82,4 +82,6 @@ Evidence Act 2006 (2006 No 69): section 216
 
 Insolvency Act 2006 (2006 No 55): section 445
 
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 370
+
 Public Finance Act 1989 (1989 No 44): section 65R(3)

@@ -564,13 +564,13 @@
 
 *Transitional provisions relating to Solicitors' Fidelity Guarantee Fund*
 
-- [Section 363: Continuation of Part 9 of Law Practitioners Act 1982](sections/0363-continuation-of-part-9-of-law-practitioners-act-1982.md)
-- [Section 364: Money payable into Solicitors' Fidelity Guarantee Fund](sections/0364-money-payable-into-solicitors-fidelity-guarantee-fund.md)
-- [Section 365: Claims in relation to Solicitors' Fidelity Guarantee Fund](sections/0365-claims-in-relation-to-solicitors-fidelity-guarantee-fund.md)
-- [Section 366: Public notice of last day for making claims](sections/0366-public-notice-of-last-day-for-making-claims.md)
-- [Section 367: Winding up of Solicitors' Fidelity Guarantee Fund](sections/0367-winding-up-of-solicitors-fidelity-guarantee-fund.md)
-- [Section 368: Completion of determination of claim](sections/0368-completion-of-determination-of-claim.md)
-- [Section 369: Application of Solicitors' Fidelity Guarantee Fund on winding up](sections/0369-application-of-solicitors-fidelity-guarantee-fund-on-winding-up.md)
+- [Section 363: Continuation of Part 9 of Law Practitioners Act 1982](sections/0363-continuation-of-part-9-of-law-practitioners-act-1982.md) *(repealed)*
+- [Section 364: Money payable into Solicitors' Fidelity Guarantee Fund](sections/0364-money-payable-into-solicitors-fidelity-guarantee-fund.md) *(repealed)*
+- [Section 365: Claims in relation to Solicitors' Fidelity Guarantee Fund](sections/0365-claims-in-relation-to-solicitors-fidelity-guarantee-fund.md) *(repealed)*
+- [Section 366: Public notice of last day for making claims](sections/0366-public-notice-of-last-day-for-making-claims.md) *(repealed)*
+- [Section 367: Winding up of Solicitors' Fidelity Guarantee Fund](sections/0367-winding-up-of-solicitors-fidelity-guarantee-fund.md) *(repealed)*
+- [Section 368: Completion of determination of claim](sections/0368-completion-of-determination-of-claim.md) *(repealed)*
+- [Section 369: Application of Solicitors' Fidelity Guarantee Fund on winding up](sections/0369-application-of-solicitors-fidelity-guarantee-fund-on-winding-up.md) *(repealed)*
 - [Section 370: Repeal of provisions relating to Solicitors' Fidelity Guarantee Fund](sections/0370-repeal-of-provisions-relating-to-solicitors-fidelity-guarantee-fund.md)
 
 *Transitional provisions relating to barristers and solicitors*
