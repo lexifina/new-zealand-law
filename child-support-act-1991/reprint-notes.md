@@ -23,6 +23,9 @@ See also PCO editorial conventions for consolidations.
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): section 264
 
+Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2):
+Part 2 subpart 2
+
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections 173, 174
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
