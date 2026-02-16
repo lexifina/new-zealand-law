@@ -7,6 +7,7 @@
 - [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Establishment of Family Court](sections/0004-establishment-of-family-court.md)
 - [Section 5: Appointment of Family Court Judges](sections/0005-appointment-of-family-court-judges.md)
@@ -36,6 +37,7 @@
 - [Section 11D: Meaning of vulnerable person](sections/0011d-meaning-of-vulnerable-person.md)
 - [Section 12: Proceedings to be brought and dealt with under Family Court Rules](sections/0012-proceedings-to-be-brought-and-dealt-with-under-family-court-rules.md)
 - [Section 12A: Evidence](sections/0012a-evidence.md)
+- [Section 12B: Restriction on commencing or continuing proceedings under specified Acts in cases of litigant abuse](sections/0012b-restriction-on-commencing-or-continuing-proceedings-under-specified-ac.md)
 - [Section 13: Court may state case for High Court](sections/0013-court-may-state-case-for-high-court.md)
 - [Section 14: Transfer of proceedings to High Court](sections/0014-transfer-of-proceedings-to-high-court.md)
 - [Section 15: District Court may exercise certain jurisdiction](sections/0015-district-court-may-exercise-certain-jurisdiction.md)
@@ -51,5 +53,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Jurisdiction and powers of Family Court Associates](schedules/0002-jurisdiction-and-powers-of-family-court-associates/index.md)
