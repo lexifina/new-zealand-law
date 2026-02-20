@@ -21,12 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Anzac Day Amendment Act 2026
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 6
 
 Holidays Act 2003 (2003 No 129): section 91(1)
-
-Anzac Day Amendment Act 1996 (1996 No 107)
 
 Shop Trading Hours Act Repeal Act 1990 (1990 No 57): section 6(2)
