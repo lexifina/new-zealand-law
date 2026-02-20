@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act binds Crown](sections/0003-act-binds-crown.md)
 - [Section 4: Application](sections/0004-application.md)
 - [Section 5: Jury districts](sections/0005-jury-districts.md)
@@ -94,5 +95,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
 - [Schedule 2: Temporary provisions in respect of COVID-19](schedules/0002-temporary-provisions-in-respect-of-covid-19/index.md)

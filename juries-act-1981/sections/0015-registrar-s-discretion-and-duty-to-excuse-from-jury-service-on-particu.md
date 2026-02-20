@@ -16,7 +16,7 @@
 
   - **(a)** is a practising member of a religious sect or order that holds service as a juror to be incompatible with its tenets; or
 
-  - **(aa)** is of or over the age of 65 years; or
+  - **(aa)** is of or over the age of 72 years; or
 
   - **(b)** has served, or (having been summoned) has attended for service, as a juror at any time within the preceding period of 2 years; or
 
@@ -35,6 +35,6 @@
 - Section 15(1B): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(2): amended, on 29 April 2013, by section 10(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(2)﻿(aa): inserted, on 30 July 2000, by section 9(2) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 15(2)﻿(aa): amended, on 29 April 2013, by section 10(3) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 15(2)﻿(aa): amended, on 21 February 2026, by section 5 of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
 - Section 15(3): replaced, on 29 April 2013, by section 10(4) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(4): amended, on 4 October 2010, by section 12(4) of the Juries Amendment Act 2008 (2008 No 40).

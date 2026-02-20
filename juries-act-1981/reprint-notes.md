@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Juries (Age of Excusal) Amendment Act 2026
+
 Electoral Amendment Act 2025 (2025 No 82): section 141
 
 Statutes Amendment Act 2025 (2025 No 74):
