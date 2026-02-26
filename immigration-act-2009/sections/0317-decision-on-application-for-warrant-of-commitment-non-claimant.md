@@ -1,6 +1,8 @@
-# Section 317: Decision on application for warrant of commitment
+# Section 317: Decision on application for warrant of commitment (non-claimant)
 
-- **(1)** On an application for a warrant of commitment, a District Court Judge—
+- **(1AA)** This section applies to a person who a District Court Judge is satisfied is not a claimant.
+
+- **(1)** On an application for a warrant of commitment in respect of a person to whom this section applies, a District Court Judge—
 
   - **(a)** must, if satisfied on the balance of probabilities that the person is not the person named in the application for the warrant of commitment, order that the person be released from custody immediately:
 
@@ -40,6 +42,9 @@
 
 ## History
 
+- Section 317 heading: amended, on 27 February 2026, by section 38(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(1AA): inserted, on 27 February 2026, by section 38(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(1): amended, on 27 February 2026, by section 38(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 317(1)﻿(b)﻿(ii): amended, on 28 November 2025, by section 38(4) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 317(3): amended, on 28 November 2025, by section 38(5) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 317(5)﻿(d): repealed, on 28 November 2025, by section 38(6) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

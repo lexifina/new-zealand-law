@@ -14,10 +14,11 @@
 
     - **(i)** in the case of a person being detained under a warrant of commitment, to the manager or other person in charge of the prison or premises identified in the warrant; or
 
-    - **(ii)** in the case of a person released on conditions under section 317(1)﻿(b)﻿(ii), 318(3)﻿(b), 323(3), 324A(6)﻿(b), 324D, 324E, or 324F, to the person.
+    - **(ii)** in the case of a person released on conditions under section 317(1)﻿(b)﻿(ii), 317AA, 318(3)﻿(b), 323(3), 324A(6)﻿(b), 324D, 324E, or 324F, to the person.
 
 ## History
 
 - Section 322(1)﻿(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 322(1)﻿(b): amended, on 28 November 2025, by section 43(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 322(2)﻿(b): replaced, on 28 November 2025, by section 43(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 322(2)﻿(b)﻿(ii): amended, on 27 February 2026, by section 43(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

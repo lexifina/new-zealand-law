@@ -46,7 +46,7 @@
 
 - **(7)** An application for a warrant of commitment under subsection (6)﻿(a) must be made under section 316 and determined by a District Court Judge in accordance with subsection (3) of that section.
 
-- **(8)** An application for release on conditions under subsection (6)﻿(b) must be considered having regard to section 317, 318, or 323, as appropriate.
+- **(8)** An application for release on conditions under subsection (6)﻿(b) must be considered having regard to section 317, 317AA, 318, or 323, as appropriate.
 
 - **(9)** If a member of a mass arrival group is dealt with under subsection (6),—
 
@@ -64,4 +64,5 @@
 
 - Section 324A: inserted, on 19 June 2013, by section 14 of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 324A(4A): inserted, on 5 June 2024, by section 13 of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
-- Secrtion 324A(6)﻿(b): amended, on 28 November 2025, by section 46(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324A(6)﻿(b): amended, on 28 November 2025, by section 46(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324A(8): amended, on 27 February 2026, by section 46(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

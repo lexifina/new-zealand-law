@@ -262,7 +262,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the identity of the person is unknown; or
 
-- **(b)** in the circumstances referred to in section 324E(6)﻿(a), the person’s identity has not been established to the satisfaction of a District Court Judge; or
+- **(b)** in the circumstances referred to in sections 317AA(3)﻿(a) and 324E(6)﻿(a), the person’s identity has not been established to the satisfaction of a District Court Judge; or
 
 - **(c)** the person has used false or fraudulently obtained documents, or other deceptive or fraudulent means, to gain entry; or
 
@@ -486,7 +486,7 @@ In this Act, unless the context otherwise requires,—
 
 **warrant of commitment**—
 
-- **(a)** means a warrant of commitment issued under section 317, 318, or 323; and
+- **(a)** means a warrant of commitment issued under section 317, 317AA, 318, or 323; and
 
 - **(b)** includes—
 
@@ -528,6 +528,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *infringement fee*: replaced, on 6 January 2024, by section 13 of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *irregular entry into New Zealand*: inserted, on 28 November 2025, by section 4(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 4 *irregular entry into New Zealand* paragraph (b): amended, on 27 February 2026, by section 4(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(a) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(b) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
@@ -541,3 +542,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *transit passenger*: inserted, on 6 November 2015, by section 4(5) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *transit period*: replaced, on 6 November 2015, by section 4(6) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *warrant of commitment*: replaced, on 19 June 2013, by section 4(2) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 *warrant of commitment* paragraph (a): amended, on 27 February 2026, by section 4(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

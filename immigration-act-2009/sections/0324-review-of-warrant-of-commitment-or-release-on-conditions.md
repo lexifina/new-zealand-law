@@ -34,7 +34,7 @@
 
   - **(b)** was unavailable at the time the warrant of commitment or the decision to release on conditions was made.
 
-- **(6)** An application for a review of a warrant of commitment or release on conditions must be considered having regard to section 317, 318, or 323, as appropriate.
+- **(6)** An application for a review of a warrant of commitment or release on conditions must be considered having regard to section 317, 317AA, 318, or 323, as appropriate.
 
 ## History
 
@@ -42,4 +42,5 @@
 - Section 324(1)﻿(b): amended, on 28 November 2025, by section 45(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(2): amended, on 28 November 2025, by section 45(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(3)﻿(b): amended, on 28 November 2025, by section 45(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324(6): amended, on 27 February 2026, by section 45(4) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(6): amended, on 19 June 2013, by section 13(2) of the Immigration Amendment Act 2013 (2013 No 39).

@@ -577,7 +577,8 @@
 *Warrants of commitment and release on conditions*
 
 - [Section 316: Application for warrant of commitment](sections/0316-application-for-warrant-of-commitment.md)
-- [Section 317: Decision on application for warrant of commitment](sections/0317-decision-on-application-for-warrant-of-commitment.md)
+- [Section 317: Decision on application for warrant of commitment (non-claimant)](sections/0317-decision-on-application-for-warrant-of-commitment-non-claimant.md)
+- [Section 317AA: Decision on application for warrant of commitment (claimant)](sections/0317aa-decision-on-application-for-warrant-of-commitment-claimant.md)
 - [Section 317A: Application for mass arrival warrant](sections/0317a-application-for-mass-arrival-warrant.md)
 - [Section 317AB: Limited period for decision on mass arrival warrant](sections/0317ab-limited-period-for-decision-on-mass-arrival-warrant.md)
 - [Section 317B: Decision on application for mass arrival warrant](sections/0317b-decision-on-application-for-mass-arrival-warrant.md)

@@ -18,9 +18,10 @@ The powers of arrest and detention under this Part may be exercised for the foll
 
   - **(ii)** who is subject to a deportation order under section 163, to deport the person by placing him or her on the first available craft leaving New Zealand:
 
-- **(e)** in the case of a person who has breached residence and reporting requirements agreed under section 315 or conditions imposed under section 324F, to detain the person pending a determination by a District Court Judge under section 317, 318, or 324F.
+- **(e)** in the case of a person who has breached residence and reporting requirements agreed under section 315 or conditions imposed under section 324F, to detain the person pending a determination by a District Court Judge under section 317, 317AA, 318, or 324F.
 
 ## History
 
+- Section 310(e): amended, on 27 February 2026, by section 34(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 310(e): amended, on 28 November 2025, by section 34(1)﻿(a) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 310(e): amended, on 28 November 2025, by section 34(1)﻿(b) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

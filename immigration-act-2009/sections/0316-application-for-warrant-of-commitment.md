@@ -18,4 +18,8 @@
 
   - **(c)** may include any other supporting evidence.
 
-- **(3)** The Judge must determine the application under section 317, 318, or 323, as appropriate.
+- **(3)** The Judge must determine the application under section 317, 317AA, 318, or 323, as appropriate.
+
+## History
+
+- Section 316(3): amended, on 27 February 2026, by section 37 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

@@ -14,11 +14,13 @@
 
   - **(a)** the person is granted a visa and entry permission:
 
-  - **(b)** the expiry of a warrant of commitment issued under section 317 or 318, unless a further warrant of commitment is issued or the person is released on conditions under Part 9 or agrees to residence and reporting requirements under section 315:
+  - **(b)** the expiry of a warrant of commitment issued under section 317, 317AA, or 318, unless a further warrant of commitment is issued or the person is released on conditions under Part 9 or agrees to residence and reporting requirements under section 315:
 
-  - **(c)** in the case of a person detained under a mass arrival warrant issued under section 317B, the expiry of the mass arrival warrant, unless a further warrant of commitment is issued under section 317, 317E, 318, or 323 or the person is released on conditions under Part 9, or agrees to residence and reporting requirements under section 315.
+  - **(c)** in the case of a person detained under a mass arrival warrant issued under section 317B, the expiry of the mass arrival warrant, unless a further warrant of commitment is issued under section 317, 317AA, 317E, 318, or 323 or the person is released on conditions under Part 9, or agrees to residence and reporting requirements under section 315.
 
 ## History
 
 - Section 117(4): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 117(4)﻿(b): amended, on 27 February 2026, by section 17(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 117(4)﻿(c): inserted, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 117(4)﻿(c): amended, on 27 February 2026, by section 17(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

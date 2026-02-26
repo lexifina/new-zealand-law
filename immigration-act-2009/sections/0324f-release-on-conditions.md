@@ -1,6 +1,6 @@
 # Section 324F: Release on conditions
 
-- **(1)** This section applies if a District Court Judge orders a person’s release under section 317(1)﻿(b)﻿(ii), 318(3)﻿(b), 323(3), 324A(6)﻿(b), 324D, or 324E on conditions.
+- **(1)** This section applies if a District Court Judge orders a person’s release under section 317(1)﻿(b)﻿(ii), 317AA(2)﻿(b)﻿(ii), 318(3)﻿(b), 323(3), 324A(6)﻿(b), 324D, or 324E on conditions.
 
 - **(2)** The Judge must impose the following conditions:
 
@@ -67,3 +67,4 @@
 ## History
 
 - Section 324F: inserted, on 28 November 2025, by section 47 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324F(1): amended, on 27 February 2026, by section 50 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
