@@ -60,7 +60,7 @@
 *Criteria*
 
 - [Section 12: Criteria for full registration](sections/0012-criteria-for-full-registration.md) *(repealed)*
-- [Section 13: Board may recognise practical experience in certain cases](sections/0013-board-may-recognise-practical-experience-in-certain-cases.md)
+- [Section 13: Board may recognise practical experience in certain cases](sections/0013-board-may-recognise-practical-experience-in-certain-cases.md) *(repealed)*
 - [Section 14: Criteria for provisional registration](sections/0014-criteria-for-provisional-registration.md)
 - [Section 15: Criteria for temporary registration](sections/0015-criteria-for-temporary-registration.md)
 - [Section 16: Applications by certain people previously registered](sections/0016-applications-by-certain-people-previously-registered.md)
