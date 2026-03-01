@@ -46,12 +46,21 @@
 
 - [Clause 21: References to Housing Restructuring and Tenancy Matters Act 1992](0021-references-to-housing-restructuring-and-tenancy-matters-act-1992.md)
 
-### Part 5: Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+### Part 5: Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
 
-> Schedule 4 Part 5: inserted, on 1 July 2023, by section 67(a) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+> Schedule 4 Part 5: inserted, on 1 July 2023, by section 67(a) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 - [Clause 22: Application of amendments](0022-application-of-amendments.md)
 - [Clause 23: Regulations for transitional and savings purposes](0023-regulations-for-transitional-and-savings-purposes.md)
+
+### Part 6: Provisions relating to Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025
+
+> Schedule 4 Part 6: inserted, on 2 March 2026, by section 26(a) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+- [Clause 24: Meaning of amendments](0024-meaning-of-amendments.md)
+- [Clause 25: Application of amendments: general rule](0025-application-of-amendments-general-rule.md)
+- [Clause 26: How agency must make income-related rent calculation applied for, but not made, before 2 March 2026](0026-how-agency-must-make-income-related-rent-calculation-applied-for-but-n.md)
+- [Clause 27: Application of amendments to reviews of income-related rents begun before 2 March 2026](0027-application-of-amendments-to-reviews-of-income-related-rents-begun-bef.md)
 
 ## History
 

@@ -22,13 +22,13 @@
 
   - **(e)** not making, or making, any other arrangement (for example, one in respect of a qualifying child and that is not a qualifying voluntary agreement (as those terms are defined in section 2(1) of that Act)) that does or may affect whether or what child support is payable in respect of a qualifying child under that Act.
 
-- **(1B)** Subsection (1A) does not apply to, and does not limit the application of section 9 (UCB beneficiaries must apply for formula assessment) of the Child Support Act 1991 to,—
+- **(1B)** Subsection (1A) does not apply to, and does not limit the application of section 9 (UCB beneficiaries must apply for formula assessment) of the Child Support Act 1991 to,—
 
   - **(a)** an applicant for an unsupported child’s benefit; or
 
   - **(b)** the spouse or partner of that applicant; or
 
-  - **(c)** a UCB beneficiary (as defined in section 2(1) of the Child Support Act 1991); or
+  - **(c)** a UCB beneficiary (as defined in section 2(1) of the Child Support Act 1991); or
 
   - **(d)** the spouse or partner of that UCB beneficiary.
 

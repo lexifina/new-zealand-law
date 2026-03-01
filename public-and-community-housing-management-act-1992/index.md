@@ -341,6 +341,7 @@
 - [Section 116: Reviews of income-related rents](sections/0116-reviews-of-income-related-rents.md)
 - [Section 117: Agency may review housing eligibility](sections/0117-agency-may-review-housing-eligibility.md)
 - [Section 118: Agency may review housing needs of tenant](sections/0118-agency-may-review-housing-needs-of-tenant.md)
+- [Section 118A: Discrepancies in information received relevant to income-related rent](sections/0118a-discrepancies-in-information-received-relevant-to-income-related-rent.md)
 
 *Investigations and information-gathering powers*
 

@@ -21,8 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
-Part 2 Subpart 3
+Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27):
+Part 2 subpart 1
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27):
+Part 2 subpart 3
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 

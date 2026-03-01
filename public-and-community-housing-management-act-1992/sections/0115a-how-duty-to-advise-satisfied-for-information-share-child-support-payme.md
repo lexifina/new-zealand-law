@@ -2,7 +2,7 @@
 
 ### How section 115(1), (2), or (3) is satisfied for payment
 
-- **(1)** Section 115(1), (2), or (3) is satisfied for a change in a person’s circumstances that is an information share child support payment made to the person if the payment is disclosed to the agency under an approved information sharing agreement (as defined in section 138 of the Privacy Act 2020) between—
+- **(1)** Section 115(1), (2), or (3) is satisfied for a change in a person’s circumstances that is an information share child support payment made to the person if the payment is disclosed to the agency under an approved information sharing agreement (as defined in section 138 of the Privacy Act 2020) between—
 
   - **(a)** the Inland Revenue Department (as the department responsible for the administration of the Child Support Act 1991); and
 
@@ -48,9 +48,9 @@
 
 - **(4)** In this section, **information share child support payment**—
 
-  - **(a)** has the same meaning as in Schedule 2 of the Social Security Act 2018; and therefore
+  - **(a)** has the same meaning as in Schedule 2 of the Social Security Act 2018; and therefore
 
-  - **(b)** excludes a general provisions child support payment (as that term is defined in Schedule 2 of the Social Security Act 2018).
+  - **(b)** excludes a general provisions child support payment (as that term is defined in Schedule 2 of the Social Security Act 2018).
 
 ## History
 
