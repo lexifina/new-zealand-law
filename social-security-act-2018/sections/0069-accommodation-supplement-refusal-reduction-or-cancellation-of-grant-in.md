@@ -20,6 +20,10 @@
 
 - **(3)** For the period of 12 months after A or A’s spouse or partner receives a specified lump sum payment, subsection (1) does not apply to that specified lump sum payment.
 
+- **(3A)** MSD must refuse to grant an accommodation supplement if MSD is satisfied that it would, if granted, be payable at a rate of zero.
+
+- **(3B)** MSD must cancel an accommodation supplement that has been granted if it has been payable at a rate of zero for 8 consecutive weeks.
+
 - **(4)** This section does not limit MSD’s discretion to refuse to grant, to reduce the rate of, or to cancel an accommodation supplement in accordance with the other provisions of this Act.
 
 - **(5)** In this section, **specified lump sum payment** means—
@@ -33,3 +37,5 @@
 - Section 69(2): replaced, on 26 November 2022, by section 6 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Section 69(2A): inserted, on 26 November 2022, by section 6 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Section 69(2B): inserted, on 26 November 2022, by section 6 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Section 69(3A): inserted, on 2 March 2026, by section 9 of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 69(3B): inserted, on 2 March 2026, by section 9 of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).

@@ -8,11 +8,13 @@ In this Act, unless the context otherwise requires,—
 
 **accommodation costs**—
 
-- **(a)** is defined in section 65(2) for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement); and
+- **(a)** is defined in section 65AAA for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement); and
 
 - **(b)** is defined in section 162 (obligations of young person granted youth support payment) for the purposes of that section; but
 
 - **(c)** is modified, for both of those purposes, by clause 18 of Schedule 3 (how accommodation costs affected by debt insurance payment in relation to mortgage security)
+
+**accommodation income** is defined in clause 7 of Part 7 of Schedule 4 for the purposes of that Part
 
 **action or inaction on MSD’s part**, in section 318, includes the meaning given to it by section 318(3)
 
@@ -20,7 +22,11 @@ In this Act, unless the context otherwise requires,—
 
 **addiction treatment** is defined in section 250(2) for the purposes of section 250(1)
 
+**additional resident** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
+
 **advantage** is defined in section 290(3) for the purposes of section 290
+
+**agency** is defined in clause 8(3) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
 **allowable costs** is defined in section 98 for the purposes of subpart 16 of Part 2 and section 428(2)﻿(c)
 
@@ -68,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in section 90(2) for the purposes of subpart 15 of Part 2 (funeral grants)
 
-**automated electronic system** is defined in section 304A for the purposes of that section
+**automated electronic system** is defined in section 304A for the purposes of that section and section 310E(1)﻿(b)﻿(i)
 
 **bank account** is defined in section 111(2) for the purposes of section 111(1)
 
@@ -137,6 +143,10 @@ In this Act, unless the context otherwise requires,—
 - **(c)** is defined in section 310(3) for the purposes of section 310; and
 
 - **(d)** is defined in clause 13(6) of Schedule 6 for the purposes of clause 13 of Schedule 6
+
+**boarder** is defined in section 65AAA for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement)
+
+**boarding house** is defined in section 65AAA for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement)
 
 **capacity for work** means, in relation to a person, the person’s capacity to engage in employment, as determined having regard to any health condition, injury, or disability the person may have
 
@@ -224,6 +234,8 @@ In this Act, unless the context otherwise requires,—
 
 **contracted service provider** has the same meaning as in section 373(1)
 
+**contributions** is defined in section 65AAA for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement)
+
 **controlled drug**—
 
 - **(a)** is defined in section 152 for the purposes of sections 147 to 152; and
@@ -310,7 +322,7 @@ In this Act, unless the context otherwise requires,—
 
 **disability** is defined in section 84 for the purposes of subpart 14 of Part 2
 
-**disruption**, to an automated electronic system, is defined in section 304A for the purposes of that section
+**disruption**, to an automated electronic system, is defined in section 304A for the purposes of that section and section 310E(1)﻿(b)﻿(i)
 
 **document** means any of the following:
 
@@ -530,6 +542,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in sections 206 and 207, means a hospital operated by Health New Zealand within the meaning of section 4 of the Pae Ora (Healthy Futures) Act 2022
 
+**housing assistance** is defined in section 108A(6) for the purposes of section 108A
+
 **in a relationship**, for a person, means that the person is—
 
 - **(a)** married; or
@@ -569,6 +583,8 @@ In this Act, unless the context otherwise requires,—
 - **(c)** purchasing, for the person, or for a member of the person’s family, goods or services of a kind that are commonly paid for from income; or
 
 - **(d)** enabling the person to make payments that the person is liable to make and that are commonly made from income
+
+**income-related rent** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
 
 **income tax** means income tax under the Income Tax Act 2007
 
@@ -610,6 +626,10 @@ In this Act, unless the context otherwise requires,—
 
 **jobseeker profile** is defined in section 183A(4) for the purposes of sections 183A to 183D
 
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the Kāinga Ora–Homes and Communities Act 2019
+
+**Kāinga Ora housing** is defined in clause 8(3) of Schedule 3 for the purposes of clause 8 of Schedule 3
+
 **lawyer** is defined in clause 4(7) of Schedule 6 for the purposes of clauses 4 and 9 of Schedule 6
 
 **liable parent** has the same meaning as in section 2(1) of the Child Support Act 1991
@@ -638,7 +658,11 @@ In this Act, unless the context otherwise requires,—
 
 **maintenance debt** is defined in clause 49 of Schedule 1 for the purposes of that clause
 
+**mandatory review deadline** is defined in section 310E(2)
+
 **Maori** is defined in section 438(2)﻿(f)﻿(i) for the purposes of section 438(2)﻿(f)
+
+**market rent** is defined in clause 8(3) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -840,11 +864,13 @@ In this Act, unless the context otherwise requires,—
 
 **preferred supply contract** is defined in section 368(6) for the purposes of sections 368 and 370
 
-**premises** is defined in section 66(3) for the purposes of sections 66 and 68
-
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
-**prescribed circumstances** is defined in section 334(5) for the purposes of section 334
+**prescribed circumstances** is defined in—
+
+- **(a)** section 310E(2) for the purposes of section 310E(1)﻿(b)﻿(ii):
+
+- **(b)** section 334(5) for the purposes of section 334
 
 **prescribed health practitioner**, for a provision, means a health practitioner—
 
@@ -904,7 +930,7 @@ In this Act, unless the context otherwise requires,—
 
 **record** is defined in clause 4(4) of Schedule 6 for the purposes of clause 4(3) of Schedule 6
 
-**registered community housing provider** is defined in section 66 for the purposes of that section
+**registered community housing provider** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
 
 **registered school** is defined in regulations made under section 430 for the purposes of sections 131 to 134 (*see also* section 137)
 
@@ -976,7 +1002,7 @@ In this Act, unless the context otherwise requires,—
 
 **service costs**—
 
-- **(a)** is defined in section 65 for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement); and
+- **(a)** is defined in section 65AAA for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement); and
 
 - **(b)** is defined in section 162 (obligations of young person granted youth support payment) for the purposes of that section
 
@@ -984,7 +1010,7 @@ In this Act, unless the context otherwise requires,—
 
 **single** means not in a relationship (as that expression is defined in this schedule)
 
-**social housing** is defined in section 66 for the purposes of that section
+**social housing** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
 
 **social security debt** is defined in section 382 for the purposes of subpart 7 of Part 6
 
@@ -1019,6 +1045,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** is defined in section 198(3) for the purposes of section 198; and
 
 - **(aa)** is defined in section 207(4) for the purposes of section 207; and
+
+- **(ab)** is defined in section 310A for the purposes of subpart 3A of Part 6; and
 
 - **(b)** is defined in section 331 for the purposes of sections 331 to 336
 
@@ -1088,7 +1116,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is entitled to and receiving an orphan’s benefit or an unsupported child’s benefit for the child (including under section 329(b))
 
-**tenant** is defined in section 66(3) for the purposes of sections 66 and 68
+**tenant**—
+
+- **(a)** is defined in section 68(2) for the purposes of section 68; and
+
+- **(b)** is defined in clause 8(3) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
 **third failure**—
 
@@ -1111,6 +1143,8 @@ In this Act, unless the context otherwise requires,—
 **violence** is defined in section 193(2) for the purposes of section 193(1)﻿(c)
 
 **weekly loss of earnings compensation** is defined in section 198(3) for the purposes of section 198
+
+**weekly qualifying accommodation costs** is defined in clause 7 of Part 7 of Schedule 4 for the purposes of that Part
 
 **WFF tax credit** has, in sections 341(3)﻿(b) and 344(3)﻿(c), the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -1246,9 +1280,23 @@ In this Act, unless the context otherwise requires,—
 
 **youth support payment** means a young parent payment or youth payment.
 
+> Schedule 2 *accommodation costs*: amended, on 2 March 2026, by section 13(1) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *accommodation income*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *additional resident*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *agency*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 > Schedule 2 *automated electronic system*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *automated electronic system*: amended, on 2 March 2026, by section 8(1) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
 > Schedule 2 *average ordinary time weekly earnings*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+
+> Schedule 2 *boarder*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *boarding house*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *child support*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
@@ -1266,6 +1314,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *community work experience*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
+> Schedule 2 *contributions*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 > Schedule 2 *COVID-19 income relief payment*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
 
 > Schedule 2 *COVID-19 Income Relief Payment Programme*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
@@ -1277,6 +1327,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *default amount of main benefit payable*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
 > Schedule 2 *disruption*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *disruption*: amended, on 2 March 2026, by section 8(2) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 
 > Schedule 2 *drug-testing obligation*: amended, on 20 October 2025, by section 63(3) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -1296,7 +1348,11 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *hospital* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
+> Schedule 2 *housing assistance*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 > Schedule 2 *incentive payment*: amended, on 22 February 2024, by section 7(2) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+
+> Schedule 2 *income-related rent*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2021, by clause 3(1)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
@@ -1328,9 +1384,17 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *jobseeker profile*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
+> Schedule 2 *Kāinga Ora–Homes and Communities*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *Kāinga Ora housing*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 > Schedule 2 *liable parent*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *main benefit under this Act* or *main benefit*: replaced, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Schedule 2 *mandatory review deadline*: inserted, on 2 March 2026, by section 8(3) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+> Schedule 2 *market rent*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *mixed child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
@@ -1346,11 +1410,15 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *offset child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-> Schedule 2 *prescribed circumstances*: replaced, on 1 July 2025, by section 63(8) of the Social Security Amendment Act 2025 (2025 No 25).
+> Schedule 2 *premises*: repealed, on 2 March 2026, by section 13(3) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *prescribed circumstances*: replaced, on 2 March 2026, by section 8(4) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 
 > Schedule 2 *principal temporary caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 > Schedule 2 *receiving carer*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *registered community housing provider*: replaced, on 2 March 2026, by section 13(4) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1360,11 +1428,17 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *section 252A notice*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
+> Schedule 2 *service costs* paragraph (a): amended, on 2 March 2026, by section 13(5) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *social housing*: replaced, on 2 March 2026, by section 13(6) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 > Schedule 2 *specified abatement exemptions*: inserted, on 26 November 2022, by section 8 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 > Schedule 2 *specified approved information sharing agreement*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *specified benefit* paragraph (aa): inserted, on 9 November 2020, by section 42(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+> Schedule 2 *specified benefit* paragraph (ab): inserted, on 2 March 2026, by section 8(5) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 
 > Schedule 2 *specified person*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
@@ -1378,9 +1452,13 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *temporary OB or UCB caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
+> Schedule 2 *tenant*: replaced, on 2 March 2026, by section 13(7) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 > Schedule 2 *UCB beneficiary*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *upskilling*: inserted, on 20 October 2025, by section 63(6) of the Social Security Amendment Act 2025 (2025 No 25).
+
+> Schedule 2 *weekly qualifying accommodation costs*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *working day* paragraph (a)﻿(i): amended, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 

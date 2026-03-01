@@ -21,6 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Mandatory Reviews) Amendment Act 2025
+
+Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27):
+Part 1
+
 Social Security Amendment Act 2025 (2025 No 25):
 Part 1
 

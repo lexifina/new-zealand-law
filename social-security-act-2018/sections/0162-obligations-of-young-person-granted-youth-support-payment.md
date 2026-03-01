@@ -36,9 +36,13 @@
 
 - **(2)** In this section,—
 
-  **accommodation costs**, in relation to any young person, has the same meaning as in section 65 except that, in relation to a person who is a boarder or lodger in any premises, it means 100% of the amount paid for board or lodging
+  **accommodation costs**, for a young person and a period, has the same meaning as in section 65AAA except that,—
 
-  **service costs** has the same meaning as in section 65.
+  - **(a)** if the person resides at any social housing in relation to which the person is an additional resident, it means 100% of the person’s contributions (as defined in section 65AAA) for the period; and
+
+  - **(b)** if the person is a boarder, it means 100% of the amount paid by the person for the period for board and lodgings at the premises at which they reside
+
+  **service costs** has the same meaning as in section 65AAA.
 
 - **(3)** In this section and in sections 166 and 167,—
 
@@ -57,4 +61,6 @@
 ## History
 
 - Section 162(1)﻿(i)﻿(ii): amended, on 26 May 2025, by section 61 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 162(2) *accommodation costs*: replaced, on 2 March 2026, by section 11(1) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 162(2) *service costs*: amended, on 2 March 2026, by section 11(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 162(3) *full-time course* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

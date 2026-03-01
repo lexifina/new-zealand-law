@@ -1,59 +1,141 @@
 # Clause 8: Income excludes specified benefits, payments, interests acquired, etc
 
-A person’s income excludes the following amounts or payments:
+- **(1)** A person’s income excludes the following amounts or payments:
 
-- **(a)** any benefit, grant, allowance, or concession received by the person under this Act, Part 6 of the Veterans’ Support Act 2014, or Part 1 of the New Zealand Superannuation and Retirement Income Act 2001:
+  - **(a)** any benefit, grant, allowance, or concession received by the person under this Act, Part 6 of the Veterans’ Support Act 2014, or Part 1 of the New Zealand Superannuation and Retirement Income Act 2001:
 
-- **(b)** any pension or allowance (other than weekly income compensation or weekly compensation) under the Veterans’ Support Act 2014 received by any person because of the person’s own disablement:
+  - **(b)** any pension or allowance (other than weekly income compensation or weekly compensation) under the Veterans’ Support Act 2014 received by any person because of the person’s own disablement:
 
-- **(c)** any surviving spouse or partner pension received by the person under section 66 of the Veterans’ Support Act 2014:
+  - **(c)** any surviving spouse or partner pension received by the person under section 66 of the Veterans’ Support Act 2014:
 
-- **(d)** any, or any part of any, pension or other periodical allowance received by any person from the Government of any Commonwealth country (other than New Zealand) that MSD determines is analogous to a pension or allowance specified in paragraph (b) or (c):
+  - **(d)** any, or any part of any, pension or other periodical allowance received by any person from the Government of any Commonwealth country (other than New Zealand) that MSD determines is analogous to a pension or allowance specified in paragraph (b) or (c):
 
-- **(e)** the value of any assistance of a kind approved by MSD provided to the person as a person with a health condition, injury, or disability to obtain or remain in employment:
+  - **(e)** the value of any assistance of a kind approved by MSD provided to the person as a person with a health condition, injury, or disability to obtain or remain in employment:
 
-- **(f)** any money received by the person by way of funeral benefit from any friendly society:
+  - **(f)** any money received by the person by way of funeral benefit from any friendly society:
 
-- **(g)** a participation allowance received by the person:
+  - **(g)** a participation allowance received by the person:
 
-- **(h)** any money paid in respect of any military decoration and received by the person as a recipient of that decoration:
+  - **(h)** any money paid in respect of any military decoration and received by the person as a recipient of that decoration:
 
-- **(i)** any money received by the person by way of an independence allowance under section 54 of the Accident Rehabilitation and Compensation Insurance Act 1992 or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, or any impairment lump sum received under Schedule 1 of the Accident Compensation Act 2001:
+  - **(i)** any money received by the person by way of an independence allowance under section 54 of the Accident Rehabilitation and Compensation Insurance Act 1992 or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, or any impairment lump sum received under Schedule 1 of the Accident Compensation Act 2001:
 
-- **(j)** any money received by the person under the Oranga Tamariki Act 1989 in respect of the care of a child or young person (as those terms are defined in that Act), including financial assistance received by a young person (including a young adult), a caregiver, or other person under section 386AAG or 386B of that Act:
+  - **(j)** any money received by the person under the Oranga Tamariki Act 1989 in respect of the care of a child or young person (as those terms are defined in that Act), including financial assistance received by a young person (including a young adult), a caregiver, or other person under section 386AAG or 386B of that Act:
 
-- **(k)** any income-related rent (within the meaning of the Public and Community Housing Management Act 1992):
+  - **(k)** any income-related rent (within the meaning of the Public and Community Housing Management Act 1992):
 
-- **(l)** any tax credit or amount received by the person under—
+  - **(l)** any tax credit or amount received by the person under—
 
-  - **(i)** subparts MA to MG and MZ of the Income Tax Act 2007; or
+    - **(i)** subparts MA to MG and MZ of the Income Tax Act 2007; or
 
-  - **(ii)** subpart KD of the Income Tax Act 2004; or
+    - **(ii)** subpart KD of the Income Tax Act 2004; or
 
-  - **(iii)** subpart KD of the Income Tax Act 1994; or
+    - **(iii)** subpart KD of the Income Tax Act 1994; or
 
-  - **(iv)** Part 11A of the Income Tax Act 1976:
+    - **(iv)** Part 11A of the Income Tax Act 1976:
 
-- **(m)** child support that is an interest acquired by the person, for example,—
+  - **(m)** child support that is an interest acquired by the person, for example,—
 
-  - **(i)** an interest acquired that is an offset child support payment; or
+    - **(i)** an interest acquired that is an offset child support payment; or
 
-  - **(ii)** an interest acquired by way of child support debt recovery by reduced further payments of child support:
+    - **(ii)** an interest acquired by way of child support debt recovery by reduced further payments of child support:
 
-- **(n)** a child support deduction for a receiving carer who is a UCB beneficiary:
+  - **(n)** a child support deduction for a receiving carer who is a UCB beneficiary:
 
-- **(na)** a child support excess payment (which includes, without limitation, a mixed child support payment):
+  - **(na)** a child support excess payment (which includes, without limitation, a mixed child support payment):
 
-- **(o)** any amount of output tax charged in respect of a supply of goods and services made by that person:
+  - **(o)** any amount of output tax charged in respect of a supply of goods and services made by that person:
 
-- **(p)** any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person.
+  - **(p)** any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person:
+
+  - **(q)** if the person is an applicable person (as defined in section 2(1) of the Public and Community Housing Management Act 1992) in relation to any social housing,—
+
+    - **(i)** 38% of the value of any goods or services provided or paid for—
+
+      - **(A)** by an additional resident; and
+
+      - **(B)** for any 1 or more of the reasons set out in paragraphs (a) to (c) of the definition of contributions in section 2(1) of the Public and Community Housing Management Act 1992:
+
+    - **(ii)** 38% of any payment made to the person—
+
+      - **(A)** by an additional resident; and
+
+      - **(B)** for any 1 or more of the reasons set out in paragraphs (a) to (c) of the definition of contributions in section 2(1) of the Public and Community Housing Management Act 1992:
+
+  - **(r)** 38% of any amount that—
+
+    - **(i)** is received by the person from a boarder (as defined in section 65AAA) for board and lodgings at the premises at which the person resides; and
+
+    - **(ii)** is not derived by the person from a business carried on by the person.
+
+- **(2)** In addition, the income of a person who has accommodation income for a period excludes the person’s accommodation income for the period to the extent that it does not exceed,—
+
+  - **(a)** if the person resides at any social housing and is not an additional resident in relation to that housing, the market rent for that housing for the period; or
+
+  - **(b)** in any other case, the amount calculated in accordance with the following formula:
+
+> a × (1 − ((b + c + d) ÷ e))
+
+    where—
+
+    - **(a)** is the person’s accommodation costs for the period
+
+    - **(b)** is,—
+
+      - **(i)** if the person does not use any separately identifiable part of the premises at which they reside primarily for business purposes during the period, zero; or
+
+      - **(ii)** if paragraph (i) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that the person uses primarily for business purposes during the period
+
+    - **(c)** is,—
+
+      - **(i)** if, during the period, the person does not let any self-contained part of the premises at which they reside to another person or other persons who reside at those premises, zero; or
+
+      - **(ii)** if paragraph (i) does not apply, the sum of the areas of each self-contained part of the premises at which the person resides that, during the period, the person lets to another person or other persons who reside at those premises
+
+    - **(d)** is,—
+
+      - **(i)** if, during the period, the person does not let any separately identifiable part of the premises at which they reside to another person or other persons who do not reside at those premises, zero; or
+
+      - **(ii)** if paragraph (i) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that, during the period, the person lets to another person or other persons who do not reside at those premises
+
+    - **(e)** is the total area of the premises at which the person resides.
+
+- **(3)** In this clause,—
+
+  **accommodation costs** has the meaning given to it by section 65AAA
+
+  **accommodation income** has the meaning given to it by clause 7 of Part 7 of Schedule 4
+
+  **agency** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
+
+  **Kāinga Ora housing** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
+
+  **market rent**,—
+
+  - **(a)** for Kāinga Ora housing and for a period, means the rent notified to the agency by Kāinga Ora–Homes and Communities—
+
+    - **(i)** as being the market rent for that housing; and
+
+    - **(ii)** most recently before the agency last calculated or reviewed an income-related rent for a tenant of that housing before the start of the period:
+
+  - **(b)** for housing provided by a registered community housing provider and for a period, means the rent notified to the agency by the provider—
+
+    - **(i)** as being the market rent for that housing; and
+
+    - **(ii)** most recently before the agency last calculated or reviewed an income-related rent for a tenant of that housing before the start of the period
+
+  **tenant** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992.
 
 ## History
 
 - Schedule 3 clause 8 heading: replaced, on 1 July 2023, by section 40(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8: amended, on 1 July 2023, by section 40(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8(a): amended, on 11 February 2021, by clause 80(3) of Schedule 1.
-- Schedule 3 clause 8(k): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Schedule 3 clause 8(m): replaced, on 1 July 2023, by section 40(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8(n): replaced, on 1 July 2023, by section 40(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8(na): inserted, on 1 July 2023, by section 40(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1): amended, on 1 July 2023, by section 40(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)﻿(a): amended, on 11 February 2021, by clause 80(3) of Schedule 1.
+- Schedule 3 clause 8(1)﻿(k): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Schedule 3 clause 8(1)﻿(m): replaced, on 1 July 2023, by section 40(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)﻿(n): replaced, on 1 July 2023, by section 40(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)﻿(na): inserted, on 1 July 2023, by section 40(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)﻿(q): inserted, on 2 March 2026, by section 14(1) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 3 clause 8(1)﻿(r): inserted, on 2 March 2026, by section 14(1) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 3 clause 8(2): inserted, on 2 March 2026, by section 14(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 3 clause 8(3): inserted, on 2 March 2026, by section 14(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).

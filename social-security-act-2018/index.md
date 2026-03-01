@@ -111,9 +111,10 @@
 
 #### Subpart 10: Accommodation supplement
 
-- [Section 65: Accommodation supplement: discretionary grant](sections/0065-accommodation-supplement-discretionary-grant.md)
-- [Section 66: Social housing exclusion](sections/0066-social-housing-exclusion.md)
-- [Section 67: Other funding exclusion](sections/0067-other-funding-exclusion.md)
+- [Section 65AAA: Accommodation supplement: interpretation](sections/0065aaa-accommodation-supplement-interpretation.md)
+- [Section 65: Accommodation supplement: requirements](sections/0065-accommodation-supplement-requirements.md)
+- [Section 66: Accommodation supplement: social housing exclusion](sections/0066-accommodation-supplement-social-housing-exclusion.md)
+- [Section 67: Accommodation supplement: other funding exclusion](sections/0067-accommodation-supplement-other-funding-exclusion.md)
 - [Section 68: Accommodation supplement: special rules for joint tenants who are in relationship](sections/0068-accommodation-supplement-special-rules-for-joint-tenants-who-are-in-re.md)
 - [Section 69: Accommodation supplement: refusal, reduction, or cancellation of grant in certain circumstances](sections/0069-accommodation-supplement-refusal-reduction-or-cancellation-of-grant-in.md)
 
@@ -188,6 +189,8 @@
 
 #### Subpart 2: MSD’s obligations
 
+> Heading: inserted, on 2 March 2026, by section 10 of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
 
 *Steps to make people affected aware of their obligations, etc*
 
@@ -200,6 +203,10 @@
 *Steps to assist compliance with overseas pensions obligations*
 
 - [Section 108: MSD must assist in relation to obtaining overseas pension, etc](sections/0108-msd-must-assist-in-relation-to-obtaining-overseas-pension-etc.md)
+
+*Obligations in relation to discrepancies in information received*
+
+- [Section 108A: Obligations in relation to discrepancies in information received relevant to housing assistance](sections/0108a-obligations-in-relation-to-discrepancies-in-information-received-relev.md)
 
 #### Subpart 3: Beneficiaries’ obligations
 
@@ -651,6 +658,19 @@
 - [Section 309: Termination of winter energy payment](sections/0309-termination-of-winter-energy-payment.md)
 - [Section 310: Certain benefits granted, or granted at rate, not taking into account certain insurance payments](sections/0310-certain-benefits-granted-or-granted-at-rate-not-taking-into-account-ce.md)
 
+#### Subpart 3A: Mandatory reviews
+
+> Subpart 3A: inserted, on 2 March 2026, by section 4 of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+- [Section 310A: Meaning of specified benefit](sections/0310a-meaning-of-specified-benefit.md)
+- [Section 310B: MSD must review eligibility for, and rate of, specified benefits](sections/0310b-msd-must-review-eligibility-for-and-rate-of-specified-benefits.md)
+- [Section 310C: Information for mandatory reviews of specified benefits](sections/0310c-information-for-mandatory-reviews-of-specified-benefits.md)
+- [Section 310D: MSD must notify or advise beneficiaries](sections/0310d-msd-must-notify-or-advise-beneficiaries.md)
+- [Section 310E: Exceptions to requirement to review specified benefits](sections/0310e-exceptions-to-requirement-to-review-specified-benefits.md)
+- [Section 310F: Exemption from mandatory review](sections/0310f-exemption-from-mandatory-review.md)
+- [Section 310G: When MSD must review specified benefit that was suspended or otherwise not payable at mandatory review deadline](sections/0310g-when-msd-must-review-specified-benefit-that-was-suspended-or-otherwise.md)
+- [Section 310H: Application of certain provisions in subpart 3 of this Part to this subpart](sections/0310h-application-of-certain-provisions-in-subpart-3-of-this-part-to-this-su.md)
+
 #### Subpart 4: Commencement, stand downs, ending, and expiry and regrant
 
 > Heading: amended, on 26 May 2025, by section 45 of the Social Security Amendment Act 2025 (2025 No 25).
@@ -925,6 +945,7 @@
 - [Section 436: Regulations: factors affecting benefits: absence from New Zealand](sections/0436-regulations-factors-affecting-benefits-absence-from-new-zealand.md)
 - [Section 437: Regulations: issue and use of entitlement cards](sections/0437-regulations-issue-and-use-of-entitlement-cards.md)
 - [Section 438: Regulations: application for benefit: making of, help with, lapse, and deemed receipt](sections/0438-regulations-application-for-benefit-making-of-help-with-lapse-and-deem.md)
+- [Section 438A: Regulations: requirement regarding specified benefits](sections/0438a-regulations-requirement-regarding-specified-benefits.md)
 - [Section 439: Regulations: certain benefits granted, or granted at rate, not taking into account certain insurance payments](sections/0439-regulations-certain-benefits-granted-or-granted-at-rate-not-taking-int.md)
 - [Section 440: Regulations: exemptions from, and calculation of, stand down](sections/0440-regulations-exemptions-from-and-calculation-of-stand-down.md)
 - [Section 441: Regulations: expiry and regrant of specified benefits](sections/0441-regulations-expiry-and-regrant-of-specified-benefits.md)

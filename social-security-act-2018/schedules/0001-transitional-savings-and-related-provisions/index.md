@@ -193,3 +193,19 @@
 - [Clause 101: Application of amendments relating to obligations failures](0101-application-of-amendments-relating-to-obligations-failures.md)
 - [Clause 102: Application of amendments about work gap eligibility for, and expiry and regrant of, jobseeker support or other specified benefits](0102-application-of-amendments-about-work-gap-eligibility-for-and-expiry-an.md)
 - [Clause 103: Regulations for transitional and savings purposes](0103-regulations-for-transitional-and-savings-purposes.md)
+
+### Part 11: Provisions relating to Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025
+
+> Schedule 1 Part 11: inserted, on 2 March 2026, by section 12(a) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+- [Clause 104: How MSD must decide accommodation supplement application made, but not decided, before 2 March 2026](0104-how-msd-must-decide-accommodation-supplement-application-made-but-not.md)
+- [Clause 105: Transitional provision for persons granted benefit or other assistance before 2 March 2026](0105-transitional-provision-for-persons-granted-benefit-or-other-assistance.md)
+
+### Part 12: Provisions relating to Social Security (Mandatory Reviews) Amendment Act 2025
+
+> Schedule 1 Part 12: inserted, on 2 March 2026, by section 7 of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+- [Clause 106: Interpretation](0106-interpretation.md)
+- [Clause 107: First mandatory review date for specified benefit granted and commences before commencement date](0107-first-mandatory-review-date-for-specified-benefit-granted-and-commence.md)
+- [Clause 108: First mandatory review date for specified benefit granted but not commenced before commencement date](0108-first-mandatory-review-date-for-specified-benefit-granted-but-not-comm.md)
+- [Clause 109: First mandatory review date if clauses 107 and 108 both apply](0109-first-mandatory-review-date-if-clauses-107-and-108-both-apply.md)
