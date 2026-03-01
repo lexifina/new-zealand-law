@@ -1,6 +1,6 @@
 # Section 6: Interpretation: references to, and using as guide, old law
 
-- **(1)** A reference in an enactment or a document to all or any of the provisions of sections 69FA and 132D, Part 4, and Schedules 27 and 30 of the Social Security Act 1964 (the **former enactments**) is to be interpreted as a reference to, or to the corresponding provisions of, this Act and Schedules 2 and 3, to the extent necessary to reflect sensibly the intent of the enactment or document.
+- **(1)** A reference in an enactment or a document to all or any of the provisions of sections 69FA and 132D, Part 4, and Schedules 27 and 30 of the Social Security Act 1964 (the **former enactments**) is to be interpreted as a reference to, or to the corresponding provisions of, this Act and Schedules 2 and 3, to the extent necessary to reflect sensibly the intent of the enactment or document.
 
 - **(2)** Subsection (1) is subject to the consequential amendments in Schedule 10 of the Social Security Act 2018.
 

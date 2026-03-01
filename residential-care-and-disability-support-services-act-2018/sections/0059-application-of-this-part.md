@@ -18,7 +18,7 @@
 
   - **(b)** of a kind that are funded under the Pae Ora (Healthy Futures) Act 2022.
 
-- **(3)** For the purposes of this Part and Schedules 1 and 3,—
+- **(3)** For the purposes of this Part and Schedules 1 and 3,—
 
   **child** means a single person under the age of 18 years, other than a person who is—
 

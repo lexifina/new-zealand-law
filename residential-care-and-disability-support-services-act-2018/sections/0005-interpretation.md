@@ -2,7 +2,7 @@
 
 In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
-**accommodation costs** has the same meaning as in section 65 of the Social Security Act 2018
+**accommodation costs** has the same meaning as in section 65AAA of the Social Security Act 2018
 
 **applicable asset threshold** means the applicable asset threshold (which is the value of assets that is applied to determine whether a resident assessed as requiring care must use the resident’s assets to pay the maximum contribution towards the cost of LTR contracted care provided to the resident) set out in Part 1 of Schedule 2
 
@@ -24,7 +24,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 **date of means assessment** has the meaning given in section 52
 
-**de facto partner** and **de facto relationship** have the meanings given to them by sections 29 and 29A of the Interpretation Act 1999
+**de facto partner** and **de facto relationship** have the meanings given to them by sections 29 and 29A of the Interpretation Act 1999
 
 **dependent child** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
@@ -98,6 +98,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *accommodation costs*: amended, on 2 March 2026, by section 17 of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 5 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *funder*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

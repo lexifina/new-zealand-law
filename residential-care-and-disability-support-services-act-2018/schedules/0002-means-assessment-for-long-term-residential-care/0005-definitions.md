@@ -40,6 +40,6 @@ but does not include the following:
 
 ## History
 
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2025, by regulation 4(3)﻿(a) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2025, by regulation 4(3)﻿(b) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2025, by regulation 4(3)﻿(c) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2025, by regulation 4(3)﻿(a) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2025, by regulation 4(3)﻿(b) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2025, by regulation 4(3)﻿(c) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).

@@ -30,7 +30,7 @@
 
   - **(b)** is not an amount specified in regulations made under section 74(1)﻿(l).
 
-- **(2)** For the purposes of this Part and Schedules 1 and 3,—
+- **(2)** For the purposes of this Part and Schedules 1 and 3,—
 
   - **(a)** the following are taken to be income of $1 per week:
 

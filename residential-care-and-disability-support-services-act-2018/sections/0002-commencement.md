@@ -6,7 +6,7 @@
 
 - **(3)** A power that is conferred by those specified provisions, and that is exercised on or after the day after the date on which this Act receives the Royal assent and before 26 November 2018, may be exercised only with effect on or after 26 November 2018.
 
-- **(4)** If subsections (2) and (3) are to be, or have been, relied on to exercise a power,—
+- **(4)** If subsections (2) and (3) are to be, or have been, relied on to exercise a power,—
 
   - **(a)** all other enactments relevant to the power’s exercise, and that have not yet commenced, must be treated as if they had commenced; and
 

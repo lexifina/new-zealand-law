@@ -6,4 +6,4 @@
 
 - **(3)** Needs assessments and means assessments begun under Part 4 of the Social Security Act 1964, and not withdrawn or completed on the repeal of that Part, must be completed by MSD under the corresponding provisions of this Act.
 
-- **(4)** Notices (of means assessments) provided under section 148 of the Social Security Act 1964, if those notices are in force on the repeal of that section, continue in force as if provided under sections 41 and 42.
+- **(4)** Notices (of means assessments) provided under section 148 of the Social Security Act 1964, if those notices are in force on the repeal of that section, continue in force as if provided under sections 41 and 42.

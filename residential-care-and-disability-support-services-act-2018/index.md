@@ -82,7 +82,7 @@
 - [Section 37: Income assessment](sections/0037-income-assessment.md)
 - [Section 38: Content of income assessment](sections/0038-content-of-income-assessment.md)
 
-*Factors affecting means assessment: deprivation of income or property*
+*Factors affecting means assessment: deprivation of income or property*
 
 - [Section 39: Deprivation of income or property: means assessment as if deprivation had not occurred](sections/0039-deprivation-of-income-or-property-means-assessment-as-if-deprivation-h.md)
 - [Section 40: Deprivation of income or property: inclusion in review of means assessment](sections/0040-deprivation-of-income-or-property-inclusion-in-review-of-means-assessm.md)

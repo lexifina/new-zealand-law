@@ -2,6 +2,6 @@
 
 In relation to each qualifying person, the appropriate funder must pay the difference between—
 
-- **(a)** the qualifying person’s contribution (under section 16 or 17, whichever is applicable); and
+- **(a)** the qualifying person’s contribution (under section 16 or 17, whichever is applicable); and
 
 - **(b)** the cost of the qualifying person’s LTR contracted care.
