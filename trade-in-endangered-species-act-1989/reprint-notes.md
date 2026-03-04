@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Trade in Endangered Species Order 2023
+Trade in Endangered Species Order 2026
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
