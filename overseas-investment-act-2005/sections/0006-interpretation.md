@@ -90,11 +90,21 @@
 
   **exemption certificate** means a certificate granted under clause 4 of Schedule 3 (dwellings in large apartment developments that are purchased off-the-plans)
 
-  **farm land** means land (other than residential (but not otherwise sensitive) land) used exclusively or principally for agricultural, horticultural, or pastoral purposes, or for the keeping of bees, poultry, or livestock (which, to avoid doubt, do not include forestry activities within the meaning of section 16A(9))
+  **farm land** means land (other than residential (but not otherwise sensitive) land) used exclusively or principally for agricultural, horticultural, or pastoral purposes, or for the keeping of bees, poultry, or livestock (which, to avoid doubt, do not include forestry activities)
 
   **fishing quota decision** means a decision under sections 56 to 58B of the Fisheries Act 1996 on whether or not to consent to an overseas investment in fishing quota
 
   **foreshore, seabed** has the same meaning as marine and coastal area
+
+  **forestry activities** means any of the following activities in respect of any trees (whether exotic or native) that are to be harvested to provide wood:
+
+  - **(a)** maintaining a crop of trees:
+
+  - **(b)** harvesting a crop of trees:
+
+  - **(c)** maintaining the land during the period between harvesting a crop of trees and establishing a new crop of trees:
+
+  - **(d)** establishing a crop of trees
 
   **forestry right** means—
 
@@ -147,6 +157,8 @@
   **increased housing test** means the test set out in clause 11 of Schedule 2
 
   **individuals with control of the relevant overseas person** has the meaning set out in section 15
+
+  **initial national interest risk assessment** means the process referred to in section 19A
 
   **intelligence or security agency** means—
 
@@ -212,15 +224,21 @@
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+  **Ministerial directive letter** means a letter referred to in section 34
+
   **more than 25% ownership or control interest** has the meaning set out in subsection (4)
 
   **more than 25% subsidiary** has the meaning set out in subsection (5)
+
+  **national interest assessment** means the assessment required by section 19B
+
+  **national interest test** means the test set out in section 19
 
   **natural and physical resources** has the meaning set out in section 2(1) of the Resource Management Act 1991
 
   **natural environment** includes land, water, air, soil, all forms of plants and animals (whether native to New Zealand or introduced), and ecosystems and their constituent parts
 
-  **New Zealand listed issuer** means a listed issuer that is incorporated in New Zealand or, in the case of a managed investment scheme, established under New Zealand law
+  **New Zealand listed issuer** means a listed issuer that is incorporated in New Zealand or, in the case of a limited partnership, registered under section 51 of the Limited Partnerships Act 2008 or, in the case of a managed investment scheme, established under New Zealand law
 
   **non-occupation outcome** has the meaning set out in clause 17 of Schedule 2
 
@@ -464,7 +482,9 @@
 
     - **(ii)** any other business of a class set out in regulations that is involved in a strategically important industry or that owns or controls high-risk critical national infrastructure:
 
-  - **(j)** in section 82(2) (definition of overseas investment in SIB assets), a business of a class set out in regulations that develops, produces, maintains, or otherwise has access to sensitive information
+  - **(j)** in section 82(2) (definition of overseas investment in SIB assets), a business of a class set out in regulations that develops, produces, maintains, or otherwise has access to sensitive information:
+
+  - **(k)** a business prescribed to be a strategically important business by regulations made under section 127(1)﻿(c)
 
   **strategic goods list** means the list of all goods and classes of goods whose exportation is prohibited under section 96 of the Customs and Excise Act 2018 because they have or may have a strategic use (within the meaning of section 96(11) of that Act) that the Secretary is required to publish under section 96(7) of that Act
 
@@ -504,9 +524,9 @@
 
     - **(ii)** has been residing in New Zealand for at least the immediately preceding 12 months; and
 
-    - **(iii)** is tax resident in New Zealand (*see* subsection (2A)); and
+    - **(iii)** is tax resident in New Zealand (*see* subsection (2A)):
 
-    - **(iv)** has been present in New Zealand for 183 days or more in total in the immediately preceding 12 months (counting presence in New Zealand for part of a day as a presence for a whole day):
+    - **(iv)**
 
   - **(b)** for the purposes of a transaction that will not result in an overseas investment in sensitive land where the relevant land is or includes residential land, and related matters, if the person—
 
@@ -516,11 +536,11 @@
 
       - **(A)** is domiciled in New Zealand; or
 
-      - **(B)** is residing in New Zealand with the intention of residing there indefinitely, and has done for the immediately preceding 12 months (*see* subsection (3)).
+      - **(B)** is residing in New Zealand with the intention of residing there indefinitely and has been residing in New Zealand for at least the immediately preceding 12 months and has been present in New Zealand for more than 183 days in the immediately preceding 12 months.
 
 - **(2A)** In subsection (2)﻿(a)﻿(iii), **tax resident in New Zealand** means a person who is a New Zealand resident under section YD 1(3) of the Income Tax Act 2007, where the reference in section YD 1(3) to a 12-month period is treated as the immediately preceding 12 months (disregarding the rules in section YD 1(4) to (6) of that Act).
 
-- **(3)** Absence from New Zealand for no more than 183 days in aggregate in the last 12 months (counting presence in New Zealand for part of a day as presence for a whole day) does not prevent a person from satisfying the requirement for residing in New Zealand for the last 12 months under subsection (2)﻿(b)﻿(ii)﻿(B).
+- **(3)**
 
 - **(4)** In this Act, a person (**A**) has a **more than 25% ownership or control interest** in another person (**B**) if A has—
 
@@ -596,10 +616,12 @@
 - Section 6(1) *excluded accommodation facility* paragraph (b): replaced, on 5 July 2021, by section 4(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *exempted interest*: replaced, on 22 October 2018, by section 6(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *exemption certificate*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *farm land*: amended, on 6 March 2026, by section 5(2) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *farm land*: amended, on 5 July 2021, by section 4(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *farm land*: amended, on 22 October 2018, by section 8(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *foreshore, seabed*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *foreshore or seabed*: repealed, on 16 June 2020, by section 6(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *forestry activities*: inserted, on 6 March 2026, by section 5(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *forestry right*: inserted, on 22 October 2018, by section 6(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *fresh or seawater area*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *fresh or seawater interest*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
@@ -609,6 +631,7 @@
 - Section 6(1) *historic heritage*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *incidental residential use test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *increased housing test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *initial national interest risk assessment*: inserted, on 6 March 2026, by section 5(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *intelligence or security agency*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *interim direction order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *investor test*: replaced, on 22 March 2021, by section 6(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -625,11 +648,15 @@
 - Section 6(1) *marine and coastal area*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *media business with significant impact*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *military or dual-use technology*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *Ministerial directive letter*: inserted, on 6 March 2026, by section 5(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *more than 25% ownership or control interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *more than 25% subsidiary*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *national interest assessment*: inserted, on 6 March 2026, by section 5(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 6(1) *national interest test*: inserted, on 6 March 2026, by section 5(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *natural and physical resources*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) *natural environment*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *New Zealand listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *New Zealand listed issuer*: amended, on 6 March 2026, by section 5(3) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *New Zealand listed issuer*: amended, on 5 July 2021, by section 4(7) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *non-NZ government investor*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *non-occupation outcome*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -656,6 +683,7 @@
 - Section 6(1) *sensitive information*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *SIB*, or *strategically important business*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *SIB*, or *strategically important business* paragraph (j): inserted, on 7 June 2021, by section 53(14) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *SIB*, or *strategically important business* paragraph (k): inserted, on 6 March 2026, by section 5(4) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) *strategic goods list*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *transaction of national interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *unpublished CDS*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -663,8 +691,10 @@
 - Section 6(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 6(2): replaced, on 22 October 2018, by section 8(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(2)﻿(a)﻿(iii): amended, on 16 June 2020, by section 6(7) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(2)﻿(a)﻿(iv): repealed, on 6 March 2026, by section 5(5) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 6(2)﻿(b)﻿(ii)﻿(B): replaced, on 6 March 2026, by section 5(6) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(2A): inserted, on 22 October 2018, by section 8(5) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 6(3): amended, on 22 October 2018, by section 8(6) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(3): repealed, on 6 March 2026, by section 5(7) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(4): amended, on 16 June 2020, by section 6(8) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(4)﻿(a): amended, on 16 June 2020, by section 6(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(4)﻿(b): amended, on 16 June 2020, by section 6(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

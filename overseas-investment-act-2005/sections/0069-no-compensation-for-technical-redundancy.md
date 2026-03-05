@@ -1,7 +1,7 @@
 # Section 69: No compensation for technical redundancy
 
-A transferring employee is not entitled to receive any payment or any other benefit on the ground that—
+*[repealed]*
 
-- **(a)** the position held by the person with the Reserve Bank has ceased to exist (as a result of the dissolution of the Commission); or
+## History
 
-- **(b)** the person has ceased (as a result of the transfer to LINZ) to be an employee of the Reserve Bank.
+- Section 69: repealed, on 6 March 2026, by section 31 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

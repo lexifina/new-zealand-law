@@ -12,7 +12,10 @@
 
 - **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
+- **(5)** A time frame for a decision under section 19A (which relates to initial national interest risk assessments) must not be more than 15 working days.
+
 ## History
 
 - Section 37B: inserted, on 16 June 2020, by section 25 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 37B(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37B(5): inserted, on 6 March 2026, by section 25 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

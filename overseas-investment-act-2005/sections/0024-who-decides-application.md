@@ -10,4 +10,8 @@
 
   - **(d)** in the case of a decision that is in more than 1 of the above categories, by all of the Ministers that are relevant to those categories.
 
-- **(2)** However, a Minister or Ministers may delegate the power to decide (*see* section 32).
+- **(2)** However, *see* section 32 (which relates to delegation of powers and functions).
+
+## History
+
+- Section 24(2): replaced, on 6 March 2026, by section 38 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

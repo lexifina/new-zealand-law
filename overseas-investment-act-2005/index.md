@@ -32,6 +32,8 @@
 
 #### Subpart 1: When consent required and criteria for consent
 
+> Heading: inserted, on 6 March 2026, by section 16 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
 > Heading: inserted, on 16 June 2020, by section 17 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 
@@ -55,17 +57,26 @@
 - [Section 16B: Conditions for consents relating to sensitive land that is residential land: benefit to New Zealand test](sections/0016b-conditions-for-consents-relating-to-sensitive-land-that-is-residential.md)
 - [Section 16C: Conditions for consents relating to sensitive land that will be used for forestry activities](sections/0016c-conditions-for-consents-relating-to-sensitive-land-that-will-be-used-f.md)
 - [Section 17: Factors for assessing benefit of overseas investments in sensitive land](sections/0017-factors-for-assessing-benefit-of-overseas-investments-in-sensitive-lan.md)
-- [Section 18: Criteria for consent for overseas investments in significant business assets](sections/0018-criteria-for-consent-for-overseas-investments-in-significant-business.md)
+- [Section 18: Criterion for consent for overseas investments in significant business assets](sections/0018-criterion-for-consent-for-overseas-investments-in-significant-business.md)
 - [Section 18A: Investor test](sections/0018a-investor-test.md)
+- [Section 18B: Exemptions from farm land offer criterion](sections/0018b-exemptions-from-farm-land-offer-criterion.md)
+
+*National interest test*
+
+- [Section 19: National interest test](sections/0019-national-interest-test.md)
 - [Section 19: Applying good character and Immigration Act 2009 criteria](sections/0019-applying-good-character-and-immigration-act-2009-criteria.md) *(repealed)*
-- [Section 20: Exemptions from farm land offer criterion](sections/0020-exemptions-from-farm-land-offer-criterion.md)
+- [Section 19A: Stage 1: initial national interest risk assessment](sections/0019a-stage-1-initial-national-interest-risk-assessment.md)
+- [Section 19B: Stage 2: national interest assessment by regulator](sections/0019b-stage-2-national-interest-assessment-by-regulator.md)
+- [Section 19C: Factors for national interest assessment](sections/0019c-factors-for-national-interest-assessment.md)
+- [Section 19D: Stage 3: decisions under national interest test by Minister](sections/0019d-stage-3-decisions-under-national-interest-test-by-minister.md)
+- [Section 19E: When qualifying investor visa may be relied on under national interest test](sections/0019e-when-qualifying-investor-visa-may-be-relied-on-under-national-interest.md)
 
 *Transactions of national interest*
 
 - [Section 20A: Transactions that are transactions of national interest](sections/0020a-transactions-that-are-transactions-of-national-interest.md)
 - [Section 20AA: Exemptions from definition](sections/0020aa-exemptions-from-definition.md)
 - [Section 20B: Other transactions may be transactions of national interest if notice given](sections/0020b-other-transactions-may-be-transactions-of-national-interest-if-notice.md)
-- [Section 20C: Consent may be declined if transaction contrary to national interest](sections/0020c-consent-may-be-declined-if-transaction-contrary-to-national-interest.md)
+- [Section 20C: How transactions of national interest under section 20A or 20B are dealt with](sections/0020c-how-transactions-of-national-interest-under-section-20a-or-20b-are-dea.md)
 - [Section 20D: Who are critical direct suppliers](sections/0020d-who-are-critical-direct-suppliers.md)
 - [Section 20E: Provisions relating to unpublished CDS](sections/0020e-provisions-relating-to-unpublished-cds.md)
 - [Section 20F: Status of unpublished CDS confidential](sections/0020f-status-of-unpublished-cds-confidential.md)
@@ -89,12 +100,13 @@
 - [Section 28: Conditions of consent](sections/0028-conditions-of-consent.md) *(repealed)*
 - [Section 29: Transaction may be cancelled](sections/0029-transaction-may-be-cancelled.md)
 - [Section 29A: Investor test applications where no change since investor test last met](sections/0029a-investor-test-applications-where-no-change-since-investor-test-last-me.md)
+- [Section 29B: National interest test applications where no substantive change in ownership or control](sections/0029b-national-interest-test-applications-where-no-substantive-change-in-own.md)
 
 #### Subpart 3: Administration
 
 - [Section 30: Regulator](sections/0030-regulator.md)
 - [Section 31: What regulator does](sections/0031-what-regulator-does.md)
-- [Section 32: Delegation by relevant Minister or Ministers](sections/0032-delegation-by-relevant-minister-or-ministers.md)
+- [Section 32: Delegation of powers and functions](sections/0032-delegation-of-powers-and-functions.md)
 - [Section 33: Rules that apply to delegation under this Act or regulations](sections/0033-rules-that-apply-to-delegation-under-this-act-or-regulations.md)
 - [Section 34: Ministerial directive letter](sections/0034-ministerial-directive-letter.md)
 - [Section 35: Ministerial directive letter must be published, etc](sections/0035-ministerial-directive-letter-must-be-published-etc.md) *(repealed)*
@@ -175,7 +187,7 @@
 *Administrative penalties*
 
 - [Section 52: Administrative penalties for late filing](sections/0052-administrative-penalties-for-late-filing.md)
-- [Section 53: Administrative penalty for retrospective consent](sections/0053-administrative-penalty-for-retrospective-consent.md)
+- [Section 53: Administrative penalty for retrospective consent or exemption](sections/0053-administrative-penalty-for-retrospective-consent-or-exemption.md)
 
 *Giving, providing, or serving notices or documents*
 
@@ -207,6 +219,8 @@
 
 #### Subpart 7: Transitional provisions and amendments to other enactments
 
+> Heading: repealed, on 6 March 2026, by section 31 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
 > Heading: repealed, on 22 October 2018, by section 25 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
 > Heading: repealed, on 22 October 2018, by section 25 of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -216,16 +230,16 @@
 
 *Dissolution of Commission*
 
-- [Section 63: Commission dissolved](sections/0063-commission-dissolved.md)
-- [Section 64: Assets and liabilities vest in the Crown](sections/0064-assets-and-liabilities-vest-in-the-crown.md)
-- [Section 65: No compensation for loss of office](sections/0065-no-compensation-for-loss-of-office.md)
-- [Section 66: Transfer to LINZ](sections/0066-transfer-to-linz.md)
-- [Section 67: Transferring employee must be employed in equivalent employment](sections/0067-transferring-employee-must-be-employed-in-equivalent-employment.md)
+- [Section 63: Commission dissolved](sections/0063-commission-dissolved.md) *(repealed)*
+- [Section 64: Assets and liabilities vest in the Crown](sections/0064-assets-and-liabilities-vest-in-the-crown.md) *(repealed)*
+- [Section 65: No compensation for loss of office](sections/0065-no-compensation-for-loss-of-office.md) *(repealed)*
+- [Section 66: Transfer to LINZ](sections/0066-transfer-to-linz.md) *(repealed)*
+- [Section 67: Transferring employee must be employed in equivalent employment](sections/0067-transferring-employee-must-be-employed-in-equivalent-employment.md) *(repealed)*
 - [Section 68: Continuity of employment](sections/0068-continuity-of-employment.md)
-- [Section 69: No compensation for technical redundancy](sections/0069-no-compensation-for-technical-redundancy.md)
-- [Section 70: Final report](sections/0070-final-report.md)
-- [Section 71: References to Commission](sections/0071-references-to-commission.md)
-- [Section 72: Proceedings of Commission](sections/0072-proceedings-of-commission.md)
+- [Section 69: No compensation for technical redundancy](sections/0069-no-compensation-for-technical-redundancy.md) *(repealed)*
+- [Section 70: Final report](sections/0070-final-report.md) *(repealed)*
+- [Section 71: References to Commission](sections/0071-references-to-commission.md) *(repealed)*
+- [Section 72: Proceedings of Commission](sections/0072-proceedings-of-commission.md) *(repealed)*
 
 *Amendments to Fisheries Act 1996*
 
@@ -277,7 +291,7 @@
 
 *Notification of call-in transactions*
 
-- [Section 85: Military or dual-use technology and critical direct supplier call-in transactions](sections/0085-military-or-dual-use-technology-and-critical-direct-supplier-call-in-t.md)
+- [Section 85: Mandatory notification of certain call-in transactions relating to strategically important businesses](sections/0085-mandatory-notification-of-certain-call-in-transactions-relating-to-str.md)
 - [Section 86: Other call-in transactions](sections/0086-other-call-in-transactions.md)
 - [Section 87: Requirements for notification of call-in transaction](sections/0087-requirements-for-notification-of-call-in-transaction.md)
 

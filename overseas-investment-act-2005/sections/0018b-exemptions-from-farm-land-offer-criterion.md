@@ -1,4 +1,4 @@
-# Section 20: Exemptions from farm land offer criterion
+# Section 18B: Exemptions from farm land offer criterion
 
 ### Powers to exempt
 
@@ -54,4 +54,5 @@
 
 ## History
 
-- Section 20: replaced, on 24 November 2021, by section 11 of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 18B: replaced, on 24 November 2021, by section 11 of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 18B (former section 20): renumbered, on 6 March 2026, by section 15 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

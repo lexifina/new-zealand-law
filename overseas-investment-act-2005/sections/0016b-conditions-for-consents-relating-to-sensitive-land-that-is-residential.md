@@ -4,9 +4,9 @@
 
 - **(2)** However, this section does not apply (and *see* instead section 16C)—
 
-  - **(a)** to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with section 16A(2); or
+  - **(a)** to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with section 16A(2).
 
-  - **(b)** where the application is being considered in accordance with section 16A(4).
+  - **(b)**
 
 - **(3)** If consent is granted, to the extent that the consent relates to the residential land,—
 
@@ -53,4 +53,5 @@
 
 - Section 16B: inserted, on 22 October 2018, by section 13 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16B(2): replaced, on 16 August 2022, by section 5(1) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16B(2)﻿(b): repealed, on 6 March 2026, by section 11 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16B example: amended, on 16 August 2022, by section 5(2) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).

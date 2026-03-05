@@ -99,6 +99,13 @@
 - [Clause 55: Interpretation](0055-interpretation.md)
 - [Clause 56: Proceedings involving classified security information](0056-proceedings-involving-classified-security-information.md)
 
+### Part 9: Provisions relating to Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025
+
+> Schedule 1AA Part 9: inserted, on 6 March 2026, by section 35(a) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+- [Clause 57: Interpretation in this Part](0057-interpretation-in-this-part.md)
+- [Clause 58: Existing transactions and applications, etc](0058-existing-transactions-and-applications-etc.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 22 October 2018, by section 49 of the Overseas Investment Amendment Act 2018 (2018 No 25).

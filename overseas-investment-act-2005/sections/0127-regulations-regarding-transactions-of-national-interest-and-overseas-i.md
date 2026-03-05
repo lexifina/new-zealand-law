@@ -18,6 +18,8 @@
 
     - **(iv)** overseas investments in SIB assets:
 
+  - **(da)** prescribing additional classes of transactions to which section 85 applies:
+
   - **(e)** prescribing a date for notification for the purposes of section 86.
 
 - **(2)** The Minister must have regard to New Zealand’s international obligations when making a recommendation relating to a regulation for the purposes set out in subsection (1)﻿(a) to (e).
@@ -37,4 +39,5 @@
 ## History
 
 - Section 127: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 127(1)﻿(da): inserted, on 6 March 2026, by section 34 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 127(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

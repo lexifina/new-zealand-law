@@ -1,3 +1,7 @@
 # Section 71: References to Commission
 
-Unless the context otherwise requires, every reference to the Commission in any enactment, agreement, deed, instrument, application, notice, or any other document in force immediately before the commencement of section 63, on and after that commencement, must be read as a reference to the regulator.
+*[repealed]*
+
+## History
+
+- Section 71: repealed, on 6 March 2026, by section 31 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

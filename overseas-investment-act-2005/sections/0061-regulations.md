@@ -12,7 +12,9 @@
 
   - **(b)** prescribing, for the purposes of the criteria in section 16(1)﻿(f), when and how farm land or section 12 interests must be advertised for acquisition to persons who are not overseas persons (including what is required for open market advertising):
 
-  - **(ba)** making provision referred to in section 16A(4):
+  - **(ba)**
+
+  - **(c)** prescribing additional classes of transactions that are transactions of national interest under this Act:
 
   - **(c)**
 
@@ -60,7 +62,7 @@
 
 - **(2)** Regulations under this Act (including regulations for prescribing fees, charges, bonds, or administrative penalties) may make different provisions for different cases on any differential basis.
 
-- **(3)** Any exemptions made in respect of the matters in subsection (1)﻿(lc) are revoked on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent.
+- **(3)**
 
 - **(4)** The Minister must, at least once in every period of 4 financial years, commence a review of fees and charges set under subsection (1)﻿(e).
 
@@ -78,8 +80,8 @@
 - Section 61(1)﻿(aab): inserted, on 22 October 2018, by section 46(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(aac): inserted, on 22 October 2018, by section 46(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(b): replaced, on 5 July 2021, by section 25(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 61(1)﻿(ba): inserted, on 22 October 2018, by section 46(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(1)﻿(ba): amended, on 5 July 2021, by section 25(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(ba): repealed, on 6 March 2026, by section 29(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 61(1)﻿(c): inserted, on 6 March 2026, by section 29(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 61(1)﻿(c): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)﻿(ca): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)﻿(d): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
@@ -95,7 +97,7 @@
 - Section 61(1)﻿(lb): replaced, on 5 July 2021, by section 25(6) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)﻿(lc): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(2): replaced, on 22 October 2018, by section 46(6) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(3): inserted, on 16 June 2020, by section 48(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61(3): repealed, on 6 March 2026, by section 29(2) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 61(4): inserted, on 5 July 2021, by section 25(7) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 61(6): inserted, on 28 October 2021, by regulation 112 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

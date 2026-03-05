@@ -18,7 +18,11 @@
 
   - **(a)** may be in a single document; or
 
-  - **(b)** may be included as part of another document (for example, an agreement for sale and purchase) if this is authorised by the regulator.
+  - **(b)** may be included as part of another document (for example, an agreement for sale and purchase) if this is authorised by the regulator; or
+
+  - **(c)** may be in a digital format or part of another digital document; or
+
+  - **(d)** may be stored in a digital format.
 
 - **(5)** A must, before the instrument is lodged, provide the statement, or a copy of the statement, to the conveyancer who will lodge, or direct the lodgement of, the instrument.
 
@@ -39,3 +43,5 @@
 - Section 51A: inserted, on 22 October 2018, by section 43 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 51A heading: amended, on 16 June 2020, by section 43(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 51A(1): replaced, on 16 June 2020, by section 43(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 51A(4)﻿(c): inserted, on 6 March 2026, by section 26 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 51A(4)﻿(d): inserted, on 6 March 2026, by section 26 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

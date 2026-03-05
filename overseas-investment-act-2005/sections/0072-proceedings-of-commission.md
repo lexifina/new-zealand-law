@@ -1,5 +1,7 @@
 # Section 72: Proceedings of Commission
 
-- **(1)** Any proceedings to which the Commission is a party before the commencement of section 63 may be continued, completed, and enforced by or against the Crown.
+*[repealed]*
 
-- **(2)** This section is for the avoidance of doubt.
+## History
+
+- Section 72: repealed, on 6 March 2026, by section 31 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

@@ -1,5 +1,7 @@
 # Section 17: Factors for assessing benefit of overseas investments in sensitive land
 
+- **(1AAA)** This section applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test.
+
 ### What are the factors
 
 - **(1)** The factors for assessing the benefit of overseas investments in sensitive land are whether the overseas investment will, or is likely to,—
@@ -44,16 +46,14 @@
 
     - **(iii)** must determine the relative importance to be given to each relevant factor or particular benefit arising under a factor, subject to section 16A(1C).
 
-- **(3)** If the overseas investment involves the extraction of water for bottling, or other extraction of water in bulk for human consumption,—
-
-  - **(a)** an additional factor is whether the overseas investment will, or is likely to, result in a negative impact on water quality or sustainability; and
-
-  - **(b)** the relevant Ministers must determine the relative importance to be given to this factor and deduct that from any overall benefit to New Zealand that has been determined under section 16A(1)﻿(a).
+- **(3)**
 
 ## History
 
 - Section 17: replaced, on 24 November 2021, by section 10 of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 17(1AAA): inserted, on 6 March 2026, by section 13(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 17(1)﻿(c): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 17(1)﻿(d): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 17(2): amended, on 16 August 2022, by section 7 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 17(2)﻿(b): amended, on 16 August 2022, by section 7 of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 17(3): repealed, on 6 March 2026, by section 13(2) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

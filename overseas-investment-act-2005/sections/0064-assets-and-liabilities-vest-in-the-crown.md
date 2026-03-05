@@ -1,3 +1,7 @@
 # Section 64: Assets and liabilities vest in the Crown
 
-All rights, assets, liabilities, and debts that the Commission had immediately before the commencement of section 63 must be treated as the rights, assets, liabilities, and debts of the Crown on that commencement.
+*[repealed]*
+
+## History
+
+- Section 64: repealed, on 6 March 2026, by section 31 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

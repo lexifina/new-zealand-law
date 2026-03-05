@@ -2,7 +2,7 @@
 
 The regulator's functions are to—
 
-- **(a)** consider each application and advise the relevant Minister or Ministers on how the application should be determined:
+- **(a)**
 
 - **(b)** exercise any of the powers or functions that have been delegated to him or her under this Act or regulations:
 
@@ -32,6 +32,7 @@ The regulator's functions are to—
 
 ## History
 
+- Section 31(a): repealed, on 6 March 2026, by section 22 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 31(d): replaced, on 16 June 2020, by section 21(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 31(ha): inserted, on 22 October 2018, by section 22 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 31(i): amended, on 16 June 2020, by section 21(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

@@ -1,5 +1,7 @@
 # Section 70: Final report
 
-- **(1)** Before the commencement of section 63, the Commission must prepare and submit to the Minister a final report of its operations for the period beginning on 1 July 2005 and ending with the close of the day before the commencement of section 63.
+*[repealed]*
 
-- **(2)** The Minister must present a copy of the report to the House of Representatives not more than 6 sitting days after receiving it.
+## History
+
+- Section 70: repealed, on 6 March 2026, by section 31 of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).

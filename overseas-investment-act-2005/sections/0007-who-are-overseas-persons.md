@@ -14,6 +14,12 @@
 
     - **(ii)** that meets the ownership test in subsection (3)﻿(a), or the control test in subsection (3)﻿(b), or both; or
 
+  - **(ca)** a limited partnership—
+
+    - **(i)** that is a New Zealand listed issuer; and
+
+    - **(ii)** that meets the ownership test in subsection (3A)﻿(a), or the control test in subsection (3A)﻿(b), or both; or
+
   - **(d)** a body corporate (**A**) (other than a New Zealand listed issuer) if an overseas person or persons have—
 
     - **(i)** more than 25% of any class of A’s securities; or
@@ -60,7 +66,7 @@
 
   - **(j)** an overseas limited partnership within the meaning set out in section 4 of the Limited Partnerships Act 2008; or
 
-  - **(k)** any other limited partnership registered under the Limited Partnerships Act 2008 (**A**) if—
+  - **(k)** any other limited partnership registered under the Limited Partnerships Act 2008 (**A**) (other than a New Zealand listed issuer) if—
 
     - **(i)** a general partner of A is an overseas person; or
 
@@ -84,6 +90,20 @@
 
       - **(B)** exercise or control the exercise of more than 25% of the voting power at a meeting of A.
 
+- **(3A)** For the purpose of applying subsection (2)﻿(ca)﻿(ii) to a New Zealand listed issuer that is a limited partnership (**A**),—
+
+  - **(a)** the **ownership test** is that an overseas person has, or 2 or more overseas persons cumulatively have, a beneficial entitlement to, or a beneficial interest in, 50% or more of A’s partnership interests (as defined in the Limited Partnerships Act 2008):
+
+  - **(b)** the **control test** is that—
+
+    - **(i)** at least 1 overseas person (alone or together with its associates) has 10% or more ownership or control interest in a general partner of A; and
+
+    - **(ii)** when the interests of each overseas person to which subparagraph (i) applies are added together, those overseas persons cumulatively have the right to—
+
+      - **(A)** control the composition of 25% or more of a general partner of A; or
+
+      - **(B)** exercise or control the exercise of more than 25% of the voting power at a meeting of a general partner of A.
+
 - **(4)** For the purpose of applying subsection (2)﻿(h)﻿(ii) to a New Zealand listed issuer that is a managed investment scheme (**A**),—
 
   - **(a)** the **ownership test** is that 50% or more of the value of the managed investment products in A is invested on behalf of overseas persons:
@@ -96,6 +116,9 @@
 
 - Section 7(1): repealed, on 5 July 2021, by section 5(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 7(2): replaced, on 5 July 2021, by section 5(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 7(2)﻿(ca): inserted, on 6 March 2026, by section 6(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 7(2)﻿(k): amended, on 6 March 2026, by section 6(2) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 7(3): inserted, on 5 July 2021, by section 5(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 7(3A): inserted, on 6 March 2026, by section 6(3) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 7(4): inserted, on 5 July 2021, by section 5(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 7(5): inserted, on 5 July 2021, by section 5(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).

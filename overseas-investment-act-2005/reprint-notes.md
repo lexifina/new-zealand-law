@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025
+
 United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37):
 Part 1 subpart 1
 

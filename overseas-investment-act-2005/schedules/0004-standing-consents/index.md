@@ -9,7 +9,7 @@
 
 - [Clause 1: Residential land: commitment to reside in New Zealand standing consents](0001-residential-land-commitment-to-reside-in-new-zealand-standing-consents.md)
 - [Clause 2: Residential land: other types of standing consents](0002-residential-land-other-types-of-standing-consents.md)
-- [Clause 3: Forestry activities](0003-forestry-activities.md)
+- [Clause 3: Forestry activities](0003-forestry-activities.md) *(repealed)*
 
 *Provisions applying to all standing consents*
 

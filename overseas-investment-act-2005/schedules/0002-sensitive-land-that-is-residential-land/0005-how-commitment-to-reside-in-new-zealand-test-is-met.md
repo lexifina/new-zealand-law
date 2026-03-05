@@ -10,7 +10,7 @@
 
   - **(b)** every key individual who is an overseas person (an **OP**) (if any) provides a statutory declaration that the OP intends,—
 
-    - **(i)** at least until the declaration end date, to be present in New Zealand for at least 183 days in every 12-month period beginning on the date of consent or its anniversary in any year; and
+    - **(i)** at least until the declaration end date, to be present in New Zealand for more than 183 days in every 12-month period beginning on the date of consent or its anniversary in any year; and
 
     - **(ii)** (if not already tax resident in New Zealand) to become tax resident in New Zealand; and
 
@@ -29,3 +29,7 @@
   **dwelling** means a residential dwelling or a dwelling in a long-term accommodation facility
 
   **tax resident in New Zealand** means a person who is a New Zealand resident under section YD 1 of the Income Tax Act 2007.
+
+## History
+
+- Schedule 2 clause 5(1)﻿(b)﻿(i): amended, on 6 March 2026, by section 36(1) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
