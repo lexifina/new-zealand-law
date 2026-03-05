@@ -22,7 +22,7 @@
 | Petromont Holdings Limited | 9120012 | 420 |
 | Sanford Limited | 8422125 | 90 717 |
 | Simunovich Fisheries Limited | 8422209 | 151 798 |
-| Vautier Shelf Company No 14 Limited | 9040015 | 38 509 |
+| Vautier Shelf Company No 14 Limited | 9040015 | 38 509 |
 
 ### Part 3: Quota management area SCI3
 
@@ -34,7 +34,7 @@
 | Petromont Holdings Limited | 9120012 | 6 884 |
 | Sanford Limited | 8422125 | 4 894 |
 | Simunovich Fisheries Limited | 8422209 | 106 727 |
-| Vautier Shelf Company No 14 Limited | 9040015 | 21 213 |
+| Vautier Shelf Company No 14 Limited | 9040015 | 21 213 |
 
 ### Part 4: Quota management area SCI4A
 
@@ -44,7 +44,7 @@
 | Petromont Holdings Limited | 9120012 | 4 106 |
 | Sanford Limited | 8422125 | 5 860 |
 | Simunovich Fisheries Limited | 8422209 | 98 412 |
-| Vautier Shelf Company No 14 Limited | 9040015 | 155 |
+| Vautier Shelf Company No 14 Limited | 9040015 | 155 |
 
 ### Part 5: Quota management area SCI5
 
@@ -62,7 +62,7 @@
 | Petromont Holdings Limited | 9120012 | 18 884 |
 | Sanford Limited | 8422125 | 60 033 |
 | Simunovich Fisheries Limited | 8422209 | 130 385 |
-| Vautier Shelf Company No 14 Limited | 9040015 | 15 797 |
+| Vautier Shelf Company No 14 Limited | 9040015 | 15 797 |
 
 ### Part 7: Quota management area SCI9
 

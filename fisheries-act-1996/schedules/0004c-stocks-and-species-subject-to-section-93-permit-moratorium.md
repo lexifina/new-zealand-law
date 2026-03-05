@@ -46,7 +46,7 @@
 | porphyra (*Porphyra* spp.) |  | 1 to 10 |  |
 | sea lettuce (*Ulva* spp.) |  | 1 to 10 |  |
 
-> Schedule 4C: amended, on 1 October 2010, by clause 8 of the Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325).
+> Schedule 4C: amended, on 1 October 2010, by clause 8 of the Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325).
 
 > Schedule 4C: amended, on 1 October 2006, by clause 7(1) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347).
 

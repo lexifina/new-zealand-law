@@ -141,7 +141,7 @@
 | Chatton Enterprises Limited | 9220013 | .70 |
 | Cleall, Richard James | 8470453 | .50 |
 | Deepcove Fisheries Limited | 8680024 | 15.0 |
-| Esplanade No 1 Limited | 8650036 | .50 |
+| Esplanade No 1 Limited | 8650036 | .50 |
 | Explorer Douglas Fishing Co | 8460698 | 76.00 |
 | Fearnley, Brent Mervyn and Fearnley, Ann | 8473465 | .25 |
 | Fearnley, Roydon Garth | 8470716 | 39.00 |
@@ -398,7 +398,7 @@
 | Donker Marine (1988) Limited | 9060030 | .266 |
 | South Pacific Fishing Company Limited | 9060092 | 5.394 |
 | Claridge, Adrian Owen | 9070002 | .331 |
-| Stavefield Holdings No 63 Limited | 9070117 | 3.597 |
+| Stavefield Holdings No 63 Limited | 9070117 | 3.597 |
 | Odey Fishing Company Limited | 9080001 | 13.060 |
 | Pacifica Seafoods (Dunedin) Limited | 9080002 | .813 |
 | Hunter, Peter McKinlay & Pauline Gwennyth | 9080008 | .012 |
@@ -447,7 +447,7 @@
 | Aurora Fisheries Limited | 8960136 | .718 |
 | Young, John Charles | 8990004 | .208 |
 | South Pacific Fishing Company Limited | 9060092 | .462 |
-| Stavefield Holdings No 63 Limited | 9070117 | .254 |
+| Stavefield Holdings No 63 Limited | 9070117 | .254 |
 | Pacifica Seafoods (Dunedin) Limited | 9080002 | .043 |
 | Southern Ocean Trawlers Limited | 9080009 | .317 |
 | Paulin, Ronald William | 9090086 | .007 |
@@ -527,7 +527,7 @@
 | Pursuit Fishing Limited | 9060076 | 4.821 |
 | South Pacific Fishing Company Limited | 9060092 | .289 |
 | Bloomfield, Patrick William | 9060098 | 1.018 |
-| Stavefield Holdings No 63 Limited | 9070117 | 1.938 |
+| Stavefield Holdings No 63 Limited | 9070117 | 1.938 |
 | Southern Ocean Trawlers Limited | 9080009 | .219 |
 | Ganymede Enterprises Limited | 9160090 | .347 |
 | Te Ika Paewai Ltd | 9260029 | 1.460 |

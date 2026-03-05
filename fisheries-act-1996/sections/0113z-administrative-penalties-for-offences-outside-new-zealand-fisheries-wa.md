@@ -48,6 +48,6 @@
 
 - Section 113Z: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 113Z heading: amended, on 29 September 2025, by section 47(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
-- Section 113Z(1)﻿(b): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 113Z(1)﻿(b): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 113Z(2): replaced, on 29 September 2025, by section 47(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113Z(2A): inserted, on 29 September 2025, by section 47(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).

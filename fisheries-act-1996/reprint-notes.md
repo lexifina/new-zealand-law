@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81): section 41
+
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18):
 Part 1
 
@@ -83,7 +85,7 @@ Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014
 
 Food Act 2014 (2014 No 32): section 447
 
-Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
@@ -113,7 +115,7 @@ Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 N
 
 Fisheries Amendment Act 2010
 
-Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): clause 8
+Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): clause 8
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
 

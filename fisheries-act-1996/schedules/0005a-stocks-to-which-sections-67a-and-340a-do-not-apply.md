@@ -84,9 +84,9 @@ SFE17
 
 > Schedule 5A: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 8(3) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 
-> Schedule 5A: amended, on 1 October 2013, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
+> Schedule 5A: amended, on 1 October 2013, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
 
-> Schedule 5A: amended, on 1 October 2011, by clause 3 of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
+> Schedule 5A: amended, on 1 October 2011, by clause 3 of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
 
 > Schedule 5A: amended, on 1 October 2004, by clause 4 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 
