@@ -6,6 +6,8 @@ In this Act, unless the context otherwise requires,—
 
 **abatement rate** means the rate at which a rate of benefit (for example, specified in Schedule 4) must, under the appropriate income test, be reduced on account of income
 
+**Accident Compensation Corporation** means the Accident Compensation Corporation continued by section 259 of the Accident Compensation Act 2001
+
 **accommodation costs**—
 
 - **(a)** is defined in section 65AAA for the purposes of subpart 10 of Part 2 and Part 7 of Schedule 4 (accommodation supplement); and
@@ -284,7 +286,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a person who is or becomes liable to pay a sum of money to the debtor:
 
-- **(b)** the Accident Compensation Corporation (continued by section 259 of the Accident Compensation Act 2001) or an accredited employer (as defined in section 6(1) of that Act) in respect of weekly compensation payable to the debtor under that Act:
+- **(b)** the Accident Compensation Corporation or an accredited employer (as defined in section 6(1) of the Accident Compensation Act 2001) in respect of weekly compensation payable to the debtor under that Act:
 
 - **(c)** a department (as defined in section 5 of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
 
@@ -1042,7 +1044,7 @@ In this Act, unless the context otherwise requires,—
 
 **specified benefit**—
 
-- **(a)** is defined in section 198(3) for the purposes of section 198; and
+- **(a)** is defined in section 198(3) for the purposes of sections 198 and 198A and Part 13 of Schedule 1; and
 
 - **(aa)** is defined in section 207(4) for the purposes of section 207; and
 
@@ -1067,6 +1069,8 @@ In this Act, unless the context otherwise requires,—
   - **(i)** is defined in clause 11 of Schedule 3 for the purposes of clauses 12 to 14 of Schedule 3; and
 
   - **(ii)** is defined in clause 15C of Schedule 3 for the purposes of Part 3A of Schedule 3
+
+**specified supplementary assistance** is defined in section 198A(5) for the purposes of section 198A and Part 13 of Schedule 1
 
 **specified termination payments** means any of the following payments that a person receives in relation to the termination of the person’s employment:
 
@@ -1141,6 +1145,8 @@ In this Act, unless the context otherwise requires,—
 **veteran’s pension** means a veteran’s pension payable under Part 6 of the Veterans’ Support Act 2014
 
 **violence** is defined in section 193(2) for the purposes of section 193(1)﻿(c)
+
+**week day** is defined in clause 13(3E) of Schedule 3 for the purposes of clause 13(3D)﻿(c) of Schedule 3
 
 **weekly loss of earnings compensation** is defined in section 198(3) for the purposes of section 198
 
@@ -1280,6 +1286,8 @@ In this Act, unless the context otherwise requires,—
 
 **youth support payment** means a young parent payment or youth payment.
 
+> Schedule 2 *Accident Compensation Corporation*: inserted, on 11 March 2026, by section 6(1) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
 > Schedule 2 *accommodation costs*: amended, on 2 March 2026, by section 13(1) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *accommodation income*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -1319,6 +1327,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *COVID-19 income relief payment*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
 
 > Schedule 2 *COVID-19 Income Relief Payment Programme*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
+
+> Schedule 2 *debtor’s payer* paragraph (b): replaced, on 11 March 2026, by section 6(2) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 
 > Schedule 2 *debtor’s payer* paragraph (c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
@@ -1436,6 +1446,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *specified approved information sharing agreement*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *specified benefit* paragraph (a): amended, on 11 March 2026, by section 6(3) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
 > Schedule 2 *specified benefit* paragraph (aa): inserted, on 9 November 2020, by section 42(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 > Schedule 2 *specified benefit* paragraph (ab): inserted, on 2 March 2026, by section 8(5) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
@@ -1445,6 +1457,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *specified provision* paragraph (b): replaced, on 1 July 2023, by section 37(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *specified provision* paragraph (c): inserted, on 1 July 2023, by section 37(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *specified supplementary assistance*: inserted, on 11 March 2026, by section 6(1) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 
 > Schedule 2 *standard tax*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
@@ -1457,6 +1471,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *UCB beneficiary*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *upskilling*: inserted, on 20 October 2025, by section 63(6) of the Social Security Amendment Act 2025 (2025 No 25).
+
+> Schedule 2 *week day*: inserted, on 11 March 2026, by section 6(1) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 
 > Schedule 2 *weekly qualifying accommodation costs*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 

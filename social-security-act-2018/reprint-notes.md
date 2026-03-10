@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026
+
 Social Security (Mandatory Reviews) Amendment Act 2025
 
 Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27):

@@ -394,6 +394,7 @@
 
 - [Section 197: Effect of compensation or damages on application for benefit](sections/0197-effect-of-compensation-or-damages-on-application-for-benefit.md)
 - [Section 198: Loss of earnings compensation under Accident Compensation Act 2001](sections/0198-loss-of-earnings-compensation-under-accident-compensation-act-2001.md)
+- [Section 198A: How section 252 of Accident Compensation Act 2001 affects entitlement to, and rate of, specified supplementary assistance](sections/0198a-how-section-252-of-accident-compensation-act-2001-affects-entitlement.md)
 
 *Factors affecting benefit: veteran's entitlement*
 

@@ -209,3 +209,13 @@
 - [Clause 107: First mandatory review date for specified benefit granted and commences before commencement date](0107-first-mandatory-review-date-for-specified-benefit-granted-and-commence.md)
 - [Clause 108: First mandatory review date for specified benefit granted but not commenced before commencement date](0108-first-mandatory-review-date-for-specified-benefit-granted-but-not-comm.md)
 - [Clause 109: First mandatory review date if clauses 107 and 108 both apply](0109-first-mandatory-review-date-if-clauses-107-and-108-both-apply.md)
+
+### Part 13: Provisions relating to Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026
+
+> Schedule 1 Part 13: inserted, on 11 March 2026, by section 8 of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+- [Clause 110: Definitions for this Part](0110-definitions-for-this-part.md)
+- [Clause 111: Benefits, supplementary assistance, and income affected](0111-benefits-supplementary-assistance-and-income-affected.md)
+- [Clause 112: Validation of certain pre-commencement decisions](0112-validation-of-certain-pre-commencement-decisions.md)
+- [Clause 113: Contrary decisions overridden](0113-contrary-decisions-overridden.md)
+- [Clause 114: Effect on proceedings](0114-effect-on-proceedings.md)
