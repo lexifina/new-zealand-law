@@ -1,0 +1,83 @@
+# Legislation Amendment Act 2026
+
+- Act 2026 No 7
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Principal Act](sections/0003-principal-act.md)
+
+### Part 1: Main amendments to principal Act
+
+- [Section 4: Section 3 amended (Purpose of this Act)](sections/0004-section-3-amended-purpose-of-this-act.md)
+- [Section 5: Section 4 amended (Overview of this Act)](sections/0005-section-4-amended-overview-of-this-act.md)
+- [Section 6: Section 5 amended (Interpretation)](sections/0006-section-5-amended-interpretation.md)
+- [Section 7: Section 13 amended (Definitions of terms for all legislation)](sections/0007-section-13-amended-definitions-of-terms-for-all-legislation.md)
+- [Section 8: New sections 16A and 16B inserted](sections/0008-new-sections-16a-and-16b-inserted.md)
+- [Section 9: Section 24 amended (Outline of commencement provisions)](sections/0009-section-24-amended-outline-of-commencement-provisions.md)
+- [Section 10: Sections 59 to 62 and cross-heading above section 59 repealed](sections/0010-sections-59-to-62-and-cross-heading-above-section-59-repealed.md)
+- [Section 11: Section 67 amended (What legislation is drafted by PCO)](sections/0011-section-67-amended-what-legislation-is-drafted-by-pco.md)
+- [Section 12: New section 68A and cross-heading inserted](sections/0012-new-section-68a-and-cross-heading-inserted.md)
+- [Section 13: Cross-heading above section 69 amended](sections/0013-cross-heading-above-section-69-amended.md)
+- [Section 14: Section 69 amended (PCO must publish all legislation)](sections/0014-section-69-amended-pco-must-publish-all-legislation.md)
+- [Section 15: Section 70 amended (PCO must publish consolidations of legislation that is amended)](sections/0015-section-70-amended-pco-must-publish-consolidations-of-legislation-that.md)
+- [Section 16: Section 71 amended (How and when PCO must publish legislation and consolidations of legislation)](sections/0016-section-71-amended-how-and-when-pco-must-publish-legislation-and-conso.md)
+- [Section 17: Section 72 replaced (How and when electronic versions of legislation must be available on legislation website)](sections/0017-section-72-replaced-how-and-when-electronic-versions-of-legislation-mu.md)
+- [Section 18: New section 72A inserted (Administering agency must lodge agency-drafted legislation that is required to be published by PCO)](sections/0018-new-section-72a-inserted-administering-agency-must-lodge-agency-drafte.md)
+- [Section 19: Sections 73 to 77 and cross-heading above section 73 replaced](sections/0019-sections-73-to-77-and-cross-heading-above-section-73-replaced.md)
+- [Section 20: New sections 77 and 77A and cross-heading inserted](sections/0020-new-sections-77-and-77a-and-cross-heading-inserted.md)
+- [Section 21: Section 78 amended (Official versions of legislation)](sections/0021-section-78-amended-official-versions-of-legislation.md)
+- [Section 22: Section 79 amended (Legal status of official versions)](sections/0022-section-79-amended-legal-status-of-official-versions.md)
+- [Section 23: Section 79A replaced (Legislative status of publication notes and information)](sections/0023-section-79a-replaced-legislative-status-of-publication-notes-and-infor.md)
+- [Section 24: Section 80 amended (Evidential status of minimum legislative information)](sections/0024-section-80-amended-evidential-status-of-minimum-legislative-informatio.md)
+- [Section 25: Section 82 repealed (Power to revoke spent secondary legislation and other instruments)](sections/0025-section-82-repealed-power-to-revoke-spent-secondary-legislation-and-ot.md)
+- [Section 26: Cross-heading above section 83](sections/0026-cross-heading-above-section-83.md)
+- [Section 27: Section 83 amended (Attorney-General directions under this Part)](sections/0027-section-83-amended-attorney-general-directions-under-this-part.md)
+- [Section 28: New sections 83AA to 83AC inserted](sections/0028-new-sections-83aa-to-83ac-inserted.md)
+- [Section 29: Cross-heading above section 83A amended](sections/0029-cross-heading-above-section-83a-amended.md)
+- [Section 30: Section 83A replaced (Annual report on exemptions from presentation and other drafting and publication matters)](sections/0030-section-83a-replaced-annual-report-on-exemptions-from-presentation-and.md)
+- [Section 31: Section 83B amended (Failure to comply does not invalidate)](sections/0031-section-83b-amended-failure-to-comply-does-not-invalidate.md)
+- [Section 32: Section 86 amended (Power to make editorial changes)](sections/0032-section-86-amended-power-to-make-editorial-changes.md)
+- [Section 33: New sections 86A and 86B inserted](sections/0033-new-sections-86a-and-86b-inserted.md)
+- [Section 34: Section 87 amended (Editorial changes)](sections/0034-section-87-amended-editorial-changes.md)
+- [Section 35: Section 88 replaced (Changes to numbering)](sections/0035-section-88-replaced-changes-to-numbering.md)
+- [Section 36: Section 89 amended (Changes to format)](sections/0036-section-89-amended-changes-to-format.md)
+- [Section 37: Section 91 replaced (Changes to legislation to be noted on legislation website)](sections/0037-section-91-replaced-changes-to-legislation-to-be-noted-on-legislation.md)
+- [Section 38: Section 92 amended (Purpose of this subpart)](sections/0038-section-92-amended-purpose-of-this-subpart.md)
+- [Section 39: Section 93 amended (Overview of this subpart)](sections/0039-section-93-amended-overview-of-this-subpart.md)
+- [Section 40: Section 96 amended (Revision powers)](sections/0040-section-96-amended-revision-powers.md)
+- [Section 41: Section 97 amended (Format of revision Bill)](sections/0041-section-97-amended-format-of-revision-bill.md)
+- [Section 42: Sections 98 to 100 replaced](sections/0042-sections-98-to-100-replaced.md)
+- [Section 43: Part 4 repealed](sections/0043-part-4-repealed.md)
+- [Section 44: Section 114 amended (Secondary legislation must be presented to House of Representatives)](sections/0044-section-114-amended-secondary-legislation-must-be-presented-to-house-o.md)
+- [Section 45: Section 116 amended (House of Representatives may disallow secondary legislation by resolution)](sections/0045-section-116-amended-house-of-representatives-may-disallow-secondary-le.md)
+- [Section 46: Section 120 amended (Resolution or motion is secondary legislation)](sections/0046-section-120-amended-resolution-or-motion-is-secondary-legislation.md)
+- [Section 47: Section 125 amended (Usual effect of revocation if not confirmed by deadline)](sections/0047-section-125-amended-usual-effect-of-revocation-if-not-confirmed-by-dea.md)
+- [Section 48: Section 126 repealed (Effect on some legislation of not being confirmed by deadline (whether or not earlier revoked))](sections/0048-section-126-repealed-effect-on-some-legislation-of-not-being-confirmed.md)
+- [Section 49: Section 130 replaced (Functions of PCO)](sections/0049-section-130-replaced-functions-of-pco.md)
+- [Section 50: Section 131 amended (Confidentiality)](sections/0050-section-131-amended-confidentiality.md)
+- [Section 51: Section 133 amended (Delegation of functions, duties, and powers)](sections/0051-section-133-amended-delegation-of-functions-duties-and-powers.md)
+- [Section 52: Section 140 amended (Chief Parliamentary Counsel acts as employer)](sections/0052-section-140-amended-chief-parliamentary-counsel-acts-as-employer.md)
+- [Section 53: Section 146 amended (Protection from liability)](sections/0053-section-146-amended-protection-from-liability.md)
+- [Section 54: New section 146A inserted (PCO may rely on material made available by agencies and is not liable for its contents, accuracy, or validity)](sections/0054-new-section-146a-inserted-pco-may-rely-on-material-made-available-by-a.md)
+- [Section 55: Section 147 replaced (Regulations)](sections/0055-section-147-replaced-regulations.md)
+- [Section 56: Section 148 and cross-heading repealed](sections/0056-section-148-and-cross-heading-repealed.md)
+- [Section 57: New sections 148 to 154 inserted](sections/0057-new-sections-148-to-154-inserted.md)
+
+### Part 2: Related amendments to principal Act and other legislation
+
+- [Section 58: Schedule 1 amended](sections/0058-schedule-1-amended.md)
+- [Section 59: Schedule 1A amended](sections/0059-schedule-1a-amended.md)
+- [Section 60: Schedule 2 amended](sections/0060-schedule-2-amended.md)
+- [Section 61: Schedule 3 replaced](sections/0061-schedule-3-replaced.md)
+- [Section 62: Schedule 4 amended](sections/0062-schedule-4-amended.md)
+- [Section 63: Repeals and revocations](sections/0063-repeals-and-revocations.md)
+- [Section 64: Other amendments to Acts](sections/0064-other-amendments-to-acts.md)
+
+### Schedules
+
+- [Schedule 1: New Part 2 inserted into Schedule 1](schedules/0001-new-part-2-inserted-into-schedule-1.md)
+- [Schedule 2: Schedule 3 replaced](schedules/0002-schedule-3-replaced.md)
+- [Schedule 3: Repeals and revocations](schedules/0003-repeals-and-revocations.md)
+- [Schedule 4: Other amendments](schedules/0004-other-amendments.md)
