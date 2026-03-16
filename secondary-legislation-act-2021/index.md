@@ -8,7 +8,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Amendments to Acts as set out by administering agency in Schedules 1 to 32](sections/0003-amendments-to-acts-as-set-out-by-administering-agency-in-schedules-1-t.md)
 - [Section 4: Amendments to Legislation Act 2019](sections/0004-amendments-to-legislation-act-2019.md)
-- [Section 5: Deferred amendments to Legislation Act 2019 (for publication commencement date)](sections/0005-deferred-amendments-to-legislation-act-2019-for-publication-commenceme.md)
+- [Section 5: Deferred amendments to Legislation Act 2019 (for publication commencement date)](sections/0005-deferred-amendments-to-legislation-act-2019-for-publication-commenceme.md) *(repealed)*
 - [Section 6: Amendments to Legislation (Repeals and Amendments) Act 2019](sections/0006-amendments-to-legislation-repeals-and-amendments-act-2019.md)
 
 ### Schedules
@@ -48,4 +48,4 @@
 - [Schedule 33: Amendments to Legislation Act 2019 relating to secondary legislation framework](schedules/0033-amendments-to-legislation-act-2019-relating-to-secondary-legislation-f.md)
 - [Schedule 34: New Schedule 1A inserted in Legislation Act 2019](schedules/0034-new-schedule-1a-inserted-in-legislation-act-2019.md)
 - [Schedule 35: Schedule 3 of Legislation Act 2019 replaced on main commencement date](schedules/0035-schedule-3-of-legislation-act-2019-replaced-on-main-commencement-date.md)
-- [Schedule 36: Schedule 3 of Legislation Act 2019 replaced on publication commencement date](schedules/0036-schedule-3-of-legislation-act-2019-replaced-on-publication-commencemen.md)
+- [Schedule 36: Schedule 3 of Legislation Act 2019 replaced on publication commencement date](schedules/0036-schedule-3-of-legislation-act-2019-replaced-on-publication-commencemen.md) *(repealed)*
