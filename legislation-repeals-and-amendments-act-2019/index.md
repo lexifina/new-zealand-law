@@ -11,7 +11,7 @@
 
 - [Section 3: Legislation Act 2012 amended](sections/0003-legislation-act-2012-amended.md)
 - [Section 4: Other Acts amended](sections/0004-other-acts-amended.md)
-- [Section 5: Publication statement taken not to have been required](sections/0005-publication-statement-taken-not-to-have-been-required.md)
+- [Section 5: Publication statement taken not to have been required](sections/0005-publication-statement-taken-not-to-have-been-required.md) *(repealed)*
 
 ### Part 2: Repeals, revocations, and related amendments
 
@@ -53,9 +53,11 @@
 
 ### Part 3: Amendments to Legislation Act 2019 for centralised publication requirements
 
-- [Section 17: Amendments to Legislation Act 2019](sections/0017-amendments-to-legislation-act-2019.md)
+> Part 3: repealed, on 17 March 2026, by section 63(1) of the Legislation Amendment Act 2026 (2026 No 7).
+
+- [Section 17: Amendments to Legislation Act 2019](sections/0017-amendments-to-legislation-act-2019.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Interim amendments affecting operation of Legislation Act 2012](schedules/0001-interim-amendments-affecting-operation-of-legislation-act-2012.md)
-- [Schedule 2: Amendments to Legislation Act 2019 for centralised publication requirements](schedules/0002-amendments-to-legislation-act-2019-for-centralised-publication-require.md)
+- [Schedule 2: Amendments to Legislation Act 2019 for centralised publication requirements](schedules/0002-amendments-to-legislation-act-2019-for-centralised-publication-require.md) *(repealed)*

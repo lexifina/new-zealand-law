@@ -1,3 +1,7 @@
 # Section 5: Publication statement taken not to have been required
 
-Copies or reprints of legislation published under the Legislation Act 2012 must be taken never to have been required to include a statement that they are published under the authority of the New Zealand Government (despite section 6(6) of that Act).
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 17 March 2026, by section 63(1) of the Legislation Amendment Act 2026 (2026 No 7).

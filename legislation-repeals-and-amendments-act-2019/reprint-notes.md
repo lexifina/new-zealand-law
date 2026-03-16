@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Legislation Amendment Act 2026 (2026 No 7): section 63(1)
+
 Legislation (Repeals and Amendments) Act Commencement Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 6
