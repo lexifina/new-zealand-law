@@ -12,10 +12,13 @@ A tick alongside the name of a Crown entity company means that the Crown entity 
 | Crown Irrigation Investments Limited |  | ✓ |  |  |  |  |  |
 | Crown Research Institutes |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | New Zealand Growth Capital Partners Limited |  | ✓ | ✓ | ✓ |  |  |  |
+| New Zealand Institute for Advanced Technology Limited |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Radio New Zealand Limited |  |  |  |  |  |  | ✓ |
 | Television New Zealand Limited |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 
 > Schedule 2 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 2: amended, on 20 March 2026, by clause 4 of the Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026 (SL 2026/13).
 
 > Schedule 2: amended, on 27 November 2025, by section 46 of the Statutes Amendment Act 2025 (2025 No 74).
 
