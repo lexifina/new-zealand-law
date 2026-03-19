@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026
+
 Statutes Amendment Act 2025 (2025 No 74): section 49
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17

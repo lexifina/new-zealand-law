@@ -540,6 +540,8 @@ New Zealand Horticulture Export Authority
 
 New Zealand Infrastructure Commission/Te Waihanga
 
+New Zealand Institute for Advanced Technology Limited
+
 New Zealand Lotteries Commission
 
 New Zealand Post Limited
@@ -1083,6 +1085,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
 > Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by section 27 of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
+
+> Schedule 1 Part 2 New Zealand Institute for Advanced Technology Limited: inserted, on 20 March 2026, by clause 4 of the Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026 (SL 2026/14).
 
 > Schedule 1 Part 2 New Zealand Institute of Skills and Technology: repealed, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
