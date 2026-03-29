@@ -1,0 +1,11 @@
+# Section 130: New cross-heading and section RZ 17 inserted
+
+After section RZ 16, insert:
+
+### Interest rate on employment-related loans
+
+## RZ 17: Interest rate on employment-related loans: transitional provision
+
+- **(1)** This section applies for the period commencing on the date the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 comes into force and ending on the day before the date a rate of interest for employment-related loans determined by the Commissioner under section 90B of the Tax Administration Act 1994 first applies.
+
+- **(2)** For the purposes of the definition of **prescribed rate of interest** in section YA 1 (Definitions), the **prescribed rate of interest** means the rate applying under the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995 immediately before their revocation by the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026.
