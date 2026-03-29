@@ -22,7 +22,7 @@
 
     - **(iii)** income from employment that is secondary employment earnings:
 
-  - **(d)** an amount derived by an individual whose annual gross income is more than $48,000 when the amount of income is—
+  - **(d)** an amount derived by an individual whose annual gross income is more than $53,500 when the amount of income is—
 
     - **(i)** a taxable Maori authority distribution:
 
@@ -40,16 +40,20 @@
 
   - **(c)** 0.300, if the individual’s annual gross income is more than $53,500 and not more than $78,100; or
 
-  - **(d)** 0.330, if the individual’s annual gross income is more than $78,100.
+  - **(d)** 0.330, if the individual’s annual gross income is more than $78,100 and not more than $180,000; or
+
+  - **(e)** 0.390, if the individual’s annual gross income is more than $180,000.
 
 ## History
 
 - Schedule 8 clause 2: replaced, on 1 April 2020, by section 112 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 8 clause 2(2)﻿(a): amended (with effect on 1 April 2020), on 30 March 2022, by section 232(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 8 clause 2(3)﻿(c)﻿(i): replaced (with effect on 1 April 2020), on 30 March 2022, by section 231(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 8 clause 2(3)﻿(d): amended (with effect on 31 July 2024), on 30 March 2026, by section 214(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 8 clause 2(4)﻿(a): amended, on 31 July 2024, by section 32(1) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)﻿(b): amended, on 31 July 2024, by section 32(2) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)﻿(b): amended, on 31 July 2024, by section 32(3) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)﻿(c): amended, on 31 July 2024, by section 32(4) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)﻿(c): amended, on 31 July 2024, by section 32(5) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
-- Schedule 8 clause 2(4)﻿(d): amended, on 31 July 2024, by section 32(6) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)﻿(d): replaced (with effect on 1 April 2021), on 30 March 2026, by section 214(2) (and see section 214(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 8 clause 2(4)﻿(e): inserted (with effect on 1 April 2021), on 30 March 2026, by section 214(2) (and see section 214(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

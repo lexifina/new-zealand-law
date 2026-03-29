@@ -974,6 +974,7 @@
 - [Section 120OE: Interest paid on deposits in tax pooling accounts](sections/0120oe-interest-paid-on-deposits-in-tax-pooling-accounts.md)
 - [Section 120P: Spreading tax liability or apportioning income back over earlier income years](sections/0120p-spreading-tax-liability-or-apportioning-income-back-over-earlier-incom.md)
 - [Section 120PA: Applying tax credit for supplementary dividend to earlier income year](sections/0120pa-applying-tax-credit-for-supplementary-dividend-to-earlier-income-year.md)
+- [Section 120PB: Suspended recognition of income on deemed disposal of RAM interest](sections/0120pb-suspended-recognition-of-income-on-deemed-disposal-of-ram-interest.md)
 - [Section 120Q: Due date for underestimation penalty tax](sections/0120q-due-date-for-underestimation-penalty-tax.md)
 - [Section 120R: Special provision for FDP](sections/0120r-special-provision-for-fdp.md) *(repealed)*
 - [Section 120S: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0120s-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*
@@ -1142,6 +1143,7 @@
 - [Section 139AC: Penalty for trustee’s failure to register, provide information for, foreign exemption trust](sections/0139ac-penalty-for-trustees-failure-to-register-provide-information-for-forei.md)
 - [Section 139B: Late payment penalty](sections/0139b-late-payment-penalty.md)
 - [Section 139BA: Imposition of late payment penalties when financial relief sought](sections/0139ba-imposition-of-late-payment-penalties-when-financial-relief-sought.md)
+- [Section 139BB: Imposition of late payment penalty when suspended recognition of income for RAM interest](sections/0139bb-imposition-of-late-payment-penalty-when-suspended-recognition-of-incom.md)
 - [Section 139C: Late payment penalty and provisional tax](sections/0139c-late-payment-penalty-and-provisional-tax.md)
 - [Section 140: Where another person withholds RWT](sections/0140-where-another-person-withholds-rwt.md)
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*

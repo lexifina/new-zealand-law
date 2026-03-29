@@ -38,6 +38,10 @@
 
   - **(d)** the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b) of this subclause.
 
+- **(4B)** When the Commissioner has communicated information under subclause (5) about a taxpayer and an amount of reportable unpaid tax to which subclause (3) or (4) applied (the *original RUT*) and the taxpayer subsequently has 1 or more additional amounts of reportable unpaid tax, subclause (5) also applies to those additional amounts of reportable unpaid tax.
+
+- **(4C)** Subclause (4B) does not apply to an additional amount of reportable unpaid tax if the taxpayer has repaid in full the original RUT and any amounts of reportable unpaid tax to which subclause (4B) has previously been applied.
+
 - **(5)** The Commissioner may communicate to an approved credit reporting agency information relating to the taxpayer and any amount of reportable unpaid tax for the purposes of—
 
   - **(a)** enabling the approved credit reporting agency to include information in the taxpayer’s credit report; and
@@ -78,9 +82,13 @@
 
   - **(a)** means, for a taxpayer, unpaid tax—
 
-    - **(i)** that results from liability for or excess refunds of income tax, excluding refunds under section MF 5 or MF 6 of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
+    - **(i)** that results from—
 
-    - **(ii)** that results from liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the Student Loan Scheme Act 2011, amounts required to be deducted under the Child Support Act 1991, ESCT, RSCT, or any tax credits under Part L of the Income Tax Act 2007 excluding tax credits under section LB 4 of that Act; and
+      - **(A)** liability for or excess refunds of income tax, excluding refunds under section MF 5 or MF 6 of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; or
+
+      - **(B)** liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the Student Loan Scheme Act 2011, amounts required to be deducted under the Child Support Act 1991, ESCT, RSCT, or any tax credits under Part L of the Income Tax Act 2007 excluding tax credits under section LB 4 of that Act; and
+
+    - **(ii)**
 
     - **(iii)** that is not subject to a dispute or challenge under Part 4A or 8A of this Act; and
 
@@ -92,3 +100,7 @@
 
 - Schedule 7 clause 33: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 7 clause 33(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 7 clause 33(4B): inserted (with effect on 1 October 2025), on 30 March 2026, by section 213(3)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(4C): inserted (with effect on 1 October 2025), on 30 March 2026, by section 213(3)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(12)﻿(a)﻿(i): replaced (with effect on 18 March 2019), on 30 March 2026, by section 213(3)﻿(d) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(12)﻿(a)﻿(ii): repealed (with effect on 18 March 2019), on 30 March 2026, by section 213(3)﻿(e) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
