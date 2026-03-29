@@ -12,5 +12,9 @@
 
     - **(b)** if, after the supply referred to in paragraph (a) but before the supply referred to in subsection (2), the goods were supplied by a registered person (*person A*) associated with the supplier and all or part of the supply made by person A was a taxable supply, the amount of output tax accounted for by person A that relates to the taxable supply.
 
-- **(3)** Subsections (1) and (2) apply to goods acquired by a person on and after 30 March 2022.
+- **(3)** Subsections (1) and (2) apply to taxable periods starting on or after 30 March 2022.
   However, subsections (1) and (2) do not apply to a person if the person has taken a tax position in respect of the goods before 26 August 2024 and that tax position relied on section 3A(3)﻿(a)﻿(i) of the Goods and Services Tax Act 1985 as it was before the amendments made by subsections (1) and (2).
+
+## History
+
+- Section 205(3): amended (with effect on 30 March 2022), on 30 March 2026, by section 245 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

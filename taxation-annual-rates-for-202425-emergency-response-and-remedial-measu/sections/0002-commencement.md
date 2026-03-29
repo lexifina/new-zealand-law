@@ -70,7 +70,7 @@
 
 - **(35)** Section 243 comes into force on 1 July 2025.
 
-- **(36)** Sections 16, 103, 104, 119, 120, 121(1), (3), and (4), 131, 132, 134(12), (42), (46), (56), (58), (62), and (63), 146(4), 150(7), (8), (10), and (19), 154, 155, 156, 157, 158, 159, 171, 176(2), 178, 179, 180, 181(1), 188, 189, 190, 193, 194, 196, 198, 200, and 201(3) and (5) come into force on 1 April 2026.
+- **(36)** Sections 16, 103, 104, 119, 120, 121(1), (3), and (4), 131, 132, 134(12), (42), (46), (56), (62), and (63), 146(4), 150(7), (8), (10), and (19), 154, 155, 156, 157, 158, 159, 171, 176(2), 178, 179, 180, 181(1), 188, 189, 190, 193, 194, 196, 198, 200, and 201(3) and (5) come into force on 1 April 2026.
 
 - **(37)** Section 148(5) comes into force on 1 April 2029.
 
@@ -79,3 +79,4 @@
 ## History
 
 - Section 2(1): editorial change made by the PCO, on 10 April 2025, under sections 86(1) and 87(m) of the Legislation Act 2019 (2019 No 58).
+- Section 2(36): amended (with effect on 30 March 2025), on 30 March 2026, by section 243 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
