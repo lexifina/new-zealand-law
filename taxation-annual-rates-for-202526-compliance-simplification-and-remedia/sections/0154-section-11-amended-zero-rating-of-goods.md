@@ -18,4 +18,4 @@
 
     - **(iii)** the supply does not consist wholly or partly of land; or
 
-- **(3)** Subsection (2) applies to supplies made on or after 1 April 2026.
+- **(3)** Subsection (2) applies to supplies made on or after 1 April 2026.

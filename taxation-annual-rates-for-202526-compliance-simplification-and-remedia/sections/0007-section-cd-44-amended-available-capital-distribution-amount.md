@@ -24,6 +24,6 @@
 
 - **(5)** Replace section CD 44(10)﻿(a) with:
 
-  - **(a)** the total of the capital gain amounts arising after 31 March 1988 that are available for distribution to shareholders in the company on the liquidation, excluding any gain occurring when the company distributes property to a shareholder on the liquidation; and
+  - **(a)** the total of the capital gain amounts arising after 31 March 1988 that are available for distribution to shareholders in the company on the liquidation, excluding any gain occurring when the company distributes property to a shareholder on the liquidation; and
 
 - **(6)** Subsections (1) to (5) apply for the 2008–09 and later income years.

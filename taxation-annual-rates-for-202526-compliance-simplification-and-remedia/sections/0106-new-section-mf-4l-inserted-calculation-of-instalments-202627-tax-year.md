@@ -20,7 +20,7 @@ After section MF 4K, insert:
 
   - **(a)** *amount A* is—
 
-    - **(i)** for the period starting on 1 April 2026 and finishing on the day before the change date, $7,670:
+    - **(i)** for the period starting on 1 April 2026 and finishing on the day before the change date, $7,670:
 
     - **(ii)** for the period starting on the change date and finishing on 31 March 2027, $5,070:
 

@@ -37,4 +37,4 @@
 
   - **(c)** does not include a date referred to in paragraph (a) or (b) if the shares are sold or otherwise exchanged only for shares in a company that would satisfy subsection (1) if it had issued the shares under an employee share scheme.
 
-- **(2)** Subsection (1) applies to shares issued or transferred by a company under an employee share scheme on or after 1 April 2026.
+- **(2)** Subsection (1) applies to shares issued or transferred by a company under an employee share scheme on or after 1 April 2026.

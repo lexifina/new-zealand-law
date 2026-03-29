@@ -6,7 +6,7 @@
 
 - **(3)** Replace The New Zealand Society for the Intellectually Handicapped (Incorporated) with IHC New Zealand Incorporated.
 
-- **(4)** Replace Hope Foundation Development with Building for Education.
+- **(4)** Replace Hope Foundation Development Trust with Building for Education.
 
 - **(5)** Replace Hope International Charitable Trust with HOPENZ Charitable Trust.
 
@@ -65,3 +65,7 @@
   - **(a)** Engineers Without Borders New Zealand Incorporated; and
 
   - **(b)** UN Women Aotearoa New Zealand Incorporated.
+
+## History
+
+- Section 144(4): editorial change made by the PCO, on 16 June 2026, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).

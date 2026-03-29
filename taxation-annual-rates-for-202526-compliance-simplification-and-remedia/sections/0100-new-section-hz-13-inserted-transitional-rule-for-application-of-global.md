@@ -8,13 +8,13 @@ After section HZ 12, insert:
 
 - **(1)** This section applies for a person and the fiscal year that begins on or after—
 
-  - **(a)** 1 January 2026 if the person has a fixed balance date; or
+  - **(a)** 1 January 2026 if the person has a fixed balance date; or
 
-  - **(b)** 26 December 2025 if the person has a 52–53 week Fiscal Year.
+  - **(b)** 26 December 2025 if the person has a 52–53 week Fiscal Year.
 
 ### Application of global anti-base erosion model rules
 
-- **(2)** For the purposes of section HP 3(3)﻿(b)﻿(ii) (Application of global anti-base erosion model rules), the side-by-side package guidance published by the OECD in January 2026—
+- **(2)** For the purposes of section HP 3(3)﻿(b)﻿(ii) (Application of global anti-base erosion model rules), the side-by-side package guidance published by the OECD in January 2026—
 
   - **(a)** is treated as if it were published before the start of the fiscal year; and
 

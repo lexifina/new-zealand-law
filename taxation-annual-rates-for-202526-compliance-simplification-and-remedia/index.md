@@ -87,7 +87,7 @@
 - [Section 75: Section EX 68 amended (Measurement of cost)](sections/0075-section-ex-68-amended-measurement-of-cost.md)
 - [Section 76: Section EX 71 amended (Non-market transactions in FIF interests)](sections/0076-section-ex-71-amended-non-market-transactions-in-fif-interests.md)
 - [Section 77: Section EY 11 amended (Superannuation schemes providing life insurance)](sections/0077-section-ey-11-amended-superannuation-schemes-providing-life-insurance.md)
-- [Section 78: New section EZ 32H inserted (Person using another method for RAM interest before 1 April 2025)](sections/0078-new-section-ez-32h-inserted-person-using-another-method-for-ram-intere.md)
+- [Section 78: New section EZ 32H inserted (Person using another method for RAM interest before 1 April 2025)](sections/0078-new-section-ez-32h-inserted-person-using-another-method-for-ram-intere.md)
 - [Section 79: Section FB 1B amended (Meaning of settlement of relationship property and property)](sections/0079-section-fb-1b-amended-meaning-of-settlement-of-relationship-property-a.md)
 - [Section 80: Section FC 9 amended (Residential land transferred to executor, administrator, or beneficiary on death of person)](sections/0080-section-fc-9-amended-residential-land-transferred-to-executor-administ.md)
 - [Section 81: Section FE 2 amended (When this subpart applies)](sections/0081-section-fe-2-amended-when-this-subpart-applies.md)
@@ -187,7 +187,7 @@
 - [Section 172: Section 75 amended (Keeping of records)](sections/0172-section-75-amended-keeping-of-records.md)
 - [Section 173: New section 78FB inserted (Liability for supplies between members of flow-through joint ventures)](sections/0173-new-section-78fb-inserted-liability-for-supplies-between-members-of-fl.md)
 - [Section 174: Section 90 amended (Transitional regulation-making power: legislative charges)](sections/0174-section-90-amended-transitional-regulation-making-power-legislative-ch.md)
-- [Section 175: Section 91 amended (Certain private goods removed from tax base before 1 April 2025)](sections/0175-section-91-amended-certain-private-goods-removed-from-tax-base-before.md)
+- [Section 175: Section 91 amended (Certain private goods removed from tax base before 1 April 2025)](sections/0175-section-91-amended-certain-private-goods-removed-from-tax-base-before.md)
 - [Section 176: New sections 92 to 94 inserted](sections/0176-new-sections-92-to-94-inserted.md)
 - [Section 177: Consequential amendments to Goods and Services Tax Act 1985 to clarify Commissioner’s requirement to publish](sections/0177-consequential-amendments-to-goods-and-services-tax-act-1985-to-clarify.md)
 
@@ -262,7 +262,7 @@
 - [Section 232: Section 184 amended (Challenge to decision concerning relief)](sections/0232-section-184-amended-challenge-to-decision-concerning-relief.md)
 - [Section 233: Section 196 amended (Cancellation of interest if consolidated loan balance repaid early)](sections/0233-section-196-amended-cancellation-of-interest-if-consolidated-loan-bala.md)
 - [Section 234: Schedule 1 amended (Conditions to borrower being treated as physically in New Zealand)](sections/0234-schedule-1-amended-conditions-to-borrower-being-treated-as-physically.md)
-- [Section 235: Schedule 3 amended (Adjustments to net income for purposes of section 73, applying from 1 April 2014 for 2014–2015 and later tax years)](sections/0235-schedule-3-amended-adjustments-to-net-income-for-purposes-of-section-7.md)
+- [Section 235: Schedule 3 amended (Adjustments to net income for purposes of section 73, applying from 1 April 2014 for 2014–2015 and later tax years)](sections/0235-schedule-3-amended-adjustments-to-net-income-for-purposes-of-section-7.md)
 
 *Amendment to Child Support Act 1991*
 

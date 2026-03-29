@@ -50,4 +50,4 @@
 
 - **(5)** If a person who is a non-resident visitor ceases to meet 1 or more of the requirements in subsection (2)﻿(a) to (f), the person stops being a non-resident visitor on the date the cessation occurs.
 
-- **(2)** Subsection (1) applies to a person who commences a visit to New Zealand on or after 1 April 2026.
+- **(2)** Subsection (1) applies to a person who commences a visit to New Zealand on or after 1 April 2026.

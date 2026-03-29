@@ -112,7 +112,7 @@ After section EX 46, insert:
 
     - **(i)** was non-resident or treated as non-resident under a double tax agreement for a continuous period of at least 5 years immediately before becoming New Zealand resident; and
 
-    - **(ii)** became New Zealand resident and not treated as non-resident under a double tax agreement on or after 1 April 2024; and
+    - **(ii)** became New Zealand resident and not treated as non-resident under a double tax agreement on or after 1 April 2024; and
 
     - **(iii)** is New Zealand resident and not treated as non-resident under a double tax agreement and is not a transitional resident; or
 
@@ -136,7 +136,7 @@ After section EX 46, insert:
 
     - **(i)** was non-resident or treated as non-resident under a double tax agreement for a continuous period of at least 5 years immediately before becoming New Zealand resident; and
 
-    - **(ii)** became New Zealand resident and not treated as non-resident under a double tax agreement on or after 1 April 2024; and
+    - **(ii)** became New Zealand resident and not treated as non-resident under a double tax agreement on or after 1 April 2024; and
 
     - **(iii)** is liable to tax in a country or territory outside New Zealand on the basis of citizenship or a right to work or live in that country or territory, being a country or territory with which New Zealand has a double tax agreement; or
 
@@ -152,6 +152,6 @@ After section EX 46, insert:
 
     - **(ii)** has a principal settlor that satisfies the criteria set out in paragraph (a) or (b) of this definition.
 
-### Transitional provision for transitional residents before 1 April 2024
+### Transitional provision for transitional residents before 1 April 2024
 
 - **(11)** For the purposes of subsections (9)﻿(a)﻿(ii) and (10)﻿(a)﻿(ii), a person is treated as becoming New Zealand resident on or after 1 April 2024 if the person became New Zealand resident before that date but was a transitional resident and only stopped being a transitional resident on or after 1 April 2024.

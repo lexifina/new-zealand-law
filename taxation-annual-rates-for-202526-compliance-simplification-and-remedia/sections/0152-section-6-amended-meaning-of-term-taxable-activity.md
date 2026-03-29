@@ -14,5 +14,5 @@
 
     - **(b)** not an employee under that section because their employment status is determined as other than an employee under another Act.
 
-- **(4)** Subsection (1) applies to supplies made on or after 1 April 2011.
-  However, subsection (1) does not apply to supplies for which an assessment has been made before 30 August 2022.
+- **(4)** Subsection (1) applies to supplies made on or after 1 April 2011.
+  However, subsection (1) does not apply to supplies for which an assessment has been made before 30 August 2022.

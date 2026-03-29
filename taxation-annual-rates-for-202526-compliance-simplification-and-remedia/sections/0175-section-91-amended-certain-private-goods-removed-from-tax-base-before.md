@@ -1,4 +1,4 @@
-# Section 175: Section 91 amended (Certain private goods removed from tax base before 1 April 2025)
+# Section 175: Section 91 amended (Certain private goods removed from tax base before 1 April 2025)
 
 - **(1)** Replace section 91(4) with:
 

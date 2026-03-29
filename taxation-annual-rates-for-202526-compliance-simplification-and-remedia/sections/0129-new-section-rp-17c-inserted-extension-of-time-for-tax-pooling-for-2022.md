@@ -22,7 +22,7 @@ After section RP 17B, insert:
 
   - **(c)** interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax.
 
-### Contract entered into on or before 1 October 2026
+### Contract entered into on or before 1 October 2026
 
 - **(4)** The person enters into a contract with the tax pooling intermediary on or before 1 October 2026 to satisfy an obligation described in subsection (3).
 

@@ -8,4 +8,4 @@
 
     - **(ii)** is personal protective equipment, including clothing, that is used or worn by a person to minimise risks to the person’s health and safety.
 
-- **(2)** Subsection (1) applies for income years commencing on or after 1 April 2008.
+- **(2)** Subsection (1) applies for income years commencing on or after 1 April 2008.

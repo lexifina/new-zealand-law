@@ -8,4 +8,4 @@
 
 - **(4)** In section EA 5, list of defined terms, delete share-lending arrangement and insert returning share transfer.
 
-- **(5)** Subsections (1), (2), (3), and (4) apply to a returning share transfer entered into on or after 1 April 2026.
+- **(5)** Subsections (1), (2), (3), and (4) apply to a returning share transfer entered into on or after 1 April 2026.

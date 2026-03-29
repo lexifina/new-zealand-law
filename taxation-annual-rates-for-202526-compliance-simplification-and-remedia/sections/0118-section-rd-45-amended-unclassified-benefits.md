@@ -25,6 +25,6 @@
 - **(8)** Subsections (3), (4), (5), (6), and (7) apply for the 2022–23 and later income years.
   However, subsections (3), (4), (5), (6), and (7) do not apply to a person in relation to a tax position taken by the person—
 
-  - **(a)** in the period that starts on the first day of the 2022–23 income year and ends on 26 August 2025; and
+  - **(a)** in the period that starts on the first day of the 2022–23 income year and ends on 26 August 2025; and
 
   - **(b)** relying on section RD 45 as it was before the amendments made by subsections (3) to (7).

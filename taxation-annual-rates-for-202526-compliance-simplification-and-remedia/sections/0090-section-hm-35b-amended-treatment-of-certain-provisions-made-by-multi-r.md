@@ -8,4 +8,4 @@
 
 - **(3)** In section HM 35B, list of defined terms, insert identical share and returning share transfer.
 
-- **(4)** Subsections (1), (2), and (3) apply to returning share transfers entered into on or after 1 April 2026.
+- **(4)** Subsections (1), (2), and (3) apply to returning share transfers entered into on or after 1 April 2026.

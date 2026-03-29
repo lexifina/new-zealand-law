@@ -6,7 +6,7 @@ After section HZ 11, insert:
 
 ### Deemed continuity
 
-- **(1)** Each Crown Research Institute that amalgamated on 1 July 2025 and the resulting amalgamated entity are treated as the same person.
+- **(1)** Each Crown Research Institute that amalgamated on 1 July 2025 and the resulting amalgamated entity are treated as the same person.
 
 ### Clarification of separate identity pre-amalgamation
 

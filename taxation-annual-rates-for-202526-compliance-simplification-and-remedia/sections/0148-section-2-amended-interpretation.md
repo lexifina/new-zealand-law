@@ -50,5 +50,5 @@
 
   - **(c)** does not include a flow-through joint venture
 
-- **(11)** Subsection (5) applies to supplies made on or after 1 April 2011.
-  However, subsection (5) does not apply to supplies for which an assessment has been made before 30 August 2022.
+- **(11)** Subsection (5) applies to supplies made on or after 1 April 2011.
+  However, subsection (5) does not apply to supplies for which an assessment has been made before 30 August 2022.

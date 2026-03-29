@@ -14,4 +14,4 @@
 
   - **(13B)** Despite subsection (6B), the time bar in section 108 does not apply to a refund to which subsection (13)﻿(b) applies.
 
-- **(4)** Subsection (3) applies to gifts returned on or after 26 August 2025.
+- **(4)** Subsection (3) applies to gifts returned on or after 26 August 2025.

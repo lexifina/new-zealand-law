@@ -4,4 +4,4 @@
 
 - **(2)** In section EX 53, list of defined terms, delete fair dividend rate annual method.
 
-- **(3)** Subsections (1) and (2) apply for income years beginning on or after 1 July 2018.
+- **(3)** Subsections (1) and (2) apply for income years beginning on or after 1 July 2018.
