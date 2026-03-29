@@ -4,7 +4,7 @@
 
 - **(1)** For a share (the **share**) on the liquidation of the company, the **available capital distribution amount** is calculated using the formula—
 
-> (receipt − asc per share) × (capital gains +(capital property distributed − cost) − capital losses) ÷ (total receipts − total asc).
+> (receipt − asc per share) × (net capital amount +(capital property distributed − cost)) ÷ (total receipts − total asc).
 
 ### Definition of items in formula
 
@@ -14,13 +14,13 @@
 
   - **(b)** **asc per share** is the available subscribed capital per share calculated under the ordering rule for the share at the time of the liquidation:
 
-  - **(c)** **capital gains** is the total of the capital gain amounts available for distribution to shareholders in the company on the liquidation, but excluding any gain occurring when the company distributes property to a shareholder on the liquidation:
+  - **(c)** *net capital amount* is the total of the capital gain amounts less the capital loss amounts arising in the 1992–93 tax year or a later tax year that is available for distribution to shareholders in the company on liquidation but excluding any gain or loss occurring when the company distributes property to shareholders on the liquidation:
 
   - **(d)** **capital property distributed** is the total market value of capital property of the company distributed to shareholders on the liquidation:
 
   - **(e)** **cost** is the total cost to the company of the capital property included in the **capital property distributed** item:
 
-  - **(f)** **capital losses** is the total of capital loss amounts of the company arising in the 1992–93 tax year or a later tax year, but excluding any loss occurring when the company distributes property to shareholders on the liquidation:
+  - **(f)**
 
   - **(g)** **total receipts** is the total of all amounts received by shareholders on the liquidation:
 
@@ -77,13 +77,17 @@
 
 - **(7B)** A company that sells or transfers to a person that is not associated, for consideration, shares that are capital property, and the shares were received by the company in a share-for-share exchange to which section CD 43(9) and (10) (Available subscribed capital (ASC) amount) apply, has a capital gain amount, in addition to any other capital gain amount, equal to the subscriptions amount not included, because of the application of section CD 43(10), for the relevant issue of the company’s shares in the share-for-share exchange.
 
-### Capital gain amount: amalgamated company inheriting gain
+### Net capital gain: amalgamated company inheriting net capital gain
 
-- **(8)** An amalgamated company is treated as deriving a capital gain amount at the time of the amalgamation equal to a capital gain amount of an amalgamating company to the extent to which—
+- **(8)** An amalgamated company is treated as deriving, at the time of the amalgamation, an amount (the *net amount*) equal to the total of the capital gain amounts, less capital loss amounts arising in the 1992–93 tax year or a later tax year, of an amalgamating company to the extent to which—
 
-  - **(a)** the amalgamating company ends its existence on the amalgamation; and
+  - **(a)** the amalgamating company’s net amount was available for distribution at the time of the amalgamation; and
 
-  - **(b)** the amalgamating company’s capital gain amount was available for distribution at the time and was not distributed to anyone other than the amalgamated company.
+  - **(b)** was not distributed to any person other than the amalgamated company.
+
+### Exception when amalgamated and amalgamating company the same
+
+- **(8BA)** Subsection (8) does not apply to an amalgamated company if the amalgamated company is the same company as the amalgamating company.
 
 ### Capital gain amount: consideration when debt remitted within economic group
 
@@ -122,7 +126,7 @@
 
 - **(10)** In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of—
 
-  - **(a)** the amount of the **capital gains** item in the formula in subsection (1) to the extent derived after 31 March 1988; and
+  - **(a)** the total of the capital gain amounts arising after 31 March 1988 that are available for distribution to shareholders in the company on the liquidation, excluding any gain occurring when the company distributes property to a shareholder on the liquidation; and
 
   - **(b)** the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
 
@@ -208,11 +212,18 @@
 
 ## History
 
+- Section CD 44(1) formula: amended (with effect on 1 April 2008), on 30 March 2026, by section 7(1) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CD 44(2)﻿(c): replaced (with effect on 1 April 2008), on 30 March 2026, by section 7(2) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CD 44(2)﻿(f): repealed (with effect on 1 April 2008), on 30 March 2026, by section 7(3) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CD 44(7)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(7)﻿(db): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 44(7)﻿(dc): replaced (with effect on 1 April 2024), on 29 March 2025, by section 12(1) (and see section 12(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CD 44(7B) heading: inserted, on 30 March 2022, by section 54(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(7B): inserted, on 30 March 2022, by section 54(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CD 44(8) heading: replaced (with effect on 1 April 2008), on 30 March 2026, by section 7(4) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CD 44(8): replaced (with effect on 1 April 2008), on 30 March 2026, by section 7(4) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CD 44(8BA) heading: inserted (with effect on 1 April 2008), on 30 March 2026, by section 7(4) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CD 44(8BA): inserted (with effect on 1 April 2008), on 30 March 2026, by section 7(4) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(8B) heading: amended (with effect on 1 April 2008), on 30 March 2022, by section 54(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8B): inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -228,6 +239,7 @@
 - Section CD 44(9BA): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9B) heading: inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 44(9B): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(10)﻿(a): replaced (with effect on 1 April 2008), on 30 March 2026, by section 7(5) (and see section 7(6) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CD 44(10B) heading: replaced, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(10B): amended (with effect on 1 April 2010), on 30 March 2017, by section 23(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(10B): replaced, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -30,7 +30,9 @@
 
   - **(db)** a VCF investment vehicle as referred to in section 25 of the Venture Capital Fund Act 2019:
 
-  - **(e)** a company that is treated as being wholly owned by the Crown under section HR 4B (Activities relating to New Zealand Superannuation Fund and VCF).
+  - **(e)** a company that is treated as being wholly owned by the Crown under section HR 4B (Activities relating to New Zealand Superannuation Fund and VCF):
+
+  - **(f)** New Zealand Institute for Advanced Technology.
 
 ### Exclusion: mixed-ownership enterprises
 
@@ -51,6 +53,7 @@
 - Section CW 38(5)﻿(db): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5)﻿(e): inserted, on 23 October 2015, by section 4 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CW 38(5)﻿(e): amended, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section CW 38(5)﻿(f): inserted (with effect on 12 January 2026), on 30 March 2026, by section 19(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms *Fund investment entity*: inserted, on 5 June 2024, by section 13(2) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).

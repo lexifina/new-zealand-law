@@ -36,6 +36,14 @@
 
   - **(d)**
 
+### Exclusion for specified contractors and other non-employees
+
+- **(1B)** Despite subsection (1), an amount is not salary or wages if it is a payment made to a person who is—
+
+  - **(a)** a specified contractor, as defined in section 6 of the Employment Relations Act 2000; or
+
+  - **(b)** not an employee under that section because their employment status is determined as other than an employee under another Act.
+
 ### Employees’ expenditure on account
 
 - **(2)** A payment of expenditure on account of an employee is included in their salary or wages.
@@ -122,6 +130,8 @@
 - Section RD 5(1)﻿(c)﻿(vi): amended, on 1 April 2012, by section 8(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 5(1)﻿(c)﻿(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)﻿(d): repealed, on 1 April 2012, by section 8(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section RD 5(1B) heading: inserted (with effect on 21 February 2026), on 30 March 2026, by section 113 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RD 5(1B): inserted (with effect on 21 February 2026), on 30 March 2026, by section 113 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RD 5(3B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(3B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(5) heading: replaced, on 30 March 2017, by section 262 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

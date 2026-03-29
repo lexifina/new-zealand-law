@@ -1,0 +1,33 @@
+# Section HZ 13: Transitional rule for application of global anti-base erosion model rules
+
+### When this section applies
+
+- **(1)** This section applies for a person and the fiscal year that begins on or after—
+
+  - **(a)** 1 January 2026 if the person has a fixed balance date; or
+
+  - **(b)** 26 December 2025 if the person has a 52–53 week Fiscal Year.
+
+### Application of global anti-base erosion model rules
+
+- **(2)** For the purposes of section HP 3(3)﻿(b)﻿(ii) (Application of global anti-base erosion model rules), the side-by-side package guidance published by the OECD in January 2026—
+
+  - **(a)** is treated as if it were published before the start of the fiscal year; and
+
+  - **(b)** any reference in the guidance to “Fiscal Years commencing on or after 1 January 2026” should be read as “Fiscal Years commencing on or after 1 January 2026, or on or after 26 December 2025 for an MNE Group with a 52–53 week Fiscal Year,”; and
+
+  - **(c)** any reference in the guidance to “Fiscal Years commencing before 1 January 2026” should be read as “Fiscal Years commencing before 1 January 2026, or before 26 December 2025 for an MNE Group with a 52–53 week Fiscal Year”.
+
+### Some definitions
+
+- **(3)** In this section,—
+
+  **52–53 week Fiscal Year** means an accounting period of 52 or 53 weeks, determined by reference to a specific day in a 12-month period
+
+  **side-by-side package guidance** means the guidance set out in *Tax Challenges Arising from the Digitalisation of the Economy – Global Anti-base Erosion Model Rules (Pillar Two), Side-by-Side Package, Inclusive Framework on BEPS*, as amended from time to time.
+
+*Defined in this Act: 52–53 week Fiscal Year, global anti-base erosion model rules, side-by-side package guidance*
+
+## History
+
+- Section HZ 13: inserted (with effect on 26 December 2025), on 30 March 2026, by section 100 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

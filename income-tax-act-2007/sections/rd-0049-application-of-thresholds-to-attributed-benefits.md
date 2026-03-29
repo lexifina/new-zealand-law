@@ -6,7 +6,7 @@
 
 ### Below threshold
 
-- **(2)** If the taxable value of a benefit under section RD 47(1)﻿(c) and (d) is under the relevant threshold, the employer must either—
+- **(2)** If the taxable value of a benefit under section RD 47(1)﻿(c) or (d) is under the relevant threshold, the employer must either—
 
   - **(a)** attribute all fringe benefits with an annual taxable value under the relevant threshold that fall within the particular category; or
 
@@ -29,4 +29,5 @@
 ## History
 
 - Section RD 49(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section RD 49(2): amended (with effect on 16 April 2025), on 30 March 2026, by section 120(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RD 49(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

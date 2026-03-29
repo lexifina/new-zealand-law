@@ -18,7 +18,7 @@
 
   - **(vii)** an asset that is acquired with mining development expenditure:
 
-  - **(viii)** an improvement to an asset of the type in subparagraph (i):
+  - **(viii)** an alteration, extension, or repair of an asset of the type in any of subparagraphs (i) to (vii) that increases its capital value:
 
 - **(b)** does not include an asset if and to the extent to which it is—
 
@@ -30,8 +30,11 @@
 
   - **(iv)** a mining right or a mining permit.
 
-*Defined in this Act: commercial building, depreciable property, depreciation loss, dwelling, fixed life intangible property, improvement, mining development expenditure, mining permit, petroleum development expenditure, petroleum permit*
+*Defined in this Act: acquire, commercial building, depreciable property, depreciation loss, dwelling, fixed life intangible property, mining development expenditure, mining permit, petroleum development expenditure, petroleum permit*
 
 ## History
 
 - Section DI 4: inserted (with effect on 22 May 2025), on 29 May 2025, by section 5 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section DI 4(a)﻿(viii): replaced (with effect on 22 May 2025), on 30 March 2026, by section 43(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section DI 4 list of defined terms *acquire*: inserted (with effect on 22 May 2025), on 30 March 2026, by section 43(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section DI 4 list of defined terms *improvement*: repealed (with effect on 22 May 2025), on 30 March 2026, by section 43(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

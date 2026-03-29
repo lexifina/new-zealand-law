@@ -8,7 +8,7 @@
 
   - **(b)** the day on which they acquire the motor vehicle:
 
-  - **(c)** the day on which they first start using the motor vehicle for business purposes.
+  - **(c)** the day on which they first start using the motor vehicle for business use.
 
 ### Election to use costs method
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section DE 2B: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 74 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2B(1)﻿(c): amended (with effect on 1 April 2017), on 30 March 2026, by section 33(1) (and see section 33(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

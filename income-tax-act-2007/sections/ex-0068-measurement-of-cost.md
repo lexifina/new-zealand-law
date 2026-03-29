@@ -12,7 +12,9 @@
 
   - **(d)** the fair dividend rate method:
 
-  - **(e)** the cost method.
+  - **(e)** the cost method:
+
+  - **(f)** the revenue account method.
 
 ### FIFO cost flow identification
 
@@ -68,14 +70,16 @@
 
 - **(12)** For interests that were acquired by the person before 1 January 2005 and excluded by section EX 39 from being attributing interests until the beginning of the 2012–13 income year, the person may choose to treat the cost of every interest as being the market value of the interest at the beginning of the 2012–13 income year, for the purposes of the $50,000 threshold in sections CQ 5(1)﻿(d) or (e) and DN 6(1)﻿(d) or (e).
 
-*Defined in this Act: accounting period, amount, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, share*
+*Defined in this Act: accounting period, amount, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, revenue account method, share*
 
 ## History
 
 - Section EX 68(1)﻿(a): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 68(1)﻿(f): inserted (with effect on 1 April 2025), on 30 March 2026, by section 75(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 68(2) heading: substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(2): substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(3) heading: repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(3): repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(12) heading: inserted (with effect on 1 October 2011), on 2 November 2012 (applying for the 2012–13 and later income years), by section 51(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 68(12): inserted (with effect on 1 October 2011), on 2 November 2012 (applying for the 2012–13 and later income years), by section 51(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 68 list of defined terms *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 75(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

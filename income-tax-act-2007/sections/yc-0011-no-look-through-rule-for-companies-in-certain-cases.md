@@ -24,8 +24,16 @@
 
 - **(4)** Section YC 4 does not apply to the voting or market value interest of the shareholder company.
 
-*Defined in this Act: associated person, company, co-operative company, double tax agreement, limited attribution company, market value interest, shareholder, voting interest*
+### Partnership treated as company
+
+- **(5)** For the purposes of this section, a partnership is treated as a company if the partnership has, or is treated as having, a voting interest in a company or, if a market value circumstance exists for the company, a market value interest in the company.
+
+*Defined in this Act: associated person, company, co-operative company, double tax agreement, limited attribution company, market value circumstance, market value interest, partnership, shareholder, voting interest*
 
 ## History
 
 - Section YC 11(3): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 131(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 11(5) heading: inserted (with effect on 26 August 2024), on 30 March 2026, by section 135(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YC 11(5): inserted (with effect on 26 August 2024), on 30 March 2026, by section 135(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YC 11 list of defined terms *market value circumstance*: inserted (with effect on 26 August 2024), on 30 March 2026, by section 135(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YC 11 list of defined terms *partnership*: inserted (with effect on 26 August 2024), on 30 March 2026, by section 135(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

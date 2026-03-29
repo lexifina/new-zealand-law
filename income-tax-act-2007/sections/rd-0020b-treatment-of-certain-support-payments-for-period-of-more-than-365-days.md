@@ -1,8 +1,8 @@
-# Section RD 20B: Treatment of certain support payments made for period of more than 1 year
+# Section RD 20B: Treatment of certain support payments for period of more than 365 days
 
 ### What this section applies to
 
-- **(1)** This section applies to a person for a payment (the *multi-year support payment*) that is made in a lump sum and relates to a period of more than 1 income year for the person and is—
+- **(1)** This section applies to a person for a payment (the *multi-year support payment*) that is made in a lump sum and relates to a period of more than 365 consecutive days for the person and is—
 
   - **(a)** an accident compensation earnings-related payment, except to the extent to which the payment is the conversion of weekly compensation to an aggregated payment under schedule 1, part 4, clause 67 of the Accident Compensation Act 2001; or
 
@@ -59,7 +59,8 @@
 ## History
 
 - Section RD 20B: inserted, on 1 April 2024, by section 116(1) (and see section 116(2) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
-- Section RD 20B heading: replaced (with effect on 1 April 2024), on 29 March 2025, by section 123(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B heading: replaced (with effect on 1 April 2024), on 30 March 2026, by section 116(1) (and see section 116(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RD 20B(1): amended (with effect on 1 April 2024), on 30 March 2026, by section 116(2) (and see section 116(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RD 20B(1): amended (with effect on 1 April 2024), on 29 March 2025, by section 123(2)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RD 20B(1)﻿(b): amended (with effect on 1 April 2024), on 29 March 2025, by section 123(2)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RD 20B(1)﻿(c): inserted (with effect on 1 April 2024), on 29 March 2025, by section 123(2)﻿(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

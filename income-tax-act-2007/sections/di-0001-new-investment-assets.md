@@ -14,6 +14,8 @@
 
   - **(c)** section DI 4 provides the meaning of *new investment asset*:
 
+  - **(cb)** section DI 4B provides for the treatment of certain items as assets:
+
   - **(d)** section DI 5 allows deductions for expenditure on new investment assets:
 
   - **(e)** section DI 6 provides relationships between this subpart and other provisions of the Act for a person allowed a deduction for a new investment asset and also for certain other people, for example, new asset transferees.
@@ -25,3 +27,4 @@
 ## History
 
 - Section DI 1: inserted (with effect on 22 May 2025), on 29 May 2025, by section 5 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section DI 1(2)﻿(cb): inserted (with effect on 22 May 2025), on 30 March 2026, by section 40 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

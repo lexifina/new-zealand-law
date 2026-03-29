@@ -16,6 +16,8 @@
 
     - **(iv)** the fair dividend rate method; and
 
+    - **(v)** the revenue account method; and
+
   - **(c)**
 
   - **(d)** the amount is excluded income under section CX 57B (Amounts derived during periods covered by calculation methods).
@@ -52,13 +54,14 @@
 
   - **(c)** to the extent to which the CFC distribution is funded directly or indirectly from the indirect FIF interest.
 
-*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, excluded income, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity*
+*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, excluded income, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity, revenue account method*
 
 ## History
 
 - Section CD 36(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(1)﻿(b): substituted, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36(1)﻿(b)﻿(iv): amended, on 29 March 2018, by section 13(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 36(1)﻿(b)﻿(v): inserted (with effect on 1 April 2025), on 30 March 2026, by section 6(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CD 36(1)﻿(c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(1)﻿(d): inserted, on 29 March 2018, by section 13(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -78,3 +81,4 @@
 - Section CD 36 list of defined terms *income year*: inserted, on 1 April 2008, by section 315(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *portfolio investment entity*: added (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 6(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

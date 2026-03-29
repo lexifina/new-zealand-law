@@ -24,7 +24,7 @@
 
 ### When subsection (7) applies
 
-- **(6)** Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under section EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method).
+- **(6)** Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under section EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, cost method, and revenue account method).
 
 ### Tax credit: attributing interest in FIF
 
@@ -57,6 +57,7 @@
 - Section LJ 2(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 336(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6): added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(6): amended (with effect on 1 April 2025), on 30 March 2026, by section 104 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section LJ 2(7) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 159(1) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2(7): added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(8) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

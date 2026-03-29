@@ -14,7 +14,9 @@
 
     - **(iii)** the deemed rate of return method:
 
-    - **(iv)** the cost method.
+    - **(iv)** the cost method:
+
+    - **(v)** the revenue account method.
 
 ### Choosing conversion rates
 
@@ -28,4 +30,9 @@
 
 - **(3)** The election by the person must be applied for all attributing interests for which they use the relevant method for the income year and each later income year.
 
-*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, FIF loss, income year, New Zealand*
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, FIF loss, income year, New Zealand, revenue account method*
+
+## History
+
+- Section EX 57(1)﻿(b)﻿(v): inserted (with effect on 1 April 2025), on 30 March 2026, by section 69(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 57 list of defined terms *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 69(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

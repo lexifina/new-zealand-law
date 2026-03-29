@@ -842,6 +842,7 @@
 - [Section CX 14: Contributions to sickness, accident, or death benefit funds](sections/cx-0014-contributions-to-sickness-accident-or-death-benefit-funds.md)
 - [Section CX 15: Contributions to funeral trusts](sections/cx-0015-contributions-to-funeral-trusts.md)
 - [Section CX 16: Contributions to life or health insurance](sections/cx-0016-contributions-to-life-or-health-insurance.md)
+- [Section CX 16B: Gift cards](sections/cx-0016b-gift-cards.md)
 - [Section CX 17: Benefits provided to employees who are shareholders or investors](sections/cx-0017-benefits-provided-to-employees-who-are-shareholders-or-investors.md)
 - [Section CX 18: Benefits provided to associates of both employees and shareholders](sections/cx-0018-benefits-provided-to-associates-of-both-employees-and-shareholders.md)
 
@@ -1418,6 +1419,7 @@
 - [Section DI 2: When this subpart applies and does not apply](sections/di-0002-when-this-subpart-applies-and-does-not-apply.md)
 - [Section DI 3: Meaning of new asset transferee](sections/di-0003-meaning-of-new-asset-transferee.md)
 - [Section DI 4: Meaning of new investment asset](sections/di-0004-meaning-of-new-investment-asset.md)
+- [Section DI 4B: Treatment of certain items as assets](sections/di-0004b-treatment-of-certain-items-as-assets.md)
 - [Section DI 5: New investment asset deduction](sections/di-0005-new-investment-asset-deduction.md)
 - [Section DI 6: Relationship to cost, calculations, etc, in other provisions](sections/di-0006-relationship-to-cost-calculations-etc-in-other-provisions.md)
 
@@ -1437,6 +1439,7 @@
 - [Section DN 6: When FIF loss arises](sections/dn-0006-when-fif-loss-arises.md)
 - [Section DN 7: Calculation of FIF loss](sections/dn-0007-calculation-of-fif-loss.md)
 - [Section DN 8: Ring-fencing cap on deduction: attributable FIF income method](sections/dn-0008-ring-fencing-cap-on-deduction-attributable-fif-income-method.md)
+- [Section DN 8B: Ring-fencing cap on deduction: revenue account method](sections/dn-0008b-ring-fencing-cap-on-deduction-revenue-account-method.md)
 - [Section DN 9: Treatment of certain costs incurred in acquiring FIF interests](sections/dn-0009-treatment-of-certain-costs-incurred-in-acquiring-fif-interests.md)
 
 #### Subpart DO: Farming and aquacultural business expenditure
@@ -2596,9 +2599,10 @@
 
 *Calculation of FIF income or loss*
 
-- [Section EX 44: Five calculation methods](sections/ex-0044-five-calculation-methods.md)
+- [Section EX 44: Six calculation methods](sections/ex-0044-six-calculation-methods.md)
 - [Section EX 45: Exclusion of amounts of death benefit](sections/ex-0045-exclusion-of-amounts-of-death-benefit.md)
 - [Section EX 46: Limits on choice of calculation methods](sections/ex-0046-limits-on-choice-of-calculation-methods.md)
+- [Section EX 46B: Limits on choice of revenue account method](sections/ex-0046b-limits-on-choice-of-revenue-account-method.md)
 - [Section EX 47: Method required for certain non-ordinary shares](sections/ex-0047-method-required-for-certain-non-ordinary-shares.md)
 - [Section EX 47B: Method required for shares subject to certain returning share transfers](sections/ex-0047b-method-required-for-shares-subject-to-certain-returning-share-transfer.md)
 - [Section EX 48: Default calculation method](sections/ex-0048-default-calculation-method.md)
@@ -2611,12 +2615,14 @@
 - [Section EX 54: Fair dividend rate method and cost method: when periods affected by share reorganisations](sections/ex-0054-fair-dividend-rate-method-and-cost-method-when-periods-affected-by-sha.md)
 - [Section EX 55: Deemed rate of return method](sections/ex-0055-deemed-rate-of-return-method.md)
 - [Section EX 56: Cost method](sections/ex-0056-cost-method.md)
+- [Section EX 56B: Revenue account method](sections/ex-0056b-revenue-account-method.md)
 - [Section EX 57: Conversion of foreign currency amounts: most methods](sections/ex-0057-conversion-of-foreign-currency-amounts-most-methods.md)
 - [Section EX 58: Additional FIF income or loss if CFC owns FIF](sections/ex-0058-additional-fif-income-or-loss-if-cfc-owns-fif.md)
 
 *Relationship with other provisions in Act*
 
-- [Section EX 59: Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method](sections/ex-0059-codes-comparative-value-method-deemed-rate-of-return-method-fair-divid.md)
+- [Section EX 59: Codes: comparative value method, deemed rate of return method, fair dividend rate method, cost method, and revenue account method](sections/ex-0059-codes-comparative-value-method-deemed-rate-of-return-method-fair-divid.md)
+- [Section EX 59B: Ring-fencing RAM net losses](sections/ex-0059b-ring-fencing-ram-net-losses.md)
 - [Section EX 60: Top-up FIF income: deemed rate of return method](sections/ex-0060-top-up-fif-income-deemed-rate-of-return-method.md)
 - [Section EX 61: Top-up FIF income: 1 April 1993 uplift interests](sections/ex-0061-top-up-fif-income-1-april-1993-uplift-interests.md)
 
@@ -2870,6 +2876,7 @@
 - [Section EZ 32E: Change in section EX 20B for income of CFC insurer: interest on terminal tax](sections/ez-0032e-change-in-section-ex-20b-for-income-of-cfc-insurer-interest-on-termina.md)
 - [Section EZ 32F: Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS](sections/ez-0032f-applicable-accounting-standard-for-section-ex-21e-former-generally-acc.md)
 - [Section EZ 32G: Person deriving pension from foreign superannuation scheme and returning as income before 1 April 2014](sections/ez-0032g-person-deriving-pension-from-foreign-superannuation-scheme-and-returni.md)
+- [Section EZ 32H: Person using another method for RAM interest before 1 April 2025](sections/ez-0032h-person-using-another-method-for-ram-interest-before-1-april-2025.md)
 
 *Old financial arrangements rules*
 
@@ -4405,6 +4412,8 @@
 - [Section HZ 9: Elections to treat existing debt funding special purpose vehicles as transparent](sections/hz-0009-elections-to-treat-existing-debt-funding-special-purpose-vehicles-as-t.md)
 - [Section HZ 10: What happens when election is made under section HZ 9?](sections/hz-0010-what-happens-when-election-is-made-under-section-hz-9.md)
 - [Section HZ 11: Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](sections/hz-0011-protection-from-non-compliance-taxation-kiwisaver-student-loans-and-re.md)
+- [Section HZ 12: Amalgamation of Crown Research Institutes](sections/hz-0012-amalgamation-of-crown-research-institutes.md)
+- [Section HZ 13: Transitional rule for application of global anti-base erosion model rules](sections/hz-0013-transitional-rule-for-application-of-global-anti-base-erosion-model-ru.md)
 
 ### Part I: Treatment of tax losses
 
@@ -6225,7 +6234,7 @@
 - [Section RD 18: Schedular payments without notification](sections/rd-0018-schedular-payments-without-notification.md) *(repealed)*
 - [Section RD 19: Schedular payments to non-resident entertainers](sections/rd-0019-schedular-payments-to-non-resident-entertainers.md)
 - [Section RD 20: Schedular payments to subcontractors](sections/rd-0020-schedular-payments-to-subcontractors.md)
-- [Section RD 20B: Treatment of certain support payments made for period of more than 1 year](sections/rd-0020b-treatment-of-certain-support-payments-made-for-period-of-more-than-1-y.md)
+- [Section RD 20B: Treatment of certain support payments for period of more than 365 days](sections/rd-0020b-treatment-of-certain-support-payments-for-period-of-more-than-365-days.md)
 - [Section RD 20C: Payments of recalculated main benefit](sections/rd-0020c-payments-of-recalculated-main-benefit.md)
 
 *Paying amounts of tax*
@@ -6257,13 +6266,14 @@
 - [Section RD 36: Repayment of employment-related loans](sections/rd-0036-repayment-of-employment-related-loans.md)
 - [Section RD 37: Contributions to superannuation schemes](sections/rd-0037-contributions-to-superannuation-schemes.md)
 - [Section RD 38: Contributions to funds, trusts, and insurance premiums](sections/rd-0038-contributions-to-funds-trusts-and-insurance-premiums.md)
+- [Section RD 38B: Gift cards](sections/rd-0038b-gift-cards.md)
 - [Section RD 39: Benefits provided by charitable organisations](sections/rd-0039-benefits-provided-by-charitable-organisations.md)
 - [Section RD 40: Goods](sections/rd-0040-goods.md)
 - [Section RD 41: Services](sections/rd-0041-services.md)
 - [Section RD 42: Goods at staff discount](sections/rd-0042-goods-at-staff-discount.md)
 - [Section RD 43: Goods on special with staff discount](sections/rd-0043-goods-on-special-with-staff-discount.md)
 - [Section RD 44: Goods disposed of by group companies](sections/rd-0044-goods-disposed-of-by-group-companies.md)
-- [Section RD 45: Unclassified benefits](sections/rd-0045-unclassified-benefits.md)
+- [Section RD 45: Unclassified benefits and gift cards](sections/rd-0045-unclassified-benefits-and-gift-cards.md)
 - [Section RD 46: Adjustments for unclassified benefits on amalgamation](sections/rd-0046-adjustments-for-unclassified-benefits-on-amalgamation.md)
 
 *Attributing fringe benefits to employees*

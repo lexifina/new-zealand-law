@@ -28,6 +28,8 @@
 
     - **(ix)** an amount of income under section CW 4 (Annuities under life insurance policies) or CX 40 (Superannuation fund deriving amount from life insurance policy):
 
+    - **(ixb)** an amount derived from validating cryptoasset transactions through a proof of stake consensus mechanism or otherwise using cryptoassets to generate a reward:
+
     - **(x)** a rebate on a management fee.
 
 ### Meaning of excluded interest
@@ -70,6 +72,7 @@
 - Section HM 12(1)﻿(b)﻿(viii): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)﻿(b)﻿(ix): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)﻿(b)﻿(ix): amended (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 12(1)﻿(b)﻿(ixb): inserted (with effect on 1 April 2010), on 30 March 2026, by section 87 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section HM 12(1)﻿(b)﻿(x): inserted (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 12(1B) heading: inserted, on 1 April 2025, by section 87(2) (and see section 87(5) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HM 12(1B): inserted, on 1 April 2025, by section 87(2) (and see section 87(5) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

@@ -20,10 +20,15 @@
 
     - **(v)** the payment of a specified insurance premium or a contribution to an insurance fund of a friendly society under section CX 16 (Contributions to life or health insurance):
 
-  - **(d)** providing unclassified benefits to an employee under section CX 2(1)﻿(b)﻿(ii) (Meaning of fringe benefit) with a total taxable value of $2,000 or more in a year.
+  - **(d)** providing unclassified benefits to an employee under section CX 2(1)﻿(b)﻿(ii) (Meaning of fringe benefit) or gift cards under section CX 16B (Gift cards), or both, with a total taxable value of $2,000 or more in a year.
 
 ### Attributing fringe benefit to employee
 
 - **(2)** The employer must attribute the fringe benefit to the employee, calculating the FBT liability under section RD 50.
 
-*Defined in this Act: employee, employer, employment-related loan, FBT, friendly society, fringe benefit, life insurer, loan, motor vehicle, pay, private use, sickness, accident, or death benefit fund, specified insurance premium, subsidised transport, superannuation scheme, unclassified benefit*
+*Defined in this Act: employee, employer, employment-related loan, FBT, friendly society, fringe benefit, gift card, life insurer, loan, motor vehicle, pay, private use, sickness, accident, or death benefit fund, specified insurance premium, subsidised transport, superannuation scheme, unclassified benefit*
+
+## History
+
+- Section RD 47(1)﻿(d): amended (with effect on 16 April 2025), on 30 March 2026, by section 119(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RD 47 list of defined terms *gift card*: inserted (with effect on 16 April 2025), on 30 March 2026, by section 119(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

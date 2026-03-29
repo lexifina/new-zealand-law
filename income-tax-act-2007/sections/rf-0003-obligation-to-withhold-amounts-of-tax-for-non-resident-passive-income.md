@@ -19,7 +19,7 @@
 
 ### Election before payment made
 
-- **(1E)** Despite subsection (1D), a limited partnership is also treated as having made an election under subsection (1B) if the limited partnership notifies the Commissioner before a payment of non-resident passive income referred to in that subsection is made that the limited partnership chooses to be treated as the person who makes that payment.
+- **(1E)** Despite subsection (1D), a limited partnership is also treated as having made an election under subsection (1B) or (1C) if the limited partnership notifies the Commissioner before a payment of non-resident passive income referred to in that subsection is made that the limited partnership chooses to be treated as the person who makes that payment.
 
 ### Exclusion
 
@@ -38,6 +38,7 @@
 - Section RF 3(1D): inserted (with effect on 1 April 2008), on 29 March 2025, by section 126(1) (and see section 126(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 3(1E) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by section 126(1) (and see section 126(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 3(1E): inserted (with effect on 1 April 2008), on 29 March 2025, by section 126(1) (and see section 126(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1E): amended (with effect on 1 April 2008), on 30 March 2026, by section 125(1) (and see section 125(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RF 3(2) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 112(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 3(2): added (with effect on 1 April 2008), on 7 December 2009, by section 112(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 3 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

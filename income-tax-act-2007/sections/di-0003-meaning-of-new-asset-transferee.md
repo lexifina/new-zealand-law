@@ -1,17 +1,19 @@
 # Section DI 3: Meaning of new asset transferee
 
-**New asset transferee** means one of the following persons that acquires an asset to which another person (*person A*) previously chose to apply this subpart:
+**New asset transferee** means a person who—
 
-- **(a)** an associate of person A:
+- **(a)** acquires an asset by way of transfer from another person (*person A*) who has previously chosen to apply this subpart and been allowed a deduction under section DI 5 for the asset; and
 
-- **(b)** a company amalgamating with person A:
+- **(b)** is treated as having been allowed the pre-transfer deductions that person A is allowed for amounts of depreciation loss under another provision of this Act, including—
 
-- **(c)** a person who is a party to a relationship agreement with person A or who is associated with a person who is a party to a relationship agreement with person A:
+  - **(i)** section FB 21 (Depreciable property):
 
-- **(d)** a person who is a transferee of person A’s estate in the circumstances described in section FC 1(1)﻿(a) or (b) (Disposals to which this subpart applies).
+  - **(ii)** section FM 15(7) (Amortising property and revenue account property):
 
-*Defined in this Act: associated person, company, relationship agreement*
+  - **(iii)** section FO 16(4) (Amortising property).
+
+*Defined in this Act: amount, deduction, depreciation loss*
 
 ## History
 
-- Section DI 3: inserted (with effect on 22 May 2025), on 29 May 2025, by section 5 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section DI 3: replaced (with effect on 22 May 2025), on 30 March 2026, by section 42 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

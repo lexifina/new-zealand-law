@@ -66,7 +66,7 @@
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
-  - **(g)** under the relevant calculation method chosen by the person, a loss amount is calculated for the income year or relevant accounting period under sections EX 44 to EX 56 (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
+  - **(g)** under the relevant calculation method chosen by the person, a loss amount is calculated for the income year or relevant accounting period under sections EX 44 to EX 56B (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
 
 ### Treatment of transaction under section EX 63, EX 65, or EX 67
 
@@ -123,6 +123,7 @@
 - Section DN 6(1)﻿(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)﻿(d): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DN 6(1)﻿(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(g): amended (with effect on 1 April 2025), on 30 March 2026, by section 48(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

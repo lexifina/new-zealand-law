@@ -2,15 +2,11 @@
 
 ### Who is cash basis person
 
-- **(1)** A person is a **cash basis person** for an income year if—
+- **(1)** A person is a *cash basis person* for an income year if 1 or both of the following applies in the person’s case for the income year:
 
-  - **(a)** 1 of the following applies in the person's case for the income year:
+  - **(a)** section EW 57(1):
 
-    - **(i)** section EW 57(1); or
-
-    - **(ii)** section EW 57(2); and
-
-  - **(b)** section EW 57(3) applies in the person's case for the income year.
+  - **(b)** section EW 57(2).
 
 ### Persons excluded by Commissioner
 
@@ -21,3 +17,4 @@
 ## History
 
 - Section EW 54: substituted, on 1 April 2009, by section 9(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 54(1): replaced (with effect on 1 April 2025), on 30 March 2026, by section 56(1) (and see section 56(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

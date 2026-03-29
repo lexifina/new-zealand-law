@@ -22,6 +22,8 @@ In this Act, unless the context requires otherwise,—
 
   - **(iii)** an adjustment to the amount paid or payable for the property or service on account of working capital
 
+**52–53 week Fiscal Year** is defined in section HZ 13 (Transitional rule for application of global anti-base erosion model rules) for the purposes of that section
+
 **1973 version provisions**
 
 **1988 version provisions**
@@ -579,6 +581,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** does not attribute amounts to investors
 
+**benefit in money** is defined in section CE 1(2B) (Amounts derived in connection with employment) for the purposes of that section
+
 **best estimate assumptions** means assumptions about the future that—
 
 - **(a)** are actuarially determined; and
@@ -717,7 +721,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly and exclusively in deriving the person’s income
 
-**calculation method**, for the calculation of FIF income or FIF loss, means any of the attributable FIF income method, the comparative value method, the deemed rate of return method, the fair dividend rate method, and the cost method
+**calculation method**, for the calculation of FIF income or FIF loss, means any of the attributable FIF income method, the comparative value method, the deemed rate of return method, the fair dividend rate method, the cost method, and the revenue account method
 
 **calculation period**, for a multi-rate PIE, means a period in which the entity calculates an amount under section HM 47 (Calculation of tax liability or tax credit of multi-rate PIEs) that—
 
@@ -1014,11 +1018,15 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(a)** means a body corporate or other entity that has a legal existence separate from that of its members, whether it is incorporated or created in New Zealand or elsewhere:
 
+- **(aba)** for the purposes of section YC 4 (Look-through rule for corporate shareholders), includes a partnership treated as a company under section YC 4(9):
+
+- **(abab)** for the purposes of section YC 11 (No look-through rule for companies in certain cases), includes a partnership treated as a company under section YC 11(5):
+
 - **(ab)** does not include a limited partnership, other than—
 
   - **(i)** a listed limited partnership or foreign corporate limited partnership:
 
-  - **(ii)** a limited partnership treated as a company under section YB 14(4) (Tripartite relationship) for the purposes of section YB 14 or under section YB 16B (Limited partnerships treated as companies) for the purposes of sections YB 2, YB 3, YB 12(2), (3), and (4) (which relate to associated persons), and YC 4 (Look-through rule for corporate shareholders):
+  - **(ii)** a limited partnership treated as a company under section YB 14(4) (Tripartite relationship) for the purposes of section YB 14, or under section YB 16B (Limited partnerships treated as companies) for the purposes of sections YB 2, YB 3, YB 12(2), (3), and (4) (which relate to associated persons), and YC 4, or under section YC 4(9) for the purposes of section YC 4, or under section YC 11(5) for the purposes of section YC 11:
 
 - **(abb)** does not include a look-through company, except in the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, the RSCT rules, and for the purposes of subpart FO (Amalgamation of companies):
 
@@ -2225,6 +2233,8 @@ GST) the sum of the following amounts, as applicable:
 
 **excluded preference share** is defined in section YC 18B (Corporate reorganisations not affecting economic ownership) for the purposes of that section
 
+**excluded RAM interest** is defined in section EX 46B(8) (Limits on choice of revenue account method)
+
 **exempt ESS** is defined in section CW 26C (Meaning of exempt ESS)
 
 **exempt housing provider** is defined in section DH 5 (Key terms)
@@ -2306,6 +2316,10 @@ GST) the sum of the following amounts, as applicable:
 - **(a)** means expenditure incurred by a petroleum miner in planning, drilling, testing, completing, and abandoning an exploratory well; and
 
 - **(b)** does not include residual expenditure
+
+**extended RAM interest** is defined in section EX 46B(7) (Limits on choice of revenue account method)
+
+**extended RAM taxpayer** is defined in section EX 46B(10) (Limits on choice of revenue account method)
 
 **extended return date** is defined in section IC 9(3) (Date for payment and notice to Commissioner) for the purposes of Part I (Treatment of tax losses)
 
@@ -2954,6 +2968,8 @@ GST) the sum of the following amounts, as applicable:
   - **(ii)** carrying on a business for the purposes of deriving assessable income
 
 **geothermal well** means a bore or well solely for the purpose of investigating or exploiting geothermal energy in New Zealand
+
+**gift card** means any form of pre-paid card that is redeemable for, or used to purchase, goods or services, but does not include a short-term charge facility as defined in section CX 25(3) (Benefits provided by charitable organisations)
 
 **gifting settlor** is defined in section EX 46(12) (Limits on choice of calculation methods)
 
@@ -4331,7 +4347,9 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(a)** means, for a person and a company and a time, the percentage market value interest that the person is treated as holding in the company at the time under sections YC 2 to YC 20 (which relate to the measurement of company ownership):
 
-- **(ab)** means, for a person and a limited partnership that is treated as a company under section YB 14(4) (Tripartite relationship) or YB 16B (Limited partnerships treated as companies) and a time, and for the purposes of determining whether the limited partnership is associated under section YB 2(2) (Two companies) with a company for which a market value circumstance exists, the partnership share the person has in a right, obligation, or other property, status, or thing of the limited partnership:
+- **(ab)** means, for a person and a limited partnership that is treated as a company under section YB 14(4) (Tripartite relationship) or YB 16B (Limited partnerships treated as companies) and a time, and for the purposes of determining whether the limited partnership is associated under section YB 2(2) (Two companies) with a company for which a market value circumstance exists, the partnership share the person has in a right, obligation, or other property, status, or thing of the limited partnership at the time:
+
+- **(ac)** means, for a person and a partnership that is treated as a company under section YC 4(9) (Look-through rule for corporate shareholders) or YC 11(5) (No look-through rule for companies in certain cases) and a time, the partnership share the person has in a right, obligation, or other property, status, or thing of the partnership at the time:
 
 - **(b)** is further defined in section HA 44 (Measuring effective interests) for the purposes of subpart HA (Qualifying companies (QC)) and the definition of **effective interest**
 
@@ -5106,6 +5124,8 @@ Canterbury earthquake relief) for the purposes of that section
 **original share** means a share in a company that is described as the original share in the definition of **returning share transfer**
 
 **originator** is defined in section HR 9BAA (Meaning of originator) for the purposes of sections HR 9, HR 9BA, HR 9B, HR 10, HR 10B, HZ 9, and HZ 10 (which relate to debt funding special purpose vehicles), and the definition of *debt funding special purpose vehicle*
+
+**originator transition date** is defined in section HR 10B (What happens when persons stop being originators?)
 
 **orphan’s benefit** means any of the following:
 
@@ -6028,6 +6048,14 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **Railways vesting** is defined in section EZ 68 (Definitions) for the purposes of sections CW 65, EZ 64 to EZ 67, and YC 18C (which relate to New Zealand Railways Corporation restructure)
 
+**RAM interest** is defined in section EX 46B(6) (Limits on choice of revenue account method)
+
+**RAM loss balance**, for a tax year, means the sum of all RAM net losses arising in an earlier tax year and carried forward under section EX 59B(2) (Ring-fencing RAM net losses) to the tax year to the extent the losses have not been used under section EX 59B(3)
+
+**RAM net loss**, for a person and for an income year in which the person has a FIF loss under section EX 56B(3)﻿(b) (Revenue account method), means the part of the FIF loss for which the person is denied a deduction because of section DN 8B (Ring-fencing cap on deduction: revenue account method)
+
+**RAM taxpayer** is defined in section EX 46B(9) (Limits on choice of revenue account method)
+
 **ratio instalment date** means an instalment date of a person who uses a GST ratio for a tax year, and is an instalment date for a payment in relation to which no amount of use of money interest or penalties apply other than a late payment penalty or a shortfall penalty
 
 **real property** includes a permit as defined in the Crown Minerals Act 1991
@@ -6404,6 +6432,8 @@ PIE investments and retirement scheme contributions)
 
 - **(b)** that is not a warrant or instalment receipt
 
+**revenue account method** means the method of calculating FIF income or loss in section EX 56B (Revenue account method)
+
 **revenue account property**, for a person, means property that—
 
 - **(a)** is trading stock of the person:
@@ -6512,7 +6542,7 @@ PIE investments and retirement scheme contributions)
 
 - **(dc)** attributed PIE income derived by natural person who is an investor in a multi-rate PIE:
 
-- **(e)** income derived by a portfolio tax rate entity:
+- **(e)**
 
 - **(f)** non-resident passive income of the kind referred to in section RF 2(3) (Non-resident passive income):
 
@@ -6572,7 +6602,7 @@ PIE investments and retirement scheme contributions)
 
 - **(c)** a debt funding special purpose vehicle
 
-**securitisation trust**, for an income year, means a trust that, from the establishment of the trust to the end of the relevant income year, only has one beneficiary and that beneficiary is a company, and at all times during the income year—
+**securitisation trust**, for an income year, means a trust that at all times during the income year—
 
 - **(a)** operates to do 1 or more of the following:
 
@@ -6596,11 +6626,11 @@ PIE investments and retirement scheme contributions)
 
 - **(d)** derives no exempt income; and
 
-- **(e)** is a New Zealand resident; and
+- **(e)** has a trustee that is a New Zealand resident; and
 
-- **(f)** meets at least one of the following requirements:
+- **(f)** for the purposes of section HC 38 (Beneficiary income of certain close companies) has, from the establishment of the trust to the end of the relevant income year, only 1 beneficiary and that beneficiary is a company, and—
 
-  - **(i)** the beneficiary of the trust is a lending person:
+  - **(i)** the beneficiary is a lending person:
 
   - **(ii)** the trust has its assets included in financial statements that are prepared using IFRSs
 
@@ -6621,6 +6651,12 @@ PIE investments and retirement scheme contributions)
   - **(ii)** the money is income of the party:
 
 - **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
+
+**security trust**,—
+
+- **(a)** in section YB 16 (Exceptions for certain trusts and charitable organisations), means a trust established for the main purpose of protecting and enforcing beneficiaries’ rights under a financial arrangement:
+
+- **(b)** in section RF 12 (Interest paid by approved issuers or transitional residents), means a trust established for the main purpose of protecting and enforcing beneficiaries’ rights under a registered security as described in section RF 12(1)﻿(a)﻿(i)
 
 **segment of foreign-sourced income** is defined in section LJ 4 (Meaning of segment of foreign-sourced income) for the purposes of Part L (Tax credits and other credits)
 
@@ -6896,6 +6932,8 @@ PIE investments and retirement scheme contributions)
 
 - **(b)** approved by the Commissioner
 
+**side-by-side package guidance** is defined in section HZ 13 (Transitional rule for application of global anti-base erosion model rules) for the purposes of that section
+
 **significant capital activity**, in section DO 1(1)﻿(g) (Enhancements to land) and schedule 20 (Expenditure on farming, horticultural, aquacultural, and forestry improvements) and in relation to a farming or agricultural business on land in New Zealand,—
 
 - **(a)** means an activity that enables a change in the nature or character of a farming activity from that undertaken on the land immediately before the change; and
@@ -6941,6 +6979,8 @@ PIE investments and retirement scheme contributions)
 - **(f)** a public authority:
 
 - **(g)** a State enterprise:
+
+- **(gb)** New Zealand Institute for Advanced Technology:
 
 - **(h)** a statutory producer board other than a body that derives only exempt income:
 
@@ -7481,7 +7521,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **trading stock**—
 
-- **(a)** is defined in section EB 2 (Meaning of trading stock) except for the provisions to which paragraphs (ab), (b), and (d) apply:
+- **(a)** is defined in section EB 2 (Meaning of trading stock) except for the provisions to which paragraphs (ab), (b), (ca), and (d) apply:
 
 - **(ab)** in sections CB 2, FE 16, and FO 10 (which apply to livestock), means property that is—
 
@@ -7508,6 +7548,8 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 - **(bb)**
 
 - **(bc)**
+
+- **(ca)** in section DI 2 (When this subpart applies and does not apply), means property that is trading stock under section EB 2, ignoring section EB 2(3)﻿(a):
 
 - **(c)** for the purposes of section GC 1 (Certain disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
 
@@ -7771,9 +7813,11 @@ and **trustee** has a corresponding meaning and includes—
 
 - **(b)** in subpart HA (Qualifying companies (QC)), and in the definition of **effective interest**, is described in section HA 44 (Measuring effective interests):
 
-- **(bb)** means, for a person and a limited partnership that is treated as a company under section YB 14(4) (Tripartite relationship) and a time, and for the purposes of section YB 14, the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership:
+- **(bb)** means, for a person and a limited partnership that is treated as a company under section YB 14(4) (Tripartite relationship) and a time, and for the purposes of section YB 14, the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership at the time:
 
-- **(bc)** means, for a person and a limited partnership that is treated as a company under section YB 16B (Limited partnerships treated as companies) and a time, and for the purposes of sections YB 2 and YB 3 (which relate to associated persons) and YC 4 (Look-through rule for corporate shareholders), the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership:
+- **(bc)** means, for a person and a limited partnership that is treated as a company under section YB 16B (Limited partnerships treated as companies) and a time, and for the purposes of sections YB 2 and YB 3 (which relate to associated persons) and YC 4 (Look-through rule for corporate shareholders), the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership at the time:
+
+- **(bd)** means, for a person and a partnership that is treated as a company under section YC 4(9) or YC 11(5) (No look-through rule for companies in certain cases) and a time, the partnership share the person has in a right, obligation, or other property, status, or thing of that partnership at the time:
 
 - **(c)** in section YC 13(4) and (5) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under section YC 2 (Voting interests), as modified by section YC 13(7)
 
@@ -7883,6 +7927,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *5-year test land*: repealed, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *10-year test land*: repealed, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *12 month ASAP*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 144(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 *52–53 week Fiscal Year*: inserted (with effect on 26 December 2025), on 30 March 2026, by section 131(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *1973 version provisions*: repealed, on 1 April 2010, by section 557(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *1988 version provisions*: repealed, on 1 April 2010, by section 557(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *1990 version provisions*: repealed, on 1 April 2010, by section 557(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -7986,6 +8031,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *beneficial interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *benefit*: repealed, on 7 November 2015, by section 5(1) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 *benefit fund PIE*: inserted, on 1 April 2010, by section 557(19) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *benefit in money*: inserted (with effect on 16 April 2025), on 30 March 2026, by section 131(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *best estimate assumptions*: inserted, on 1 July 2010, by section 557(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *Best Start credit abatement*: inserted, on 1 July 2018, by section 23(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *Best Start tax credit*: inserted, on 1 July 2018, by section 23(4) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -8018,6 +8064,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *business premises*: amended, on 30 March 2025, by section 134(16) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *business premises*: amended, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *business use*: amended (with effect on 1 April 2008), on 29 March 2025, by section 134(17) (and see section 134(67) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *calculation method*: amended (with effect on 1 April 2025), on 30 March 2026, by section 131(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *calculation method*: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *calculation period*: inserted, on 1 April 2010, by section 557(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *cancellation*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -8072,7 +8119,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *common market value interest* paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by section 288(12) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *common voting interest* paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by section 288(13) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *community housing entity*: inserted (with effect on 14 April 2014), on 30 June 2014, by section 144(7) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 *company* paragraph (aba): inserted (with effect on 26 August 2024), on 30 March 2026, by section 131(7)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *company* paragraph (abab): inserted (with effect on 26 August 2024), on 30 March 2026, by section 131(7)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *company* paragraph (ab): replaced (with effect on 1 April 2010), on 29 March 2025, by section 134(20) (and see section 134(68) and (71) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *company* paragraph (ab)﻿(ii): amended (with effect on 26 August 2024), on 29 March 2026, by section 131(7)﻿(b)﻿(i) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *company* paragraph (ab)﻿(ii): amended (with effect on 26 August 2024), on 29 March 2026, by section 131(7)﻿(b)﻿(ii) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *company* paragraph (ab)﻿(ii): amended (with effect on 26 August 2024), on 29 March 2026, by section 131(7)﻿(b)﻿(iii) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *company* paragraph (ab)﻿(ii): amended (with effect on 26 August 2024), on 29 March 2025, by section 134(21) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *company* paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *company* paragraph (abc): inserted, on 29 March 2018, by section 243(6)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -8346,6 +8398,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *excluded fixed rate security*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(63) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *excluded interest*: inserted, on 1 April 2025, by section 134(35) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *excluded preference share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(64) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *excluded RAM interest*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(12) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *exempt ESS*: inserted, on 29 March 2018, by section 243(28) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *exempt housing provider*: inserted (with effect on 27 March 2021), on 28 March 2024, by section 118(24) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *exempt interest* paragraph (c): amended, on 1 April 2020, by section 243(29) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -8366,6 +8419,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *exiting partner*: inserted, on 30 March 2017, by section 288(30) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *expected life risk proportion*: inserted, on 1 July 2010, by section 557(67) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *expenditure* paragraph (c): inserted, on 30 March 2017, by section 288(31) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *extended RAM interest*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(13) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *extended RAM taxpayer*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(14) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *fair dividend rate annual method*: inserted, on 24 February 2016, by section 235(18) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *fair dividend rate hedge portion*: inserted, on 17 July 2013, by section 98(17) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *fair dividend rate method*: replaced, on 24 February 2016, by section 235(19) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8482,6 +8537,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *general partner*: inserted, on 1 April 2008, by section 23(7) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *generally accepted accounting practice*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *generally accepted accounting practice with IFRS*: inserted, on 1 April 2014, by section 97 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 *gift card*: inserted (with effect on 16 April 2025), on 30 March 2026, by section 131(16) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *gifting settlor*: inserted, on 1 April 2008, by section 550(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *global anti-base erosion model rules*: inserted (with effect on 1 January 2024), on 28 March 2024, by section 118(26) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *goods*: amended, on 1 April 2019, by section 21(8)﻿(a) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -8727,7 +8783,9 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *market value circumstance* paragraph (a)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(118) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *market value interest* paragraph (a): amended, on 2 November 2012, by section 154(23) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *market value interest* paragraph (ab): inserted (with effect on 1 April 2010), on 29 March 2025, by section 134(38) (and see section 134(68) and (71) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *market value interest* paragraph (ab): amended (with effect on 1 April 2010), on 30 March 2026, by section 131(20)﻿(a) (and see section 131(45) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *market value interest* paragraph (ab): amended (with effect on 26 August 2024), on 29 March 2025, by section 134(39) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *market value interest* paragraph (ac): inserted (with effect on 26 August 2024), on 30 March 2026, by section 131(20)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *market value interest* paragraph (b): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *maximum deficit debit*: repealed, on 1 April 2017, by section 288(65) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *maximum permitted ratio*: amended, on 1 April 2017, by section 288(66) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -8895,6 +8953,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *operational expenditure*: inserted, on 27 February 2014, by section 127(40) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *option*: amended, on 2 November 2012, by section 154(26) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *originator*: replaced, on 30 March 2025, by section 134(43) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *originator transition date*: inserted (with effect on 30 March 2025), on 30 March 2026, by section 131(23) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *orphan’s benefit*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(10) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *orphan’s benefit equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(11) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *other amortisation provision*: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -9112,6 +9171,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *Railways assets and liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(36) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(37) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(38) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *RAM interest*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(30) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *RAM loss balance*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(31) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *RAM net loss*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(32) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *RAM taxpayer*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(33) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *real property*: inserted, on 30 June 2014, by section 144(37) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *rebuilding*: replaced, on 1 April 2025, by section 134(48) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *recognised seasonal employer (RSE) instructions*: inserted, on 1 October 2014, by section 144(40) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -9199,6 +9262,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *retirement scheme contributor*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *retirement scheme prescribed rate*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 118(25) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *returning share transfer* paragraph (a)﻿(i): amended, on 1 July 2018, by section 49(24) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 131(34) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *revenue account property*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(186) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *revenue account property* paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by section 117(24) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *revenue account property* paragraph (c): amended (with effect on 1 January 2009), on 29 August 2011, by section 130(14) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -9228,6 +9292,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *schedular income* paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(191) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *schedular income* paragraph (db): inserted, on 1 April 2010, by section 557(192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *schedular income* paragraph (dc): inserted, on 1 April 2020, by section 185(21) (and see section 185(33) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 *schedular income* paragraph (e): repealed (with effect on 1 April 2010), on 30 March 2026, by section 131(35)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *schedular income* paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(193) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *schedular income* paragraph (h): repealed, on 2 November 2012, by section 154(36) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *schedular income* paragraph (j): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 243(69) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -9243,7 +9308,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *secured amounts*: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(40) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *securitisation entity*: inserted (with effect on 1 January 2025), on 29 March 2025, by section 134(57) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *securitisation trust*: inserted, on 1 April 2024, by section 118(44) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *securitisation trust*: amended (with effect on 30 March 2025), on 30 March 2026, by section 134(58)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *securitisation trust* paragraph (e): amended (with effect on 30 March 2025), on 30 March 2026, by section 134(58)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *securitisation trust* paragraph (f): replaced (with effect on 30 March 2025), on 30 March 2026, by section 134(58)﻿(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *securitisation trust beneficiary*: inserted, on 1 April 2024, by section 118(45) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *security trust*: inserted (with effect on 30 March 2025), on 30 March 2026, by section 131(36) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *self-remission*: inserted (with effect on 1 April 2011), on 30 March 2017, by section 288(103) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *self-remission* paragraph (b): repealed, on 29 March 2018 (with effect on 1 April 2011), by section 243(70) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *separated person*: amended, on 1 July 2018, by section 23(23) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -9286,6 +9355,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *shareholder FDP ratio*: repealed, on 1 April 2017, by section 288(107) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *shareholder portion*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(13) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *shareholding*: inserted, on 24 February 2016, by section 235(60) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 *side-by-side package guidance*: inserted (with effect on 26 December 2025), on 30 March 2026, by section 131(37) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *significant capital activity*: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 98(40) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *significant financial hardship*: repealed, on 1 April 2011, by section 117(27) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *small business cashflow scheme*: inserted, on 30 April 2020, by section 15(12) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
@@ -9296,6 +9366,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *sound commercial reason*: inserted, on 1 April 2008, by section 550(61) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *source in New Zealand*: amended, on 21 December 2010, by section 132(43) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *special account*: repealed, on 2 June 2016, by section 71(11) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 *special corporate entity* paragraph (gb): inserted (with effect on 12 January 2026), on 30 March 2026, by section 131(38) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *special excluded depreciable property*: inserted, on 1 April 2024, by section 118(46) (and see section 118(55) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *special excluded depreciable property*: repealed, on 1 April 2020, by section 29(8) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *special home ownership account*: repealed, on 2 June 2016, by section 71(12) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -9380,6 +9451,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *total group non-debt liabilities*: inserted, on 1 July 2018, by section 49(28) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *tracking account*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(212) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *tracking associate*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(213) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *trading stock* paragraph (a): amended (with effect on 22 May 2025), on 30 March 2026, by section 131(41)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *trading stock* paragraph (a): amended, on 1 April 2024, by section 118(50)﻿(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *trading stock* paragraph (a): amended (with effect on 17 March 2020), on 30 March 2021, by section 135(41) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *trading stock* paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by section 288(113) (and see section 288(123)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -9391,6 +9463,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *trading stock* paragraph (b)﻿(v): amended (with effect on 27 March 2021), on 30 March 2021, by section 135(44) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *trading stock* paragraph (bb): repealed, on 1 April 2024, by section 118(50)﻿(c) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *trading stock* paragraph (bc): repealed, on 1 April 2024, by section 118(50)﻿(c) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *trading stock* paragraph (ca): inserted (with effect on 22 May 2025), on 30 March 2026, by section 131(41)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *trading stock* paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(214)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *trading stock* paragraph (c): amended, on 1 April 2024, by section 118(50)﻿(d) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *trading stock* paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(28)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -9442,7 +9515,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *voting interest* paragraph (a): amended, on 2 November 2012, by section 154(41) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *voting interest* paragraph (b): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *voting interest* paragraph (bb): inserted (with effect on 1 April 2010), on 29 March 2025, by section 134(64) (and see section 134(68) and (71) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *voting interest* paragraph (bb): amended (with effect on 1 April 2010), on 30 March 2026, by section 131(43)﻿(a) (and see section 131(45) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *voting interest* paragraph (bc): inserted (with effect on 26 August 2024), on 29 March 2025, by section 134(65) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 *voting interest* paragraph (bc): amended (with effect on 26 August 2024), on 30 March 2026, by section 131(43)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *voting interest* paragraph (bd): inserted (with effect on 26 August 2024), on 30 March 2026, by section 131(43)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *water organisation*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 *water services*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 *WFF tax credit*: inserted, on 1 April 2008, by section 550(68) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

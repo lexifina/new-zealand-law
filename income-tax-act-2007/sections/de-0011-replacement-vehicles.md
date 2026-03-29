@@ -2,8 +2,12 @@
 
 For the purpose of establishing the proportion of business use of a motor vehicle, a replacement vehicle is treated in the same way as the vehicle it replaces if—
 
-- **(a)** the logbook is likely to be representative of the average travel for business purposes for the remainder of the logbook term; and
+- **(a)** the logbook is likely to be representative of the average travel for business use for the remainder of the logbook term; and
 
 - **(b)** from the date of replacement, a person keeps a record of the total distance travelled by the replacement vehicle for each income year, or part of an income year, of the remaining logbook term.
 
 *Defined in this Act: business use, income year, logbook term, motor vehicle*
+
+## History
+
+- Section DE 11(a): amended (with effect on 1 April 2008), on 30 March 2026, by section 38(1) (and see section 38(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

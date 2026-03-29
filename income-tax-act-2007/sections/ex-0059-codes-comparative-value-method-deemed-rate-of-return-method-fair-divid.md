@@ -1,4 +1,4 @@
-# Section EX 59: Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method
+# Section EX 59: Codes: comparative value method, deemed rate of return method, fair dividend rate method, cost method, and revenue account method
 
 ### When this section applies
 
@@ -10,7 +10,9 @@
 
   - **(c)** the fair dividend rate method:
 
-  - **(d)** the cost method.
+  - **(d)** the cost method:
+
+  - **(e)** the revenue account method.
 
 ### Exclusion for interests in FIFs resident in Australia
 
@@ -50,11 +52,13 @@
 
 - **(4)** The interest is not trading stock in the period and accordingly subpart EB (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, income, life insurance, loss, portfolio investment entity, trading stock*
+*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, income, life insurance, loss, portfolio investment entity, revenue account method, trading stock*
 
 ## History
 
+- Section EX 59 heading: amended (with effect on 1 April 2025), on 30 March 2026, by section 70(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 59(1)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 181(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59(1)﻿(e): inserted (with effect on 1 April 2025), on 30 March 2026, by section 70(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 59(1B) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 40(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 59(1B): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 40(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 59(1B)﻿(b): amended (with effect on 1 July 2014), on 31 March 2023, by section 64(1) (and see section 64(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -74,3 +78,4 @@
 - Section EX 59 list of defined terms *grey list company*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 40(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 59 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 70(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -34,6 +34,11 @@
 - **(6)** The general rules do not apply to a FIF net loss except a surplus amount under section IQ 3(3) (Ring-fencing cap on FIF net losses).
   The provisions that deal with this net loss are sections IQ 3 and IQ 6 to IQ 9.
 
+### RAM net losses
+
+- **(6B)** The general rules do not apply to a RAM net loss.
+  The provision that deals with this loss is section EX 59B (Ring-fencing RAM net losses).
+
 ### Mining net losses
 
 - **(7)** The general rules do not apply to a net loss of a mineral miner to the extent to which the net loss relates to a permit area.
@@ -51,7 +56,7 @@
 
 - **(10)** The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
-*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component*
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, PIE, provisional tax, RAM net loss, ring-fenced tax loss, tax, tax loss component*
 
 ## History
 
@@ -66,6 +71,8 @@
 - Section IA 7(6): amended, on 30 March 2025, by section 98 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by section 59(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(6B) heading: inserted (with effect on 1 April 2025), on 30 March 2026, by section 101(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section IA 7(6B): inserted (with effect on 1 April 2025), on 30 March 2026, by section 101(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section IA 7(7): amended (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years beginning before 1 April 2011), on 30 March 2017, by section 149(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7(7): amended (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by section 149(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -92,5 +99,6 @@
 - Section IA 7 list of defined terms *policyholder net loss*: repealed, on 1 July 2010, by section 296(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 296(6)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *provisional tax*: inserted, on 1 April 2010, by section 296(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *RAM net loss*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 101(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section IA 7 list of defined terms *resident mining operator*: repealed, on 1 April 2014, by section 94(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *ring-fenced tax loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

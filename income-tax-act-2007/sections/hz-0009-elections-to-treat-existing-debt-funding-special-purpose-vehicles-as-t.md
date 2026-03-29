@@ -6,7 +6,11 @@
 
 ### How elections made
 
-- **(2)** An originator makes an election referred to in section HR 9 (Debt funding special purpose vehicles are transparent if election made by originator) by returning income derived and expenditure incurred by the special purpose vehicle in their return of income for an income year starting on or after the date on which the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 receives the Royal assent.
+- **(2)** An originator makes an election referred to in section HR 9 (Debt funding special purpose vehicles are transparent if election made by originator) for an income year starting on or after 18 March 2019 by,—
+
+  - **(a)** before the return of income referred to in paragraph (b), notifying the Commissioner that the originator chooses to have the liabilities and obligations referred to in section HR 9 that the special purpose vehicle would have in the absence of the election; or
+
+  - **(b)** returning income derived and expenditure incurred by the special purpose vehicle in their return of income for the income year.
 
 ### Effect of election
 
@@ -28,5 +32,5 @@
 
 - Section HZ 9: inserted, on 18 March 2019, by section 227(1) (and see section 227(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HZ 9(1): replaced, on 30 March 2025, by section 96(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section HZ 9(2): amended, on 30 March 2025, by section 96(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HZ 9(2): replaced (with effect on 30 March 2025), on 30 March 2026, by section 97(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section HZ 9(3)﻿(c): amended, on 30 March 2025, by section 96(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

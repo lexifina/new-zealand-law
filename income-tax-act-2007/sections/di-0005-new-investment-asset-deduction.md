@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** For the income year in which an asset becomes a new investment asset, a person is allowed a deduction equal to the amount calculated by the following formula:
+- **(1)** For the income year in which an asset becomes a new investment asset, a person is allowed a deduction for the amount calculated using the following formula:
 
 > 0.2 × (expenditure − contribution).
 
@@ -32,3 +32,4 @@
 ## History
 
 - Section DI 5: inserted (with effect on 22 May 2025), on 29 May 2025, by section 5 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section DI 5(1): amended (with effect on 22 May 2025), on 30 March 2026, by section 45 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

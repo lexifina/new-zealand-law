@@ -40,7 +40,7 @@
 
   - **(a)** means an amount referred to in section RD 5(1)﻿(a) or (b)﻿(i) (Salary or wages); and
 
-  - **(b)** includes any similar amount earned by an employee in the normal course of their employment; and
+  - **(b)** includes any similar amount earned by an employee in the normal course of their employment.
 
   - **(c)**
 

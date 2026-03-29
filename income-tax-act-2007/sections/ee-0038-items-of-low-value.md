@@ -20,6 +20,10 @@
 
     - **(ii)** if the items generally constitute the person’s trading stock, the total cost for all the items in the group not treated by the person solely as trading stock is equal to or less than the threshold value given for the item by subsection (2).
 
+### Cost not reduced by section DI 6
+
+- **(1B)** For the purposes of subsection (1)﻿(a), section DI 6 (Relationship to cost, calculations, etc, in other provisions) does not apply to reduce the cost of the item.
+
 ### Threshold value for item
 
 - **(2)** The threshold value for an item is—
@@ -70,6 +74,8 @@
 
 ## History
 
+- Section EE 38(1B) heading: inserted (with effect on 22 May 2025), on 30 March 2026, by section 53 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EE 38(1B): inserted (with effect on 22 May 2025), on 30 March 2026, by section 53 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EE 38(2)﻿(b): amended (with effect on 17 March 2020), on 25 March 2020, by section 8(1) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 38(2)﻿(c): inserted (with effect on 17 March 2020), on 25 March 2020, by section 8(2) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 38(2)﻿(d): inserted (with effect on 17 March 2020), on 25 March 2020, by section 8(2) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).

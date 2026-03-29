@@ -8,7 +8,7 @@
 
 - **(2)** This subpart applies for a residential land purchase amount in relation to a disposal of residential land located in New Zealand by a person (the **vendor**) to another person (the **purchaser**) if—
 
-  - **(a)** the relevant residential land purchase amount would be income of the vendor under section CB 6A (Disposal within 2 years: bright-line test for residential land) ignoring sections CB 6A(5)﻿(a) and CB 16A (Main home exclusion for disposal within 2 years); and
+  - **(a)** the relevant residential land purchase amount would be income of the vendor under section CB 6A (Disposal within 2 years: bright-line test for residential land) ignoring sections CB 6A(5)﻿(b)﻿(i) and CB 16A (Main home exclusion for disposal within 2 years); and
 
   - **(b)** the vendor is an offshore RLWT person.
 
@@ -50,5 +50,6 @@
 
 - Section RL 1: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RL 1(2)﻿(a): replaced, on 1 July 2024, by section 127 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section RL 1(2)﻿(a): amended (with effect on 1 July 2024), on 30 March 2026, by section 127 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RL 1(4B) heading: inserted, (with effect on 1 July 2016), on 21 February 2017, by section 95 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RL 1(4B): inserted, (with effect on 1 July 2016), on 21 February 2017, by section 95 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

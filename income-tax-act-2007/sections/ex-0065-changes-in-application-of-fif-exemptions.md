@@ -14,7 +14,7 @@
 
 ### Market value for cost-based methods
 
-- **(2)** If the person uses the comparative value method, deemed rate of return method, the fair dividend rate method, or the cost method to calculate FIF income or loss from the rights for the period following the change, the person is treated as having—
+- **(2)** If the person uses the comparative value method, deemed rate of return method, the fair dividend rate method, the cost method, or the revenue account method to calculate FIF income or loss from the rights for the period following the change, the person is treated as having—
 
   - **(a)** disposed of the rights to an unrelated person immediately before the change; and
 
@@ -52,7 +52,7 @@
 
 ### Market value for cost-based methods
 
-- **(6)** If the person uses the comparative value method, the deemed rate of return method, fair dividend rate method, or cost method to calculate FIF income or loss from the interest for the period before the change, the person is treated as having—
+- **(6)** If the person uses the comparative value method, the deemed rate of return method, the fair dividend rate method, the cost method, or the revenue account method to calculate FIF income or loss from the interest for the period before the change, the person is treated as having—
 
   - **(a)** disposed of the interest to an unrelated person immediately before the change; and
 
@@ -76,16 +76,19 @@
 
   - **(c)** **days in period** is the number of days in the period.
 
-*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value, pay*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value, pay, revenue account method*
 
 ## History
 
 - Section EX 65(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(2): amended (with effect on 1 April 2025), on 30 March 2026, by section 74(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 65(2)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 65(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65(5)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(6): amended (with effect on 1 April 2025), on 30 March 2026, by section 74(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 65(6)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 65(7): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 74(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

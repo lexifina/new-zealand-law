@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** arises in a way described in any of sections CX 6, CX 9, CX 10, or CX 12 to CX 16; or
+    - **(i)** arises in a way described in any of sections CX 6, CX 9, CX 10, or CX 12 to CX 16B; or
 
     - **(ii)** is an unclassified benefit; and
 
@@ -38,5 +38,6 @@
 
 ## History
 
+- Section CX 2(1)﻿(b)﻿(i): amended (with effect on 16 April 2025), on 30 March 2026, by section 24 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CX 2(5): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 51(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 2 list of defined terms *FBT rules*: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 51(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

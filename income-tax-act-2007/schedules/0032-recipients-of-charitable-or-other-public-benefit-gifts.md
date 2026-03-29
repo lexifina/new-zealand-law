@@ -22,6 +22,8 @@ Amnesty International
 
 Anglican World Aid (Aotearoa) Limited
 
+Aotearoa New Zealand for UNHCR
+
 Books for Africa
 
 Butterfly Trust
@@ -56,11 +58,15 @@ Cry for the World Foundation New Zealand Humanitarian Aid Fund
 
 Cure Kids
 
+Days for Girls NZ
+
 Deepavali Charitable Trust
 
 Develop Together
 
 DIPS’N Charitable Trust (International)
+
+EduTech Foundation
 
 Effective Altruism NZ Charitable Trust
 
@@ -69,6 +75,8 @@ Educational Aid for International Development Trust Board
 Ekal Vidyalaya Foundation of New Zealand
 
 Emergency Alliance
+
+Engineers Without Borders New Zealand
 
 Engineers Without Borders New Zealand Incorporated
 
@@ -124,11 +132,13 @@ Himalayan Trust
 
 Hope Foundation Development Trust
 
-Hope International Charitable Trust
-
 Hope Street Charitable Trust
 
+HOPENZ Charitable Trust
+
 Hornsby Pacific Education Trust
+
+IHC New Zealand Incorporated
 
 INF Humanitarian Aid Trust
 
@@ -136,7 +146,7 @@ Ingwavuma Orphan Trust Fund of New Zealand
 
 Institute for Indian Mother and Child Aotearoa Charitable Trust
 
-International Christian Aid (ICA)
+International Christian Aid Relief Enterprises
 
 International Needs Humanitarian Aid Trust
 
@@ -183,8 +193,6 @@ Mobility Equipment for the Needs of Disabled Trust
 Namibian Educational Trust
 
 New Zealand Disaster Assistance Response Team Trust
-
-New Zealand for UNHCR (United Nations High Commissioner for Refugees)
 
 New Zealand Good Samaritan Heart Mission to Samoa Trust
 
@@ -236,6 +244,8 @@ ReliefAid
 
 Rescue and Prevent Trust
 
+Revive All NZ
+
 RNZWCS Limited
 
 Ruel Foundation
@@ -273,9 +283,6 @@ Surf Aid International Incorporated
 
 Talalelei Life Futures Fund
 
-Te Tuao Tawahi:
-Volunteer Service Abroad Incorporated
-
 Tender Trust
 
 The Branch Foundation
@@ -302,8 +309,6 @@ The New Zealand Council of the Ramabai Mukti Mission Trust Board
 
 The New Zealand Rotary Clubs Charitable Trust
 
-The New Zealand Society for the Intellectually Handicapped (Incorporated)
-
 The Norman Kirk Memorial Trust Fund
 
 The Pacific Leprosy Foundation
@@ -324,9 +329,14 @@ Toraja Rural Development Charitable Trust
 
 Triyog Himalaya Trust
 
+UN Women Aotearoa New Zealand
+
 UN Women Aotearoa New Zealand Incorporated
 
 Valehead Community Health Centre Trust
+
+Volunteer Service Abroad:
+Te Tūao Tāwāhi Incorporated
 
 Water for Survival
 
@@ -362,6 +372,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Aotearoa Development Cooperative*: repealed (with effect on 1 April 2015), on 24 February 2016, by section 240(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
+> Schedule 32 *Aotearoa New Zealand for UNHCR*: inserted (with effect on 7 December 2022), on 30 March 2026, by section 144(8) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 32 *Astha Childrens Home (Nepal/New Zealand)*: repealed, on 29 March 2024, by section 124(4)﻿(b) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *Bangladesh Flood Appeal Trust*: repealed, on 29 March 2024, by section 124(4)﻿(c) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -371,6 +383,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Books for Cambodia Trust*: repealed, on 30 March 2022, by section 178(5)﻿(a) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 > Schedule 32 *Bright Hope International Trust*: repealed, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *Building for Education*: inserted (with effect on 21 June 2010), on 30 March 2026, by section 144(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *Butterfly Trust*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(a) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
@@ -408,6 +422,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Cyclone Val Relief Fund*: repealed, on 30 March 2022, by section 178(5)﻿(d) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
+> Schedule 32 *Days for Girls NZ*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 144(10)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 32 *Deepavali Charitable Trust*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *Destiny Rescue Charitable Aid Trust*: repealed, on 29 March 2018 (with effect on 11 August 2017), by section 256(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -416,11 +432,19 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Schedule 32 *EduTech Foundation*: inserted (with effect on 30 July 2025), on 30 March 2026, by section 144(12) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 32 *EduTech Nepal Foundation*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 144(10)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 32 *EduTech Nepal Foundation*: repealed (with effect on 30 July 2025), on 30 March 2026, by section 144(12) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 32 *Effective Altruism NZ Charitable Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Ekal Vidyalaya Foundation of New Zealand*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(c) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *Emergency Alliance*: inserted (with effect on 26 October 2023), on 28 March 2024, by section 124(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 32 *Engineers Without Borders New Zealand*: inserted (with effect on 5 March 2025), on 30 March 2026, by section 144(9) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *Engineers Without Borders New Zealand Incorporated*: inserted (with effect on 1 April 2022), on 31 March 2023, by section 119(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
@@ -472,17 +496,25 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Hope Foundation Development Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 32 *Hope International Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 32 *Hope International Charitable Trust*: repealed (with effect on 13 August 2013), on 30 March 2026, by section 144(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *Hope Street Charitable Trust*: inserted (with effect on 15 June 2019), on 23 March 2020, by section 189(4)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
+> Schedule 32 *HOPENZ Charitable Trust*: inserted (with effect on 13 August 2013), on 30 March 2026, by section 144(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 32 *Hornsby Pacific Education Trust*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+> Schedule 32 *IHC New Zealand Incorporated*: inserted (with effect on 1 April 2008), on 30 March 2026, by section 144(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *INF Humanitarian Aid Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Ingwavuma Orphan Trust Fund of New Zealand*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Institute for Indian Mother and Child Aotearoa Charitable Trust*: inserted (with effect on 1 April 2021), on 30 March 2022, by section 178(4)﻿(e) (and see section 178(6) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Schedule 32 *International Christian Aid (ICA)*: repealed (with effect on 1 April 2008), on 30 March 2026, by section 144(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 32 *International Christian Aid Relief Enterprises*: inserted (with effect on 1 April 2008), on 30 March 2026, by section 144(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *International Needs Humanitarian Aid Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -532,7 +564,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 32 *New Zealand for UNHCR (United Nations High Commissioner for Refugees)*: inserted (with effect on 15 February 2022), on 31 March 2023, by section 119(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+> Schedule 32 *New Zealand for UNHCR (United Nations High Commissioner for Refugees)*: repealed (with effect on 7 December 2022), on 30 March 2026, by section 144(7) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *New Zealand Good Samaritan Heart Mission to Samoa Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -582,6 +614,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Rescue and Prevent Trust*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 148(2)﻿(e) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
+> Schedule 32 *Revive Afghanistan NZ*: repealed (with effect on 16 July 2025), on 30 March 2026, by section 144(11) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 32 *Revive Afghanistan NZ*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 144(10)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 32 *Revive All NZ*: inserted (with effect on 16 July 2025), on 30 March 2026, by section 144(11) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 32 *RNZWCS Limited*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(d) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *Ruel Foundation*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(e) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -618,7 +656,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Talkingtech Foundation Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: inserted, on 21 December 2010, by section 139(1)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: repealed (with effect on 18 April 2017), on 30 March 2026, by section 144(6) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *Tender Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -641,6 +679,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *The Make My Name Count NZ Charitable Trust*: inserted (with effect on 1 April 2023), on 28 March 2024, by section 124(2)﻿(f) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 > Schedule 32 *The Mutima Charitable Trust*: repealed, on 29 March 2024, by section 124(4)﻿(g) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+> Schedule 32 *The New Zealand Society for the Intellectually Handicapped (Incorporated)*: repealed (with effect on 1 April 2008), on 30 March 2026, by section 144(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *The Palestine Children's Relief Fund Charitable Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -666,9 +706,13 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *UNHCR (United Nations High Commissioner for Refugees)*: repealed, on 1 April 2023, by section 119(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
+> Schedule 32 *UN Women Aotearoa New Zealand*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 144(10)﻿(d) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 32 *UN Women Aotearoa New Zealand Incorporated*: inserted (with effect on 4 May 2020), on 30 March 2022, by section 178(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 > Schedule 32 *UN Women National Committee Aotearoa New Zealand Incorporated*: repealed (with effect on 4 May 2020), on 30 March 2022, by section 178(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+> Schedule 32 *Volunteer Service Abroad: Te Tūao Tāwāhi Incorporated*: inserted (with effect on 18 August 2017), on 30 March 2026, by section 144(6) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *Youth Education and Training Initiatives (YETI) Nepal Trust*: inserted (with effect on 1 April 2013), on 30 March 2017, by section 297(2)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 

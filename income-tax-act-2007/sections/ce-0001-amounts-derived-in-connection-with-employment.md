@@ -66,6 +66,14 @@
 
     - **(iv)** the use of a room or other dwelling provided at a remote location outside New Zealand when a person's employment duties require them to work at the location for a period and also require them to be absent from the location for a period, for example, miners in Australia who regularly fly to and from a mining camp and other similar employees.
 
+### Meaning of benefit in money
+
+- **(2B)** In this section, **benefit in money** does not include a gift card unless—
+
+  - **(a)** the employer chooses to treat the provision of a gift card to an employee as an amount derived in connection with their employment; or
+
+  - **(b)** the provision of the card has a purpose or effect of defeating the application of the Child Support Act 1991.
+
 ### Meaning of employer
 
 - **(3)** **Employer**,—
@@ -81,6 +89,10 @@
 ### Persons on shadow payrolls
 
 - **(3B)** For the treatment of PAYE income payments made to a cross-border employee who undertakes employment services in New Zealand, see section CE 1F.
+
+### Reimbursement of employee expenditure for benefit
+
+- **(3C)** For the treatment of a reimbursement payment made to an employee for incurring expenditure for a benefit, *see* section CE 1BA.
 
 ### Amendment of exclusions by Order in Council
 
@@ -102,7 +114,7 @@
 
   - **(b)** commences in accordance with subsection (5), even if it is not yet published.
 
-*Defined in this Act: accommodation, amount, cross-border employee, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment*
+*Defined in this Act: accommodation, amount, benefit in money, cross-border employee, employee share scheme, employer, employment, employment income information, expenditure on account of an employee, extra pay, gift card, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment*
 
 ## History
 
@@ -121,6 +133,8 @@
 - Section CE 1(2): amended, on 1 April 2025, by section 13(1)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CE 1(2): amended, on 1 April 2025, by section 13(1)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CE 1(2): amended (with effect on 8 January 2023), on 28 March 2024, by section 16(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CE 1(2B) heading: inserted (with effect on 16 April 2025), on 30 March 2026, by section 8(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CE 1(2B): inserted (with effect on 16 April 2025), on 30 March 2026, by section 8(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CE 1(3) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3)﻿(a): amended, on 1 April 2025, by section 13(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -129,6 +143,8 @@
 - Section CE 1(3)﻿(b): amended (with effect on 8 January 2023), on 28 March 2024, by section 16(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CE 1(3B) heading: inserted, on 1 April 2019, by section 17(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(3B): replaced, on 1 April 2023, by section 16(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1(3C) heading: inserted (with effect on 1 April 2025), on 30 March 2026, by section 8(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CE 1(3C): inserted (with effect on 1 April 2025), on 30 March 2026, by section 8(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CE 1(4) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(4): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -136,10 +152,13 @@
 - Section CE 1(6) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CE 1(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CE 1 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 24(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CE 1 list of defined terms *benefit in money*: inserted (with effect on 16 April 2025), on 30 March 2026, by section 8(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CE 1 list of defined terms *cross-border employee*: inserted, on 1 April 2023, by section 16(2) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CE 1 list of defined terms *employee share scheme*: inserted, on 29 September 2018, by section 17(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1 list of defined terms *employer*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *employment*: inserted (with effect on 16 April 2025), on 30 March 2026, by section 8(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CE 1 list of defined terms *employment income information*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *gift card*: inserted (with effect on 16 April 2025), on 30 March 2026, by section 8(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CE 1 list of defined terms *income year*: inserted, on 1 April 2019, by section 132(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CE 1 list of defined terms *New Zealand*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1 list of defined terms *non-resident*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

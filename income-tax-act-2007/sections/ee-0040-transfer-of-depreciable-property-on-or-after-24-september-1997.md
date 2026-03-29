@@ -50,6 +50,7 @@
     - **(i)** the cost of the item to person A:
 
     - **(ii)** the cost of the item to the associated person.
+      For the avoidance of doubt, section DI 6 (Relationship to cost, calculations, etc, in other provisions) does not apply to reduce the cost of the item.
 
 ### Exclusions
 
@@ -91,6 +92,7 @@
 
 - Section EE 40(2): amended (with effect on 1 April 2011), on 30 March 2022, by section 79(1) (and see section 79(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EE 40(3): amended (with effect on 1 April 2011), on 30 March 2022, by section 79(2) (and see section 79(3) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EE 40(7)﻿(b)﻿(ii): amended (with effect on 22 May 2025), on 30 March 2026, by section 54 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EE 40(9B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 35(1) (and see section 35(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EE 40(9B): inserted (with effect on 1 April 2020), on 30 March 2021, by section 35(1) (and see section 35(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EE 40(10): amended (with effect on 1 April 2008), on 30 March 2021, by section 35(2) (and see section 35(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -6,7 +6,7 @@
 
   - **(a)** the interests are of different classes; and
 
-  - **(b)** the choice of method for a class is limited by this section or section EX 47, EX 48, or EX 62.
+  - **(b)** the choice of method for a class is limited by this section or section EX 46B, EX 47, EX 47B, EX 48, or EX 62.
 
 ### Accounting profits method
 
@@ -88,6 +88,10 @@
 
   - **(b)** the market value of the attributing interest at the start of the income year is not readily available.
 
+### Revenue account method
+
+- **(9B)** A person may use the revenue account method to calculate FIF income or loss from an attributing interest in a FIF only if section EX 46B provides that the person may use the revenue account method.
+
 ### Certain non-ordinary shares
 
 - **(10)** For the purposes of subsections (6)﻿(d) and (8)﻿(a), a non-ordinary share in a foreign company is—
@@ -142,11 +146,13 @@
 
   - **(b)** is not the trustee of a trust.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, dividend, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, IFRS 9, income, income year, loss, market value, non-resident, pay, PIE, portfolio investment entity, recognised exchange, related, request, returning share transfer, share, share supplier, share user, shareholder, structured arrangement, superannuation scheme, tax, trustee*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, dividend, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, gifting settlor, income, income year, loss, market value, non-resident, pay, portfolio investment entity, recognised exchange, related, request, returning share transfer, revenue account method, share, share user, structured arrangement, superannuation scheme, tax, trustee*
 
 ## History
 
 - Section EX 46(1)﻿(b): replaced, on 30 March 2017, by section 79 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EX 46(1)﻿(b): amended (with effect on 1 July 2018), on 30 March 2026, by section 63(1)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 46(1)﻿(b): amended (with effect on 1 April 2025), on 30 March 2026, by section 63(1)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46(2) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(2): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -168,6 +174,8 @@
 - Section EX 46(8): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(9): replaced (with effect on 1 July 2011), on 29 March 2025, by section 52 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section EX 46(9B) heading: inserted (with effect on 1 April 2025), on 30 March 2026, by section 63(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 46(9B): inserted (with effect on 1 April 2025), on 30 March 2026, by section 63(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)﻿(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -185,6 +193,7 @@
 - Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12): added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46 list of defined terms *accounting profits method*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 32(9)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 32(9)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *dividend*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -193,15 +202,19 @@
 - Section EX 46 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 173(12)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign PIE*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 173(11)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 173(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms *generally accepted accounting practice*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46 list of defined terms *gifting settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EX 46 list of defined terms *IFRS 9*: inserted, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 46 list of defined terms *grey list company*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 46 list of defined terms *IFRS 9*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46 list of defined terms *non-resident*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46 list of defined terms *pay*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section EX 46 list of defined terms *PIE*: inserted, on 1 April 2010, by section 173(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms *PIE*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46 list of defined terms *related*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - 
 - Section EX 46 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EX 46 list of defined terms *returning share transfer*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section EX 46 list of defined terms *share supplier*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 46 list of defined terms *revenue account method*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 46 list of defined terms *share supplier*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46 list of defined terms *share user*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 46 list of defined terms *shareholder*: repealed (with effect on 1 April 2025), on 30 March 2026, by section 63(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 46 list of defined terms *structured arrangement*: inserted, on 1 July 2018, by section 15(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

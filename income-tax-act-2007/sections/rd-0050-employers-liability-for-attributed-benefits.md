@@ -60,7 +60,7 @@
 
     - **(i)** pay FBT at the rate of 63.93% on the taxable value of the fringe benefits attributed to the employee, if subparagraph (ii) does not apply; or
 
-    - **(ii)** pay FBT at the rate of 49.25% on the taxable value of the fringe benefits attributed to the employee, if the employee’s all-inclusive pay, calculated using the formula in section RD 51(2), is less than $129,681 and the employer chooses 49.25%.
+    - **(ii)** pay FBT at the rate of 49.25% on the taxable value of the fringe benefits attributed to the employee, if the employee’s all-inclusive pay, calculated using the formula in section RD 51(2), is less than $130,724 and the employer chooses 49.25%.
 
 *Defined in this Act: amount, employee, employer, FBT, fringe benefit, pay, tax year*
 
@@ -79,3 +79,4 @@
 - Section RD 50(5): replaced (with effect on 1 April 2021), on 30 March 2022, by section 155(1) (and see section 155(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RD 50(6) heading: inserted (with effect on 1 April 2021), on 30 March 2022, by section 155(1) (and see section 155(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RD 50(6): inserted (with effect on 1 April 2021), on 30 March 2022, by section 155(1) (and see section 155(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RD 50(6)﻿(b)﻿(ii): amended (with effect on 1 April 2025), on 30 March 2026, by section 121(1) (and see section 121(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

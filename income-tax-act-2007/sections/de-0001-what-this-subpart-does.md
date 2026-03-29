@@ -2,7 +2,7 @@
 
 ### Apportions motor vehicle expenditure
 
-- **(1)** This subpart sets out the rules for determining the proportion of business use of a motor vehicle to its total use when a person uses a motor vehicle partly for business purposes and partly for other purposes.
+- **(1)** This subpart sets out the rules for determining the proportion of business use of a motor vehicle to its total use when a person uses a motor vehicle partly for business use and partly for other uses.
 
 ### Exclusions
 
@@ -26,6 +26,7 @@
 
 ## History
 
+- Section DE 1(1): amended (with effect on 1 April 2008), on 30 March 2026, by section 32(1) (and see section 32(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section DE 1(2)﻿(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 72(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DE 1(3) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 72(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DE 1(3): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 72(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

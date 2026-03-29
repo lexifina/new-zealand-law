@@ -20,9 +20,9 @@
 
 - **(3)** For the purposes of subsection (1)﻿(b), the person must be a beneficiary or shareholder of the special purpose vehicle and a person who—
 
-  - **(a)** is treated for financial reporting purposes as holding assets of the debt funding special purpose vehicle to which subsection (1)﻿(a) does not apply; or
+  - **(a)** is treated for financial reporting purposes as holding assets of the special purpose vehicle to which subsection (1)﻿(a) does not apply; or
 
-  - **(b)** is a member of the same wholly-owned group of companies as another person who prepares consolidated financial statements that include the assets referred to in paragraph (a).
+  - **(b)** prepares consolidated financial statements that include the assets referred to in paragraph (a) or is a member of the same wholly-owned group of companies as another person who prepares consolidated financial statements that include those assets.
 
 ### Group members
 
@@ -33,3 +33,5 @@
 ## History
 
 - HR 9BAA: inserted, on 30 March 2025, by section 91 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HR 9BAA(3)﻿(a): amended (with effect on 30 March 2025), on 30 March 2026, by section 93(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section HR 9BAA(3)﻿(b): replaced (with effect on 30 March 2025), on 30 March 2026, by section 93(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

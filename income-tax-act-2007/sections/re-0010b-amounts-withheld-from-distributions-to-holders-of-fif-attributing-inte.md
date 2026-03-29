@@ -6,7 +6,7 @@
 
   - **(a)** a distribution is made to a holder of an attributing interest in a FIF; and
 
-  - **(b)** section CD 36 (Foreign investment fund income) or EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method) applies to the distribution; and
+  - **(b)** section CD 36 (Foreign investment fund income) or EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, cost method, and revenue account method) applies to the distribution; and
 
   - **(c)** an amount is withheld by the payer from the distribution because the payer has treated the distribution as resident passive income subject to the RWT rules.
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section RE 10B: inserted (with effect on 1 April 2008), on 7 December 2009, by section 107(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 10B(1)﻿(b): amended (with effect on 1 April 2025), on 30 March 2026, by section 124 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RE 10B list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

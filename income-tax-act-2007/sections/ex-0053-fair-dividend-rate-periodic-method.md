@@ -128,7 +128,7 @@
 
 ### Treatment of attributing interests subject to returning share transfer
 
-- **(16C)** For a person using the fair dividend rate annual method to calculate FIF income for an attributing interest in a FIF that is an original share subject to a returning share transfer, the attributing interest is treated as being held by the share supplier, except if—
+- **(16C)** For a person using the fair dividend rate periodic method to calculate FIF income for an attributing interest in a FIF that is an original share subject to a returning share transfer, the attributing interest is treated as being held by the share supplier, except if—
 
   - **(a)** the share user is related to the share supplier:
 
@@ -138,7 +138,7 @@
 
 - **(17)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, related, returning share transfer, share, share reorganisation, share supplier, share user, shareholding, structured arrangement*
+*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, related, returning share transfer, share, share reorganisation, share supplier, share user, shareholding, structured arrangement*
 
 ## History
 
@@ -165,8 +165,9 @@
 - Section EX 53(16B): inserted, on 1 April 2008, by section 395(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(16C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(16C): replaced, on 1 July 2018, by section 18(1) (and see section 18(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 53(16C): amended (with effect on 1 July 2018), on 30 March 2026, by section 66(1) (and see section 66(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 53 list of defined terms *direct income interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 38(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 53 list of defined terms *fair dividend rate annual method*: inserted, on 1 July 2018, by section 18(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 53 list of defined terms *fair dividend rate annual method*: repealed (with effect on 1 July 2018), on 30 March 2026, by section 66(2) (and see section 66(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 53 list of defined terms *fair dividend rate periodic method*: inserted, on 1 April 2016, by section 151(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 53 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 178(12)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 178(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

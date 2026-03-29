@@ -24,7 +24,7 @@
 
 ### FIF income
 
-- **(4B)** For the purposes of this section, an amount that would, in the absence of section EX 59 (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method), be income of a person from an attributing interest in a FIF is treated as if it were assessable income of the person.
+- **(4B)** For the purposes of this section, an amount that would, in the absence of section EX 59 (Codes: comparative value method, deemed rate of return method, fair dividend rate method, cost method, and revenue account method), be income of a person from an attributing interest in a FIF is treated as if it were assessable income of the person.
 
 ### Arrangements for tax advantage
 
@@ -49,6 +49,7 @@
 - Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4B) heading: inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1(4B): inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1(4B): amended (with effect on 1 April 2025), on 30 March 2026, by section 103 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section LE 1 list of defined terms *attributing interest*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms *FIF*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms *income*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
