@@ -264,7 +264,7 @@
 
   **retirement scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1)﻿(a) to (c) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
+  **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1) and (1B) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
   - **(a)** it excludes—
 
@@ -399,6 +399,7 @@
 - Section 4(1) *restricted KiwiSaver scheme* or *restricted scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *restricted scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *retirement scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *salary or wages*: amended (with effect on 21 February 2026), on 30 March 2026, by section 218(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (a)﻿(i): amended, on 1 April 2019, by section 308(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
