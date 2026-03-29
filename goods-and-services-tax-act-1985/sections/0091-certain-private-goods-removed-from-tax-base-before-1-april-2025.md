@@ -24,8 +24,9 @@
 
   - **(b)** if the supply was acquired by them as a zero-rated supply, the nominal GST component chargeable under section 20(3J)﻿(a)﻿(i) minus the amount of output tax adjustments already made for non-taxable use.
 
-- **(4)** If after returning output tax under subsection (3), the person has claimed no deduction under section 20(3) for the goods, then any future disposal of the goods is not a taxable supply.
+- **(4)** If, after returning output tax under subsection (3), the person has claimed no deduction under section 20(3) for the goods, excluding non-integral deductions, then any future disposal of the goods is not a taxable supply.
 
 ## History
 
 - Section 91: inserted, on 1 April 2023, by section 159 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 91(4): replaced (with effect on 1 April 2023), on 30 March 2026, by section 175(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

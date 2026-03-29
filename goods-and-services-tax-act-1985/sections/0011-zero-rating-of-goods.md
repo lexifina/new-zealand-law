@@ -60,7 +60,7 @@
 
   - **(jb)** the supply is of distantly taxable goods to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 
-  - **(k)** the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which paragraph (i) or section 11A(1)﻿(h) or (i) applies and the goods supplied—
+  - **(k)** the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which paragraph (i) or section 11A(1)﻿(h), (i), or (iba) applies and the goods supplied—
 
     - **(i)** are wrought into, affixed to, attached to or otherwise form part of those other goods; or
 
@@ -228,6 +228,7 @@
 - Section 11(1)﻿(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by section 288(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 11(1)﻿(j)﻿(ii): amended, on 1 December 2019, by section 15(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 11(1)﻿(jb): inserted, on 1 December 2019, by section 15(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 11(1)﻿(k): amended (with effect on 30 March 2025), on 30 March 2026, by section 154(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 11(1)﻿(k): amended, on 30 March 2017, by section 352(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(1)﻿(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(1)﻿(ka): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

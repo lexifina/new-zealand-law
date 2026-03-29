@@ -68,7 +68,7 @@
 
     - **(i)** supplied directly in connection with land situated in New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
 
-    - **(ii)** supplied directly in connection with moveable personal property, other than choses in action or goods to which paragraph (h) or (i) applies, situated in New Zealand at the time the services are performed; or
+    - **(ii)** supplied directly in connection with moveable personal property, other than choses in action or goods to which paragraph (h), (i), or (iba) applies, situated in New Zealand at the time the services are performed; or
 
     - **(iii)** the acceptance of an obligation to refrain from carrying on a taxable activity, to the extent to which the activity would have occurred within New Zealand; or
 
@@ -200,6 +200,7 @@
 - Section 11A(1)﻿(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(k)﻿(i): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(k)﻿(ii): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(k)﻿(ii): amended (with effect on 30 March 2025), on 30 March 2026, by section 155 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 11A(1)﻿(k)﻿(iii): inserted, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(l): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(m): substituted, on 25 November 2003, by section 149(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

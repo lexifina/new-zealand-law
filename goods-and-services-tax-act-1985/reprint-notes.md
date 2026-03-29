@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8):
+Part 3
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51):

@@ -278,6 +278,12 @@
 
   **non-fungible token** means a cryptoasset that contains unique distinguishing identification codes or metadata
 
+  **non-integral deductions** means, for goods (the *main goods*), deductions for other goods or services that—
+
+  - **(a)** did not make a substantial improvement to the main goods; and
+
+  - **(b)** did not become an integral part of the main goods without which the main goods would be incomplete or unable to function
+
   **non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
   - **(a)** which is carried on other than for the purposes of profit or gain to any proprietor, member, or shareholder; and
@@ -623,6 +629,7 @@
 - Section 2(1) *New Zealand*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *non-fungible token*: inserted (with effect on 1 January 2009), on 30 March 2022, by section 5(2)﻿(c) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *non-integral deductions*: inserted (with effect on 1 April 2011), on 30 March 2026, by section 148(5) (and see section 148(11) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *non-profit body* paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) *non-resident*: inserted, on 25 November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2(1) *non-taxable use*: inserted, on 30 March 2017, by section 345(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

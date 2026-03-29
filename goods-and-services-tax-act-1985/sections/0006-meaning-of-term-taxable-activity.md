@@ -38,7 +38,7 @@
 
   - **(e)** an activity involving the supply of goods, including a deemed supply under section 5(3), that a registered person has elected is not a taxable activity, provided—
 
-    - **(i)** the person has not previously claimed a deduction under section 20(3) for the supply of goods before the goods are sold; and
+    - **(i)** the person has not previously claimed a deduction under section 20(3) for the goods before the goods are sold, excluding non-integral deductions; and
 
     - **(ii)** the goods were not acquired for the principal purpose of making taxable supplies; and
 
@@ -49,6 +49,12 @@
 - **(4)** Despite subsection (3)﻿(b), (c)﻿(iia), and (c)﻿(iii), if a director, member, or other person referred to in those paragraphs is paid a fee or another amount in relation to their engagement, occupation, or employment in circumstances in which they are required to account for the payment to their employer, the payment is treated as consideration for a supply of services by the employer to the person who made the payment to the director, member, or other person.
 
 - **(5)** For the purposes of subsection (3)﻿(b) and (c)﻿(iii), if a person in carrying on a taxable activity, accepts an office, any services supplied by that person as holder of that office are deemed to be supplied in the course or furtherance of that taxable activity.
+
+- **(6)** For the purposes of subsection (3)﻿(b), a person is not engaged, occupied, or employed under a contract of service if the person is—
+
+  - **(a)** a specified contractor, as defined in section 6 of the Employment Relations Act 2000; or
+
+  - **(b)** not an employee under that section because their employment status is determined as other than an employee under another Act.
 
 ## History
 
@@ -66,8 +72,10 @@
 - Section 6(3)﻿(c)﻿(iii): amended, on 30 June 2014, by section 187(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(3)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 125(1) (and see section 125(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(3)﻿(e): amended (with effect on 1 April 2011), on 29 March 2025, by section 207(2) (and see section 207(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 6(3)﻿(e)﻿(i): replaced (with effect on 1 April 2011), on 30 March 2026, by section 152(1) (and see section 152(4) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 6(3)﻿(e)﻿(iv): amended, on 1 April 2023, by section 125(2) (and see section 125(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(4): inserted, on 30 June 2014, by section 187(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(4): amended, on 30 March 2025, by section 207(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 6(5): inserted, on 30 June 2014, by section 187(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(5): amended, on 30 March 2017, by section 348 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 6(6): inserted (with effect on 21 February 2026), on 30 March 2026, by section 152(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

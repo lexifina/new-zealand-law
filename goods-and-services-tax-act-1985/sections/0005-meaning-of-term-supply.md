@@ -279,7 +279,7 @@
 
   - **(a)** has either—
 
-    - **(i)** claimed a deduction under section 20(3) for goods or services; or
+    - **(i)** claimed a deduction under section 20(3) for the goods or services, excluding non-integral deductions; or
 
     - **(ii)** acquired goods or services that were zero-rated under section 11(1)﻿(mb); or
 
@@ -494,6 +494,7 @@
 - Section 5(15)﻿(c): inserted (with effect on 1 April 2011), on 31 March 2023, by section 124(7) (and see section 124(15) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(15)﻿(d): inserted, on 1 April 2023, by section 124(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): replaced, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(16)﻿(a)﻿(i): replaced (with effect on 1 April 2023), on 30 March 2026, by section 151(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 5(16B): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16C): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
