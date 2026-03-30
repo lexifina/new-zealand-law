@@ -29,4 +29,10 @@ After section 185T, insert:
     Section IV, paragraph D, subparagraph 4):
 
   - **(g)** the relevant date for the definition of “Preexisting Entity Crypto-Asset User” is 31 March 2026 (*refer*:
-    Section IV, paragraph D, subparagraph 6).
+    Section IV, paragraph D, subparagraph 6):
+
+  - **(h)** despite Section IV, paragraph F, subparagraph 1, the term “Partner Jurisdiction” means any jurisdiction, other than New Zealand, that has put in place equivalent legal requirements and that is included in a list published by New Zealand.
+
+## History
+
+- Section 196: amended, on 31 March 2026, by section 244 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
