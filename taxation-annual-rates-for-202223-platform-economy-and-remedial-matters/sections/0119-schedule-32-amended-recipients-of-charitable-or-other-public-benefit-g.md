@@ -4,7 +4,7 @@
 
 - **(2)** In schedule 32, insert, in appropriate alphabetical order, Heilala Vanilla Foundation.
 
-- **(3)** In schedule 32, delete Heilala Vanilla Foundation.
+- **(3)**
 
 - **(4)** In schedule 32, insert, in appropriate alphabetical order, New Zealand for UNHCR (United Nations High Commissioner for Refugees).
 
@@ -15,3 +15,7 @@
 - **(7)** In schedule 32, delete Pacific Island Food Revolution Limited.
 
 - **(8)** In schedule 32, insert, in appropriate alphabetical order, Anglican World Aid (Aotearoa) Limited.
+
+## History
+
+- Section 119(3): repealed, on 31 March 2026, by section 241 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

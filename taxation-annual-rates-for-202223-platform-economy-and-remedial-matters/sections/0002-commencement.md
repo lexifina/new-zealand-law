@@ -78,7 +78,7 @@
 
 - **(39)** Sections 18, 24B, 28, 36, 100, 103, 104, 106, 114(18), 121(2), (3), (4), (5), (6), and (7), 123(1A), 124(5), 126(1), 130, 132(1), (4), and (5), 134, 135, 136B, 137(4), (5), (14), (15), (16), (17), (23), and (28), 138, 140, 141, 144(1), (3), and (5), 145B, 146, 147, 151, 152(1), (3), (4), (5), and (5B), 152B, 153, 154, 155, 157B, 167, 168, 169, 199, 208(3), and 213(1) come into force on 1 April 2024.
 
-- **(40)** Section 119(3) comes into force on 1 April 2026.
+- **(40)**
 
 - **(41)** Sections 124(1) and 158(2) come into force on 30 June 2026.
 
@@ -94,4 +94,5 @@
 - Section 2(39): amended, on 31 March 2024, by section 185(f) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 2(39): amended, on 31 March 2024, by section 185(g) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 2(39): amended, on 31 March 2024, by section 185(h) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(40): repealed, on 31 March 2026, by section 240 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(41): amended, on 1 July 2024, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
