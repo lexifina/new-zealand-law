@@ -289,6 +289,7 @@
 - [Section 136: Notification that loan interest has compounded](sections/0136-notification-that-loan-interest-has-compounded.md)
 - [Section 137: Full interest write-off for New Zealand-based borrowers](sections/0137-full-interest-write-off-for-new-zealand-based-borrowers.md) *(repealed)*
 - [Section 138: Loan interest written off for quick repayment of consolidated loan balance](sections/0138-loan-interest-written-off-for-quick-repayment-of-consolidated-loan-bal.md)
+- [Section 138A: Loan interest cancelled if instalment arrangement complied with](sections/0138a-loan-interest-cancelled-if-instalment-arrangement-complied-with.md)
 
 *Late payment interest*
 
@@ -296,6 +297,7 @@
 - [Section 140: Notification of late payment interest](sections/0140-notification-of-late-payment-interest.md)
 - [Section 141: Late payment interest reduced if instalment arrangement complied with](sections/0141-late-payment-interest-reduced-if-instalment-arrangement-complied-with.md)
 - [Section 141A: Late payment interest reduced if deduction or extraction notice applies](sections/0141a-late-payment-interest-reduced-if-deduction-or-extraction-notice-applie.md)
+- [Section 141B: Late payment interest cancelled if instalment arrangement complied with](sections/0141b-late-payment-interest-cancelled-if-instalment-arrangement-complied-wit.md)
 
 *Matters of general application to interest*
 
@@ -304,6 +306,8 @@
 
 #### Subpart 2: Relief
 
+> Heading: inserted, on 31 March 2026, by section 230 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Heading: inserted, on 1 April 2013, by section 62 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 
@@ -311,6 +315,10 @@
 
 - [Section 144: Power of Commissioner in relation to small amounts](sections/0144-power-of-commissioner-in-relation-to-small-amounts.md)
 - [Section 145: Application for different types of relief for borrower](sections/0145-application-for-different-types-of-relief-for-borrower.md)
+
+*Relief from loan interest*
+
+- [Section 145A: Commissioner may grant relief from loan interest](sections/0145a-commissioner-may-grant-relief-from-loan-interest.md)
 
 *Relief from late payment interest*
 
