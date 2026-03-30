@@ -33,7 +33,7 @@
 
   - **(b)** agreed with the Commissioner by an industry association, if the method is intended by the Commissioner and the industry association to be available to a person such as the registered person:
 
-  - **(c)** published by the Commissioner and is available to the person in that publication.
+  - **(c)** published by the Commissioner and is available to the person.
 
 - **(5)** In determining the extent of percentage actual use and percentage intended use of a motor vehicle, a registered person may refer to a logbook as provided for in sections DE 6 to DE 11 of the Income Tax Act 2007.
 
@@ -49,4 +49,5 @@
 - Section 21(2)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 139(3) (and see section 139(7) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(4): replaced, on 1 April 2023, by section 139(4) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(4B): replaced, on 1 April 2023, by section 139(5) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21(4B)﻿(c): amended, on 31 March 2026, by section 177 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by section 216 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

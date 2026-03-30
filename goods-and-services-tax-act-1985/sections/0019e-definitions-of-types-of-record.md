@@ -16,7 +16,7 @@
 
     - **(i)** the name and registration number of the supplier; and
 
-    - **(ii)** recipient details for the recipient; and
+    - **(ii)** recipient details for the recipient, if the recipient is a registered person and informs the supplier of that status; and
 
     - **(iii)**
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 19E: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 19E(2)﻿(a)﻿(ii): amended, on 31 March 2026, by section 158 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

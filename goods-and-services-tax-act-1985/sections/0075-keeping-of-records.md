@@ -82,7 +82,7 @@
 
   - **(c)** withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
 
-  - **(d)** give public notice of an action under subsection (6)﻿(b) or this subsection, in a publication chosen by the Commissioner.
+  - **(d)** publish notice of an action under subsection (6)﻿(b) or this subsection.
 
 - **(8)**
 
@@ -115,4 +115,5 @@
 - Section 75(6): amended, on 2 June 2016, by section 201(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6)﻿(a)﻿(i): amended, on 26 June 2019, by section 40(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(7)﻿(d): amended, on 31 March 2026, by section 177 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 75(8): repealed (with effect on 1 April 2023), on 29 March 2025, by section 237 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

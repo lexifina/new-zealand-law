@@ -12,6 +12,8 @@
 
   - **(d)** that registration shall be in the name of the body, or where that body is the trustees of a trust, in the name of the trust; and
 
+  - **(db)** any goods and services forming part of the assets of a taxable activity carried on by the body are treated, in the event of cancellation of the body’s registration, as being supplied by the body to its members in the course of that taxable activity immediately before it ceases to be registered, unless the taxable activity is carried on by another person that is treated as a registered person under section 58; and
+
   - **(e)** subject to subsections (3) to (3B), any change of members of that body shall have no effect for the purposes of this Act.
 
 - **(3)** Despite this section, a member is jointly and severally liable with other members for all tax payable by the unincorporated body during the taxable periods, or part of taxable periods as the case may be, the person is a member of the body, even if the person is no longer a member of the body.
@@ -38,6 +40,7 @@
 
 - Section 57(1): repealed, on 10 October 2000 (applying on 10 October 2000), by section 111(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(2): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(2)﻿(db): inserted, on 31 March 2026, by section 168 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 57(2)﻿(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

@@ -356,6 +356,8 @@
 
   **public purpose Crown-controlled company** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **publish**, as a requirement for the Commissioner, has the meaning set out in section 14H of the Tax Administration Act 1994
+
   **qualifying resale** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
 
   **quarter** means a quarter as defined in section YA 1 of the Income Tax Act 2007
@@ -664,6 +666,7 @@
 - Section 2(1) *public authority*: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)﻿(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *public purpose Crown-controlled company*: inserted, on 18 March 2019, by section 295(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 2(1) *publish*: inserted, on 31 March 2026, by section 148(9) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *qualifying resale*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(10) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *quarter*: inserted, on 1 December 2019, by section 5(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -36,6 +36,12 @@
 
 - **(8)** A supplier is required to provide taxable supply information under subsection (1) or (3) for a taxable supply if section 8(4F) applies to treat the supply as being made in New Zealand.
 
+- **(8B)** A recipient who is a registered person and receives a taxable supply when the consideration in money or money’s worth for the supply exceeds $1,000 must—
+
+  - **(a)** notify the supplier that they are a registered person; and
+
+  - **(b)** provide the supplier with their recipient details.
+
 - **(9)** A non-resident supplier who makes a supply of distantly taxable goods to which section 8(3)﻿(ab) applies or of remote services to which section 8(3)﻿(c) applies may choose to provide taxable supply information for the supply to a recipient of the supply if—
 
   - **(a)** the supply is not of a contract of insurance; and
@@ -63,4 +69,5 @@
 ## History
 
 - Section 19K: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 19K(8B): inserted, on 31 March 2026, by section 159 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 19K(9)﻿(b): replaced (with effect on 1 April 2023), on 29 March 2025, by section 218(1) (and see section 218(2) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

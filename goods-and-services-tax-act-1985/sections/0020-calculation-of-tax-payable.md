@@ -166,7 +166,7 @@
 
   - **(b)** apply an apportionment method that is agreed between the Commissioner and an industry association of which the person is a member:
 
-  - **(c)** apply an apportionment method that is available to them in a publication by the Commissioner.
+  - **(c)** apply an apportionment method that is published by the Commissioner.
 
 - **(3CH)** A person who makes an election under subsection (3CG) must apply subsection (3CG) to all goods and services acquired by them.
 
@@ -405,6 +405,7 @@
 - Section 20(3CE): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3CF): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3CG): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3CG)﻿(c): amended, on 31 March 2026, by section 177 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(3CH): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3D): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3D): amended, on 30 March 2017, by section 356(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
