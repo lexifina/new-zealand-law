@@ -6,7 +6,7 @@
 
 ### Exemption for certain schemes
 
-- **(2)** A trustee of a superannuation fund is treated as not carrying on the business of life insurance for an income year if the fund meets all the requirements of subsections (3) to (9) for the income year.
+- **(2)** A trustee of a superannuation fund is treated as not carrying on the business of life insurance for an income year if the fund meets all the requirements of subsections (3) to (8) for the income year.
 
 ### Fund must be registered
 
@@ -21,6 +21,8 @@
 - **(5)** At all times in the income year, the fund must be 1 of the following kinds:
 
   - **(a)** a fund established by an employer, or a group of employers who are associated, to provide benefits only to persons who are employees of, or related by employment to, such an employer, or to another associated employer who agrees after the fund's establishment to make contributions to it:
+
+  - **(ab)** a fund approved by the Financial Markets Authority for the purposes of this subsection as providing benefits solely to those who (in the absence of a transfer under section 179 of the Financial Markets Conduct Act 2013) would otherwise be members or beneficiaries of a restricted scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that meets the requirements of paragraph (a):
 
   - **(b)** a fund constituted under the Government Superannuation Fund Act 1956 that provides benefits only to persons who are employees of, or related by employment to, an employer who agrees or is required to contribute, or on whose behalf contributions are made, to the fund:
 
@@ -46,7 +48,7 @@
 
 ### FMA approval required
 
-- **(9)** The trustee of the fund must have applied to the FMA for, and the FMA must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
+- **(9)**
 
 ### Exemptions to requirements of subsection (7)
 
@@ -62,11 +64,7 @@
 
 ### Notice by FMA
 
-- **(12)** The FMA must notify the trustee of a superannuation fund as soon as practicable after determining that—
-
-  - **(a)** the fund complies with subsections (3) to (8) for an income year:
-
-  - **(b)** the fund ceases to comply with the subsections for an income year.
+- **(12)**
 
 ### Objection against FMA decision
 
@@ -86,20 +84,21 @@
 
 ## History
 
+- Section EY 11(2): amended, on 31 March 2026, by section 77(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EY 11(3): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 11(5)﻿(ab): inserted, on 31 March 2026, by section 77(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(8): amended (with effect on 2 November 2012), on 30 March 2021, by section 55(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section EY 11(9) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section EY 11(9): amended, on 2 June 2016, by section 39(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section EY 11(9): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(9) heading: repealed, on 31 March 2026, pursuant to section 77(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EY 11(9): repealed, on 31 March 2026, by section 77(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EY 11(10)﻿(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 11(12) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section EY 11(12): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(12) heading: repealed, on 31 March 2026, pursuant to section 77(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EY 11(12): repealed, on 31 March 2026, by section 77(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EY 11(13) heading: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(13): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(13A): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

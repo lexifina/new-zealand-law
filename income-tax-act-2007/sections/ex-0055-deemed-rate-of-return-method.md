@@ -28,7 +28,7 @@
 
   - **(a)** **opening book value** is the book value of the interest at the end of the previous income year, calculated under subsection (7):
 
-  - **(b)** **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year (*see* subsection (15)).
+  - **(b)** *deemed rate* is the rate set by a determination made under section 91AAP of the Tax Administration Act 1994 for this section for the relevant income year.
 
 ### Part-year formula
 
@@ -48,7 +48,7 @@
 
     - **(ii)** income tax on the income of the FIF for which the person is liable under the laws of a country or territory outside New Zealand and which is paid by the person in the part of the income year:
 
-  - **(c)** **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year (*see* subsection (15)):
+  - **(c)** *deemed rate* is the rate set by a determination made under section 91AAP of the Tax Administration Act 1994 for this section for the relevant income year:
 
   - **(d)** **days** is the number of days in the part of the income year; and for this purpose, an acquisition or increase is treated as occurring at the start of a day, and a disposition or reduction is treated as occurring at the end of a day.
 
@@ -124,16 +124,14 @@
 
 ### Secondary legislation
 
-- **(15)** An Order in Council under subsection (4)﻿(b) or (6)﻿(c) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+- **(15)**
 
 *Defined in this Act: amount, attributing interest, calculation method, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, pay, tax*
 
 ## History
 
-- Section EX 55(4)﻿(b): 8.04% is the deemed rate applying for the 2024–25 income year, on 25 July 2025, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025 (SL 2025/150).
-- Section EX 55(4)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(6)﻿(c): 8.04% is the deemed rate applying for the 2024–25 income year, on 25 July 2025, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025 (SL 2025/150).
-- Section EX 55(6)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EX 55(4)﻿(b): replaced, on 31 March 2026, by section 67(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 55(6)﻿(c): replaced, on 31 March 2026, by section 67(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 55(8)﻿(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EX 55(15) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(15): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EX 55(15) heading: repealed, on 31 March 2026, pursuant to section 67(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 55(15): repealed, on 31 March 2026, by section 67(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

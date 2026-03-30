@@ -24,7 +24,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of the ICA company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
+    - **(ii)** the amount of the refund to which the ICA company is entitled under section RM 2 or RM 4 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
 
   - **(b)** *ICA credit balance* is the credit balance of the ICA company's imputation credit account immediately before the company joins the new group.
 
@@ -68,7 +68,7 @@
 
 ### Restriction additional to other requirements
 
-- **(6)** The restriction imposed by subsection (5) or (5B) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under sections RM 2, RM 4, and RM 5.
+- **(6)** The restriction imposed by subsection (5) or (5B) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under section RM 2 or RM 4.
 
 ### Reducing restricted refund amount
 
@@ -97,7 +97,7 @@
 - Section OB 72B: inserted (with effect on 1 March 2010), on 7 September 2010, by section 102 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72B(1)﻿(a): amended (with effect on 1 October 2016), on 30 March 2017, by section 209(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(1)﻿(ab): inserted (with effect on 1 October 2016), on 30 March 2017, by section 209(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OB 72B(3)﻿(a)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 72B(3)﻿(a)﻿(ii): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section OB 72B(5) heading: replaced (with effect on 1 October 2016), on 30 March 2017, by section 209(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(5): amended (with effect on 1 October 2016), on 30 March 2017, by section 209(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(5)﻿(b): replaced (with effect on 1 October 2016), on 30 March 2017, by section 209(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -105,8 +105,8 @@
 - Section OB 72B(5B): inserted (with effect on 1 October 2016), on 30 March 2017, by section 209(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(5C) heading: inserted (with effect on 1 October 2016), on 30 March 2017, by section 209(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(5C): inserted (with effect on 1 October 2016), on 30 March 2017, by section 209(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 72B(6): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section OB 72B(6): amended (with effect on 1 October 2016), on 30 March 2017, by section 209(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OB 72B(6): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OB 72B(7)﻿(a): amended (with effect on 1 October 2016), on 30 March 2017, by section 209(8)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(7)﻿(b): amended (with effect on 1 October 2016), on 30 March 2017, by section 209(8)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72B(8)﻿(a): amended (with effect on 1 October 2016), on 30 March 2017, by section 209(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

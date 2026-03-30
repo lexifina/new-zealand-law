@@ -78,7 +78,7 @@
 
 > Example
 >
-> At its balance date of 31 March 2018, NZ Sub UK Branch has total borrowings from the wholesale markets of NZ$2b.
+> At its balance date of 31 March 2018, NZ Sub UK Branch has total borrowings from the wholesale markets of NZ$2b.
 > NZ$1.5b has been lent to NZ Bank Ltd at 4% p.a., NZ$500m lent to a UK resident at 12% p.a. and there are no other assets.
 > On 31 October 2018, the UK resident repays its loan and NZ Sub UK Branch uses the amount to repay the wholesale market lenders.
 > On 31 January 2019, NZ Sub UK Branch pays interest of NZ$60m.

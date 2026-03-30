@@ -48,7 +48,7 @@
 
   - **(b)** interest on the deposit accrues until the earlier of—
 
-    - **(i)** 31 March in each year; and
+    - **(i)** 31 March in each year; and
 
     - **(ii)** the date the election is made.
 

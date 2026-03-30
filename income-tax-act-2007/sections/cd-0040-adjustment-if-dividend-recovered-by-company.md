@@ -22,7 +22,7 @@
 
 ### Relationship with subpart RM
 
-- **(4)** The refund is made despite sections RM 2 to RM 5 (which relate to refunds of excess tax) and RM 18 to RM 21 (which relate to limits on refunds), but subject to the other provisions of this Act.
+- **(4)** The refund is made despite sections RM 2 and RM 4 (which relate to refunds of excess tax).
 
 ### Adjustments to accounts
 
@@ -41,7 +41,7 @@
 - Section CD 40(2): amended, on 1 April 2017, by section 21(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 40(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40(3)﻿(a): replaced, on 1 April 2017, by section 21(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 40(4): amended (with effect on 1 April 2013), on 17 July 2013, by section 9 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CD 40(4): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CD 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40(5)﻿(b): replaced, on 1 April 2017, by section 21(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 40 list of defined terms *FDP*: repealed, on 1 April 2017, by section 21(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

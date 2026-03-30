@@ -126,7 +126,7 @@
 
 - **(10)** In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of—
 
-  - **(a)** the total of the capital gain amounts arising after 31 March 1988 that are available for distribution to shareholders in the company on the liquidation, excluding any gain occurring when the company distributes property to a shareholder on the liquidation; and
+  - **(a)** the total of the capital gain amounts arising after 31 March 1988 that are available for distribution to shareholders in the company on the liquidation, excluding any gain occurring when the company distributes property to a shareholder on the liquidation; and
 
   - **(b)** the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
 

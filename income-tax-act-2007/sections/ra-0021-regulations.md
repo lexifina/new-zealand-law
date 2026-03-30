@@ -14,7 +14,7 @@
 
   - **(b)** provide further rules in relation to schedular payments as set out in subsection (2):
 
-  - **(c)** provide that the regulations do not apply to a particular person, or class or persons, on notification from the Commissioner.
+  - **(c)** provide that the regulations do not apply to a particular person, or class of persons, on notification from the Commissioner.
 
 ### Schedular payments
 
@@ -30,22 +30,29 @@
 
 ### Employment-related loans
 
-- **(3)** The Governor-General may make regulations by Order in Council to declare the rate of interest applying to employment-related loans.
+- **(3)**
 
 ### Application to quarters
 
-- **(4)** When regulations referred to in subsection (3) are made, they apply to quarters starting from a date at least 1 month following the date the regulations were made.
-  Regulations that reduce the rate of interest from the prescribed rate of interest at the time, if made at least 1 month before the quarter ends, may apply for that quarter.
+- **(4)**
 
 ### Secondary legislation
 
 - **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-*Defined in this Act: amount of tax, ask, employment-related loan, extra pay, income, income tax liability, interest, notify, pay, prescribed rate of interest, quarter, salary or wages, schedular payment, tax*
+*Defined in this Act: amount of tax, ask, extra pay, income, income tax liability, notify, pay, salary or wages, schedular payment, tax*
 
 ## History
 
-- Section RA 21(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 494(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 21(1)﻿(c): amended, on 31 March 2026, by section 110(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21(3) heading: repealed, on 31 March 2026, pursuant to section 110(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21(3): repealed, on 31 March 2026, by section 110(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21(4) heading: repealed, on 31 March 2026, pursuant to section 110(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21(4): repealed, on 31 March 2026, by section 110(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RA 21(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RA 21(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RA 21 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RA 21 list of defined terms *employment-related loan*: repealed, on 31 March 2026, by section 110(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21 list of defined terms *interest*: repealed, on 31 March 2026, by section 110(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21 list of defined terms *prescribed rate of interest*: repealed, on 31 March 2026, by section 110(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section RA 21 list of defined terms *quarter*: repealed, on 31 March 2026, by section 110(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

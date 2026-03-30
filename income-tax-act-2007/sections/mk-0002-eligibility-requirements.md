@@ -10,7 +10,7 @@
 
   - **(c)** they must not be entitled under schedule 1, clause 4 of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 
-  - **(cb)** they must not have made a withdrawal under clause 12B of the KiwiSaver scheme rules (which relates to life-shortening congenital condition withdrawals); and
+  - **(cb)** they must not have made a withdrawal under schedule 1, clause 12B of the KiwiSaver Act 2006 (which relates to life-shortening congenital condition withdrawals); and
 
   - **(cc)** their taxable income, as determined under section MK 2B, must be $180,000 or less; and
 
@@ -36,6 +36,7 @@
 - Section MK 2(1)﻿(b): substituted, on 1 April 2008, by section 127(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)﻿(c): amended, on 1 July 2019, by section 242 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MK 2(1)﻿(cb): inserted, on 1 April 2020, by section 167 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section MK 2(1)﻿(cb): amended, on 31 March 2026, by section 108 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section MK 2(1)﻿(cc): inserted, on 1 July 2025, by section 10(3) (and see section 10(5) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 2(1)﻿(d)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section MK 2(1)﻿(d)﻿(ii): replaced, on 14 May 2016, by section 45 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

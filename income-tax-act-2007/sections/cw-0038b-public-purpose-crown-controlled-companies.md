@@ -10,7 +10,7 @@
 
 ### Exclusion: amounts received in trust
 
-- **(3)** Subsection (2) does not apply to an amount of income that a public purpose Crown-controlled company derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
+- **(3)**
 
 ### Orders in Council
 
@@ -49,5 +49,7 @@
 - Section CW 38B: inserted, on 18 March 2019, by section 139 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 38B(1) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 98(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38B(2) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 98(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 38B(3) heading: repealed, on 31 March 2026, pursuant to section 20 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CW 38B(3): repealed, on 31 March 2026, by section 20 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CW 38B(6) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CW 38B(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

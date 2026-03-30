@@ -49,7 +49,7 @@
 
 ### Applying for refunds
 
-- **(7)** If a company that is part of an imputation group is entitled to a refund under section RM 2, RM 4, or RM 5 (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner.
+- **(7)** If a company that is part of an imputation group is entitled to a refund under section RM 2 or RM 4 (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner.
   Sections RM 13 to RM 17, RM 32, and RZ 6 apply to the entitlement as if—
 
   - **(a)** the imputation credit account of the group were the imputation credit account of the company:
@@ -71,6 +71,7 @@
 - Section OP 6(6): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section OP 6(7): amended (with effect on 1 April 2013), on 17 July 2013, by section 83 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OP 6 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section OP 6 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

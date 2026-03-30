@@ -18,7 +18,7 @@
 
 ### Meaning of water organisation
 
-- **(2)** In this section and section CW 39, **water organisation** has the same meaning as in section 4 of the Local Government (Water Services) Act 2025.
+- **(2)** *Water* *organisation* has the same meaning as in section 4 of the Local Government (Water Services) Act 2025.
 
 ### Meaning of water services
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section CW 55BC: inserted, on 27 August 2025, by section 36(1) (and see section 36(2) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section CW 55BC(2): amended, on 31 March 2026, by section 22 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

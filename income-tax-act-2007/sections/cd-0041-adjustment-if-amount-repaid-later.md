@@ -24,9 +24,9 @@
 
 - **(4)** If the Commissioner is given notice of the repayment, the Commissioner must refund any relevant tax of the shareholder.
 
-### Relationship with sections RM 2 to RM 5
+### Relationship with sections RM 2 and RM 4
 
-- **(5)** The refund is made despite sections RM 2 to RM 5 (which relate to refunds of excess tax), but subject to the other provisions of this Act.
+- **(5)** The refund is made despite sections RM 2 and RM 4 (which relate to refunds of excess tax), but subject to the other provisions of this Act.
 
 ### Repayment of pre-1992 loans
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section CD 41(5) heading: amended (with effect on 1 April 2013), on 17 July 2013, by section 10(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CD 41(5): amended (with effect on 1 April 2013), on 17 July 2013, by section 10(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CD 41(5) heading: amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CD 41(5): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -34,8 +34,6 @@ Income Tax (FamilyBoost) Amendment Act 2025
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 35–37
 
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025
-
 Taxation (Budget Measures) Act 2025 (2025 No 26):
 Part 1
 

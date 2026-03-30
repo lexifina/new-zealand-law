@@ -361,7 +361,9 @@ The payment rate for an amount of a retirement scheme contribution made by a ret
 
 The shoulder references for this schedule are the following sections:
 
-CB 28, CD 53, CS 1, EK 8, EK 12, EK 23, EX 20, EX 50, EY 43, FE 22, HA 15, HA 24, HC 22, HC 34, HF 1, HL 29, LC 1, LC 2, LE 2, LJ 5, LP 8, LP 10, OA 18, OB 19, OB 42, OB 46, OB 69, OB 73, OB 75, OB 78, OB 80, OE 7, OE 8, OP 100, OP 102, RD 50, RD 51, RD 66, RD 67, RD 69, RD 70, RD 72, RE 11–RE 19, RF 9, RF 12, RM 21, YA 1.
+CB 28, CD 53, CS 1, EK 8, EK 12, EK 23, EX 20, EX 50, EY 43, FE 22, HA 15, HA 24, HC 22, HC 34, HF 1, HL 29, LC 1, LC 2, LE 2, LJ 5, LP 8, LP 10, OA 18, OB 19, OB 42, OB 46, OB 69, OB 73, OB 75, OB 78, OB 80, OE 7, OE 8, OP 100, OP 102, RD 50, RD 51, RD 66, RD 67, RD 69, RD 70, RD 72, RE 11–RE 19, RF 9, RF 12, YA 1.
+
+> Schedule 1 part E: amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 1 part E: amended, on 1 April 2017, by section 296 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 

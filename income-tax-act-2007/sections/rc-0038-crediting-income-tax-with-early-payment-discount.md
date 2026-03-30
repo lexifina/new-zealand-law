@@ -32,7 +32,7 @@
 
 - **(4)** The discount rate is—
 
-  - **(a)** the rate that is 2% greater than the Commissioner’s paying rate set by an Order in Council under section 120H of the Tax Administration Act 1994 that applied at the end of the preceding tax year if no rate is set under paragraph (b):
+  - **(a)** the rate that is 2% greater than the Commissioner’s paying rate set by a determination under section 120H of the Tax Administration Act 1994 that applied at the end of the preceding tax year if no rate is set under paragraph (b):
 
   - **(b)** the rate set by the Governor-General by Order in Council.
 
@@ -45,6 +45,7 @@
 ## History
 
 - Section RC 38(4)﻿(a): replaced, on 1 April 2024, by section 113(2) (and see section 113(4) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section RC 38(4)﻿(a): amended, on 31 March 2026, by section 112 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RC 38(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

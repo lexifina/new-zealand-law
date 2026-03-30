@@ -26,5 +26,5 @@
 
 ## History
 
-- Section CZ 9(1)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 43 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CZ 9(1)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 43 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CZ 9(1)﻿(a): amended, on 30 March 2017, by section 42 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

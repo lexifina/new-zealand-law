@@ -52,7 +52,7 @@
 
 ### Commonality periods starting before 15 March 2017 for tax years after 1990–91
 
-- **(8)** Section IZ 7B (Grouping tax losses for commonality periods starting before 15 March 2017 for tax years after 1990–91) modifies the requirements of subsection (1)﻿(b) for a commonality period starting before 15 March 2017 for a tax loss component that arises after the 1990–91 tax year.
+- **(8)** Section IZ 7B (Grouping tax losses for commonality periods starting before 15 March 2017 for tax years after 1990–91) modifies the requirements of subsection (1)﻿(b) for a commonality period starting before 15 March 2017 for a tax loss component that arises after the 1990–91 tax year.
 
 *Defined in this Act: amount, Commissioner, commonality period, company, dividend, net income, notify, pay, tax loss, tax loss component, tax year*
 

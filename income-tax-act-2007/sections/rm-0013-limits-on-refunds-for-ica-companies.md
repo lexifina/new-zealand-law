@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when an ICA company is entitled to—
 
-  - **(a)** a refund of income tax under sections RM 2, RM 4, and RM 5, other than a refund of provisional tax paid under the AIM method; or
+  - **(a)** a refund of income tax under section RM 2 or RM 4, other than a refund of provisional tax paid under the AIM method; or
 
   - **(b)** transfer an amount under section RC 32 (Wholly-owned groups of companies), other than a transfer of provisional tax paid under the AIM method.
 
@@ -30,8 +30,8 @@
 
 ## History
 
+- Section RM 13(1)﻿(a): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RM 13(1)﻿(a): amended, on 1 April 2018, by section 42(1) (and see section 42(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section RM 13(1)﻿(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 91 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 13(1)﻿(b): amended, on 1 April 2018, by section 42(2) (and see section 42(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RM 13(3) heading: replaced, on 30 March 2017, by section 283 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RM 13(3): replaced, on 30 March 2017, by section 283 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

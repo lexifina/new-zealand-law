@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a public unit trust or group investment fund—
 
-  - **(a)** is entitled to a refund under section RM 2, RM 4, or RM 5; and
+  - **(a)** is entitled to a refund under section RM 2 or RM 4; and
 
   - **(b)** goes into liquidation or chooses to become a portfolio investment entity; and
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section RM 33(1)﻿(a): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RM 33(1)﻿(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 97 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a Maori authority is entitled to a refund of income tax under sections RM 2, RM 4, and RM 5.
+- **(1)** This section applies when a Maori authority is entitled to a refund of income tax under section RM 2 or RM 4.
 
 ### Amount of refund limited
 
@@ -41,5 +41,5 @@
 
 ## History
 
-- Section RM 22(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 93 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 22(1): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RM 22(5): amended (with effect on 1 April 2008), on 18 March 2019, by section 268(1) (and see section 268(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

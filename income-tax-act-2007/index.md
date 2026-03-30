@@ -1036,6 +1036,7 @@
 - [Section CZ 39: Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018](sections/cz-0039-disposal-within-5-years-bright-line-test-for-residential-land-acquisit.md) *(repealed)*
 - [Section CZ 40: Main home exclusion for bright-line: acquisition on or after 29 March 2018](sections/cz-0040-main-home-exclusion-for-bright-line-acquisition-on-or-after-29-march-2.md) *(repealed)*
 - [Section CZ 41: Distributions to supplying shareholders of Fonterra: 2022–23 to 2024–25 income years](sections/cz-0041-distributions-to-supplying-shareholders-of-fonterra-202223-to-202425-i.md)
+- [Section CZ 42: Transitional tax relief: water organisations](sections/cz-0042-transitional-tax-relief-water-organisations.md)
 
 ### Part D: Deductions
 
@@ -5047,6 +5048,7 @@
 - [Section MH 3: FamilyBoost tax credit](sections/mh-0003-familyboost-tax-credit.md)
 - [Section MH 4: Meaning of tax credit income](sections/mh-0004-meaning-of-tax-credit-income.md)
 - [Section MH 5: FamilyBoost tax credit abatement](sections/mh-0005-familyboost-tax-credit-abatement.md)
+- [Section MH 6: Orders in Council for FamilyBoost](sections/mh-0006-orders-in-council-for-familyboost.md)
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
 
@@ -6600,6 +6602,7 @@
 
 - [Section RP 17: Tax pooling intermediaries](sections/rp-0017-tax-pooling-intermediaries.md)
 - [Section RP 17B: Tax pooling accounts and their use](sections/rp-0017b-tax-pooling-accounts-and-their-use.md)
+- [Section RP 17C: Extension of time for tax pooling for 2022–23 and 2023–24 income years](sections/rp-0017c-extension-of-time-for-tax-pooling-for-202223-and-202324-income-years.md)
 - [Section RP 18: Deposits in tax pooling accounts](sections/rp-0018-deposits-in-tax-pooling-accounts.md)
 - [Section RP 19: Transfers from tax pooling accounts](sections/rp-0019-transfers-from-tax-pooling-accounts.md)
 - [Section RP 19B: Transfers for certain expected tax liabilities](sections/rp-0019b-transfers-for-certain-expected-tax-liabilities.md)
@@ -6615,6 +6618,8 @@
 > Heading: inserted (with effect on 3 July 2014), on 24 February 2016, by section 234 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Heading: inserted, on 30 March 2017, by section 287 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+> Heading: inserted, on 31 March 2026, by section 130 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 
 *Provisional tax*
@@ -6653,6 +6658,10 @@
 - [Section RZ 14: Listed PAYE intermediaries: transitional provision](sections/rz-0014-listed-paye-intermediaries-transitional-provision.md)
 - [Section RZ 15: Treatment of certain refunds made on income statements: 1 April 2008 to 31 March 2019](sections/rz-0015-treatment-of-certain-refunds-made-on-income-statements-1-april-2008-to.md)
 - [Section RZ 16: Treatment of certain refunds not paid within 4-year period: 1 April 2008 to 31 March 2013](sections/rz-0016-treatment-of-certain-refunds-not-paid-within-4-year-period-1-april-200.md)
+
+*Interest rate on employment-related loans*
+
+- [Section RZ 17: Interest rate on employment-related loans: transitional provision](sections/rz-0017-interest-rate-on-employment-related-loans-transitional-provision.md)
 
 ### Part Y: Definitions and related matters
 

@@ -47,9 +47,9 @@
 
 - **(4)** A person meets the fifth requirement if—
 
-  - **(a)** they received a child tax credit for an entitlement period ending on 31 March 2006; and
+  - **(a)** they received a child tax credit for an entitlement period ending on 31 March 2006; and
 
-  - **(b)** between 1 January 2006 and 31 March 2006 (both dates inclusive), they or their spouse, civil union partner, or de facto partner suffered an incapacity due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001; and
+  - **(b)** between 1 January 2006 and 31 March 2006 (both dates inclusive), they or their spouse, civil union partner, or de facto partner suffered an incapacity due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001; and
 
   - **(c)** weekly compensation within the meaning of section 6 of the Accident Compensation Act 2001 is being or will be paid for the incapacity; and
 

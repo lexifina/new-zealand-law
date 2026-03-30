@@ -58,7 +58,7 @@
 
   - **(a)** reflected in the PIE's valuation of investor interests, if the PIE makes these valuations and paragraph (c) does not apply to the income and deductions:
 
-  - **(b)** shown in the PIE's financial statements, if the PIE does not makes the valuations referred to in paragraph (a) and paragraph (c) does not apply to the income and deductions:
+  - **(b)** shown in the PIE's financial statements, if the PIE does not make the valuations referred to in paragraph (a) and paragraph (c) does not apply to the income and deductions:
 
   - **(c)** given by *Determination G27:
     Swaps*, Method C, if the income and deductions arise from a financial arrangement that meets the requirements for the method and the multi-rate PIE, before becoming a party to the financial arrangement, chooses to use the method for the income and deductions from such financial arrangements and does not revoke the choice.
@@ -72,5 +72,6 @@
 - Section HM 35(3)﻿(a): amended, on 1 April 2013 (applying for the 2013–14 and later income years), by section 99(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 35(8)﻿(a): amended, on 1 April 2023, by section 80(1) (and see section 80(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HM 35(8)﻿(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 94(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 35(8)﻿(b): amended, on 31 March 2026, by section 89 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section HM 35(8)﻿(b): amended, on 1 April 2023, by section 80(2) (and see section 80(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HM 35(8)﻿(c): inserted, on 1 April 2023, by section 80(3) (and see section 80(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).

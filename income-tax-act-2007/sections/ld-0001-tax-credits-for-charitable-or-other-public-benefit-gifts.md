@@ -12,7 +12,7 @@
 
 ### Definition of item in formula
 
-- **(3)** In the formula, **total gifts** means the total amount of all charitable or other public benefit gifts made by the person in the tax year.
+- **(3)** In the formula, **total gifts** means the total amount of all charitable or other public benefit gifts made by the person in the tax year, limited to the amount of the person’s taxable income for that tax year.
 
 ### Administrative requirements
 
@@ -32,6 +32,7 @@
 
 - Section LD 1(1): substituted, on 1 April 2008, by section 440(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LD 1(2): amended, on 1 April 2008, by section 440(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LD 1(3): amended, on 31 March 2026, by section 102 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section LD 1(4): amended, on 18 March 2019, by section 229(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 1(4)﻿(a): amended, on 18 March 2019, by section 229(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 1(5): amended (with effect on 1 April 2015), on 24 February 2016, by section 200 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

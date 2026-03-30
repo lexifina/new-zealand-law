@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2, RM 4, and RM 5.
+- **(1)** This section applies when a person is entitled to a refund of an amount of tax under section RM 2 or RM 4.
   An amount of tax under this section includes an amount of a refundable tax credit under section LA 5(5) (Treatment of remaining credits).
   Section LB 4 (Tax credits for families) may apply to adjust the amount available.
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section RM 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 543(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10(1): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RM 10(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 90 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 10(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended (with effect on 15 April 2020), on 30 April 2020, by section 14 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

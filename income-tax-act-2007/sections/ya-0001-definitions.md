@@ -3291,13 +3291,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **imputation additional tax** means an amount of tax arising under section OB 71 (Imputation additional tax on leaving group of companies) or OB 72 (Imputation additional tax on joining wholly-owned group)
 
-**imputation credit**—
-
-- **(a)** means a credit referred to in section OA 5(2) (Credits):
-
-- **(b)** is further defined in section CD 16(4) (Certain dividends not increased by tax credits) for the purposes of that section:
-
-- **(c)** is further defined in section CD 17(4) (Credit transfer notice) for the purposes of that section
+**imputation credit** means a credit referred to in section OA 5(2) (Credits)
 
 **imputation credit account** means the account referred to in section OA 2(1)﻿(a) (Memorandum accounts)
 
@@ -5690,7 +5684,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **prescribed proportion**
 
-**prescribed rate of interest** means the rate of interest declared by regulations made under section RA 21(3) (Regulations) to be the rate applying to employment-related loans
+**prescribed rate of interest** means the rate of interest determined by the Commissioner under section 90B of the Tax Administration Act 1994 to be the rate applying to employment-related loans
 
 **present value (gross)**, for a life insurer calculating the outstanding claims reserving amount for a claim under an insurance contract, has the meaning given by section EY 24(5) (Outstanding claims reserving amount: non-participation policies not annuities)
 
@@ -5951,6 +5945,8 @@ PIE investments and retirement scheme contributions), modified as necessary by s
   - **(iv)** superannuation funds; or
 
   - **(v)** portfolio investment entities
+
+**publish**, as a requirement for the Commissioner, has the meaning set out in section 14H of the Tax Administration Act 1994
 
 **QC continuity period** is defined in section HA 6(5) (Corporate requirements) for the purposes of that section
 
@@ -7821,7 +7817,7 @@ and **trustee** has a corresponding meaning and includes—
 
 - **(c)** in section YC 13(4) and (5) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under section YC 2 (Voting interests), as modified by section YC 13(7)
 
-**water organisation** is defined in section CW 55BC (Water organisations) for the purposes of that section and section CW 39 (Local authorities)
+**water organisation** is defined in section CW 55BC (Water organisations)
 
 **water services** is defined in section CW 55BC (Water organisations) for the purposes of that section
 
@@ -8599,6 +8595,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *IFRSE*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(94) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *impaired credit adjustment*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *imputation additional tax*: amended (with effect on 1 October 2016), on 30 March 2017, by section 288(51) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *imputation credit*: replaced, on 31 March 2026, by section 131(17) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *income derived from New Zealand*: repealed, on 21 December 2010, by section 132(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *income from employment* paragraph (b)﻿(iv): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *income from employment* paragraph (c): replaced, on 29 March 2018 (with effect on 30 March 2017), by section 243(38) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -9103,6 +9100,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *prescribed investor rate*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 118(22) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *prescribed period*: repealed, on 1 April 2014, by section 127(44) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *prescribed proportion*: repealed, on 1 April 2014, by section 127(45) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *prescribed rate of interest*: amended, on 31 March 2026, by section 131(24) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *present value (gross)*: replaced (with effect on 1 January 2023), on 31 March 2023, by section 114(22) (and see section 114(36) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *present value (net)*: inserted, on 1 July 2010, by section 557(168) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *principal caregiver*: amended, on 1 April 2008, by section 550(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -9152,6 +9150,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *public unit trust* paragraph (b)﻿(vii): replaced, on 24 February 2016, by section 235(49)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *public unit trust* paragraph (e)﻿(iv): amended, on 18 March 2019, by section 278(31)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *public unit trust* paragraph (e)﻿(v): inserted, on 18 March 2019, by section 278(31)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *publish*: inserted, on 31 March 2026, by section 131(26) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *QC continuity period*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(92) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *QCP transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(37) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *QCST transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(38) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -9520,6 +9519,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *voting interest* paragraph (bc): amended (with effect on 26 August 2024), on 30 March 2026, by section 131(43)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *voting interest* paragraph (bd): inserted (with effect on 26 August 2024), on 30 March 2026, by section 131(43)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *water organisation*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section YA 1 *water organisation*: amended, on 31 March 2026, by section 131(44) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YA 1 *water services*: inserted, on 27 August 2025, by section 37(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 *WFF tax credit*: inserted, on 1 April 2008, by section 550(68) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *wholly-owned large multinational group*: inserted, on 1 July 2018, by section 49(30) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

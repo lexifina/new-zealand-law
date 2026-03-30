@@ -26,12 +26,12 @@
 
 > Example
 >
-> On 1 April 2010, X Ltd borrowed $1m from Foreign Parent Ltd, repayable on 31 March 2025.
+> On 1 April 2010, X Ltd borrowed $1m from Foreign Parent Ltd, repayable on 31 March 2025.
 > Foreign Parent also has a New Zealand branch.
 > On 31 March each year from 2011 to 2016, X makes an interest payment of $60,000 to Foreign Parent.
 > As Foreign Parent has a New Zealand branch, these interest payments are not non-resident passive income, so no NRWT is required to be withheld.
 > Once the amendments to section RF 2(1)﻿(d) are enacted, any interest payments by X to Foreign Parent will be non-resident passive income.
-> On 30 September 2016, X makes a one-off interest payment of $400,000 and agrees with Foreign Parent that no further interest will be paid.
+> On 30 September 2016, X makes a one-off interest payment of $400,000 and agrees with Foreign Parent that no further interest will be paid.
 > X calculates that $35,000 of this payment covers the period from 1 April 2016 to the date on which the amendments to section RF 2(1)﻿(d) are enacted.
 > The remaining $365,000 is treated as a prepayment that is paid on the date of enactment, so X is required to withhold NRWT of $36,500.
 

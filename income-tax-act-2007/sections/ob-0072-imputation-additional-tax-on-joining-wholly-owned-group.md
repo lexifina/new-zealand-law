@@ -48,7 +48,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of the company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the amount of the refund to which the company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax), other than an amount affected by a restriction under section OB 72B(5); or
+    - **(ii)** the amount of the refund to which the company is entitled under section RM 2 or RM 4 (which relate to refunds of excess tax), other than an amount affected by a restriction under section OB 72B(5); or
 
   - **(b)** the total refundable amount, if there is no credit balance in the company's imputation credit account at the time; or
 
@@ -77,7 +77,7 @@
 - Section OB 72(5B) heading: inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5B): inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(6)﻿(a): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 72(6)﻿(a)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 81 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 72(6)﻿(a)﻿(ii): amended, on 31 March 2026, by section 146 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section OB 72(6)﻿(b): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(6)﻿(c): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72 list of defined terms *group of companies*: inserted (with effect on 1 October 2016), on 30 March 2017, by section 208(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

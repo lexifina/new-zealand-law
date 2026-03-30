@@ -10,7 +10,7 @@
 
 ### Exclusion: amounts received in trust
 
-- **(3)** Subsection (2) does not apply to an amount of income that a public authority derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
+- **(3)**
 
 ### Exclusion: superannuation schemes
 
@@ -48,7 +48,8 @@
 
 - Section CW 38(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 97(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 97(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section CW 38(3): amended, on 30 June 2014, by section 28 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 38(3) heading: repealed, on 31 March 2026, pursuant to section 19(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CW 38(3): repealed, on 31 March 2026, by section 19(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CW 38(5)﻿(d): replaced, on 5 June 2024, by section 13(1) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CW 38(5)﻿(db): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5)﻿(e): inserted, on 23 October 2015, by section 4 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).

@@ -24,9 +24,9 @@
 
 - **(4)** For the purposes of subsection (3), person B’s bright-line start date is—
 
-  - **(a)** the date of person A’s bright-line acquisition date, if person A acquired the land before 1 July 2024 and on or after 27 March 2021:
+  - **(a)** the date of person A’s bright-line acquisition date, if person A acquired the land before 1 July 2024 and on or after 27 March 2021:
 
-  - **(b)** 27 March 2021, if person A acquired the land before 27 March 2021.
+  - **(b)** 27 March 2021, if person A acquired the land before 27 March 2021.
 
 ### Use of property
 

@@ -6,7 +6,7 @@
 
 ### How elections made
 
-- **(2)** An originator makes an election referred to in section HR 9 (Debt funding special purpose vehicles are transparent if election made by originator) for an income year starting on or after 18 March 2019 by,—
+- **(2)** An originator makes an election referred to in section HR 9 (Debt funding special purpose vehicles are transparent if election made by originator) for an income year starting on or after 18 March 2019 by,—
 
   - **(a)** before the return of income referred to in paragraph (b), notifying the Commissioner that the originator chooses to have the liabilities and obligations referred to in section HR 9 that the special purpose vehicle would have in the absence of the election; or
 
