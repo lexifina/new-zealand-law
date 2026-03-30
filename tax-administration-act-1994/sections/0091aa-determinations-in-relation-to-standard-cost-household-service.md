@@ -34,7 +34,7 @@
 
 - **(5)** If the Commissioner is satisfied that a determination that is made under this section should be varied or rescinded, or restricted or extended in scope, the Commissioner may make a fresh determination that varies, rescinds, restricts or extends that determination.
 
-- **(6)** A determination that is made by the Commissioner under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner.
+- **(6)** A determination that is made by the Commissioner under this section must be published within 30 days of the making of the determination.
 
 - **(7)** A determination that is made by the Commissioner under this section may apply for tax years that are specified in the determination.
 
@@ -49,6 +49,7 @@
 - Section 91AA(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(6): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AA(6): amended, on 7 September 2010, by section 142(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(6): amended, on 7 September 2010, by section 142(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

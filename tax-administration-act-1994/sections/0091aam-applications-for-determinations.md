@@ -24,11 +24,7 @@
 
     - **(ii)** the reasons for declining to issue the determination.
 
-- **(4)** Within 30 days of issuing a determination under section 91AAG(4) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-  - **(a)** gives notice that the determination has been issued; and
-
-  - **(b)** states where copies of it can be obtained.
+- **(4)** Within 30 days of issuing a determination under section 91AAG(4) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish the determination or notice of revocation.
 
 - **(5)** Within 30 days of revoking a determination under section 91AAI(2), the Commissioner must give to the person who applied for the determination notice of—
 
@@ -43,5 +39,4 @@
 - Section 91AAM: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAM(2): amended, on 1 October 2005 (applying for 2005–06 and subsequent income years), by section 139(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAM(2B): inserted, on 1 October 2005 (applying for 2005–06 and subsequent income years), by section 139(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 91AAM(4): amended, on 7 September 2010, by section 147 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAM(4): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 650(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAM(4): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

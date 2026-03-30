@@ -41,7 +41,7 @@
 - **(6)** A determination setting a provisional rate ceases to apply to the item and the person, or any other person, at the time at which an economic rate set under section 91AAF for that kind of item comes into force, unless the determination specifically provides that it does not cease to apply.
 
 - **(7)** The Commissioner may revoke a provisional determination if it no longer applies to an item or if the item is no longer in use or available for use.
-  The revocation takes effect on the day after the date of publication of the *Gazette* in which notification under section 91AAM(4) is made.
+  The revocation takes effect on the day after the date the Commissioner publishes the notice of revocation under section 91AAM(4).
 
 ## History
 
@@ -61,3 +61,4 @@
 - Section 91AAG(4)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAG(5B): inserted, on 1 October 2005 (applying for 2005–06 and subsequent income years), by section 138(3) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAG(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 647(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAG(7): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

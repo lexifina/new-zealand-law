@@ -22,7 +22,7 @@
 
     - **(ii)** the terms and conditions that apply to a grant:
 
-  - **(c)** must publish, on an internet site administered by the Commissioner, the eligibility requirements referred to in paragraph (b)﻿(i).
+  - **(c)** must publish the eligibility requirements referred to in paragraph (b)﻿(i).
 
 - **(4)** If a person applies for a grant on behalf of another person, both the person and the person in whose name the application is made must provide information as required by the Commissioner.
 
@@ -47,4 +47,5 @@
 ## History
 
 - Section 7AAB: replaced, on 25 November 2021, by section 5(1) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 7AAB(3)﻿(c): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 7AAB(7): amended, on 30 March 2022, by section 182 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

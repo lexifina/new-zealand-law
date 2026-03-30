@@ -10,8 +10,9 @@
 
 - **(5)** A person affected by a determination made under this section may dispute or challenge the determination under Parts 4A and 8A.
 
-- **(6)** Within 30 days of having made a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner setting out the New Zealand dollar equivalent that is the subject of the determination, any necessary amendment caused by exchange rate fluctuations, and the periods for which the threshold is to apply.
+- **(6)** Within 30 days of having made a determination under this section, the Commissioner must publish the determination.
 
 ## History
 
 - Section 91AABB: inserted, on 1 January 2024, by section 189 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 91AABB(6): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

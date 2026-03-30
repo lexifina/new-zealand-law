@@ -2,10 +2,10 @@
 
 - **(1)** The Commissioner may at any time withdraw a public ruling.
 
-- **(2)** The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
+- **(2)** The Commissioner must publish a notice of the withdrawal with adequate notice.
 
 - **(3)** A public ruling is withdrawn on the date stated in the notice of withdrawal.
-  The date cannot be before the date on which notice is given under subsection (2).
+  The date cannot be before the date on which notice is published under subsection (2).
 
 - **(4)** If the Commissioner withdraws a public ruling, the ruling does not apply to an arrangement entered into after the date of withdrawal.
 
@@ -38,9 +38,9 @@
 ## History
 
 - Section 91DE: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DE(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 81(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91DE(2): amended, on 7 September 2010, by section 153 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91DE(2): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DE(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 81(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(3): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DE(4): replaced, on 17 October 2002 (applying on and after 17 October 2002), by section 84(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(4A): inserted, on 17 October 2002 (applying on and after 17 October 2002), by section 84(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(4A)﻿(b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

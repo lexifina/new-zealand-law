@@ -14,12 +14,9 @@
 - **(6)** The determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
   The Commissioner must give at least 30 days notice of the implementation date of any change to the determination.
 
-- **(7)** Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-  - **(a)** gives notice that the determination has been issued or changed, as applicable; and
-
-  - **(b)** states where copies of the determination can be obtained.
+- **(7)** Within 30 days of issuing or changing a determination under this section, the Commissioner must publish the new or changed determination.
 
 ## History
 
 - Section 91AAT: inserted, on 1 April 2015, by section 158 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 91AAT(7): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -70,7 +70,7 @@
 
 - **(7)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-- **(8)** A determination must be published in a publication chosen by the Commissioner within 30 days of the making of the determination.
+- **(8)** A determination must be published by the Commissioner within 30 days of the making of the determination.
 
 ## History
 
@@ -83,4 +83,5 @@
 - Section 91AAQ(3)﻿(b)﻿(i): amended (with effect on 7 March 2012), on 2 November 2012, by section 194(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(4)﻿(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 91AAQ(8): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AAQ(8): amended, on 7 September 2010, by section 150 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

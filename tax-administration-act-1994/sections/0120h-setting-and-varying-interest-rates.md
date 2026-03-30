@@ -1,14 +1,19 @@
 # Section 120H: Setting and varying interest rates
 
-- **(1)** The Governor-General may from time to time, by Order in Council,—
+- **(1)** The Commissioner may, from time to time, determine the Commissioner’s paying rate and taxpayer’s paying rate.
 
-  - **(a)** specify the criteria and other requirements by and against which interest rates will be set or reset and notified for the purposes of this Part:
+- **(2)** When a determination is made under subsection (1), the Commissioner’s paying rate is to be set at the higher of—
 
-  - **(b)** set the Commissioner's paying rate and taxpayer's paying rate.
+  - **(a)** the Reserve Bank of New Zealand 90-day bank bill rate less 100 basis points; and
 
-- **(2)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+  - **(b)** 0%.
+
+- **(3)** When a determination is made under subsection (1), the taxpayer’s paying rate is to be set at the Reserve Bank of New Zealand floating first mortgage new customer housing rate plus 250 basis points.
+
+- **(4)** When a determination is made under subsection (1), it applies from the next applicable instalment date for a person with a standard balance date set out in schedule 3, part A, column B, D, or F of the Income Tax Act 2007 that is at least 1 month after the date the determination is made.
+
+- **(5)** A determination under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 120H: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120H(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 120H: replaced, on 31 March 2026, by section 205 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

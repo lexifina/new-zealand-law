@@ -56,7 +56,7 @@
 
 - **(7)** The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under section 177 or 183H, if the application was made in the 30 days after the day on which the taxpayer is formally notified under subclause (3)﻿(b)﻿ or (4)﻿(b).
 
-- **(8)** The Commissioner must publish annually, in a publication chosen by the Commissioner, the following:
+- **(8)** The Commissioner must publish annually the following:
 
   - **(a)** the number of taxpayers that the Commissioner has formally notified under this clause in the previous tax year; and
 
@@ -74,7 +74,7 @@
 
   - **(b)** is approved by the Commissioner under subclause (9); and
 
-  - **(c)** the Commissioner has published the name of, in a publication chosen by the Commissioner.
+  - **(c)** has had its name published by the Commissioner.
 
 - **(11)** For the purposes of this clause, **credit report** means credit information about a person that is disclosed by an approved credit reporting agency.
 
@@ -102,5 +102,7 @@
 - Schedule 7 clause 33(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 33(4B): inserted (with effect on 1 October 2025), on 30 March 2026, by section 213(3)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(4C): inserted (with effect on 1 October 2025), on 30 March 2026, by section 213(3)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(8): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(10)﻿(c): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(12)﻿(a)﻿(i): replaced (with effect on 18 March 2019), on 30 March 2026, by section 213(3)﻿(d) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(12)﻿(a)﻿(ii): repealed (with effect on 18 March 2019), on 30 March 2026, by section 213(3)﻿(e) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

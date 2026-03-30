@@ -18,15 +18,11 @@
 
 - **(5)** A person affected by a determination made under this section may dispute or challenge the determination under Parts 4A and 8A.
 
-- **(6)** Within 30 days of issuing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-  - **(a)** gives notice that the determination has been issued; and
-
-  - **(b)** states where copies of the determination can be obtained.
+- **(6)** Within 30 days of issuing a determination under this section, the Commissioner must publish the determination.
 
 ## History
 
 - Section 91AAB: inserted, on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 110(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AAB(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAB(1)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 91AAB(6): amended, on 7 September 2010, by section 143 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAB(6): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

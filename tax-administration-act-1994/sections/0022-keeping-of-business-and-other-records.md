@@ -186,7 +186,7 @@
 
   - **(c)** withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
 
-  - **(d)** give public notice of an action under subsection (8)﻿(b) or this subsection, in a publication chosen by the Commissioner.
+  - **(d)** publish notice of an action under subsection (8)﻿(b) or this subsection.
 
 ## History
 
@@ -288,3 +288,4 @@
 - Section 22(8): amended, on 2 June 2016, by section 87 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 22(8)﻿(a)﻿(i): amended, on 26 June 2019, by section 92(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(9): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(9)﻿(d): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

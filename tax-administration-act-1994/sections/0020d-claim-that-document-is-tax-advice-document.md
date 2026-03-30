@@ -30,7 +30,7 @@
 
     - **(ii)** by a later date to which the Commissioner agrees:
 
-  - **(b)** if the requirement to disclose information is under section 17B or 17GB, by the date that is the later of the following:
+  - **(b)** if the requirement to disclose information is under section 17B, by the date that is the later of the following:
 
     - **(i)** the date that is given by the Commissioner in the request for disclosure of the information:
 
@@ -62,7 +62,7 @@
 - Section 20D(4): amended, on 29 August 2011, by section 152(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(4)﻿(a): amended (with effect on 7 December 2020), on 30 March 2021, by section 152(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20D(4)﻿(a): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 20D(4)﻿(b): amended (with effect on 7 December 2020), on 30 March 2021, by section 152(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20D(4)﻿(b): amended, on 31 March 2026, by section 189 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20D(4)﻿(b): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)﻿(c): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)﻿(d): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

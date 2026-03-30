@@ -6,7 +6,7 @@
 
 - **(3)** The provisions are, as applicable,—
 
-  - **(a)** sections RM 2 to RM 6 of the Income Tax Act 2007:
+  - **(a)** sections RM 2 and RM 4 of the Income Tax Act 2007:
 
   - **(b)** sections MD 1 and MD 2 of the Income Tax Act 2004:
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 184AA: inserted, on 29 August 2011, by section 189(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 184AA(3)﻿(a): amended, on 31 March 2026, by section 215 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -8,7 +8,7 @@
 
 - **(2)** In this Part—
 
-  **Commissioner's paying rate** means the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under section 120H
+  **Commissioner's paying rate** means the rate of interest set as the Commissioner's paying rate by a determination made under section 120H
 
   **date interest starts**—
 
@@ -44,7 +44,7 @@
 
   **tax payable**, at any time, means an amount of tax that at the time is due to be withheld or deducted under a tax law and paid to the Commissioner
 
-  **taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under section 120H.
+  **taxpayer's paying rate** means the rate of interest set as the taxpayer's paying rate by a determination made under section 120H.
 
 - **(3)** For the purposes of this Part, where, at any time—
 
@@ -57,5 +57,7 @@
 - Section 120OB: inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 110(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 120OB(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120OB(1)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120OB(2) *Commissioner’s paying rate*: amended, on 31 March 2026, by section 206 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 120OB(2) *tax paid* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120OB(2) *tax payable*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120OB(2) *taxpayer’s paying rate*: amended, on 31 March 2026, by section 206 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -10,7 +10,8 @@
 
 - **(1B)** For the purposes of this section, an annual return of income for an individual to whom Part 3, subpart 3B applies, means a final account described in section 22D(6) containing the income information of the individual for the tax year.
 
-- **(2)** The Commissioner shall give public notice of the days by which the returns are required to be furnished by publishing the notice in such manner as the Commissioner thinks fit; but the omission to give any such notice shall not affect the liability of any person to furnish any return within the time prescribed by this section in that behalf.
+- **(2)** The Commissioner must publish the dates by which returns are required to be furnished.
+  A failure to publish the dates does not affect a person’s obligation to furnish a return within the time prescribed by this section.
 
 - **(3)** Subject to subsection (5), where any taxpayer satisfies the Commissioner that the taxpayer is unable to furnish the required return by the due date required under this section, the Commissioner, upon application by or on behalf of the taxpayer on or before that date, or within such further period as the Commissioner may allow in any case or class of cases, may extend the time for furnishing the required return to such date as the Commissioner thinks proper in the circumstances.
 
@@ -53,6 +54,7 @@
 - Section 37(1)﻿(a): repealed, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 14(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 37(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 37(1B): inserted, on 1 April 2019, by section 36(1) (and see section 36(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 37(2): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 37(3): amended, on 23 September 1997, by section 70 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 37(3B): inserted, on 1 April 2019, by section 36(2) (and see section 36(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 37(4): replaced, on 27 March 1998 (applying to 1997–98 and subsequent income years), by section 43(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).

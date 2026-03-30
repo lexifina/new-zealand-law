@@ -2,10 +2,10 @@
 
 - **(1)** The Commissioner may at any time withdraw a product ruling.
 
-- **(2)** The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
+- **(2)** The Commissioner must publish a notice of the withdrawal with adequate notice.
 
 - **(3)** A product ruling is withdrawn on the date stated in the notice of withdrawal.
-  The date cannot be before the date on which notice is given under subsection (2).
+  The date cannot be before the date on which notice is published under subsection (2).
 
 - **(3A)** A status ruling on a withdrawn product ruling does not apply on and after the date specified in the notice of withdrawal.
 
@@ -44,9 +44,9 @@
 ## History
 
 - Section 91FJ: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FJ(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 95(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(2): amended, on 7 September 2010, by section 167 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FJ(2): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91FJ(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(3): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91FJ(3A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4): amended (with effect on 18 March 2019), on 23 March 2020, by section 214(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91FJ(4)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

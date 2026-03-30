@@ -80,6 +80,8 @@
 
 > Subpart 2D heading: inserted, on 26 June 2019, by section 87 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
+> Heading: inserted, on 31 March 2026, by section 181 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 - [Section 14: Modes of communication: general provisions](sections/0014-modes-of-communication-general-provisions.md)
 - [Section 14B: Asking, requesting, or informing](sections/0014b-asking-requesting-or-informing.md)
 - [Section 14C: Applying or notifying](sections/0014c-applying-or-notifying.md)
@@ -87,6 +89,10 @@
 - [Section 14E: Overriding provisions](sections/0014e-overriding-provisions.md)
 - [Section 14F: Giving information by personal delivery, post, or electronic means](sections/0014f-giving-information-by-personal-delivery-post-or-electronic-means.md)
 - [Section 14G: Contact addresses](sections/0014g-contact-addresses.md)
+
+*Publishing*
+
+- [Section 14H: Publishing](sections/0014h-publishing.md)
 
 ### Part 2A: Taxpayer's tax obligations
 
@@ -149,7 +155,7 @@
 
 - [Section 17F: Commissioner may require information about offshore payments](sections/0017f-commissioner-may-require-information-about-offshore-payments.md)
 - [Section 17G: Commissioner may require information from large multinational groups](sections/0017g-commissioner-may-require-information-from-large-multinational-groups.md)
-- [Section 17GB: Commissioner may require information or production of documents for tax policy development](sections/0017gb-commissioner-may-require-information-or-production-of-documents-for-ta.md)
+- [Section 17GB: Commissioner may require information or production of documents for tax policy development](sections/0017gb-commissioner-may-require-information-or-production-of-documents-for-ta.md) *(repealed)*
 - [Section 17H: Court may make order for provision of information](sections/0017h-court-may-make-order-for-provision-of-information.md)
 - [Section 17I: Commissioner may conduct inquiries](sections/0017i-commissioner-may-conduct-inquiries.md)
 - [Section 17J: Commissioner may apply for District Court Judge to conduct inquiries](sections/0017j-commissioner-may-apply-for-district-court-judge-to-conduct-inquiries.md)
@@ -691,6 +697,8 @@
 
 > Heading: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
+> Heading: amended, on 31 March 2026, by section 201 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -712,6 +720,7 @@
 - [Section 90AF: Imputation arrangement to obtain tax advantage](sections/0090af-imputation-arrangement-to-obtain-tax-advantage.md)
 - [Section 90AG: Maori authority arrangements to obtain tax advantage](sections/0090ag-maori-authority-arrangements-to-obtain-tax-advantage.md)
 - [Section 90A: Determinations in relation to apportionment of interest costs](sections/0090a-determinations-in-relation-to-apportionment-of-interest-costs.md)
+- [Section 90B: Determination on interest for employment-related loans](sections/0090b-determination-on-interest-for-employment-related-loans.md)
 - [Section 91: Determinations in relation to petroleum mining operations](sections/0091-determinations-in-relation-to-petroleum-mining-operations.md)
 - [Section 91AA: Determinations in relation to standard-cost household service](sections/0091aa-determinations-in-relation-to-standard-cost-household-service.md)
 - [Section 91AAB: Determinations relating to types and diminishing values of listed horticultural plants](sections/0091aab-determinations-relating-to-types-and-diminishing-values-of-listed-hort.md)
@@ -741,9 +750,10 @@
 
 - [Section 91AAN: Determinations on rates for diminishing value of environmental expenditure](sections/0091aan-determinations-on-rates-for-diminishing-value-of-environmental-expendi.md)
 
-*Determinations relating to calculation of FIF income using fair dividend rate method*
+*Determinations relating to calculation of FIF income*
 
 - [Section 91AAO: Determination on type of interest in FIF and use of fair dividend rate method](sections/0091aao-determination-on-type-of-interest-in-fif-and-use-of-fair-dividend-rate.md)
+- [Section 91AAP: Determination on deemed rate of return](sections/0091aap-determination-on-deemed-rate-of-return.md)
 
 *Determinations relating to non-attributing active CFCs*
 
@@ -796,7 +806,7 @@
 *Public rulings*
 
 - [Section 91D: Commissioner may make public rulings](sections/0091d-commissioner-may-make-public-rulings.md)
-- [Section 91DA: Content and notification of a public ruling](sections/0091da-content-and-notification-of-a-public-ruling.md)
+- [Section 91DA: Content and publication of a public ruling](sections/0091da-content-and-publication-of-a-public-ruling.md)
 - [Section 91DB: Effect of a public ruling](sections/0091db-effect-of-a-public-ruling.md)
 - [Section 91DC: Application of a public ruling](sections/0091dc-application-of-a-public-ruling.md)
 - [Section 91DD: Extension of a public ruling](sections/0091dd-extension-of-a-public-ruling.md)
@@ -840,7 +850,7 @@
 - [Section 91FE: Commissioner may request further information](sections/0091fe-commissioner-may-request-further-information.md)
 - [Section 91FF: Conditions on which product ruling based](sections/0091ff-conditions-on-which-product-ruling-based.md)
 - [Section 91FG: Right to consultation](sections/0091fg-right-to-consultation.md)
-- [Section 91FH: Content and notification of a product ruling](sections/0091fh-content-and-notification-of-a-product-ruling.md)
+- [Section 91FH: Content and publication of a product ruling](sections/0091fh-content-and-publication-of-a-product-ruling.md)
 - [Section 91FI: Extension of a product ruling](sections/0091fi-extension-of-a-product-ruling.md) *(repealed)*
 - [Section 91FJ: Withdrawal of a product ruling](sections/0091fj-withdrawal-of-a-product-ruling.md)
 - [Section 91FK: Treatment of information](sections/0091fk-treatment-of-information.md)
@@ -854,7 +864,7 @@
 - [Section 91GD: Commissioner may request further information](sections/0091gd-commissioner-may-request-further-information.md)
 - [Section 91GE: Right to consultation](sections/0091ge-right-to-consultation.md)
 - [Section 91GF: Content of status ruling](sections/0091gf-content-of-status-ruling.md)
-- [Section 91GG: Notification of status ruling](sections/0091gg-notification-of-status-ruling.md)
+- [Section 91GG: Publication of status ruling](sections/0091gg-publication-of-status-ruling.md)
 - [Section 91GH: Effect of status ruling](sections/0091gh-effect-of-status-ruling.md)
 - [Section 91GI: Effect of minor error on binding ruling](sections/0091gi-effect-of-minor-error-on-binding-ruling.md)
 - [Section 91H: Applications for rulings not to affect obligations and powers](sections/0091h-applications-for-rulings-not-to-affect-obligations-and-powers.md)
@@ -1509,6 +1519,7 @@
 - [Section 227F: Transitional provisions related to information disclosures](sections/0227f-transitional-provisions-related-to-information-disclosures.md)
 - [Section 227G: Transitional provision related to individuals’ income information](sections/0227g-transitional-provision-related-to-individuals-income-information.md)
 - [Section 227H: Transitional provision relating to annual return for trusts](sections/0227h-transitional-provision-relating-to-annual-return-for-trusts.md)
+- [Section 227I: Transitional provision relating to interest rates](sections/0227i-transitional-provision-relating-to-interest-rates.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 

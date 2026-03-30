@@ -1,6 +1,6 @@
 # Section 20B: No requirement to disclose tax advice document
 
-- **(1)** Despite anything in the Search and Surveillance Act 2012, a person (called in this section and sections 20C to 20G an **information holder**) who is required under 1 or more of sections 16 to 17E and 17GB to 17I or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
+- **(1)** Despite anything in the Search and Surveillance Act 2012, a person (called in this section and sections 20C to 20G an **information holder**) who is required under 1 or more of sections 16 to 17E, 17H, and 17I or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
 - **(2)** A document is eligible to be a tax advice document for a person if the document—
 
@@ -41,7 +41,7 @@
 ## History
 
 - Section 20B: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 20B(1): amended (with effect on 7 December 2020), on 30 March 2021, by section 151 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20B(1): amended, on 31 March 2026, by section 188 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20B(1): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20B(1): amended, on 1 September 2013, by section 302(11) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20B(1): amended, on 29 August 2011, by section 150(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

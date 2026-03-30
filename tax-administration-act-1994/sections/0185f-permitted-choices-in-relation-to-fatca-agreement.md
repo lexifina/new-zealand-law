@@ -10,7 +10,7 @@
 
 - **(3)** The obligations in this Part are modified to the extent necessary to give effect to anything authorised by subsection (2) (*for example:* a permitted choice, authorised by subsection (2), as to using 1 of 2 due diligence procedures contemplated by the agreement means that the chosen procedure would be part of the required due diligence procedures for the purposes of section 185H).
 
-- **(4)** The Commissioner must publish an appropriate notice of a choice made or revoked by the New Zealand government under the agreement in a publication chosen by the Commissioner.
+- **(4)** The Commissioner must publish an appropriate notice of a choice made or revoked by the New Zealand government under the agreement.
 
 - **(5)** A person's permitted choice and a choice made by the New Zealand government under the agreement are treated as part of the agreement for the purposes of this Part and section BH 1 of the Income Tax Act 2007.
 
@@ -31,3 +31,4 @@
 - Section 185F: inserted, on 1 July 2014, by section 182 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 185F heading: amended, on 1 July 2017, by section 22(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 185F(1): amended, on 1 July 2017, by section 22(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185F(4): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -10,11 +10,12 @@
 
 - **(2)** A regulation may set out the period for which it is to apply, which must not begin before the latest reporting period that finishes before the regulation is made.
 
-- **(3)** A regulation may provide for the change, extension, limitation, suspension, or cancellation of an earlier regulation.
+- **(3)**
 
 - **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 226E: inserted, on 21 February 2017, by section 29 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 226E(3): repealed, on 31 March 2026, by section 210 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 226E(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

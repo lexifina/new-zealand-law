@@ -18,7 +18,13 @@
 
   - **(c)** if a person applies for a short-process ruling on behalf of another person, the other person must meet the threshold requirement:
 
-  - **(d)** if the person applying is not yet in legal existence, the person must have a reasonable expectation of meeting the threshold requirement for the tax year to which the ruling relates.
+  - **(d)** if the person applying is not yet in legal existence, the person must have a reasonable expectation of meeting the threshold requirement for the tax year to which the ruling relates:
+
+  - **(e)** if the person applying is a non-resident,—
+
+    - **(i)** the reference to annual gross income is treated as a reference to the person’s income, including any non-residents’ foreign-sourced income, and excluding any exempt or excluded income:
+
+    - **(ii)** the reference to the tax year is treated as a reference to the person’s most recently completed financial year.
 
 - **(5)** For the purposes of subsection (3)﻿(b), if the expected amount is unknown, the person must state this fact in the application, and the Commissioner may then consider under section 91EK(2) whether a short-process ruling is appropriate in the circumstances.
 
@@ -33,4 +39,5 @@
 ## History
 
 - Section 91EL: inserted, on 1 October 2019, by section 63 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EL(4)﻿(e): inserted, on 31 March 2026, by section 203 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91EL(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

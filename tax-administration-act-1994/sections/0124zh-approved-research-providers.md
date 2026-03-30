@@ -19,7 +19,7 @@
 - **(5)** A person may apply for approval as an approved research provider by providing information to the Commissioner in the prescribed form.
   They may also apply for a revocation of approval.
 
-- **(6)** If the Commissioner approves a person, the Commissioner must notify the person and publish the approval, in a publication chosen by the Commissioner.
+- **(6)** If the Commissioner approves a person, the Commissioner must notify the person and publish the approval.
 
 - **(7)** The Commissioner may, at the Commissioner’s discretion, revoke approval as an approved research provider.
   The Commissioner must give the person reasons for the exercise of the Commissioner’s discretion, and specify the date from which the revocation takes effect.
@@ -31,3 +31,4 @@
 - Section 124ZH(4)﻿(b): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZH(4)﻿(c): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZH(4)﻿(d): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(6): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

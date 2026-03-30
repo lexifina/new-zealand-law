@@ -22,8 +22,9 @@
 
   - **(a)** if notice of the revocation is given to the person under section 91AAM(5), on the day after the date of the notice; or
 
-  - **(b)** if the notice is published in the *Gazette*, on the day after the date of the publication.
+  - **(b)** if the notice is published by the Commissioner, on the day after it is published.
 
 ## History
 
 - Section 91AAI: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAI(4)﻿(b): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -32,11 +32,7 @@
 
 - **(4)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-- **(5)** The Commissioner must:
-
-  - **(a)** notify the making of a determination within 30 days of the date of the determination, in a publication chosen by the Commissioner; and
-
-  - **(b)** publish the determination in a publication of the department as soon as possible.
+- **(5)** The Commissioner must publish the determination within 30 days of making the determination.
 
 ## History
 
@@ -49,6 +45,4 @@
 - Section 91AAO(3B): inserted (with effect on 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 651(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(3D): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 651(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(5): replaced (with effect on 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(5)﻿(a): amended, on 7 September 2010, by section 149(2)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAO(5)﻿(a): amended, on 7 September 2010, by section 149(2)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAO(5): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

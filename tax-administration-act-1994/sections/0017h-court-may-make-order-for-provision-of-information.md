@@ -2,7 +2,7 @@
 
 ### Applying to Court for orders
 
-- **(1)** When a person does not fully comply with a notice under section 17B or 17GB, or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
+- **(1)** When a person does not fully comply with a notice under section 17B, or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
 
 ### Application as alternative remedy
 
@@ -66,4 +66,5 @@
 ## History
 
 - Section 17H: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17H(1): amended, on 31 March 2026, by section 185 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 17H(1): amended (with effect on 7 December 2020), on 30 March 2021, by section 149 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

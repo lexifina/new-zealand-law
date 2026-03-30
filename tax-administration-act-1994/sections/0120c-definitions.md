@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **Commissioner's paying rate** means the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under section 120H
+  **Commissioner's paying rate** means the rate of interest set as the Commissioner's paying rate by a determination made under section 120H
 
   **date interest starts**, subject to sections 120N and 120O,—
 
@@ -94,7 +94,7 @@
 
   **tax payable**, at any time, means the amount of tax payable in respect of a tax liability by that time, determined in accordance with the tax laws; and includes an amount of tax that must be withheld or deducted under a tax law and paid to the Commissioner
 
-  **taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under section 120H.
+  **taxpayer's paying rate** means the rate of interest set as the taxpayer's paying rate by a determination made under section 120H.
 
 - **(2)** For the purposes of this Part, when, at any time,—
 
@@ -109,6 +109,7 @@
 ## History
 
 - Section 120C: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120C(1) *Commissioner’s paying rate*: amended, on 31 March 2026, by section 204 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(ii): replaced, on 1 April 2019, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iib): inserted, on 1 April 2019, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iib): amended (with effect on 1 April 2019), on 23 March 2020, by section 220(1) (and see section 220(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -141,6 +142,7 @@
 - Section 120C(1) *interest period* paragraph (b)﻿(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by section 145(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) *tax paid*: replaced, on 6 October 2009, by section 662 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 120C(1) *tax payable*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *taxpayer’s paying rate*: amended, on 31 March 2026, by section 204 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 120C(2): amended (with effect on 1 January 2025), on 29 March 2025, by section 182(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(2)﻿(c): inserted (with effect on 1 January 2025), on 29 March 2025, by section 182(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(3): inserted, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by section 220(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

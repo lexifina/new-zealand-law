@@ -37,7 +37,7 @@
 
   - **(a)** returns of income, *see* sections 33 and 37:
 
-  - **(b)** returns related to family assistance credits, *see* section 41:
+  - **(b)** returns related to the family scheme, *see* section 41:
 
   - **(c)** donations tax credits, *see* section 41A:
 
@@ -53,4 +53,5 @@
 
 - Section 22C: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22C(1): amended, on 1 April 2020, by section 196 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22C(3)﻿(b): amended, on 31 March 2026, by section 191 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 22C(3)﻿(d): amended, on 30 March 2025, by section 153 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

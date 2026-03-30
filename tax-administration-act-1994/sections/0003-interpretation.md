@@ -879,6 +879,8 @@
 
   **public services** is defined in section 18E(5) for the purposes of that section and sections 16B and 18F
 
+  **publish**, as a requirement for the Commissioner, has the meaning set out in section 14H
+
   **qualifying individual** is defined in section 22D(2) for the purposes of Part 3, subpart 3B, sections 22, 38, 89C, and 120C, in the definition of *date interest starts*, paragraph (a), and schedule 8
 
   **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
@@ -1057,7 +1059,7 @@
 
     - **(xi)**
 
-    - **(xii)** is a tax prescribed in section 173D:
+    - **(xii)** a tax prescribed in section 173D:
 
     - **(xiii)**
 
@@ -1159,15 +1161,21 @@
 
   - **(b)** to provide to a person other than the Commissioner
 
-  **tax law** means—
+  **tax law**—
 
-  - **(a)** a provision of an Inland Revenue Act other than the Unclaimed Money Act 1971, or an Act that such an Inland Revenue Act replaces:
+  - **(a)** means—
 
-  - **(b)** an Order in Council or a regulation made under another tax law:
+    - **(i)** a provision of an Inland Revenue Act other than the Unclaimed Money Act 1971, or an Act that such an Inland Revenue Act replaces:
 
-  - **(c)** a non-disputable decision:
+    - **(ii)** an Order in Council or a regulation made under another tax law:
 
-  - **(d)** in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the Accident Compensation Act 2001 or a regulation made under that Act
+    - **(iii)** a non-disputable decision; and
+
+  - **(b)** includes,—
+
+    - **(i)** in relation to an obligation to provide a tax return or a tax form, a provision of the Accident Rehabilitation and Compensation Insurance Act 1992, the Accident Insurance Act 1998, or the Accident Compensation Act 2001, or a regulation made under any of those Acts:
+
+    - **(ii)** when the Commissioner is acting as agent for the Accident Compensation Corporation, a provision of the Accident Compensation Act 2001 that treats a levy as if it were a tax
 
   **tax paid** is defined in section 120C for the purposes of Part 7
 
@@ -1664,6 +1672,7 @@
 - Section 3(1) *provisional tax payable*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *public services*: inserted, on 18 March 2019, by section 5(49) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *publish*: inserted, on 31 March 2026, by section 179(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *qualifying individual*: inserted, on 1 April 2019, by section 5(50) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *qualifying individual*: amended (with effect on 1 April 2019), on 28 March 2024, by section 129(8) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *qualifying person*: repealed, on 31 August 2017, by section 299(13) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -1747,6 +1756,7 @@
 - Section 3(1) *tax* paragraph (a)﻿(x): amended (with effect on 1 April 2012), on 30 March 2013, by section 52(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) *tax* paragraph (a)﻿(xi): repealed, on 1 April 2019, by section 5(62)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *tax* paragraph (a)﻿(xii): inserted, on 8 September 1999 (applying on or after 20 May 1999), by section 58(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 3(1) *tax* paragraph (a)﻿(xii): amended, on 31 March 2026, by section 179(6) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *tax* paragraph (a)﻿(xiii): repealed, on 1 April 2020, by section 261(24) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *tax* paragraph (a)﻿(xiv): inserted, on 29 August 2011, by section 142(10) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *tax* paragraph (a)﻿(xv): inserted (with effect on 21 February 2017), on 30 March 2021, by section 144(4)﻿(d) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -1787,11 +1797,7 @@
 - Section 3(1) *tax deduction*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax file number*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *tax form*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *tax law*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *tax law* paragraph (a): replaced, on 30 March 2021, by section 144(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 3(1) *tax law* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3(1) *tax law* paragraph (d): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 3(1) *tax law* paragraph (d): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 3(1) *tax law*: replaced, on 31 March 2026, by section 179(7) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *tax or duty*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(60) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax paid*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax payable*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
