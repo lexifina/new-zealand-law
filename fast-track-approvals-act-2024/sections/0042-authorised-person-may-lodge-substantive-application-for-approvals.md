@@ -4,6 +4,8 @@
 
   - **(a)** 1 substantive application for the project; or
 
+  - **(aa)** 1 substantive application for a stage of a listed project that the Minister has determined, under section 37A(6)﻿(a), may be lodged as a separate substantive application; or
+
   - **(b)** in the case of a referred project whose referral application was accepted under section 21(1)﻿(a), 1 substantive application for each stage of the project.
 
 - **(2)** A substantive application must—
@@ -24,7 +26,7 @@
 
   - **(b)** a change or cancellation of a resource consent condition that would otherwise be applied for under the Resource Management Act 1991 (but *see* subsection (6)):
 
-  - **(c)** a certificate of compliance that would otherwise be applied for under the Resource Management Act 1991 (but *see* subsection (7)):
+  - **(c)** a certificate of compliance that would otherwise be applied for under the Resource Management Act 1991 (but *see* subsections (7) and (7A)):
 
   - **(d)** a designation or an alteration to an existing designation for which a notice of requirement would otherwise be lodged under the Resource Management Act 1991:
 
@@ -38,7 +40,15 @@
 
   - **(i)** an archaeological authority described in section 44(a) or (b) of the Heritage New Zealand Pouhere Taonga Act 2014 that would otherwise be applied for under that Act (but *see* subsection (9)):
 
-  - **(j)** an approval or a dispensation that would otherwise be applied for under regulation 42 or 43 of the Freshwater Fisheries Regulations 1983 in respect of a complex freshwater fisheries activity:
+  - **(j)** an approval, a dispensation, or an authorisation that would otherwise be applied for under any of the following in respect of a complex freshwater fisheries activity:
+
+    - **(i)** regulation 42 of the Freshwater Fisheries Regulations 1983 (culvert or ford):
+
+    - **(ii)** regulation 43 of the Freshwater Fisheries Regulations 1983 (dam or diversion structure):
+
+    - **(iii)** regulation 65(2) of the Freshwater Fisheries Regulations 1983 (noxious fish):
+
+    - **(iv)** section 26ZM(2)﻿(a) or (3)﻿(b) of the Conservation Act 1987 (fish salvage activities):
 
   - **(k)** a marine consent that would otherwise be applied for under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012:
 
@@ -61,6 +71,8 @@
   - **(b)** the change or cancellation is material to the implementation or delivery of the project.
 
 - **(7)** A substantive application may seek an approval described in subsection (4)﻿(c) only if the substantive application also seeks an approval described in subsection (4)﻿(a) or (d).
+
+- **(7A)** A substantive application that, under subsection (7), seeks an approval described in subsection (4)﻿(a) or (d) may also seek an approval of that kind in relation to an activity that would not require a resource consent under the Resource Management Act 1991.
 
 - **(8)** A substantive application that seeks an approval described in subsection (4)﻿(f) must comply with section 35(9).
 
@@ -97,3 +109,10 @@
 - **(12)** If a substantive application is lodged by more than 1 authorised person, the applicant for the purposes of subsections (10) and (11) is the person who is proposed to hold the approval described in subsection (4)﻿(l) or (n), as the case may be.
 
 - **(13)** If the authorised person has applied under section 39 for a determination under section 23 or 24, the substantive application must comply with section 39(5).
+
+## History
+
+- Section 42(1)﻿(aa): inserted, on 31 March 2026, by section 21(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(4)﻿(c): amended, on 31 March 2026, by section 21(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(4)﻿(j): replaced, on 31 March 2026, by section 21(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(7A): inserted, on 31 March 2026, by section 21(4) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

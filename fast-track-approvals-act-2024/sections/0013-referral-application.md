@@ -52,7 +52,7 @@
 
     - **(ii)** an explanation of how that part of the project meets the criteria in section 22:
 
-  - **(h)** a description of the anticipated and known adverse effects of the project on the environment:
+  - **(h)** a description of the anticipated and known adverse effects of the project on the environment and the significance of those adverse effects:
 
   - **(i)** a statement of any activities involved in the project that are prohibited activities under the Resource Management Act 1991:
 
@@ -78,9 +78,11 @@
 
   - **(k)** a summary of—
 
-    - **(i)** the consultation undertaken for the purposes of section 11 and any other consultation undertaken on the project with the persons and groups referred to in paragraph (j); and
+    - **(i)** the consultation undertaken for the purposes of section 11(1)﻿(a) and any other consultation undertaken on the project with the persons and groups referred to in paragraph (j); and
 
     - **(ii)** how the consultation has informed the project:
+
+  - **(ka)** a summary of how any responses to a notice given under section 11(1)﻿(b) have informed the project:
 
   - **(l)** a list of any Treaty settlements that apply to the project area, and a summary of the relevant principles and provisions in those settlements:
 
@@ -150,7 +152,9 @@
 
     - **(v)** an approval described in section 42(4)﻿(f) (land exchange), the information specified in clause 23 of Schedule 6:
 
-    - **(vi)** an approval described in section 42(4)﻿(a) or (d) where the project includes a standard freshwater fisheries activity, or an approval described in section 42(4)﻿(j) (complex freshwater fisheries activity approval), the information specified in clause 2 of Schedule 9:
+    - **(vi)** an approval described in section 42(4)﻿(a) or (d) in relation to a project that includes a standard freshwater fisheries activity, the information specified in clause 4A of Schedule 5:
+
+    - **(via)** an approval described in section 42(4)﻿(j) (complex freshwater fisheries activity approval), the information specified in clause 2 of Schedule 9:
 
     - **(vii)** an approval described in section 42(4)﻿(k) (marine consent), the information specified in clause 2 of Schedule 10:
 
@@ -163,3 +167,11 @@
 - **(5)** The responsible agency must approve a form for referral applications and ensure that it is made available on an internet site that is administered by or on behalf of the responsible agency.
 
 - **(6)** In subsection (4)﻿(u), **application** includes a notice of requirement and any other means by which a decision may be sought under a specified Act.
+
+## History
+
+- Section 13(4)﻿(h): amended, on 31 March 2026, by section 7(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)﻿(k)﻿(i): amended, on 31 March 2026, by section 7(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)﻿(ka): inserted, on 31 March 2026, by section 7(3) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)﻿(y)﻿(vi): replaced, on 31 March 2026, by section 7(4) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)﻿(y)﻿(via): inserted, on 31 March 2026, by section 7(4) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

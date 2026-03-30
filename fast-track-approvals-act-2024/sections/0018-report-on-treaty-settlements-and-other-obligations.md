@@ -1,6 +1,6 @@
 # Section 18: Report on Treaty settlements and other obligations
 
-- **(1)** The Minister must, for a referral application, obtain and consider a report that is prepared by the responsible agency in accordance with this section.
+- **(1)** The Minister must, for a referral application, consider a report that is prepared and provided by the responsible agency in accordance with this section.
 
 - **(2)** The report must include the following matters:
 
@@ -38,11 +38,15 @@
 
   - **(m)** the responsible agency's advice on whether, due to any of the matters identified in this section, it may be more appropriate to deal with the matters that would be authorised by the proposed approvals under another Act or Acts.
 
-- **(3)** In preparing the report required by this section, the responsible agency must—
+- **(3)** In preparing the report required by this section, the responsible agency must consult relevant departments.
 
-  - **(a)** consult relevant departments; and
+- **(4)** The responsible agency must provide the report to the Minister not later than 20 working days after the date for providing comments under section 17(6).
 
-  - **(b)** provide a draft of the report to the Minister for Māori Development and the Minister for Māori Crown Relations:
-    Te Arawhiti.
+- **(5)** However, if the Minister requests further information about a referral application under section 20, the time period specified in subsection (4) ceases to run for the period of time specified in the request.
 
-- **(4)** Those Ministers must respond to the responsible agency within 10 working days after receiving the draft report.
+## History
+
+- Section 18(1): replaced, on 31 March 2026, by section 10(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(3): replaced, on 31 March 2026, by section 10(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(4): replaced, on 31 March 2026, by section 10(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(5): inserted, on 31 March 2026, by section 10(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

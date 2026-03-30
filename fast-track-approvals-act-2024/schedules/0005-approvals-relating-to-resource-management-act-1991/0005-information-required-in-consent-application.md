@@ -36,7 +36,7 @@
 
   - **(j)** a list of any relevant customary marine title groups, protected customary rights groups, ngā hapū o Ngāti Porou (where an application is within, adjacent to or directly affecting ngā rohe moana o ngā hapū o Ngāti Porou), or applicants under the Marine and Coastal Area (Takutai Moana) Act 2011; and
 
-  - **(k)** the conditions that the applicant proposes for the resource consent; and
+  - **(k)** any conditions that the applicant proposes for the resource consent; and
 
   - **(l)** if a notice under section 30(3)﻿(b) or (5) has been received,—
 
@@ -89,3 +89,4 @@
 ## History
 
 - Schedule 5 clause 5(1)﻿(d)﻿(ii): editorial change made by the PCO, on 17 July 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).
+- Schedule 5 clause 5(1)﻿(k): amended, on 31 March 2026, by section 54(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

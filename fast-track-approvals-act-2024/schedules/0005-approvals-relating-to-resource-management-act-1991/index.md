@@ -11,6 +11,7 @@
 - [Clause 2: Information about resource consent or notice of requirement required in referral application](0002-information-about-resource-consent-or-notice-of-requirement-required-i.md)
 - [Clause 3: Information about change or cancellation of condition required in referral application](0003-information-about-change-or-cancellation-of-condition-required-in-refe.md)
 - [Clause 4: Information about certificate of compliance required in referral application](0004-information-about-certificate-of-compliance-required-in-referral-appli.md)
+- [Clause 4A: Information about standard freshwater fisheries activity](0004a-information-about-standard-freshwater-fisheries-activity.md)
 
 *Application requirements, etc, for substantive application*
 

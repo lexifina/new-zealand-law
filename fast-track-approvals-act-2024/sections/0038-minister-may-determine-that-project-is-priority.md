@@ -1,10 +1,10 @@
 # Section 38: Minister may determine that project is priority
 
-- **(1)** Before a substantive application is lodged for a listed project or a referred project, the Minister may determine that the project is a priority project—
+- **(1)** At any time before a panel is set up for a substantive application (including before a substantive application is lodged), the Minister may determine that the listed project or the referred project to which the application relates is a priority project—
 
   - **(a)** on application of the authorised person for the project; or
 
-  - **(b)** on the Minister's own initiative but with the written agreement of that authorised person.
+  - **(b)** on the Minister’s own initiative but with the written agreement of that authorised person.
 
 - **(2)** The application must not be made unless any fee, charge, or levy payable under regulations in respect of the application is paid.
 
@@ -12,7 +12,7 @@
 
   - **(a)** the project needs to be progressed urgently; and
 
-  - **(b)** there is a risk that, if a substantive application for the project is lodged, a panel may not be set up within a period that reflects the urgency of the project; and
+  - **(b)** there is a risk that a panel may not be set up within a period that reflects the urgency of the project; and
 
   - **(c)** there is no information before the Minister to indicate that the substantive application would have a competing application.
 
@@ -36,4 +36,6 @@
 
 ## History
 
+- Section 38(1): replaced, on 31 March 2026, by section 20(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 38(3)﻿(b): replaced, on 31 March 2026, by section 20(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 38(3)﻿(c): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(i) of the Legislation Act 2019 (2019 No 58).

@@ -34,13 +34,27 @@
 
   - **(j)** must not lodge a substantive application unless any fee, charge, or levy payable under regulations in respect of the application is paid.
 
-- **(2)** If a substantive application is for a listed project, it must also contain the information required by section 13(4) (other than section 13(4)﻿(b), (f)﻿(ii) and (iii), and (g)), which applies—
+- **(2)** If a substantive application is for a listed project, it must also contain the following:
 
-  - **(a)** as if the reference in section 13(4)﻿(k) to section 11 were a reference to section 29; and
+  - **(a)** the information required by section 13(4) (other than section 13(4)﻿(b), (f)﻿(ii) and (iii), and (g)), which applies—
 
-  - **(b)** as if the reference in clause 2 of Schedule 11 to section 12(2) were a reference to section 29; and
+    - **(i)** as if the reference in section 13(4)﻿(k) to section 11(1)﻿(a) were a reference to section 29; and
 
-  - **(c)** with any other necessary modifications.
+    - **(ii)** as if the reference in section 13(4)﻿(ka) to section 11(1)﻿(b) were a reference to section 29; and
+
+    - **(iii)** as if the reference in clause 2 of Schedule 11 to section 12(2) were a reference to section 29; and
+
+    - **(iv)** with any other necessary modifications:
+
+  - **(b)** if the project is planned to proceed in stages,—
+
+    - **(i)** an outline of the nature and timing of the stages; and
+
+    - **(ii)** a statement of whether a separate substantive application is to be lodged for each of the stages; and
+
+    - **(iii)** an explanation of how each stage meets the criteria in section 22:
+
+  - **(c)** the information that the applicant provided to the Minister when applying to have the project listed as a listed project and an explanation of how the substantive application is within the scope of the listed project.
 
 - **(3)** The requirements referred to in subsection (1)﻿(e)﻿(ii) are those set out in,—
 
@@ -50,7 +64,7 @@
 
   - **(c)** for an approval described in section 42(4)﻿(c) (certificate of compliance), clause 11 of Schedule 5:
 
-  - **(d)** for an approval described in section 42(4)﻿(d) (designation), clause 12 of Schedule 5:
+  - **(d)** for an approval described in section 42(4)﻿(d) (designation), clauses 9 and 12 of Schedule 5:
 
   - **(e)** for an approval described in section 42(4)﻿(e) (concession), clause 3 of Schedule 6:
 
@@ -74,4 +88,6 @@
 
 ## History
 
+- Section 43(2): replaced, on 31 March 2026, by section 22(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 43(3)﻿(a): editorial change made by the PCO, on 12 May 2025, under sections 86(1) and 87(l)﻿(i) and (iii) of the Legislation Act 2019 (2019 No 58).
+- Section 43(3)﻿(d): amended, on 31 March 2026, by section 22(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

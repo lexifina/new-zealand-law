@@ -22,6 +22,8 @@
 
 - **(2)** The panel must not grant the approval unless the panel is satisfied that the land exchange (including any money that may be received under clause 30 and any conditions that the panel may impose in accordance with clause 32) will enhance the conservation values of conservation areas and Crown-owned reserves considered as a whole.
 
+- **(2A)** When considering the conservation values of the land to be acquired by the Crown, for the purpose of forming its view under subclause (2), the panel must discount the extent to which the conservation values of that land are affected by anything registered or noted for conservation purposes on the record of title for that land.
+
 - **(3)** The panel must not grant the approval if—
 
   - **(a)** the land to be exchanged by the Crown is—
@@ -47,3 +49,4 @@
 ## History
 
 - Schedule 6 clause 29(2): amended, on 17 December 2025, by section 55(11) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 6 clause 29(2A): inserted, on 31 March 2026, by section 55(12) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

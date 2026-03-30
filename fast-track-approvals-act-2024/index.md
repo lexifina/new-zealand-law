@@ -27,7 +27,7 @@
 
 *Steps before lodging referral application*
 
-- [Section 11: Consultation requirements for referral application](sections/0011-consultation-requirements-for-referral-application.md)
+- [Section 11: Consultation and notification requirements for referral application](sections/0011-consultation-and-notification-requirements-for-referral-application.md)
 - [Section 12: Notice of request to grant right of access for proposed access arrangement](sections/0012-notice-of-request-to-grant-right-of-access-for-proposed-access-arrange.md)
 
 *Referral application*
@@ -91,10 +91,15 @@
 
 *Ministerial powers*
 
+- [Section 37A: Listed projects proceeding in stages](sections/0037a-listed-projects-proceeding-in-stages.md)
 - [Section 38: Minister may determine that project is priority](sections/0038-minister-may-determine-that-project-is-priority.md)
 - [Section 39: Minister may make determination under section 23 or 24](sections/0039-minister-may-make-determination-under-section-23-or-24.md)
 
 #### Subpart 3: Panel consideration of substantive application
+
+> Heading: inserted, on 31 March 2026, by section 29 of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+> Heading: inserted, on 31 March 2026, by section 37 of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 - [Section 40: Process under this Act applies instead of process under specified Act](sections/0040-process-under-this-act-applies-instead-of-process-under-specified-act.md)
 - [Section 41: Application of panel process to land exchange](sections/0041-application-of-panel-process-to-land-exchange.md)
@@ -108,8 +113,12 @@
 
 *Steps by EPA after substantive application lodged*
 
+- [Section 45A: EPA must provide substantive application to panel convener](sections/0045a-epa-must-provide-substantive-application-to-panel-convener.md)
 - [Section 46: EPA decides whether substantive application is complete and within scope](sections/0046-epa-decides-whether-substantive-application-is-complete-and-within-sco.md)
 - [Section 47: EPA makes recommendation on whether there are competing applications or existing resource consents for same activity](sections/0047-epa-makes-recommendation-on-whether-there-are-competing-applications-o.md)
+- [Section 47A: Minister decides whether there are competing applications or existing resource consents for same activity](sections/0047a-minister-decides-whether-there-are-competing-applications-or-existing.md)
+- [Section 47B: Minister gives notice that panel may be set up](sections/0047b-minister-gives-notice-that-panel-may-be-set-up.md)
+- [Section 47C: Delegation of decision by Minister](sections/0047c-delegation-of-decision-by-minister.md)
 - [Section 48: EPA requests recommendation in relation to aquaculture activities](sections/0048-epa-requests-recommendation-in-relation-to-aquaculture-activities.md)
 - [Section 49: EPA obtains section 18 report for listed project](sections/0049-epa-obtains-section-18-report-for-listed-project.md)
 
@@ -118,6 +127,10 @@
 - [Section 50: Panel convener sets up panel](sections/0050-panel-convener-sets-up-panel.md)
 - [Section 51: Panel convener obtains other advice and reports](sections/0051-panel-convener-obtains-other-advice-and-reports.md)
 - [Section 52: Panel convener provides information to panel](sections/0052-panel-convener-provides-information-to-panel.md)
+
+*Step by panel after being set up*
+
+- [Section 52A: Panel commences work and notifies EPA](sections/0052a-panel-commences-work-and-notifies-epa.md)
 
 *Opportunity for comment on substantive application*
 
@@ -146,6 +159,11 @@
 
 - [Section 67: Panel may request further information or report](sections/0067-panel-may-request-further-information-or-report.md)
 - [Section 68: Panel may request or commission advice on concession, land exchange, or access arrangement](sections/0068-panel-may-request-or-commission-advice-on-concession-land-exchange-or.md)
+
+*Reducing scope of substantive application*
+
+- [Section 68A: Panel may seek Minister’s determination on proposed reduction of scope](sections/0068a-panel-may-seek-ministers-determination-on-proposed-reduction-of-scope.md)
+- [Section 68B: Minister’s determination](sections/0068b-ministers-determination.md)
 
 *Draft decisions on approvals*
 

@@ -1,6 +1,6 @@
 # Section 53: Panel invites comments on substantive application
 
-- **(1)** A panel must direct the EPA to, in accordance with this section, invite written comments on a substantive application not later than 10 working days after the panel is set up.
+- **(1)** A panel must, not later than 10 working days after the date on which the panel commences work under section 52A(1), direct the EPA to invite written comments on a substantive application in accordance with this section.
 
 - **(2)** Comments must be invited from—
 
@@ -50,4 +50,11 @@
 
   - **(n)** any persons or groups specified by the Minister under section 27(3)﻿(b)﻿(iii).
 
+- **(2A)** Any comments made by a relevant local authority or a relevant administering agency must be relevant to the substantive application and the decision that the panel is required to make under section 81 on the approvals sought in the application.
+
 - **(3)** Comments may be invited from any other person the panel considers appropriate.
+
+## History
+
+- Section 53(1): replaced, on 31 March 2026, by section 30(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 53(2A): inserted, on 31 March 2026, by section 30(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

@@ -5,7 +5,7 @@
 ## Contents
 
 - [Clause 1: Interpretation](0001-interpretation.md)
-- [Clause 2: Information required in referral application including standard or complex freshwater fisheries activity](0002-information-required-in-referral-application-including-standard-or-com.md)
+- [Clause 2: Information required in referral application including complex freshwater fisheries activity](0002-information-required-in-referral-application-including-complex-freshwa.md)
 - [Clause 3: Information required in application for complex freshwater fisheries activity approval](0003-information-required-in-application-for-complex-freshwater-fisheries-a.md)
 - [Clause 4: Report by Director-General of Conservation](0004-report-by-director-general-of-conservation.md)
 - [Clause 5: Criteria for assessment of applications for complex freshwater fisheries activity approval](0005-criteria-for-assessment-of-applications-for-complex-freshwater-fisheri.md)

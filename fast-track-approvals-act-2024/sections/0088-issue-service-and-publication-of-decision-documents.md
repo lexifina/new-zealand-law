@@ -1,6 +1,6 @@
 # Section 88: Issue, service, and publication of decision documents
 
-- **(1)** Each decision document that relates to a substantive application must be issued at the same time by being served on—
+- **(1)** Each decision document that relates to a substantive application must be issued by being served on—
 
   - **(a)** the applicant; and
 
@@ -16,6 +16,8 @@
 
   - **(g)** other persons and authorities that the panel considers appropriate.
 
+- **(1A)** Decision documents for 2 or more approvals sought in a substantive application may be issued at the same time or at different times at the discretion of the panel issuing them.
+
 - **(2)** A decision document must be served together with advice as to the time within which an appeal may be lodged under section 99.
 
 - **(3)** A decision document must be published on an internet site that is administered by or on behalf of the EPA and is publicly available as far as practicable and free of charge.
@@ -27,3 +29,8 @@
   - **(a)** must also be served on the appropriate Minister; and
 
   - **(b)** need not include the information referred to in subsection (2).
+
+## History
+
+- Section 88(1): amended, on 31 March 2026, by section 42(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 88(1A): inserted, on 31 March 2026, by section 42(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

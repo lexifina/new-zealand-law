@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of section 43(3)﻿(d), a notice of requirement must include the following information:
 
-  - **(a)** a description of the site to which the notice of requirement applies, including whether the site is within or adjacent to a statutory area (as defined in a relevant Treaty settlement Act); and
+  - **(a)** a description and map of the site to which the notice of requirement applies, including whether the site is within or adjacent to a statutory area (as defined in a relevant Treaty settlement Act); and
 
   - **(b)** information on the effects of the proposed project or work on the environment, together with a description of how any adverse effects will be mitigated; and
 
@@ -24,7 +24,7 @@
 
     - **(i)** each owner of the land to which the notice of requirement relates and of the land adjacent to that land; and
 
-    - **(ii)** each person who, after reasonable inquiry, is known by the requiring authority to be an occupier of the land to which the notice relates and of the land adjacent to that land; and
+    - **(ii)** each occupier of the land to which the notice of requirement relates and of land adjacent to that land whom the requiring authority is able to identify after reasonable inquiry; and
 
   - **(g)** an assessment of whether the project or work and the designation sought are reasonably necessary for achieving the objectives of the requiring authority; and
 
@@ -51,3 +51,8 @@
 - **(3)** If the applicant is not able to supply the name and address of the owner and each occupier of the site and of land adjacent to the site because the land is Māori land in multiple ownership, the applicant must include a statement to that effect.
 
 - **(4)** If the substantive application is to be lodged by more than 1 authorised person, the reference to the applicant in subclause (3) must be read as a reference to the authorised person who is to be identified in the application as the proposed holder of the notice of requirement.
+
+## History
+
+- Schedule 5 clause 12(1)﻿(a): amended, on 31 March 2026, by section 54(4) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 12(1)﻿(f)﻿(ii): replaced, on 31 March 2026, by section 54(5) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).

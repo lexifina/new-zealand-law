@@ -1,6 +1,6 @@
 # Clause 4: Chairperson of panel
 
-- **(1)** The panel convener must appoint, as one of the members appointed under clause 3, a suitably qualified lawyer or planner with experience in relevant law to be the chairperson of a panel.
+- **(1)** The panel convener must appoint, as one of the members appointed under clause 3, a suitably qualified lawyer or resource management planner to be the chairperson of a panel.
 
 - **(2)** However, the panel convener may act as the chairperson of a panel instead of appointing another person as chairperson of the panel.
 
@@ -16,4 +16,9 @@
 
   - **(b)** any increase in the number of panel members.
 
-- **(7)** The panel convener may, but need not, consult the Minister before performing a duty or exercising a power referred to in subclause (1), (2), (3), or (6).
+- **(7)** The panel convener may, but need not, consult the Minister before performing a duty or exercising a power referred to in subclause (1), (2), or (3).
+
+## History
+
+- Schedule 3 clause 4(1): amended, on 31 March 2026, by section 53(1) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 3 clause 4(7): amended, on 31 March 2026, by section 53(2) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
