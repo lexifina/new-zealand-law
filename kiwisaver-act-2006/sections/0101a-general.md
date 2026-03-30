@@ -1,6 +1,6 @@
 # Section 101A: General
 
-- **(1)** An employer must pay, in accordance with sections 101E and 101F, an amount of employer contribution (a **compulsory employer contribution**) calculated under section 101D for an employee, to the extent to which the employee meets the requirements in section 101C for a period to which a payment of salary or wages relates.
+- **(1)** An employer must pay, in accordance with sections 101E and 101F, a compulsory employer contribution for an employee, to the extent to which the employee meets the requirements in section 101C for a period to which a payment of salary or wages relates.
 
 - **(2)** Section 101B provides rules relevant to parties to an employment relationship, and how they bargain in respect of compulsory employer contributions and associated matters.
 
@@ -17,4 +17,5 @@
 ## History
 
 - Section 101A: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101A(1): amended, on 31 March 2026, by section 219 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 101A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 725 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

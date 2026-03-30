@@ -26,6 +26,8 @@
 
   **complying superannuation fund** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
+  **compulsory employer contribution** means, for an employee, the amount of employer contribution calculated under section 101D
+
   **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
   **contribution rate**, in relation to an employer and a particular employee, has the meaning given by section 64
@@ -323,6 +325,7 @@
 - Section 4(1) *Australian complying superannuation scheme*: replaced, on 8 December 2021, by section 192(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *compulsory employer contribution*: inserted, on 31 March 2026, by section 218(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 4(1) *contributions holiday*: repealed, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -100,7 +100,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 - **(1)** Subject to other permitted withdrawals, a member is not permitted to withdraw amounts from their KiwiSaver scheme before the date on which the member reaches the New Zealand superannuation qualification age.
 
-- **(2)** Subject to subclauses (4) to (6), a member is permitted to withdraw amounts, not totalling more than the member’s accumulation, from their KiwiSaver scheme on and after the date on which the member reaches the New Zealand superannuation qualification age.
+- **(2)** A member is permitted to withdraw amounts, not totalling more than the member’s accumulation, from their KiwiSaver scheme on and after the date on which the member reaches the New Zealand superannuation qualification age.
 
 - **(3)** A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
 
@@ -108,47 +108,21 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
-- **(4)** Despite subclause (2) and subject to other permitted withdrawals (other than under subclause (2)), a person is not permitted to make a withdrawal from their KiwiSaver scheme before the grandparented end payment date, if the person is a grandparented member.
+- **(4)**
 
-- **(5)** On and after the date on which a grandparented member reaches the grandparented end payment date, the member is permitted to withdraw amounts from their KiwiSaver scheme, not totalling more than the member’s accumulation.
+- **(5)**
 
-- **(6)** For the purposes of these rules,—
-
-  **5-year grandparenting date** means the earliest of—
-
-  - **(a)** the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
-
-  - **(b)** the date that is 5 years after the day, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member; or
-
-  - **(c)** the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund
-
-  **grandparented end payment date** means the later of—
-
-  - **(a)** the date on which the member reaches the New Zealand superannuation qualification age:
-
-  - **(b)** the 5-year grandparenting date
-
-  **grandparented member**—
-
-  - **(a)** means a member for whom 1 of the following dates is before 1 July 2019:
-
-    - **(i)** the date on which the member first became a member of a KiwiSaver scheme:
-
-    - **(ii)** the date, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
-
-    - **(iii)** the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund; but
-
-  - **(b)** does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them; and
-
-  - **(c)** does not include a person who was of New Zealand superannuation qualification age before 1 July 2019.
+- **(6)**
 
 > Schedule 1 clause 4: replaced, on 1 July 2019, by section 320(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> Schedule 1 clause 4(6) *grandparented member*: replaced, on 1 April 2020, by section 320(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+> Schedule 1 clause 4(2): amended, on 31 March 2026, by section 220(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
-> Schedule 1 clause 4(6) *grandparented member* paragraph (b): amended (with effect on 1 September 2021), on 30 March 2022, by section 263 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+> Schedule 1 clause 4(4): repealed, on 31 March 2026, by section 220(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
-> Schedule 1 clause 4(6) *grandparented member* paragraph (c): inserted (with effect on 1 September 2021), on 30 March 2022, by section 263 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+> Schedule 1 clause 4(5): repealed, on 31 March 2026, by section 220(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 1 clause 4(6): repealed, on 31 March 2026, by section 220(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 ## 4A: No external financial advantages from funds
 
