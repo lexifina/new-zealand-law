@@ -32,6 +32,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** a building society within the meaning of the Building Societies Act 1965 in respect of any money that was a savings bank deposit within the meaning of section 57 of the Building Societies Act 1965 as in force before the commencement of the Building Societies Amendment Act 1987
 
+**tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
 **unclaimed money** means unclaimed money within the meaning of section 4, being unclaimed money situated in New Zealand.
 
 ## History
@@ -41,3 +43,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *mutual association*: inserted, on 30 March 2021, by section 205(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2 *quarter*: inserted, on 30 March 2021, by section 205(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2 *savings bank*: replaced, on 22 May 1998, by section 22(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
+- Section 2 *tax file number*: inserted, on 1 April 2026, by section 222 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

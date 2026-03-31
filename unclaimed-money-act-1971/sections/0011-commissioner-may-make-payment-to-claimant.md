@@ -18,7 +18,7 @@
 
 - **(6)** The Commissioner may remove an amount of unclaimed money from the list of amounts that are available for the owner to claim from the Commissioner, and the amount then ceases to be unclaimed money, if the money—
 
-  - **(a)** has been unclaimed money for 25 years or more:
+  - **(a)** has been unclaimed money for 20 years or more:
 
   - **(b)** is money for which the Commissioner holds no information relating to the owner:
 
@@ -46,5 +46,6 @@
 - Section 11(5): amended, on 30 March 2021, by section 213(2)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(5): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 - Section 11(6): inserted, on 30 March 2021, by section 213(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11(6)﻿(a): amended, on 1 April 2026, by section 224 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 11(7): inserted, on 30 March 2021, by section 213(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8): inserted, on 30 March 2021, by section 213(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
