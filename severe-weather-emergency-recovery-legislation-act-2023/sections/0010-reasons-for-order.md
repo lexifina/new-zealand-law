@@ -1,3 +1,7 @@
 # Section 10: Reasons for order
 
-If the relevant Minister makes a recommendation under section 7, the relevant Minister’s reasons for making the recommendation (including why the order is appropriate) must be published together with the order.
+*[repealed]*
+
+## History
+
+- Section 10: repealed, on the close of 31 March 2026, by section 34(4).

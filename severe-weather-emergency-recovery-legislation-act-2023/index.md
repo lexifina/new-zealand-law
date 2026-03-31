@@ -16,33 +16,43 @@
 
 ### Part 2: Orders in Council
 
-- [Section 7: Governor-General may make Orders in Council](sections/0007-governor-general-may-make-orders-in-council.md)
+> Part 2: repealed, on the close of 31 March 2026, pursuant to section 34(4).
+
+> Heading: repealed, on the close of 31 March 2026, pursuant to section 34(4).
+
+> Heading: repealed, on the close of 31 March 2026, pursuant to section 34(4).
+
+> Heading: repealed, on the close of 31 March 2026, pursuant to section 34(4).
+
+> Heading: repealed, on the close of 31 March 2026, pursuant to section 34(4).
+
+- [Section 7: Governor-General may make Orders in Council](sections/0007-governor-general-may-make-orders-in-council.md) *(repealed)*
 
 *Key restrictions on orders*
 
-- [Section 8: Relevant Minister may recommend order only for 1 or more purposes of Act, etc](sections/0008-relevant-minister-may-recommend-order-only-for-1-or-more-purposes-of-a.md)
-- [Section 9: Engagement about proposal](sections/0009-engagement-about-proposal.md)
-- [Section 10: Reasons for order](sections/0010-reasons-for-order.md)
-- [Section 11: Further restrictions on orders](sections/0011-further-restrictions-on-orders.md)
-- [Section 12: Orders must be kept under review](sections/0012-orders-must-be-kept-under-review.md)
+- [Section 8: Relevant Minister may recommend order only for 1 or more purposes of Act, etc](sections/0008-relevant-minister-may-recommend-order-only-for-1-or-more-purposes-of-a.md) *(repealed)*
+- [Section 9: Engagement about proposal](sections/0009-engagement-about-proposal.md) *(repealed)*
+- [Section 10: Reasons for order](sections/0010-reasons-for-order.md) *(repealed)*
+- [Section 11: Further restrictions on orders](sections/0011-further-restrictions-on-orders.md) *(repealed)*
+- [Section 12: Orders must be kept under review](sections/0012-orders-must-be-kept-under-review.md) *(repealed)*
 
 *Severe Weather Events Recovery Review Panel*
 
-- [Section 13: Severe Weather Events Recovery Review Panel](sections/0013-severe-weather-events-recovery-review-panel.md)
-- [Section 14: Matters relating to appointment](sections/0014-matters-relating-to-appointment.md)
-- [Section 15: Panel may act by division](sections/0015-panel-may-act-by-division.md)
-- [Section 16: Functions of Panel](sections/0016-functions-of-panel.md)
+- [Section 13: Severe Weather Events Recovery Review Panel](sections/0013-severe-weather-events-recovery-review-panel.md) *(repealed)*
+- [Section 14: Matters relating to appointment](sections/0014-matters-relating-to-appointment.md) *(repealed)*
+- [Section 15: Panel may act by division](sections/0015-panel-may-act-by-division.md) *(repealed)*
+- [Section 16: Functions of Panel](sections/0016-functions-of-panel.md) *(repealed)*
 
 *Further provisions about orders*
 
-- [Section 17: Orders revoked on close of 31 March 2028](sections/0017-orders-revoked-on-close-of-31-march-2028.md)
-- [Section 18: Validity of orders](sections/0018-validity-of-orders.md)
+- [Section 17: Orders revoked on close of 31 March 2028](sections/0017-orders-revoked-on-close-of-31-march-2028.md) *(repealed)*
+- [Section 18: Validity of orders](sections/0018-validity-of-orders.md) *(repealed)*
 
 *Other orders*
 
-- [Section 19: Order in Council may specify additional Acts](sections/0019-order-in-council-may-specify-additional-acts.md)
-- [Section 20: Order in Council to add Acts revoked if not approved by House](sections/0020-order-in-council-to-add-acts-revoked-if-not-approved-by-house.md)
-- [Section 21: Reasons for order](sections/0021-reasons-for-order.md)
+- [Section 19: Order in Council may specify additional Acts](sections/0019-order-in-council-may-specify-additional-acts.md) *(repealed)*
+- [Section 20: Order in Council to add Acts revoked if not approved by House](sections/0020-order-in-council-to-add-acts-revoked-if-not-approved-by-house.md) *(repealed)*
+- [Section 21: Reasons for order](sections/0021-reasons-for-order.md) *(repealed)*
 
 ### Part 3: Amendments to other legislation
 
@@ -99,4 +109,4 @@
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Enactments to which order may relate](schedules/0002-enactments-to-which-order-may-relate.md)
+- [Schedule 2: Enactments to which order may relate](schedules/0002-enactments-to-which-order-may-relate.md) *(repealed)*

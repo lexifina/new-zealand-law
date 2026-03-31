@@ -21,6 +21,4 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
-
 Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): section 34

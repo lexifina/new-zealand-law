@@ -1,3 +1,7 @@
 # Section 21: Reasons for order
 
-If the Minister makes a recommendation under section 19, the Minister’s reasons for making the recommendation (including why the Order in Council is appropriate) must be published together with the Order in Council.
+*[repealed]*
+
+## History
+
+- Section 21: repealed, on the close of 31 March 2026, by section 34(4).
