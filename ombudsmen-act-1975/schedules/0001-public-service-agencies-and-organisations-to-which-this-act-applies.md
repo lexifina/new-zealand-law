@@ -20,6 +20,8 @@ Inland Revenue Department
 
 Land Information New Zealand
 
+Ministry for Cities, Environment, Regions, and Transport
+
 Ministry for Culture and Heritage
 
 Ministry for the Environment
@@ -147,6 +149,8 @@ Treasury
 > Schedule 1 Part 1 Māori Trustee: repealed, on 24 October 2019, by section 102(1)﻿(a) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 1 Mines Department: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
+
+> Schedule 1 Part 1 Ministry for Cities, Environment, Regions, and Transport: inserted, on 1 April 2026, by clause 4(1) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 
 > Schedule 1 Part 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
