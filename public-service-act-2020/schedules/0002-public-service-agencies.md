@@ -22,6 +22,8 @@ Inland Revenue Department
 
 Land Information New Zealand
 
+Ministry for Cities, Environment, Regions, and Transport
+
 Ministry for Culture and Heritage
 
 Ministry for Pacific Peoples
@@ -71,6 +73,8 @@ Social Investment Agency
 Statistics New Zealand
 
 The Treasury
+
+> Schedule 2 Part 1 Ministry for Cities, Environment, Regions, and Transport: inserted, on 1 April 2026, by clause 4(1) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 
 > Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by clause 4 of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
 
