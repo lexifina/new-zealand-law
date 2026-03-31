@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026
 
+Social Security (Rates of Benefits and Allowances) Order 2026 (SL 2026/36): clauses 5, 7(1)
+
 Social Security (Mandatory Reviews) Amendment Act 2025
 
 Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27):
@@ -30,8 +32,6 @@ Part 1
 
 Social Security Amendment Act 2025 (2025 No 25):
 Part 1
-
-Social Security (Rates of Benefits and Allowances) Order 2025
 
 Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3):
 Part 1
