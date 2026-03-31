@@ -23,7 +23,7 @@ See also PCO editorial conventions for consolidations.
 
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): sections 218–220
 
-Taxation (Budget Measures) Act 2025 (2025 No 26): sections 18–26
+Taxation (Budget Measures) Act 2025 (2025 No 26): sections 18–26 (as amended by Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8))
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): sections 242–245
 

@@ -8,7 +8,11 @@
 
 - **(3)** **Payment of gross salary or wages** is the amount of a payment of gross salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund.
 
-- **(4)** *CEC rate* is 3%.
+- **(4)** *CEC rate* is—
+
+  - **(a)** 3% if the employee has been granted a rate reduction under subpart 3B or, if the employee is a member of a complying superannuation fund, the employee has a contribution rate of 3% in accordance with clause 7 of schedule 28 of the Income Tax Act 2007 and, in either case, the employer chooses to apply this rate; or
+
+  - **(b)** 3.5%.
 
 - **(4B)** When a change occurs to the CEC rate affecting the amount of a compulsory employer contribution, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
 
@@ -57,7 +61,7 @@
 ## History
 
 - Section 101D: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4): replaced, on 1 April 2018, by section 389(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 101D(4): replaced, on 1 April 2026, by section 22(1) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 101D(4B): inserted, on 1 April 2018, by section 389(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 101D(5)﻿(b): amended, on 1 December 2014, by section 88(1)﻿(a) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(5)﻿(b)﻿(i): amended, on 1 December 2014, by section 88(1)﻿(b) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

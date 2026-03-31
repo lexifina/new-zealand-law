@@ -2,7 +2,7 @@
 
 - **(1)** The **contribution rate**, in relation to an employee and to an employer and to each payment of salary or wages, is—
 
-  - **(a)** 3% of the employee's gross salary or wages, if—
+  - **(a)** 3.5% of the employee's gross salary or wages, if—
 
     - **(i)** section 60(1)﻿(a), (b) or (c) first applied in respect of the employee on or after 1 April 2009 and the employee has not given his or her employer a notice under subsection (2); or
 
@@ -16,7 +16,7 @@
 
   - **(c)** 3% of the employee’s gross salary or wages if the payment of salary or wages is calculated on or after 1 April 2026 and the employee has a rate reduction under subpart 3B.
 
-- **(2)** Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice of the rate they choose to—
+- **(2)** Despite subsection (1), the employee may choose a contribution rate of 3.5%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice of the rate they choose to—
 
   - **(a)** their employer; or
 
@@ -53,11 +53,12 @@
 ## History
 
 - Section 64(1)﻿(a): substituted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 64(1)﻿(a): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 64(1)﻿(a): amended, on 1 April 2026, by section 20(1) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(1)﻿(a)﻿(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)﻿(ab): inserted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(1)﻿(c): inserted, on 1 February 2026, by section 20(3) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(2): replaced, on 1 April 2022, by section 20(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64(2): amended, on 1 April 2026, by section 20(1) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(2B): inserted, on 1 April 2022, by section 20(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(2C): inserted, on 1 April 2022, by section 20(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(2D): inserted, on 1 April 2022, by section 20(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
