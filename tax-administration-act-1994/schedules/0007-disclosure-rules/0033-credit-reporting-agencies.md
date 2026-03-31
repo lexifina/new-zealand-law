@@ -8,15 +8,15 @@
 
   - **(a)** a taxpayer has an amount of reportable unpaid tax; and
 
-  - **(b)** the Commissioner has formally notified the taxpayer that—
+  - **(b)** the Commissioner has notified the taxpayer that—
 
     - **(i)** the taxpayer has reportable unpaid tax; and
 
     - **(ii)** the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this clause; and
 
-  - **(c)** the Commissioner has made reasonable efforts to recover reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b); and
+  - **(c)** the Commissioner has made reasonable efforts to recover reportable unpaid tax from the taxpayer before the day on which the taxpayer is notified under paragraph (b); and
 
-  - **(d)** 30 days after the formal notification under paragraph (b),—
+  - **(d)** 30 days after the notification under paragraph (b),—
 
     - **(i)** the taxpayer has an amount of reportable unpaid tax that is greater than the amount prescribed, from time to time, by the Governor-General by Order in Council:
 
@@ -28,15 +28,15 @@
 
   - **(a)** a taxpayer has an amount of reportable unpaid tax; and
 
-  - **(b)** the Commissioner has formally notified the taxpayer that—
+  - **(b)** the Commissioner has notified the taxpayer that—
 
     - **(i)** the taxpayer has reportable unpaid tax; and
 
     - **(ii)** the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this clause; and
 
-  - **(c)** the Commissioner has formally notified the taxpayer under subclause (3)﻿(b) twice in the year before the notice in paragraph (b) of this subclause, but did not communicate information relating to the taxpayer under subclause (5) or (6) in the year, because the taxpayer partially paid the total relevant amount of reportable unpaid tax; and
+  - **(c)** the Commissioner has notified the taxpayer under subclause (3)﻿(b) twice in the year before the notice in paragraph (b) of this subclause, but did not communicate information relating to the taxpayer under subclause (5) or (6) in the year, because the taxpayer partially paid the total relevant amount of reportable unpaid tax; and
 
-  - **(d)** the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b) of this subclause.
+  - **(d)** the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is notified under paragraph (b) of this subclause.
 
 - **(4B)** When the Commissioner has communicated information under subclause (5) about a taxpayer and an amount of reportable unpaid tax to which subclause (3) or (4) applied (the *original RUT*) and the taxpayer subsequently has 1 or more additional amounts of reportable unpaid tax, subclause (5) also applies to those additional amounts of reportable unpaid tax.
 
@@ -54,15 +54,15 @@
 
   - **(b)** the instalment arrangement was entered into by the Commissioner after the Commissioner has communicated to an approved credit reporting agency information relating to the taxpayer under subclause (5).
 
-- **(7)** The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under section 177 or 183H, if the application was made in the 30 days after the day on which the taxpayer is formally notified under subclause (3)﻿(b)﻿ or (4)﻿(b).
+- **(7)** The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under section 177 or 183H, if the application was made in the 30 days after the day on which the taxpayer is notified under subclause (3)﻿(b)﻿ or (4)﻿(b).
 
 - **(8)** The Commissioner must publish annually the following:
 
-  - **(a)** the number of taxpayers that the Commissioner has formally notified under this clause in the previous tax year; and
+  - **(a)** the number of taxpayers that the Commissioner has notified under this clause in the previous tax year; and
 
   - **(b)** the number of taxpayers that the Commissioner has communicated information in relation to, under subclause (5) or (6), in the previous tax year; and
 
-  - **(c)** the number of taxpayers that the Commissioner has formally notified and communicated information in relation to, under subclause (5) or (6), but who paid the total relevant amount of reportable unpaid tax in the previous tax year; and
+  - **(c)** the number of taxpayers that the Commissioner has notified and communicated information in relation to, under subclause (5) or (6), but who paid the total relevant amount of reportable unpaid tax in the previous tax year; and
 
   - **(d)** any other matter relating to the Commissioner’s use of this clause that the Commissioner decides it is appropriate to publish, including revoking an approval under subclause (9).
 
@@ -99,10 +99,19 @@
 ## History
 
 - Schedule 7 clause 33: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 33(3)﻿(b): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(3)﻿(c): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(3)﻿(d): amended, on 1 April 2026, by section 213(3)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 7 clause 33(4)﻿(b): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(4)﻿(c): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(4)﻿(d): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(4B): inserted (with effect on 1 October 2025), on 30 March 2026, by section 213(3)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(4C): inserted (with effect on 1 October 2025), on 30 March 2026, by section 213(3)﻿(c) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(7): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(8): amended, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(8)﻿(a): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(8)﻿(c): amended, on 1 April 2026, by section 213(3)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(10)﻿(c): replaced, on 31 March 2026, by section 216 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(12)﻿(a)﻿(i): replaced (with effect on 18 March 2019), on 30 March 2026, by section 213(3)﻿(d) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(12)﻿(a)﻿(ii): repealed (with effect on 18 March 2019), on 30 March 2026, by section 213(3)﻿(e) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

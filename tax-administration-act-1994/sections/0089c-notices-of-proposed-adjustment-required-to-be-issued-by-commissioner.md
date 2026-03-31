@@ -40,7 +40,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(lbaa)** the Commissioner is making an amendment before finalising the account of a qualifying individual under section 22H; or
 
-- **(lba)** the assessment is of a penalty under section 139AAB, 139AB, 139ABB, 139AC, 142H, 142I, 142J, or 142K; or
+- **(lba)** the assessment is of a penalty under section 139AAB, 139AB, 139ABB, 139AC, 142H, 142I, 142J, 142K, 142L, or 142M; or
 
 - **(lbab)**
 
@@ -68,6 +68,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(l): replaced, on 1 April 2019, by section 51 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by section 211 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): replaced, on 29 March 2024, by section 143(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 89C(lba): amended, on 1 April 2026, by section 176(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 89C(lba): amended, on 1 January 2025, by section 143(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 89C(lbab): repealed, on 29 March 2024, by section 143(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 89C(lb): inserted, on 29 August 2011, by section 166 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

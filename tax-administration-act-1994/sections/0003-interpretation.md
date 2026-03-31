@@ -162,6 +162,13 @@
 
   **business group amnesty** means an amnesty declared by the Commissioner under section 226B
 
+  **CARF document** means *International Standards for Automatic Exchange of Information in Tax Matters:
+  Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard*, as amended from time to time, which is a standard—
+
+  - **(a)** developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
+
+  - **(b)** adopted by the Council for the Organisation for Economic Co-operation and Development
+
   **challenge** means—
 
   - **(a)** to commence proceedings under Part 8A challenging a disputable decision; or
@@ -192,7 +199,7 @@
 
   - **(cbb)** a penalty under section 139AAB, 139AB, 139ABB, or 139AC; or
 
-  - **(cc)** a penalty under section 142H, 142I, 142J, or 142K; or
+  - **(cc)** a penalty under section 142H, 142I, 142J, 142K, 142L, or 142M; or
 
   - **(cd)** a penalty under section 141EE; or
 
@@ -281,6 +288,8 @@
   - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
 
   - **(c)** contained in Part IIB of the CRS publication
+
+  **crypto-asset reporting framework** means Part I of the CARF document, as amended from time to time
 
   **CSP terms** is defined in section 7AAB(9)
 
@@ -535,7 +544,9 @@
 
   - **(a)** in section 6, includes any department or Crown entity (as those terms are defined in the Public Finance Act 1989) and any public authority (as defined in the Income Tax Act 2007):
 
-  - **(b)** is defined in schedule 7, part C, subpart 1, clause 23B(6) for the purposes of that clause
+  - **(b)** is defined in schedule 7, part C, subpart 1, clause 23B(6) for the purposes of that clause:
+
+  - **(c)** is defined in section 18HB for the purposes of that section
 
   **government screen production payment** means a payment that—
 
@@ -675,10 +686,6 @@
 
   **New Zealand superannuation qualification age** means the age at which a person becomes entitled to receive New Zealand superannuation under the New Zealand Superannuation and Retirement Income Act 2001
 
-  **nil value distribution** is defined in section 59BA(7) for the purposes of that section
-
-  **nil value settlement** is defined in section 59BA(7) for the purposes of that section
-
   **nominated person** means a person who—
 
   - **(a)** is nominated under section 124F by another person to act on their behalf in relation to—
@@ -690,10 +697,6 @@
   - **(b)** is treated by the Commissioner as a nominated person; and
 
   - **(c)** does not later have their status as a nominated person disallowed by the Commissioner
-
-  **non-cash distribution** is defined in section 59BA(7) for the purposes of that section
-
-  **non-cash settlement** is defined in section 59BA(7) for the purposes of that section
 
   **non-filing taxpayer**, for a person and a tax year, means—
 
@@ -765,7 +768,7 @@
 
   **parental leave** is defined in schedule 7, part C, subpart 2, clause 46(2) for the purposes of that clause
 
-  **passive income**, in the application of the CRS applied standard to a person or entity for a period, means an amount that is not income from a transaction entered into in the ordinary course of the business of a dealer in financial assets and that is—
+  **passive income**, in the application of the CRS applied standard to a person or entity for a period, means an amount that is not income from a transaction entered into in the ordinary course of the business of a dealer in financial assets, including relevant crypto-assets, and that is—
 
   - **(a)** a dividend:
 
@@ -775,11 +778,13 @@
 
   - **(d)** rent or a royalty, other than rent or a royalty derived in the active conduct of a business conducted, partly or wholly, by employees of the person or entity:
 
+  - **(db)** income derived from relevant crypto-assets:
+
   - **(e)** an annuity:
 
-  - **(f)** for financial assets that give rise to amounts included under paragraphs (a) to (e), the amount by which gains from the sales or exchanges of the financial assets in the period exceed losses from the sales or exchanges:
+  - **(f)** for financial assets, including relevant crypto-assets, that give rise to amounts included under paragraphs (a) to (e), the amount by which gains from the sales or exchanges of the financial assets in the period exceed losses from the sales or exchanges:
 
-  - **(g)** the amount by which gains from the transactions in financial assets in the period exceed losses from the transactions:
+  - **(g)** the amount by which gains from the transactions in financial assets, including relevant crypto-assets, in the period exceed losses from the transactions:
 
   - **(h)** the amount by which gains from the foreign currency transactions in the period exceed losses from the transactions:
 
@@ -807,7 +812,11 @@
 
   **permitted disclosure** is defined in section 16C(5) for the purposes of subpart 3A and schedule 7
 
-  **personal information** is defined in schedule 7, part C, subpart 2, clause 45(7) for the purposes of that clause
+  **personal information—**
+
+  - **(a)** is defined in schedule 7, part A, clause 6 for the purposes of that clause:
+
+  - **(b)** is defined in schedule 7, part C, subpart 2, clause 45(7) for the purposes of that clause
 
   **petroleum mining operations**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -1283,6 +1292,8 @@
 
   under the tax law
 
+  **updated information** is defined in schedule 7, part A, clause 6 for the purposes of that clause
+
   **victim** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
 
   **workplace legislation** means—
@@ -1378,6 +1389,7 @@
 - Section 3(1) *business group amnesty*: inserted, on 19 December 2007, by section 188(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *cardholder*: repealed, on 31 August 2017, by section 299(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *cardholder information*: repealed, on 31 August 2017, by section 299(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *CARF document*: inserted, on 1 April 2026, by section 150(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *certificate of exemption*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *challenge*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(6) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *challenge* paragraph (ab): inserted, on 29 August 2011, by section 142(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -1389,6 +1401,7 @@
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *civil penalty* paragraph (cbb): replaced, on 1 January 2025, by section 129(3) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *civil penalty* paragraph (cc): amended, on 1 April 2026, by section 150(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by section 129(5) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by section 129(4) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) *civil penalty* paragraph (cd): inserted, on 30 March 2022, by section 180(2) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -1421,10 +1434,11 @@
 - Section 3(1) *cost of living payments scheme*: inserted, on 25 May 2022, by section 4(2) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 3(1) *COVID-19 resurgence support payments scheme*: inserted, on 18 February 2021, by section 4(2) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) *COVID-19 support payments scheme*: inserted, on 25 November 2021, by section 4(2) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 3(1) *credit report*: replaced, on 18 March 2019, by section 5(15) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *CRS applied standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *CRS publication*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *CRS standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) *credit report*: replaced, on 18 March 2019, by section 5(15) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *crypto-asset reporting framework*: inserted, on 1 April 2026, by section 150(10) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *CSP terms*: inserted, on 25 November 2021, by section 4(3) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) *current year*: inserted, on 1 April 2025, by section 150(11) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *date interest starts*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1525,6 +1539,7 @@
 - Section 3(1) *gift-exempt body* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *gift-exempt body* paragraph (b): replaced, on 1 April 2020, by section 261(9) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *government agency*: replaced (with effect on 17 March 2020), on 25 March 2020, by section 32 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 3(1) *government agency* paragraph (c): inserted, on 1 April 2026, by section 179(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *government screen production payment*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 126(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *GST*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(24) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *GST payable*: inserted, on 1 April 2005, by section 88(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -1593,11 +1608,11 @@
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *New Zealand superannuation qualification age*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 144(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *New Zealand tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 3(1) *nil value distribution*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section 3(1) *nil value settlement*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *nil value distribution*: repealed, on 1 April 2026, by section 179(3) (and see section 179(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 3(1) *nil value settlement*: repealed, on 1 April 2026, by section 179(3) (and see section 179(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *nominated person*: inserted, on 18 March 2019, by section 5(35) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *non-cash distribution*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section 3(1) *non-cash settlement*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 150(18) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *non-cash distribution*: repealed, on 1 April 2026, by section 179(3) (and see section 179(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 3(1) *non-cash settlement*: repealed, on 1 April 2026, by section 179(3) (and see section 179(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *non-exempt person*: repealed, on 1 April 2020, by section 261(12) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *non-filing taxpayer*: inserted, on 1 April 2019, by section 5(36) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *non-qualifying objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(35) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1621,6 +1636,10 @@
 - Section 3(1) *paid*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(39) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *parental leave*: inserted, on 18 March 2019, by section 5(39) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *passive income*: inserted, on 1 July 2017, by section 9(7) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *passive income*: amended, on 1 April 2026, by section 150(19)﻿(a) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *passive income* paragraph (db): inserted, on 1 April 2026, by section 150(19)﻿(b) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *passive income* paragraph (f): amended, on 1 April 2026, by section 150(19)﻿(c) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) *passive income* paragraph (g): amended, on 1 April 2026, by section 150(19)﻿(d) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) *payday*: inserted, on 1 April 2019, by section 261(13) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *PAYE period*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *payment*: amended, on 1 April 2020, by section 261(14) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -1638,7 +1657,7 @@
 - Section 3(1) *person incorrectly assumed to be a taxpayer*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(45) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *person to whom this section applies*: repealed, on 18 March 2019, by section 5(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *person with access to restricted information*: repealed, on 18 March 2019, by section 5(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) *personal information*: inserted, on 18 March 2019, by section 5(42) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *personal information*: replaced, on 1 April 2026, by section 179(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *petroleum mining operations*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *petroleum permit*: replaced (with effect on 1 April 2005), on 2 November 2012, by section 170(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) *petroleum permit*: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 170(3)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1841,6 +1860,7 @@
 - Section 3(1) *unacceptable tax position*: inserted, 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(10) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *underestimation penalty*: repealed, on 23 September 1997 (applying to 1998–99 and subsequent income years), by section 68(6) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *unpaid tax*: inserted, on 26 July 1996 (applying on and from 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(65) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *updated information*: inserted, on 1 April 2026, by section 179(8) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) *victim*: inserted, on 18 March 2019, by section 5(67) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *withdrawal tax*: repealed, on 2 June 2016, by section 76(13) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *workplace legislation*: inserted, on 18 March 2019, by section 5(68) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

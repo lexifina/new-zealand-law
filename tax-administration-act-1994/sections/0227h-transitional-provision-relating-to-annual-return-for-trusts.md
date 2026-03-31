@@ -1,7 +1,7 @@
 # Section 227H: Transitional provision relating to annual return for trusts
 
-A variation under section 59BA(5) is a disallowable instrument if the variation is made in the period from the date on which the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 receives the Royal assent to the date on which Part 3 of the Legislation Act 2019 comes into force.
+*[repealed]*
 
 ## History
 
-- Section 227H: inserted, on 30 March 2021, by section 177 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 227H: repealed, on 1 April 2026, by section 211(1) (and see section 211(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

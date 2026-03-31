@@ -20,6 +20,8 @@
 
   - **(h)** a public unit trust that pays an amount that is treated as a taxable dividend on a withdrawal from the trust, *see* section 25L:
 
+  - **(hb)** a transfer scheme that pays a foreign superannuation withdrawal, *see* section 25LB:
+
   - **(i)** an emigrating company that is treated under section FL 2 or FL 3 of the Income Tax Act 2007 as paying a dividend to shareholders, *see* section 25M:
 
   - **(ib)** a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* section 25MB:
@@ -48,6 +50,7 @@
 - Section 25E(1) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25E(1)﻿(f): amended (with effect on 1 April 2020), on 30 March 2021, by section 154(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25E(1)﻿(g): repealed (with effect on 1 April 2020), on 30 March 2021, by section 154(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25E(1)﻿(hb): inserted, on 1 April 2026, by section 157 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 25E(1)﻿(i): amended (with effect on 30 August 2022), on 31 March 2023, by section 170 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 25E(1)﻿(ib): inserted, on 1 April 2020, by section 200(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 25E(2) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

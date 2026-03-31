@@ -46,6 +46,10 @@
 
 - **(4)** For the purposes of subsection (2), a custodial institution that pays on or transfers an amount of investment income to an end investor is treated as a payer.
 
+### Transfer schemes
+
+- **(5)** For the purposes of subsection (2), a transfer scheme is treated as the payer of a foreign superannuation withdrawal.
+
 ## History
 
 - Section 25B: inserted, on 1 April 2020, by section 287 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -54,3 +58,5 @@
 - Section 25B(3) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25B(4) heading: inserted, on 1 April 2020, by section 199 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 25B(4): inserted, on 1 April 2020, by section 199 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25B(5) heading: inserted, on 1 April 2026, by section 155 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 25B(5): inserted, on 1 April 2026, by section 155 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

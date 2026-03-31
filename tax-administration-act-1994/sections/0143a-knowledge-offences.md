@@ -58,6 +58,8 @@
 
   - **(g)** an amount of RSCT withheld:
 
+  - **(gb)** an amount of TSWT withheld:
+
   - **(h)** amounts of compulsory employer contributions that must be paid under Part 3, subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act.
 
 - **(6)**
@@ -114,5 +116,6 @@
 - Section 143A(5)﻿(e): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)﻿(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(g): replaced, on 1 April 2008, by section 262(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 143A(5)﻿(gb): inserted, on 1 April 2026, by section 190 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 143A(5)﻿(h): inserted, on 1 April 2009, by section 21 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 143A(6): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 687(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

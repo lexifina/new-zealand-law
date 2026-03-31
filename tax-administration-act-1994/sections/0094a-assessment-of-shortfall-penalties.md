@@ -1,6 +1,6 @@
 # Section 94A: Assessment of shortfall penalties
 
-- **(1)** The Commissioner may make or amend an assessment of a civil penalty other than under section 139AAB, 139AB, 139ABB, 139AC, 142H, 142I, 142J, or 142K in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
+- **(1)** The Commissioner may make or amend an assessment of a civil penalty other than under section 139AAB, 139AB, 139ABB, 139AC, 142H, 142I, 142J, 142K, 142L, or 142M in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
 
 - **(2)** The Commissioner must assess a shortfall penalty in the same way as the tax to which it relates, but separately from the tax.
   However, this subsection does not apply to a penalty under section 141ED.
@@ -14,6 +14,7 @@
 ## History
 
 - Section 94A: inserted, on 26 July 1996, by section 17 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 94A(1): amended, on 1 April 2026, by section 178 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 94A(1): amended, on 1 January 2025, by section 147(2) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 94A(1): amended, on 29 March 2024, by section 147(1) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 94A(1): amended, on 1 July 2017, by section 15 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

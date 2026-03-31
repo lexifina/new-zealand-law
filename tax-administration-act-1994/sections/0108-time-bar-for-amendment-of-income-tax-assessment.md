@@ -22,6 +22,8 @@
 
     - **(ii)** provides a statement in relation to approved issuer levy payable under section 86K of the Stamp and Cheque Duties Act 1971 for a period which, for the purposes of this section, is treated as the making of an assessment of the levy by the taxpayer:
 
+    - **(iib)** provides a return under section 57C in relation to an amount of TSWT withheld for a period which, for the purposes of this section, is treated as the making of an assessment of the amount of TSWT by the taxpayer:
+
     - **(iii)** makes an application for a refund made under section 41A in relation to a tax credit for a charitable or other public benefit gift; and
 
   - **(b)** 4 years have passed from the end of the period in which the taxpayer provided the return or statement, or made the application, as applicable.
@@ -73,6 +75,7 @@
 - Section 108(1C)﻿(a)﻿(ib): inserted, on 30 March 2022, by section 201 of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 108(1C)﻿(a)﻿(ii): amended, on 1 April 2019, by section 72(2)﻿(c)﻿(i) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1C)﻿(a)﻿(ii): amended, on 1 April 2019, by section 72(2)﻿(c)﻿(ii) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 108(1C)﻿(a)﻿(iib): inserted, on 1 April 2026, by section 181(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 108(1C)﻿(a)﻿(iii): inserted, on 1 April 2019, by section 72(2)﻿(d) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1C)﻿(b): amended, on 1 April 2019, by section 72(2)﻿(e) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by section 335 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -38,7 +38,9 @@
 
     - **(iv)** a benefit under an employee share scheme described in schedule 4, table 1, rows 4 and 7:
 
-    - **(v)** attributed PIE income; and
+    - **(v)** attributed PIE income:
+
+    - **(vi)** an assessable withdrawal amount for which the individual has not chosen to have a transfer scheme pay an amount of TSWT under subpart RI of the Income Tax Act 2007; and
 
   - **(b)** for which the person paying the amount has been provided the individual’s tax file number, however this requirement does not apply if the amount is income derived jointly with another person and the Commissioner is able to allocate an amount to the individual for the income year; and
 
@@ -46,7 +48,13 @@
 
     - **(i)** for the items referred to in paragraph (a)﻿(i) to (iv), 31 May in the next tax year:
 
-    - **(ii)** for the item referred to in paragraph (a)﻿(v), the date referred to in section 25K.
+    - **(ii)** for the item referred to in paragraph (a)﻿(v), the date referred to in section 25K:
+
+    - **(iii)** for the item referred to in paragraph (a)﻿(vi), the date referred to in section 25LB.
+
+### Reportable income: assessable withdrawal amounts
+
+- **(3B)** For the purposes of subsection (3)﻿(b), a transfer scheme is treated as the person paying an assessable withdrawal amount.
 
 ### Meaning of other income
 
@@ -79,6 +87,10 @@
 - Section 22D(3)﻿(a)﻿(iiid): inserted (with effect on 1 April 2021), on 30 March 2022, by section 188(1) (and see section 188(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 22D(3)﻿(a)﻿(iv): amended, on 1 April 2020, by section 197(2) (and see section 197(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22D(3)﻿(a)﻿(v): inserted, on 1 April 2020, by section 197(3) (and see section 197(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(3)﻿(a)﻿(vi): inserted, on 1 April 2026, by section 154(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 22D(3)﻿(c): replaced, on 1 April 2020, by section 197(4) (and see section 197(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(3)﻿(c)﻿(iii): inserted, on 1 April 2026, by section 154(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 22D(3B) heading: inserted, on 1 April 2026, by section 154(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 22D(3B): inserted, on 1 April 2026, by section 154(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 22D(5): amended, on 1 April 2020, by section 197(6) (and see section 197(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22D(5): amended, on 23 March 2020, by section 197(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

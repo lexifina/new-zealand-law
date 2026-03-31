@@ -29,7 +29,7 @@ Tax Administration (Extension of Application Deadline for Research and Developme
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43):
 Part 10
 
-Taxation (Budget Measures) Act 2025 (2025 No 26): section 28
+Taxation (Budget Measures) Act 2025 (2025 No 26): sections 28–30
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9):
 Part 3

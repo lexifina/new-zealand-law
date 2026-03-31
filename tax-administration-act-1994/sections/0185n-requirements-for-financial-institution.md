@@ -32,7 +32,9 @@
 
   - **(a)** 30 June 2018, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account and a high value account:
 
-  - **(b)** 30 June 2019, if the financial account is identified before that date as being a reportable account that is a pre-existing entity account or that is a pre-existing individual account and a lower value account.
+  - **(b)** 30 June 2019, if the financial account is identified before that date as being a reportable account that is a pre-existing entity account or that is a pre-existing individual account and a lower value account:
+
+  - **(c)** 30 June 2027, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account or pre-existing entity account solely by virtue of the amendments to the Common Reporting Standard.
 
 - **(8)** For the purposes of this section, a financial account is not an undocumented account except in a situation described in Section III, subparagraph B(5) or C(5)﻿(c) of the CRS applied standard.
 
@@ -42,7 +44,7 @@
 
 - **(11)** A financial institution that makes the election referred to in subsection (10) must comply with the chosen reporting requirements in each report for a reporting period.
 
-- **(12)** A financial institution that chooses to review pre-existing entity accounts, whether all such accounts or a clearly identified group of such accounts, must complete the review by the date given in Section V, subparagraph D(1) of the CRS applied standard for completion of the review of pre-existing entity accounts with the specified aggregate account balance or value.
+- **(12)** A financial institution that chooses to review pre-existing entity accounts, whether all such accounts or a clearly identified group of such accounts, must complete the review by the date given in Section V, subparagraph E(1) of the CRS applied standard for completion of the review of pre-existing entity accounts with the specified aggregate account balance or value.
 
 - **(13)** A financial institution that chooses to treat a discretionary beneficiary of a trust as not being a controlling person for the trust until the beneficiary receives a distribution must have reasonable safeguards and procedures for identifying when a distribution is made to the beneficiary.
 
@@ -57,3 +59,5 @@
 ## History
 
 - Section 185N: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185N(7)﻿(c): inserted, on 1 April 2026, by section 194(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 185N(12): amended, on 1 April 2026, by section 194(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

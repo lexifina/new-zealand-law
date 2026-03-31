@@ -14,9 +14,9 @@
 
 - **(5)** If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Ministry of Justice all or any of the following information that is held by the Commissioner in relation to the fines defaulter:
 
-  - **(a)** the last known address of the fines defaulter; and
+  - **(a)** the last known contact details of the fines defaulter, including postal and email addresses, telephone number, and any other information that may be used to contact the fines defaulter; and
 
-  - **(b)** the last known telephone number of the fines defaulter; and
+  - **(b)**
 
   - **(c)** the name of the last known employer of the fines defaulter; and
 
@@ -63,4 +63,6 @@
 ## History
 
 - Schedule 7 clause 43: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 43(5)﻿(a): replaced, on 1 April 2026, by section 213(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 43(5)﻿(b): repealed, on 1 April 2026, by section 213(6) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 43(6A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

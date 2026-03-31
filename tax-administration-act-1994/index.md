@@ -182,6 +182,7 @@
 - [Section 18F: Regulations for information-sharing for public services purposes](sections/0018f-regulations-for-information-sharing-for-public-services-purposes.md)
 - [Section 18G: Disclosures to persons and their representatives](sections/0018g-disclosures-to-persons-and-their-representatives.md)
 - [Section 18H: Disclosures to other agencies for certain specified purposes](sections/0018h-disclosures-to-other-agencies-for-certain-specified-purposes.md)
+- [Section 18HB: Regular disclosure to government agency](sections/0018hb-regular-disclosure-to-government-agency.md)
 - [Section 18I: Disclosures for international purposes](sections/0018i-disclosures-for-international-purposes.md)
 - [Section 18J: Disclosures for risk of harm purposes](sections/0018j-disclosures-for-risk-of-harm-purposes.md)
 - [Section 18K: Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc](sections/0018k-commissioner-to-notify-minister-where-funds-of-gift-exempt-body-applie.md)
@@ -321,6 +322,7 @@
 - [Section 25J: Information on attributed PIE income](sections/0025j-information-on-attributed-pie-income.md)
 - [Section 25K: Information on attributed PIE income: locked-in funds](sections/0025k-information-on-attributed-pie-income-locked-in-funds.md) *(repealed)*
 - [Section 25L: Information from public unit trusts](sections/0025l-information-from-public-unit-trusts.md)
+- [Section 25LB: Information on foreign superannuation withdrawals](sections/0025lb-information-on-foreign-superannuation-withdrawals.md)
 - [Section 25M: Information from emigrating companies](sections/0025m-information-from-emigrating-companies.md)
 - [Section 25MB: Information from custodial institutions](sections/0025mb-information-from-custodial-institutions.md)
 - [Section 25N: Information from payers with no withholding obligation](sections/0025n-information-from-payers-with-no-withholding-obligation.md)
@@ -361,6 +363,7 @@
 - [Section 31: Maori authority to give notice of amounts distributed](sections/0031-maori-authority-to-give-notice-of-amounts-distributed.md)
 - [Section 31B: Notification requirements for PIEs](sections/0031b-notification-requirements-for-pies.md)
 - [Section 31C: Notification requirements for multi-rate PIEs](sections/0031c-notification-requirements-for-multi-rate-pies.md)
+- [Section 31D: Notification requirements for foreign superannuation withdrawals](sections/0031d-notification-requirements-for-foreign-superannuation-withdrawals.md)
 - [Section 32: Records of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0032-records-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 32A: Records to be provided by employer who contributes to superannuation fund](sections/0032a-records-to-be-provided-by-employer-who-contributes-to-superannuation-f.md)
 - [Section 32B: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2007](sections/0032b-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md) *(repealed)*
@@ -485,10 +488,11 @@
 - [Section 56B: Certain information required in returns](sections/0056b-certain-information-required-in-returns.md)
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
 - [Section 57B: Requirements for multi-rate PIEs](sections/0057b-requirements-for-multi-rate-pies.md)
+- [Section 57C: Return by transfer scheme withholding TSWT](sections/0057c-return-by-transfer-scheme-withholding-tswt.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
-- [Section 59BA: Annual return for trusts](sections/0059ba-annual-return-for-trusts.md)
-- [Section 59BAB: Commissioner may require trust information for period after 2013–14 income year](sections/0059bab-commissioner-may-require-trust-information-for-period-after-201314-inc.md)
+- [Section 59BA: Annual return for trusts](sections/0059ba-annual-return-for-trusts.md) *(repealed)*
+- [Section 59BAB: Commissioner may require trust information for period after 2013–14 income year](sections/0059bab-commissioner-may-require-trust-information-for-period-after-201314-inc.md) *(repealed)*
 - [Section 59B: Foreign exemption trust: registration and disclosure](sections/0059b-foreign-exemption-trust-registration-and-disclosure.md)
 - [Section 59C: Time limits for registration and disclosure of changes](sections/0059c-time-limits-for-registration-and-disclosure-of-changes.md)
 - [Section 59D: Annual return for foreign exemption trust](sections/0059d-annual-return-for-foreign-exemption-trust.md)
@@ -892,6 +896,7 @@
 - [Section 94BD: Assessment of penalty for trustee failing to register, or provide information for, foreign exemption trust](sections/0094bd-assessment-of-penalty-for-trustee-failing-to-register-or-provide-infor.md)
 - [Section 94C: Assessment of penalties under sections 142H and 142I](sections/0094c-assessment-of-penalties-under-sections-142h-and-142i.md)
 - [Section 94D: Assessment of penalties related to requirements under model rules](sections/0094d-assessment-of-penalties-related-to-requirements-under-model-rules.md)
+- [Section 94E: Assessment of penalties related to crypto-asset reporting framework](sections/0094e-assessment-of-penalties-related-to-crypto-asset-reporting-framework.md)
 - [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md) *(repealed)*
 - [Section 96: Assessment of New Zealand superannuitant surcharge](sections/0096-assessment-of-new-zealand-superannuitant-surcharge.md) *(repealed)*
 - [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
@@ -899,6 +904,7 @@
 - [Section 97C: Assessment of R&D repayment tax](sections/0097c-assessment-of-r-d-repayment-tax.md)
 - [Section 98: Assessment of ESCT](sections/0098-assessment-of-esct.md)
 - [Section 98B: Assessment of retirement scheme contribution withholding tax](sections/0098b-assessment-of-retirement-scheme-contribution-withholding-tax.md)
+- [Section 98C: Assessment of transfer scheme withholding tax](sections/0098c-assessment-of-transfer-scheme-withholding-tax.md)
 - [Section 99: Assessment of RWT](sections/0099-assessment-of-rwt.md)
 - [Section 100: Assessment of NRWT](sections/0100-assessment-of-nrwt.md)
 - [Section 101: Assessment of further income tax](sections/0101-assessment-of-further-income-tax.md)
@@ -1207,6 +1213,8 @@
 - [Section 142I: Failures to meet requirements under Part 11B to provide information, including self-certifications](sections/0142i-failures-to-meet-requirements-under-part-11b-to-provide-information-in.md)
 - [Section 142J: When reporting requirements for operators under model rules for digital platforms not met](sections/0142j-when-reporting-requirements-for-operators-under-model-rules-for-digita.md)
 - [Section 142K: When reporting requirements for sellers operating on digital platforms not met](sections/0142k-when-reporting-requirements-for-sellers-operating-on-digital-platforms.md)
+- [Section 142L: Non-compliance with crypto-asset reporting framework: reporting crypto-asset service providers](sections/0142l-non-compliance-with-crypto-asset-reporting-framework-reporting-crypto.md)
+- [Section 142M: Non-compliance with crypto-asset reporting framework: crypto-asset users](sections/0142m-non-compliance-with-crypto-asset-reporting-framework-crypto-asset-user.md)
 
 *Criminal penalties*
 
@@ -1389,6 +1397,8 @@
 
 > Heading: inserted, on 1 January 2024, by section 211 of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
+> Heading: inserted, on 1 April 2026, by section 196 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 - [Section 185E: Purpose](sections/0185e-purpose.md)
 
 *FATCA agreement*
@@ -1417,6 +1427,10 @@
 
 - [Section 185S: Requirements for reporting platform operators and sellers: model reporting standard](sections/0185s-requirements-for-reporting-platform-operators-and-sellers-model-report.md)
 - [Section 185T: Implementation of and requirements for extended model reporting standard for digital platforms](sections/0185t-implementation-of-and-requirements-for-extended-model-reporting-standa.md)
+
+*Crypto-asset reporting framework*
+
+- [Section 185U: Requirements for reporting crypto-asset service providers and crypto-asset users](sections/0185u-requirements-for-reporting-crypto-asset-service-providers-and-crypto-a.md)
 
 ### Part 12: Offences and penalties
 
@@ -1502,7 +1516,7 @@
 - [Section 226B: Business group amnesties](sections/0226b-business-group-amnesties.md)
 - [Section 226C: Secure credit or debit card payments and fees](sections/0226c-secure-credit-or-debit-card-payments-and-fees.md)
 - [Section 226D: Reportable jurisdictions for CRS standard and Part 11B](sections/0226d-reportable-jurisdictions-for-crs-standard-and-part-11b.md)
-- [Section 226E: Application of changes to CRS standard](sections/0226e-application-of-changes-to-crs-standard.md)
+- [Section 226E: Application of changes to CRS standard and crypto-asset reporting framework](sections/0226e-application-of-changes-to-crs-standard-and-crypto-asset-reporting-fram.md)
 - [Section 226F: Application of changes to model reporting standards for digital platforms](sections/0226f-application-of-changes-to-model-reporting-standards-for-digital-platfo.md)
 - [Section 226G: Application of changes to commentary or guidance relating to global anti-base erosion model rules](sections/0226g-application-of-changes-to-commentary-or-guidance-relating-to-global-an.md)
 - [Section 226H: Notification requirements relating to tax relief for emergencies: affected property](sections/0226h-notification-requirements-relating-to-tax-relief-for-emergencies-affec.md)
@@ -1518,7 +1532,7 @@
 - [Section 227EB: Transitional provisions: publication requirements related to RWT-exempt status and certain exemption certificates](sections/0227eb-transitional-provisions-publication-requirements-related-to-rwt-exempt.md)
 - [Section 227F: Transitional provisions related to information disclosures](sections/0227f-transitional-provisions-related-to-information-disclosures.md)
 - [Section 227G: Transitional provision related to individuals’ income information](sections/0227g-transitional-provision-related-to-individuals-income-information.md)
-- [Section 227H: Transitional provision relating to annual return for trusts](sections/0227h-transitional-provision-relating-to-annual-return-for-trusts.md)
+- [Section 227H: Transitional provision relating to annual return for trusts](sections/0227h-transitional-provision-relating-to-annual-return-for-trusts.md) *(repealed)*
 - [Section 227I: Transitional provision relating to interest rates](sections/0227i-transitional-provision-relating-to-interest-rates.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
