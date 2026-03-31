@@ -176,6 +176,14 @@
 
   - **(b)** 5% of the total consideration for all their taxable and exempt supplies for the adjustment period.
 
+- **(3DB)** If a flow-through joint venture makes both taxable and exempt supplies, the method of apportionment applied by each member when claiming an input tax deduction on an acquisition of goods or services must be—
+
+  - **(a)** the same method for all members; and
+
+  - **(b)** agreed in writing between the members; and
+
+  - **(c)** fair and reasonable.
+
 - **(3E)** A registered person who principally makes supplies of financial services may choose to use a fair and reasonable method of apportionment, as agreed with the Commissioner, in relation to the supply for an apportionment on acquisition.
   For this purpose, the person may include a group of companies.
 
@@ -203,7 +211,7 @@
 
   - **(b)** **percentage intended use** has the meaning set out in section 21G(1)﻿(b).
 
-- **(3J)** For a supply to which section 11(1)﻿(m) or (mb) applies, the recipient must,—
+- **(3J)** For a supply to which section 11(1)﻿(m), (mb), (mc), or (md) applies, the recipient must,—
 
   - **(a)** on acquisition,—
 
@@ -306,8 +314,8 @@
 
   - **(e)** in the case of a registered person who has chosen under section 19DB(3) to account for output tax on a supply of listed services made through an electronic marketplace, the taxable period in which the person chooses to account for the tax which may be no later than the taxable period that includes the date that is 7 days after the performance of the services is completed.
 
-- **(4B)** A person who is treated under section 5(23B) as a supplier of goods under section 11(1)﻿(mb) is denied a deduction under subsection (3) in relation to the supply.
-  However, this subsection does not apply to a person required to account for tax under section 5(23B) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
+- **(4B)** A person who is treated under section 5(23B), (23D), or (23F) as a supplier of goods or services under section 11(1)﻿(mb), (mc), or (md) is denied a deduction under subsection (3) in relation to the supply.
+  However, this subsection does not apply to a person who is required to account for tax under section 5(23B), (23D), or (23F) who is either a registered person or later becomes a registered person and uses the relevant goods or services for making taxable supplies.
 
 - **(4C)** For a supply of distantly taxable goods by a non-resident to which section 8(3)﻿(ab) applies or a supply of remote services to which section 8(3)﻿(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained taxable supply information under section 19K(8) or (9).
 
@@ -409,6 +417,7 @@
 - Section 20(3CH): inserted, on 1 April 2023, by section 137(10) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3D): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3D): amended, on 30 March 2017, by section 356(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 20(3DB): inserted, on 1 April 2026, by section 161(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(3E): replaced, on 1 April 2023, by section 137(11) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3EB): replaced, on 1 April 2023, by section 137(12) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3F): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -417,6 +426,7 @@
 - Section 20(3H): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3I): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3J): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3J): amended, on 1 April 2026, by section 161(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(3J): amended, on 30 March 2022, by section 21(6) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3J)﻿(a)﻿(iii): replaced, on 30 March 2022, by section 21(7) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3J)﻿(a)﻿(iv): replaced, on 1 April 2023, by section 137(13) (and see section 137(30) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -452,9 +462,7 @@
 - Section 20(4)﻿(c): amended, on 30 March 2017, by section 356(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(4)﻿(d): inserted, on 1 April 2023, by section 137(25) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(4)﻿(e): inserted (with effect on 1 April 2024), on 29 March 2025, by section 221(7) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(4B): amended, on 1 April 2023, by section 137(26) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 20(4B): replaced, on 1 April 2026, by section 161(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(4C): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(4C): amended (with effect on 1 April 2023), on 29 March 2025, by section 221(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(4C): amended, on 1 April 2023, by section 21(9) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

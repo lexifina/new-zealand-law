@@ -92,6 +92,20 @@
 
     - **(ii)** that is not a supply of land intended to be used as a principal place of residence of the recipient of the supply or a person associated with them under section 2A(1)﻿(c); or
 
+  - **(mc)** the supply of goods and services by an unincorporated body, if the supply is—
+
+    - **(i)** to a registered person who acquires the goods and services with the intention of using them for making taxable supplies; and
+
+    - **(ii)** made under section 57(2)﻿(db); or
+
+  - **(md)** the supply of an interest in joint venture property by a member of a flow-through joint venture to a new or existing member if, at the time of supply,—
+
+    - **(i)** both the supplier and the recipient are registered persons; and
+
+    - **(ii)** the recipient acquires the interest with the intention of using it for making taxable supplies; and
+
+    - **(iii)** the supply does not consist wholly or partly of land; or
+
   - **(n)** the supply of new fine metal, being the first supply of the new fine metal after its refining, by the refiner to a dealer in fine metal, for the purpose of supplying the fine metal for use as an investment item; or
 
   - **(o)** the goods are supplied to or by the Crown as consideration for a supply—
@@ -240,6 +254,8 @@
 - Section 11(1)﻿(l)﻿(iv): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(m)﻿(i): replaced, on 2 June 2016, by section 185(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)﻿(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(1)﻿(mc): inserted, on 1 April 2026 (and see section 154(3) for application), by section 154(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 11(1)﻿(md): inserted, on 1 April 2026 (and see section 154(3) for application), by section 154(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 11(1)﻿(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)﻿(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)﻿(o)﻿(ii): amended, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

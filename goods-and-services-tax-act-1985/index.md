@@ -193,6 +193,7 @@
 - [Section 56: Branches and divisions](sections/0056-branches-and-divisions.md)
 - [Section 56B: Branches and divisions in relation to certain imported goods and services](sections/0056b-branches-and-divisions-in-relation-to-certain-imported-goods-and-servi.md)
 - [Section 57: Unincorporated bodies](sections/0057-unincorporated-bodies.md)
+- [Section 57B: Flow-through joint ventures](sections/0057b-flow-through-joint-ventures.md)
 - [Section 58: Personal representative, liquidator, receiver, etc](sections/0058-personal-representative-liquidator-receiver-etc.md)
 - [Section 59: Liability of agent of absentee principal for returns and tax](sections/0059-liability-of-agent-of-absentee-principal-for-returns-and-tax.md)
 - [Section 60: Agents and auctioneers](sections/0060-agents-and-auctioneers.md)
@@ -241,6 +242,7 @@
 - [Section 78D: Liability to pay past tax, etc, not affected by alteration in the law](sections/0078d-liability-to-pay-past-tax-etc-not-affected-by-alteration-in-the-law.md)
 - [Section 78E: Alteration of agreed price in relation to supply mistakenly believed to be of a going concern](sections/0078e-alteration-of-agreed-price-in-relation-to-supply-mistakenly-believed-t.md)
 - [Section 78F: Liability in relation to supplies of land](sections/0078f-liability-in-relation-to-supplies-of-land.md)
+- [Section 78FB: Liability for supplies between members of flow-through joint ventures](sections/0078fb-liability-for-supplies-between-members-of-flow-through-joint-ventures.md)
 - [Section 78G: Railways vesting: zero-rating and timing of tax calculations and documents](sections/0078g-railways-vesting-zero-rating-and-timing-of-tax-calculations-and-docume.md) *(repealed)*
 - [Section 78H: Land in Waitara vested in Te Kōwhatu Tū Moana to be zero-rated](sections/0078h-land-in-waitara-vested-in-te-kowhatu-tu-moana-to-be-zero-rated.md)
 - [Section 78I: Support package payment made by water services entity to be zero-rated](sections/0078i-support-package-payment-made-by-water-services-entity-to-be-zero-rated.md) *(repealed)*
@@ -266,6 +268,9 @@
 - [Section 89: COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](sections/0089-covid-19-related-payments-made-before-commencement-of-goods-and-servic.md) *(repealed)*
 - [Section 90: Transitional regulation-making power: legislative charges](sections/0090-transitional-regulation-making-power-legislative-charges.md)
 - [Section 91: Certain private goods removed from tax base before 1 April 2025](sections/0091-certain-private-goods-removed-from-tax-base-before-1-april-2025.md)
+- [Section 92: Unincorporated bodies electing to become flow-through joint ventures](sections/0092-unincorporated-bodies-electing-to-become-flow-through-joint-ventures.md)
+- [Section 93: Joint ventures applying flow-through treatment before 1 April 2026](sections/0093-joint-ventures-applying-flow-through-treatment-before-1-april-2026.md)
+- [Section 94: Transitional rule to become flow-through joint venture before 1 April 2027](sections/0094-transitional-rule-to-become-flow-through-joint-venture-before-1-april.md)
 
 ### Schedules
 

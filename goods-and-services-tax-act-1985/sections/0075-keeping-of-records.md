@@ -32,6 +32,16 @@
 
   - **(d)** the consideration for the supply.
 
+- **(3BB)** For the purposes of section 11(1)﻿(md), the supplier must maintain sufficient records to enable the following particulars in relation to the supply to be ascertained at the time of supply:
+
+  - **(a)** the name and contact details of the recipient; and
+
+  - **(b)** the registration number of the recipient; and
+
+  - **(c)** a description of the goods and services; and
+
+  - **(d)** the consideration for the supply.
+
 - **(3C)** Subsections (3D) and (3E) apply when a supply that wholly or partly consists of land is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal.
 
 - **(3D)** The requirements of subsection (3B)﻿(a) and (b) are met if the supplier maintains sufficient records to enable the particulars of the name, and address, and registration number or tax file number, as applicable of the agent to be ascertained.
@@ -96,6 +106,7 @@
 - Section 75(3BA): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(3BA)﻿(a): amended, on 26 June 2019, by section 40(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 21(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 75(3BB): inserted, on 1 April 2026, by section 172 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 75(3B)﻿(c): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3C): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3D): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

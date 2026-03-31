@@ -84,7 +84,7 @@
 
   **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, Part 4 of the Accident Compensation Act 2001 (which relates to entitlements arising from fatal injuries)
 
-  **participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007); but does not include an equity security, a debt security, money, or a cheque
+  **participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007); but does not include an equity security, a debt security, money, a cheque, or an interest in a flow-through joint venture
 
   **retirement scheme** has the meaning given in section 6(1) of the Financial Markets Conduct Act 2013.
 
@@ -132,6 +132,7 @@
 - Section 3(2) *life insurance contract*: substituted, on 8 September 1999 (applying on and after 1 April 1999), by section 78(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 3(2) *life insurance contract*: amended (with effect on 1 April 2002), on 30 June 2014, by section 186 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(2) *life insurance contract*: amended, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 3(2) *participatory security*: amended, on 1 April 2026, by section 150 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(2) *participatory security*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) *retirement scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) *superannuation scheme*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

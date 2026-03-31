@@ -36,7 +36,9 @@
 
   - **(d)** a partnership and a partner in the partnership:
 
-  - **(db)** a joint venture and a member of the joint venture:
+  - **(db)** an ordinary joint venture and a member of the ordinary joint venture:
+
+  - **(dc)** 2 members of an ordinary joint venture or of a flow-through joint venture when they transact in their capacity as members of the joint venture:
 
   - **(e)**
 
@@ -94,7 +96,7 @@
 
 - **(7)** For the purpose of subsection (1)﻿(g) and (1)﻿(h), **settlor** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
-- **(8)** Subsection (1)﻿(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)﻿(c).
+- **(8)** Subsection (1)﻿(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)﻿(c) or (db).
 
 ## History
 
@@ -103,7 +105,8 @@
 - Section 2A(1)﻿(c): substituted, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(1)﻿(c)﻿(iv): repealed, on 18 December 2006, by section 211(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)﻿(cb): inserted, on 18 December 2006, by section 211(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)﻿(db): inserted (with effect on 30 August 2022), on 31 March 2023, by section 122(1) (and see section 122(2) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2A(1)﻿(db): replaced, on 1 April 2026, by section 149(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 2A(1)﻿(dc): inserted, on 1 April 2026, by section 149(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2A(1)﻿(e): repealed, on 26 June 2019, by section 6(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2A(1)﻿(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)﻿(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 61(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -121,3 +124,4 @@
 - Section 2A(6): amended, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6)﻿(b): substituted, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(8): amended, on 1 April 2026, by section 149(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

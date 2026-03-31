@@ -44,7 +44,7 @@
 
     - **(iii)** the goods were not used for the principal purpose of making taxable supplies; and
 
-    - **(iv)** the goods were not acquired as zero-rated supplies under section 11(1)﻿(m) or (mb), unless the person has chosen to return the nominal GST component as output tax under section 20(3J)﻿(a)﻿(iv).
+    - **(iv)** the goods were not acquired as zero-rated supplies under section 11(1)﻿(m), (mb), (mc), or (md), unless the person has chosen to return the nominal GST component as output tax under section 20(3J)﻿(a)﻿(iv).
 
 - **(4)** Despite subsection (3)﻿(b), (c)﻿(iia), and (c)﻿(iii), if a director, member, or other person referred to in those paragraphs is paid a fee or another amount in relation to their engagement, occupation, or employment in circumstances in which they are required to account for the payment to their employer, the payment is treated as consideration for a supply of services by the employer to the person who made the payment to the director, member, or other person.
 
@@ -73,6 +73,7 @@
 - Section 6(3)﻿(e): inserted (with effect on 1 April 2011), on 31 March 2023, by section 125(1) (and see section 125(3) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(3)﻿(e): amended (with effect on 1 April 2011), on 29 March 2025, by section 207(2) (and see section 207(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 6(3)﻿(e)﻿(i): replaced (with effect on 1 April 2011), on 30 March 2026, by section 152(1) (and see section 152(4) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 6(3)﻿(e)﻿(iv): amended, on 1 April 2026, by section 152(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 6(3)﻿(e)﻿(iv): amended, on 1 April 2023, by section 125(2) (and see section 125(4) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(4): inserted, on 30 June 2014, by section 187(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(4): amended, on 30 March 2025, by section 207(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

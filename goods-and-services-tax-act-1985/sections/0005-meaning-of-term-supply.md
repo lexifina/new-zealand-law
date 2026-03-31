@@ -281,9 +281,9 @@
 
     - **(i)** claimed a deduction under section 20(3) for the goods or services, excluding non-integral deductions; or
 
-    - **(ii)** acquired goods or services that were zero-rated under section 11(1)﻿(mb); or
+    - **(ii)** acquired goods or services that were zero-rated under section 11(1)﻿(m), (mb), (mc), or (md); and
 
-    - **(iii)** acquired goods or services that were zero-rated under section 11(1)﻿(m); and
+    - **(iii)**
 
   - **(b)** disposed of the goods or services or ceased to be a registered person; and
 
@@ -333,6 +333,24 @@
 
 - **(23B)** The recipient of the supply of the goods referred to in subsection (23) is treated as if they were a supplier making, on the date on which the error referred to in subsection (23)﻿(b) is found, a taxable supply of the goods.
 
+- **(23C)** Subsection (23D) applies if—
+
+  - **(a)** section 11(1)﻿(mc) is treated as applying to a taxable supply of goods and services in a return provided by the supplier; and
+
+  - **(b)** after the date on which the supply is made, the recipient or the Commissioner finds that section 11(1)﻿(mc) does not apply.
+
+- **(23D)** The recipient of the supply of the goods and services referred to in subsection (23C) is treated as if they were a supplier making a taxable supply of the goods and services on the date on which the error referred to in subsection (23C)﻿(b) is found.
+
+- **(23E)** Subsection (23F) applies if—
+
+  - **(a)** section 11(1)﻿(md) is treated as applying to a taxable supply of goods and services in a return provided by the supplier; and
+
+  - **(b)** after the date on which the supply is made, the supplier or the Commissioner finds that section 11(1)﻿(md) does not apply; and
+
+  - **(c)** the recipient of the goods and services did not provide the supplier with correct or sufficient information under section 78FB to enable the supplier to determine whether the supply should be zero-rated.
+
+- **(23F)** The recipient of the supply of the goods and services referred to in subsection (23E) is treated as if they were a supplier making a taxable supply of the goods and services on the date on which the error referred to in subsection (23E)﻿(b) is found.
+
 - **(24)** If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of section 11(1)﻿(mb).
 
 - **(24B)** If a registered person claims a deduction in accordance with section 20(3) and (3K) for supplies of goods and services used in the course or furtherance of an activity that is not a taxable activity, and does not make an election under section 20(3KB) in relation to the activity before making a supply of goods and services used in the course or furtherance of the activity, the supply is a taxable supply.
@@ -379,6 +397,8 @@
   - **(c)** the person’s behaviour described in paragraph (a) is a repeated occurrence or the amount of tax on the supply that was not collected by the marketplace operator is substantial.
 
 - **(29)** The amount of a resale royalty retained by the collection agency under section 20 of the Resale Right for Visual Artists Act 2023 is treated as a fee paid by the right holder for the collection agency’s services.
+
+- **(30)** Any supply of goods and services made jointly by members of a flow-through joint venture is treated as being divided into separate supplies made by each of the members.
 
 ## History
 
@@ -495,6 +515,8 @@
 - Section 5(15)﻿(d): inserted, on 1 April 2023, by section 124(8) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): replaced, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16)﻿(a)﻿(i): replaced (with effect on 1 April 2023), on 30 March 2026, by section 151(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(16)﻿(a)﻿(ii): replaced, on 1 April 2026, by section 151(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(16)﻿(a)﻿(iii): repealed, on 1 April 2026, by section 151(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 5(16B): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16C): inserted, on 1 April 2023, by section 124(9) (and see section 124(16) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -505,6 +527,10 @@
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): replaced, on 1 April 2023, by section 124(11) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(23B): inserted, on 1 April 2023, by section 124(11) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(23C): inserted, on 1 April 2026, by section 151(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(23D): inserted, on 1 April 2026, by section 151(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(23E): inserted, on 1 April 2026, by section 151(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(23F): inserted, on 1 April 2026, by section 151(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24B): inserted (with effect on 15 May 2018), on 18 March 2019, by section 297(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -519,3 +545,4 @@
 - Section 5(27)﻿(b)﻿(iii): inserted, on 1 December 2019, by section 8(7) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(28): inserted, on 1 December 2019, by section 8(8) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(29): inserted (with effect on 1 December 2024), on 29 March 2025, by section 206(8) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 5(30): inserted, on 1 April 2026, by section 151(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -40,7 +40,9 @@
 
   - **(b)** if the supply gives rise to an overpayment of tax that is described in section 45(1), (2), or (3) and the Commissioner is satisfied that the overpayment is a result of a clear mistake or simple oversight of the registered person, the date that is 4 years from the end of the 4-year period referred to in the subsection that describes the overpayment:
 
-  - **(c)** if the supply was not zero-rated, because section 11(1)﻿(mb) was incorrectly applied to the supply, the date that is 7 years from the date of settlement of the transaction relating to the supply.
+  - **(c)** if the supply was not zero-rated, because section 11(1)﻿(mb) was incorrectly applied to the supply, the date that is 7 years from the date of settlement of the transaction relating to the supply:
+
+  - **(d)** if the supply was not zero-rated, because section 11(1)﻿(md) was incorrectly applied to the supply, the date that is 7 years from the date the supply was made.
 
 - **(8)** If a person claims to have lost supply correction information, the registered person who issued the information may provide a copy to the person.
 
@@ -55,3 +57,4 @@
 - Section 19N: inserted, on 1 April 2023, by section 19(1) (and see section 19(2) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 19N(7)﻿(a): amended (with effect on 1 April 2023), on 28 March 2024, by section 165 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 19N(7)﻿(b): replaced (with effect on 1 April 2023), on 29 March 2025, by section 219 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 19N(7)﻿(d): inserted, on 1 April 2026, by section 160 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

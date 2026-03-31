@@ -140,6 +140,8 @@
 
   **flat-rate credit** means an amount equal to the amount of input tax that an operator of an electronic marketplace passes on to an underlying supplier for a supply of listed services made through the electronic marketplace as a credit that is intended for an underlying supplier who is not a registered person
 
+  **flow-through joint venture** means a joint venture for which an election has been made under section 57B(2) and does not include a partnership
+
   **going concern**, in relation to a supplier and a recipient, means the situation where—
 
   - **(a)** there is a supply of a taxable activity, or of a part of a taxable activity where that part is capable of separate operation; and
@@ -178,7 +180,9 @@
 
   **issuing member** means the member responsible under section 55 or 55B for issuing the taxable supply information or supply correction information for each supply made by a member of a GST group or supplier group
 
-  **land**, in the zero-rating of land rules,—
+  **joint venture property** means assets jointly owned and rights jointly held by members of a joint venture for the purposes of the joint venture
+
+  **land**, in the zero-rating of land rules and in section 11(1)﻿(md),—
 
   - **(a)** includes—
 
@@ -292,6 +296,8 @@
 
   **non-resident** means a person to the extent that the person is not resident in New Zealand
 
+  **non-resident visitor** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
   **non-taxable use**, for goods or services, means use of the goods or services for making exempt supplies or other than for making taxable supplies
 
   **notice**, for an item of information, means the form or manner in which the item is notified or communicated, as described in section 14C or 14D of the Tax Administration Act 1994, as appropriate
@@ -314,6 +320,8 @@
 
   **officer of the department** means an officer of the department as defined in the Tax Administration Act 1994
 
+  **ordinary joint venture** means a joint venture that is not a partnership or a flow-through joint venture
+
   **original visual artwork** has the same meaning as in section 4 of the Resale Right for Visual Artists Act 2023
 
   **output tax**, in relation to any registered person, means the tax charged pursuant to section 8(1) in respect of the supply of goods and services made by that person
@@ -326,7 +334,11 @@
 
   **percentage intended use** is defined in section 21G(1)﻿(b) for the purposes of sections 8(4B)﻿(b), 20(3H), 20(3JC), and 21 to 21H
 
-  **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
+  **person**—
+
+  - **(a)** includes a company, an unincorporated body of persons, a public authority, and a local authority; and
+
+  - **(b)** does not include a flow-through joint venture
 
   **Pharmac** means the Pharmaceutical Management Agency established by section 46 of the New Zealand Public Health and Disability Act 2000
 
@@ -526,7 +538,13 @@
 
   **underlying supplier**, for a supply of goods or services that is supplied by the operator of a marketplace under section 60C or 60D, means the person who would be the supplier of the goods and services in the absence of sections 60C and 60D
 
-  **unincorporated body** means an unincorporated body of persons, including a partnership, a joint venture, and the trustees of a trust
+  **unincorporated body**—
+
+  - **(a)** means an unincorporated body of persons; and
+
+  - **(b)** includes a partnership, the trustees of a trust, and an ordinary joint venture; and
+
+  - **(c)** does not include a flow-through joint venture
 
   **unit title body corporate** means a body corporate under the Unit Titles Act 2010, other than a body corporate of a retirement village registered under the Retirement Villages Act 2003
 
@@ -591,6 +609,7 @@
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *fine metal* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *flat-rate credit*: inserted, on 1 April 2024, by section 121(3) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2(1) *flow-through joint venture*: inserted, on 1 April 2026, by section 148(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *goods*: amended (with effect on 1 January 2009), on 30 March 2022, by section 5(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *goods*: amended, on 1 October 2016, by section 52(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -605,7 +624,9 @@
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *issuing member*: inserted, on 30 March 2022, by section 5(1)﻿(b) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *issuing member*: amended, on 1 April 2023, by section 5(4)﻿(a) (and see section 5(5) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) *joint venture property*: inserted, on 1 April 2026, by section 148(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *land*: amended, on 1 April 2026, by section 148(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *land* paragraph (a)﻿(iv): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *land* paragraph (b)﻿(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -634,12 +655,14 @@
 - Section 2(1) *non-integral deductions*: inserted (with effect on 1 April 2011), on 30 March 2026, by section 148(5) (and see section 148(11) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *non-profit body* paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) *non-resident*: inserted, on 25 November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) *non-resident visitor*: inserted, on 1 April 2026, by section 148(6) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *non-taxable use*: inserted, on 30 March 2017, by section 345(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *notice*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *notify*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *Office of Parliament*: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) *Office of Parliament* paragraph (b): repealed, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
 - Section 2(1) *officer of the department*: inserted (with effect on 1 April 1995), on 2 September 1996, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) *ordinary joint venture*: inserted, on 1 April 2026, by section 148(7) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *original visual artwork*: inserted (with effect on 1 December 2024), on 29 March 2025, by section 203(9) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *partnership* and *partner*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *partnership* and *partner*: amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
@@ -653,6 +676,7 @@
 - Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *percentage intended use*: amended, on 1 April 2024, by section 121(7) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *percentage intended use*: amended, on 1 October 2016, by section 52(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 2(1) *person*: replaced, on 1 April 2026, by section 148(8) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *Pharmac*: replaced, on 30 March 2022, by section 5(1)﻿(d) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *Pharmac agreement*: replaced, on 30 March 2022, by section 5(1)﻿(e) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) *pharmaceutical*: replaced, on 30 March 2022, by section 5(1)﻿(f) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -725,7 +749,7 @@
 - Section 2(1) *unconditional gift*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *unconditional gift*: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 2(1) *underlying supplier*: inserted, on 1 December 2019, by section 5(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 2(1) *unincorporated body*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *unincorporated body*: replaced, on 1 April 2026, by section 148(10) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) *unit title body corporate*: inserted (with effect on 1 October 1986), on 24 February 2016, by section 273(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *unit title body corporate*: replaced (with effect on 20 June 2011), on 24 February 2016, by section 273(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *warranty*: inserted, on 17 October 2002 (applying on and after 1 August 2002), by section 96(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

@@ -70,7 +70,7 @@
 
     - **(ii)** the imported goods or substantially the same goods are exported by the person as a return under a written warranty or a written returns policy in effect at the time of the export; and
 
-  - **(e)** reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in section 2(1) of the Tariff Act 1988) if—
+  - **(e)** reference numbers 40, 45, 70, 71, 80, 81, and 82 of Part 2 of the Tariff (as defined in section 2(1) of the Tariff Act 1988) if—
 
     - **(i)** the goods are entitled to be entered under any of these reference numbers; or
 
@@ -110,5 +110,6 @@
 - Section 12(4)﻿(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 91(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(4)﻿(d): replaced, on 24 September 2025, by section 17(2) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 12(4)﻿(e): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 12(4)﻿(e): amended, on 1 April 2026, by section 156 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 12(4)﻿(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by section 91(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(5): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

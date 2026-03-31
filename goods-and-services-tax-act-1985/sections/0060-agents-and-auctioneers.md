@@ -42,6 +42,8 @@
 
   provided that that agent may nevertheless request that that agent be issued with taxable supply information and that registered person may issue taxable supply information or supply correction information as if the supply were made to that agent.
 
+- **(2BA)** When a registered person makes a taxable supply of goods and services to a member of a flow-through joint venture, if the member acquires the supply for the benefit of all members of the joint venture then, for the purposes of subsection (2), the member is treated as agent for the other members.
+
 - **(2B)** Despite subsection (2), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply by a person is treated for the purposes of the Act as 2 separate supplies, being—
 
   - **(a)** a supply of goods and services from the person to the agent, treating the agent as if they were the principal for the purpose of the supply; and
@@ -100,6 +102,7 @@
 - Section 60(1D): amended (with effect on 1 April 2024), on 29 March 2025, by section 234(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(a) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2) proviso: amended, on 1 April 2023, by section 39(2)﻿(b) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 60(2BA): inserted, on 1 April 2026, by section 171 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 60(2B): inserted, on 30 March 2017, by section 370 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 60(3): amended, on 1 April 2023, by section 39(3) (and see section 39(4) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
