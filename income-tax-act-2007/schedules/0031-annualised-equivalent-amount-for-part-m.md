@@ -6,9 +6,8 @@
 | --- | --- |
 | *Annual amount, calculated in accordance with* *section MF 3(2)﻿(a)* | *Annualised equivalent amount for section MF 3(2)﻿(b)* |
 |  | $ |
-| Amount does not exceed $42,700 | 42,700 |
-| Amount exceeds $42,700 but does not exceed $44,000 | 44,000 |
-| Amount exceeds $44,000 but does not exceed $45,500 | 45,500 |
+| Amount does not exceed $44,900 | 44,900 |
+| Amount exceeds $44,900 but does not exceed $45,500 | 45,500 |
 | Amount exceeds $45,500 but does not exceed $47,000 | 47,000 |
 | Amount exceeds $47,000 but does not exceed $48,500 | 48,500 |
 | Amount exceeds $48,500 but does not exceed $50,000 | 50,000 |
@@ -61,14 +60,4 @@
 | Amount exceeds $119,000 but does not exceed $120,500 | 120,500 |
 | Amount exceeds $120,500 | the number of dollars of the annual amount |
 
-> Schedule 31: amended, on 1 July 2018, by section 255(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-
-> Schedule 31: amended, on 1 July 2018, by section 255(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-
-> Schedule 31: amended, on 1 October 2008, by section 52(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-
-> Schedule 31: amended, on 1 October 2008, by section 52(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-
-> Schedule 31: amended, on 1 October 2008, by section 52(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-
-> Schedule 31: amended, on 1 October 2008, by section 52(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 31: amended, on 1 April 2026, by section 16(1) (and see section 16(2) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).

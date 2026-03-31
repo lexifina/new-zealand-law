@@ -1,6 +1,6 @@
 # Schedule 5: Fringe benefit values for motor vehicles
 
-*Made under ss GB 31, RD 28, RD 29, RD 56, RD 57*
+*Made under ss DI 5, GB 31, RD 28, RD 29, RD 56, RD 57*
 
 ## 1
 
@@ -16,7 +16,11 @@ The following paragraphs apply to determine the value of the benefit that an emp
 
   - **(i)** on the basis of the cost price of the vehicle to its owner at the time the benefit is provided to the employee: for a quarter, 5% of the cost price, and for a tax year or income year, 20% of the cost price:
 
-  - **(ii)** subject to clause 10, on the basis of the tax value of the vehicle to its owner at the time the benefit is provided to the employee: for a quarter, 9% of the tax value, and for a tax year or income year, 36% of the tax value.
+  - **(ii)** subject to clause 10, on the basis of the tax value of the vehicle to its owner at the time the benefit is provided to the employee: for a quarter, 9% of the tax value, and for a tax year or income year, 36% of the tax value:
+
+- **(c)** if expenditure on the vehicle has been allowed as a deduction for a new investment asset under section DI 5, subject to clause 10, the basis of the tax value of the vehicle to the person: for a quarter, 10.35% of the tax value, and for a tax year or income year, 41.4% of the tax value.
+
+> Schedule 5 clause 1(c): inserted, on 1 April 2026, by section 142(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 ## 2
 
@@ -144,13 +148,25 @@ The following paragraphs apply to a person who values a vehicle on the basis of 
 
 > 9 + (9 × rate of GST applying on last day of relevant quarter):
 
+- **(cb)** the reference to 10.35% in clause 1 is treated as if it were a reference to a percentage calculated using the formula—
+
+> 10.35 + (10.35 x rate of GST applying on last day of relevant quarter):
+
 - **(d)** the references to 20% in clause 1 are treated as if they were references to a percentage calculated using the formula—
 
 > 20 + (20 × rate of GST applying on last day of relevant tax year or corresponding income year):
 
 - **(e)** the references to 36% in clause 1 are treated as if they were references to a percentage calculated using the formula—
 
-> 36 + (36 × rate of GST applying on last day of relevant tax year or corresponding income year).
+> 36 + (36 × rate of GST applying on last day of relevant tax year or corresponding income year):
+
+- **(f)** the reference to 41.4% in clause 1 is treated as if it were a reference to a percentage calculated using the formula—
+
+> 41.4 + (41.4 x rate of GST applying on last day of relevant quarter).
+
+> Schedule 5 clause 10(cb): inserted, on 1 April 2026, by section 142(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 5 clause 10(f): inserted, on 1 April 2026, by section 142(5) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 ## 11
 
@@ -170,4 +186,14 @@ If the vehicle is leased or rented by the person from another person and the les
 
 ## 13
 
-The minimum tax value of a motor vehicle to which this schedule applies is $8,333.
+The minimum tax value of a motor vehicle to which this schedule applies is—
+
+- **(a)** $8,333; or
+
+- **(b)** $7,317 if expenditure on the vehicle has been allowed as a deduction for a new investment asset under section DI 5.
+
+> Schedule 5 clause 13: replaced, on 1 April 2026, by section 142(6) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+## History
+
+- Schedule 5 heading: amended, on 1 April 2026, by section 142(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

@@ -351,6 +351,7 @@
 *Employment income*
 
 - [Section CE 1: Amounts derived in connection with employment](sections/ce-0001-amounts-derived-in-connection-with-employment.md)
+- [Section CE 1BA: Reimbursement of employee expenditure for benefit](sections/ce-0001ba-reimbursement-of-employee-expenditure-for-benefit.md)
 - [Section CE 1B: General rule: accommodation provided by employers](sections/ce-0001b-general-rule-accommodation-provided-by-employers.md)
 - [Section CE 1C: Exception: overseas accommodation](sections/ce-0001c-exception-overseas-accommodation.md)
 - [Section CE 1D: Exception: accommodation provided by Defence Force](sections/ce-0001d-exception-accommodation-provided-by-defence-force.md)
@@ -454,6 +455,7 @@
 - [Section CH 9: Interest apportionment: excess debt entity](sections/ch-0009-interest-apportionment-excess-debt-entity.md)
 - [Section CH 10: Interest apportionment: reporting bank](sections/ch-0010-interest-apportionment-reporting-bank.md)
 - [Section CH 10B: Interest apportionment: public project debt](sections/ch-0010b-interest-apportionment-public-project-debt.md)
+- [Section CH 10C: Interest apportionment: non-qualifying infrastructure debt](sections/ch-0010c-interest-apportionment-non-qualifying-infrastructure-debt.md)
 
 *Expenditure other than for entities’ purposes*
 
@@ -688,6 +690,7 @@
 - [Section CW 16E: Accommodation expenditure: new employees](sections/cw-0016e-accommodation-expenditure-new-employees.md)
 - [Section CW 16F: Accommodation expenditure: multiple workplaces](sections/cw-0016f-accommodation-expenditure-multiple-workplaces.md)
 - [Section CW 17: Expenditure on account, and reimbursement, of employees](sections/cw-0017-expenditure-on-account-and-reimbursement-of-employees.md)
+- [Section CW 17BA: Reimbursement of expenditure paid as employment income](sections/cw-0017ba-reimbursement-of-expenditure-paid-as-employment-income.md)
 - [Section CW 17B: Relocation payments](sections/cw-0017b-relocation-payments.md)
 - [Section CW 17C: Payments for overtime meals and certain other allowances](sections/cw-0017c-payments-for-overtime-meals-and-certain-other-allowances.md)
 - [Section CW 17CB: Payments for certain work-related meals](sections/cw-0017cb-payments-for-certain-work-related-meals.md)
@@ -699,6 +702,9 @@
 - [Section CW 20: Amounts derived by visiting entertainers including sportspersons](sections/cw-0020-amounts-derived-by-visiting-entertainers-including-sportspersons.md)
 - [Section CW 21: Amounts derived by visiting crew of pleasure craft](sections/cw-0021-amounts-derived-by-visiting-crew-of-pleasure-craft.md)
 - [Section CW 22: Amounts derived by overseas experts and trainees in New Zealand by government arrangement](sections/cw-0022-amounts-derived-by-overseas-experts-and-trainees-in-new-zealand-by-gov.md)
+- [Section CW 22B: Amounts derived by non-resident visitors during visits](sections/cw-0022b-amounts-derived-by-non-resident-visitors-during-visits.md)
+- [Section CW 22C: Amounts derived by non-residents from non-resident visitors in New Zealand](sections/cw-0022c-amounts-derived-by-non-residents-from-non-resident-visitors-in-new-zea.md)
+- [Section CW 22D: Treatment of non-resident visitors for sections CW 22B and CW 22C](sections/cw-0022d-treatment-of-non-resident-visitors-for-sections-cw-22b-and-cw-22c.md)
 - [Section CW 23: Income for military or police service in operational area](sections/cw-0023-income-for-military-or-police-service-in-operational-area.md)
 - [Section CW 24: Deferred military pay for active service](sections/cw-0024-deferred-military-pay-for-active-service.md)
 - [Section CW 25: Value of board for religious society members](sections/cw-0025-value-of-board-for-religious-society-members.md)
@@ -779,6 +785,7 @@
 - [Section CW 59C: Life reinsurance claims from reinsurer outside New Zealand](sections/cw-0059c-life-reinsurance-claims-from-reinsurer-outside-new-zealand.md)
 - [Section CW 60: Stake money](sections/cw-0060-stake-money.md)
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
+- [Section CW 61B: Income from supply of excess electricity from dwelling](sections/cw-0061b-income-from-supply-of-excess-electricity-from-dwelling.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
 - [Section CW 62B: Voluntary activities](sections/cw-0062b-voluntary-activities.md)
 - [Section CW 62C: Income from foreign-currency loans used for disallowed residential property](sections/cw-0062c-income-from-foreign-currency-loans-used-for-disallowed-residential-pro.md) *(repealed)*
@@ -1680,7 +1687,8 @@
 - [Section EA 2: Other revenue account property](sections/ea-0002-other-revenue-account-property.md)
 - [Section EA 3: Prepayments](sections/ea-0003-prepayments.md)
 - [Section EA 4: Deferred payment of employment income](sections/ea-0004-deferred-payment-of-employment-income.md)
-- [Section EA 5: Income from disposal of original shares under share-lending arrangements](sections/ea-0005-income-from-disposal-of-original-shares-under-share-lending-arrangemen.md)
+- [Section EA 4B: Deferred tax for unlisted employee share schemes](sections/ea-0004b-deferred-tax-for-unlisted-employee-share-schemes.md)
+- [Section EA 5: Income from disposal of original shares under returning share transfers](sections/ea-0005-income-from-disposal-of-original-shares-under-returning-share-transfer.md)
 
 #### Subpart EB: Valuation of trading stock (including dealer’s livestock)
 
@@ -2597,6 +2605,7 @@
 - [Section EX 42: New resident’s accrued superannuation entitlement exemption](sections/ex-0042-new-residents-accrued-superannuation-entitlement-exemption.md) *(repealed)*
 - [Section EX 42B: Interests in foreign superannuation scheme other than FIF superannuation interests](sections/ex-0042b-interests-in-foreign-superannuation-scheme-other-than-fif-superannuati.md)
 - [Section EX 43: Non-resident’s pension or annuity exemption](sections/ex-0043-non-residents-pension-or-annuity-exemption.md)
+- [Section EX 43B: Exemption for share users in returning share transfers](sections/ex-0043b-exemption-for-share-users-in-returning-share-transfers.md)
 
 *Calculation of FIF income or loss*
 
@@ -3101,6 +3110,7 @@
 - [Section FE 6B: Alternative apportionment of interest by some excess debt entities](sections/fe-0006b-alternative-apportionment-of-interest-by-some-excess-debt-entities.md)
 - [Section FE 7: Apportionment of interest by reporting bank](sections/fe-0007-apportionment-of-interest-by-reporting-bank.md)
 - [Section FE 7B: Interest on public project debt for certain excess debt entities](sections/fe-0007b-interest-on-public-project-debt-for-certain-excess-debt-entities.md)
+- [Section FE 7C: Exemption for eligible infrastructure](sections/fe-0007c-exemption-for-eligible-infrastructure.md)
 - [Section FE 8: Measurement dates](sections/fe-0008-measurement-dates.md)
 - [Section FE 9: Elections](sections/fe-0009-elections.md)
 - [Section FE 10: Currency](sections/fe-0010-currency.md)
@@ -4591,6 +4601,7 @@
 - [Section LB 4B: Tax credit for R&D tax losses](sections/lb-0004b-tax-credit-for-r-d-tax-losses.md)
 - [Section LB 5: Tax credits for non-resident withholding tax](sections/lb-0005-tax-credits-for-non-resident-withholding-tax.md)
 - [Section LB 6: Tax credits for RSCT](sections/lb-0006-tax-credits-for-rsct.md)
+- [Section LB 6BA: Tax credits for TSWT](sections/lb-0006ba-tax-credits-for-tswt.md)
 - [Section LB 6B: Tax credits for RLWT](sections/lb-0006b-tax-credits-for-rlwt.md)
 - [Section LB 7: Tax credits related to personal service rehabilitation payments: providers](sections/lb-0007-tax-credits-related-to-personal-service-rehabilitation-payments-provid.md)
 - [Section LB 8: Tax credits related to personal service rehabilitation payments: payers](sections/lb-0008-tax-credits-related-to-personal-service-rehabilitation-payments-payers.md)
@@ -5026,6 +5037,7 @@
 - [Section MF 4I: Calculation of instalments: 1 July 2021 to 31 March 2022](sections/mf-0004i-calculation-of-instalments-1-july-2021-to-31-march-2022.md)
 - [Section MF 4J: Calculation of instalments: 1 April 2024 to 30 July 2024](sections/mf-0004j-calculation-of-instalments-1-april-2024-to-30-july-2024.md)
 - [Section MF 4K: Calculation of instalments: 31 July 2024 to 31 March 2025](sections/mf-0004k-calculation-of-instalments-31-july-2024-to-31-march-2025.md)
+- [Section MF 4L: Calculation of instalments: 2026–27 tax year](sections/mf-0004l-calculation-of-instalments-202627-tax-year.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)
@@ -6061,6 +6073,7 @@
 - [Section RA 5: Tax obligations for employment-related taxes](sections/ra-0005-tax-obligations-for-employment-related-taxes.md)
 - [Section RA 6: Withholding and payment obligations for passive income](sections/ra-0006-withholding-and-payment-obligations-for-passive-income.md)
 - [Section RA 6B: Withholding and payment obligations for retirement scheme contributions](sections/ra-0006b-withholding-and-payment-obligations-for-retirement-scheme-contribution.md)
+- [Section RA 6BB: Withholding and payment obligations for assessable withdrawal amounts](sections/ra-0006bb-withholding-and-payment-obligations-for-assessable-withdrawal-amounts.md)
 - [Section RA 6C: Withholding and payment obligations for residential land](sections/ra-0006c-withholding-and-payment-obligations-for-residential-land.md)
 - [Section RA 7: Payment of tax by public authorities](sections/ra-0007-payment-of-tax-by-public-authorities.md)
 - [Section RA 8: Liability of persons receiving payments or benefits](sections/ra-0008-liability-of-persons-receiving-payments-or-benefits.md)
@@ -6482,6 +6495,16 @@
 - [Section RH 5: Calculating amounts of tax for retirement scheme contribution](sections/rh-0005-calculating-amounts-of-tax-for-retirement-scheme-contribution.md)
 - [Section RH 6: Calculating amounts of tax on failure to withhold](sections/rh-0006-calculating-amounts-of-tax-on-failure-to-withhold.md)
 
+#### Subpart RI: Transfer scheme withholding tax
+
+> Subpart RI: inserted, on 1 April 2026, by section 131 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+- [Section RI 1: Transfer scheme withholding tax](sections/ri-0001-transfer-scheme-withholding-tax.md)
+- [Section RI 2: Withholding tax on assessable withdrawal amounts](sections/ri-0002-withholding-tax-on-assessable-withdrawal-amounts.md)
+- [Section RI 3: Obligation to withhold TSWT](sections/ri-0003-obligation-to-withhold-tswt.md)
+- [Section RI 4: Rate of TSWT](sections/ri-0004-rate-of-tswt.md)
+- [Section RI 5: Payment of tax](sections/ri-0005-payment-of-tax.md)
+
 #### Subpart RL: Residential land withholding tax
 
 > Subpart RL: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -6514,6 +6537,7 @@
 - [Section RM 6B: Refunds for overpaid AIM method instalments](sections/rm-0006b-refunds-for-overpaid-aim-method-instalments.md)
 - [Section RM 7: Refunds to PAYE intermediaries](sections/rm-0007-refunds-to-paye-intermediaries.md)
 - [Section RM 8: Overpaid RWT or NRWT](sections/rm-0008-overpaid-rwt-or-nrwt.md)
+- [Section RM 8B: Overpaid TSWT](sections/rm-0008b-overpaid-tswt.md)
 - [Section RM 9: Calculations for attributed and non-attributed fringe benefits](sections/rm-0009-calculations-for-attributed-and-non-attributed-fringe-benefits.md)
 
 *Use of refunds*
@@ -6760,6 +6784,7 @@
 *Residence*
 
 - [Section YD 1: Residence of natural persons](sections/yd-0001-residence-of-natural-persons.md)
+- [Section YD 1B: Non-resident visitors](sections/yd-0001b-non-resident-visitors.md)
 - [Section YD 2: Residence of companies](sections/yd-0002-residence-of-companies.md)
 - [Section YD 3: Country of residence of foreign companies](sections/yd-0003-country-of-residence-of-foreign-companies.md)
 - [Section YD 3BA: Country of residence of joint trustees](sections/yd-0003ba-country-of-residence-of-joint-trustees.md)

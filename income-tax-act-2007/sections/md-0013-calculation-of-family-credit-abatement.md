@@ -16,9 +16,9 @@
 
   - **(a)** **full-year abatement** is,—
 
-    - **(i)** if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $42,700, 27 cents for each complete dollar of the excess; or
+    - **(i)** if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $44,900, 27.5 cents for each complete dollar of the excess; or
 
-    - **(ii)** if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $42,700, 27 cents for each complete dollar of the excess:
+    - **(ii)** if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $44,900, 27.5 cents for each complete dollar of the excess:
 
   - **(b)** **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in section MD 14.
 
@@ -50,10 +50,8 @@
 
 ## History
 
-- Section MD 13(3)﻿(a)﻿(i): amended, on 1 April 2022, by section 11(1) (and see section 11(3) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
-- Section MD 13(3)﻿(a)﻿(i): amended (with effect on 1 July 2018), on 18 March 2019, by section 238(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section MD 13(3)﻿(a)﻿(ii): amended, on 1 April 2022, by section 11(2) (and see section 11(3) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
-- Section MD 13(3)﻿(a)﻿(ii): amended (with effect on 1 July 2018), on 18 March 2019, by section 238(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 13(3)﻿(a)﻿(i): amended, on 1 April 2026, by section 7(1) (and see section 7(3) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MD 13(3)﻿(a)﻿(ii): amended, on 1 April 2026, by section 7(2) (and see section 7(3) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MD 13(3)﻿(b): amended, on 1 April 2008, by section 476(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 13(4) heading: replaced (with effect on 1 April 2014), on 30 March 2017, by section 173(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 13(4) heading: amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 8(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).

@@ -78,7 +78,7 @@
 
 ### Assessable withdrawal amount
 
-- **(7)** The part (the *assessable withdrawal amount*) of a foreign superannuation withdrawal that is treated as not being exempt income of the person depends on the total period (the *assessable period*) referred to in subsection (8) for the person and the interest in the scheme.
+- **(7)** The assessable withdrawal amount of the person, being the amount of a foreign superannuation withdrawal that is treated as not being exempt income, depends on the total period (the *assessable period*) referred to in subsection (8) for the person and the interest in the scheme.
 
 ### Assessable period
 
@@ -249,7 +249,7 @@
 
   - **(b)** not assessed for tax before 1 April 2014.
 
-*Defined in this Act: amount, de facto partner, double tax agreement, FIF superannuation interest, foreign defined contribution scheme, foreign superannuation scheme, foreign superannuation withdrawal, income, income year, New Zealand resident, non-resident, relationship agreement, superannuation scheme, transitional resident*
+*Defined in this Act: amount, assessable withdrawal amount, de facto partner, double tax agreement, FIF superannuation interest, foreign defined contribution scheme, foreign superannuation scheme, foreign superannuation withdrawal, income, income year, New Zealand resident, non-resident, relationship agreement, superannuation scheme, transitional resident*
 
 ## History
 
@@ -258,6 +258,7 @@
 - Section CF 3(1): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CF 3(3): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CF 3(5): amended (with effect on 1 April 2015), on 24 February 2016, by section 78(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(7): amended, on 1 April 2026, by section 16(1) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CF 3(8)﻿(a): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CF 3(8)﻿(ab): inserted (with effect on 1 April 2014), on 24 February 2016, by section 78(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CF 3(8)﻿(ac): inserted (with effect on 1 April 2015), on 24 February 2016, by section 78(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -271,3 +272,4 @@
 - Section CF 3(21)﻿(d)﻿(i): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(15) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CF 3(21)﻿(d)﻿(iv): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(16) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CF 3(21)﻿(d)﻿(v): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(17) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3 list of defined terms *assessable withdrawal amount*: inserted, on 1 April 2026, by section 16(2) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).

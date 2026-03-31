@@ -16,6 +16,10 @@
 
 - **(1B)** In this section, a company includes a company that is acting in the capacity of trustee.
 
+### Treatment of non-resident visitors
+
+- **(1C)** For the purposes of subsection (1)﻿(b), (c), and (d) and section YD 3(4)﻿(b), (c), and (d), and for a foreign company, the activities in New Zealand of a non-resident visitor are disregarded.
+
 ### International tax rules
 
 - **(2)** Despite subsection (1), for the purpose of the international tax rules, a company is treated as remaining resident in New Zealand if it becomes a foreign company but is resident in New Zealand again within 183 days afterwards.
@@ -24,10 +28,14 @@
 
 - **(3)** Despite subsection (1), the trustee of the Cook Islands National Superannuation Fund, established by the Cook Islands National Superannuation Fund Deed under the Cook Islands National Superannuation Scheme Act 2000 (Cook Islands), is not a New Zealand resident.
 
-*Defined in this Act: company, director, foreign company, New Zealand resident, trustee*
+*Defined in this Act: company, director, foreign company, New Zealand, New Zealand resident, non-resident visitor, trustee*
 
 ## History
 
 - Section YD 2(1B) heading: inserted, on 29 March 2018, by section 247(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YD 2(1B): inserted, on 29 March 2018, by section 247(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 2(1C) heading: inserted, on 1 April 2026, by section 138(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YD 2(1C): inserted, on 1 April 2026, by section 138(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YD 2 list of defined terms *New Zealand*: inserted, on 1 April 2026, by section 138(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YD 2 list of defined terms *non-resident visitor*: inserted, on 1 April 2026, by section 138(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YD 2 list of defined terms *trustee*: inserted, on 29 March 2018, by section 247(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

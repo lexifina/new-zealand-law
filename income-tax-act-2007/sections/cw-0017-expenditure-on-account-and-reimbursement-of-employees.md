@@ -50,7 +50,7 @@
 
 ### Relationship with certain employment expenses provisions
 
-- **(5)** This section does not apply to an amount referred to in section CW 16B to CW 16F, CW 17B, CW 17C, CW 17CB, CW 17CC, CW 17D, or CW 18 (which relate to certain amounts of employment expenditure).
+- **(5)** This section does not apply to an amount referred to in section CW 16B to CW 16F, CW 17BA, CW 17B, CW 17C, CW 17CB, CW 17CC, CW 17D, or CW 18 (which relate to certain amounts of employment expenditure).
 
 *Defined in this Act: amount, Commissioner, deduction, depreciation loss, employee, employer, employment, employment income, employment limitation, exempt income, expenditure on account of an employee, pay, tax*
 
@@ -67,6 +67,7 @@
 - Section CW 17(4): added (with effect on 1 April 2008), on 6 October 2009, by section 44(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 17(5) heading: replaced, on 1 April 2015, by section 25(2)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 17(5): added (with effect on 1 April 2008), on 6 October 2009, by section 44(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 17(5): amended, on 1 April 2026, by section 15 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CW 17(5): amended, on 1 April 2025, by section 24 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CW 17(5): amended, on 1 April 2015, by section 25(2)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 17 list of defined terms *Commissioner*: inserted, on 1 April 2015, by section 25(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

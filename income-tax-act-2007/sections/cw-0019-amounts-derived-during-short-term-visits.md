@@ -18,7 +18,7 @@
 
 ### Meaning of public entertainer
 
-- **(3)** In this section, **public entertainer** includes—
+- **(3)** In this section and sections CW 22B and CW 22C, **public entertainer** includes—
 
   - **(a)** circus performers, dancers, lecturers, motion picture artists, musicians, radio artists, singers, television artists, and theatre artists; and
 
@@ -30,3 +30,4 @@
 
 - Section CW 19(1): amended (with effect on 30 March 2017), on 18 March 2019, by section 137 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 19(1)﻿(b): replaced, on 30 March 2017 (applying for a person for a visit beginning on or after 1 April 2017), by section 34(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 19(3): amended, on 1 April 2026, by section 17 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

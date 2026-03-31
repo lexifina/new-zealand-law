@@ -115,7 +115,9 @@
 
   - **(a)** subsections (15) to (17) provide otherwise:
 
-  - **(b)** the income is a dividend from a share in a foreign company that is not revenue account property.
+  - **(b)** the income is a dividend from a share in a foreign company that is not revenue account property:
+
+  - **(c)** the income arises because of the activities in New Zealand of a non-resident visitor.
 
 ### Income taxable under double tax agreement
 
@@ -129,13 +131,15 @@
 
     - **(ii)** subject to article 12 of the double tax agreement between New Zealand and the Republic of India:
 
-  - **(c)** a royalty or interest payment attributable, under a double tax agreement, to a permanent establishment outside New Zealand.
+  - **(c)** a royalty or interest payment attributable, under a double tax agreement, to a permanent establishment outside New Zealand:
+
+  - **(d)** income derived by the non-resident because of the activities in New Zealand of a non-resident visitor.
 
 ### Any other source in New Zealand
 
 - **(18)** Income derived directly or indirectly from any other source in New Zealand has a source in New Zealand.
 
-*Defined in this Act: accident compensation payment, amount, business, company, debenture, deduction, dispose, dividend, double tax agreement, employer, fixed establishment, foreign company, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, partner, pay, pension, permanent establishment, public authority, redemption payment, revenue account property, royalty, share, source in New Zealand, superannuation scheme*
+*Defined in this Act: accident compensation payment, amount, business, company, debenture, deduction, dispose, dividend, double tax agreement, employer, fixed establishment, foreign company, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, non-resident visitor, partner, pay, pension, permanent establishment, public authority, redemption payment, revenue account property, royalty, share, source in New Zealand, superannuation scheme*
 
 ## History
 
@@ -144,13 +148,16 @@
 - Section YD 4(17B): inserted, on 1 April 2008, by section 26(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4(17C) heading: inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17C): inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 4(17C)﻿(c): inserted, on 1 April 2026, by section 140(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YD 4(17D) heading: inserted, on 1 July 2018, by section 50(1) (and see section 50(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17D): replaced (with effect on 1 July 2018), on 28 March 2024, by section 120 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YD 4(17D)﻿(b): replaced (with effect on 1 July 2018), on 29 March 2025, by section 144 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YD 4(17D)﻿(d): inserted, on 1 April 2026, by section 140(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - List of defined terms *dividend*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms *double tax agreement*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms *foreign company*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4 list of defined terms *New Zealand partnership*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YD 4 list of defined terms *non-resident visitor*: inserted, on 1 April 2026, by section 140(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YD 4 list of defined terms *partner*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - List of defined terms *permanent establishment*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms *revenue account property*: inserted, on 1 July 2018, by section 50(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

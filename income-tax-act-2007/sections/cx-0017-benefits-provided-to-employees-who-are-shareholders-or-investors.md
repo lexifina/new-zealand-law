@@ -21,7 +21,7 @@
 
   - **(a)** in the absence of section CD 32 (Employee benefits), be dividends under section CD 4 (Transfers of company value generally) if provided to a person in their capacity as a shareholder; and
 
-  - **(b)** in the absence of section CX 4, be unclassified benefits if provided to a person in their capacity as an employee.
+  - **(b)** in the absence of section CX 4, be, or be treated as, unclassified benefits under section RD 45 (Unclassified benefits and gift cards) if provided to a person in their capacity as an employee.
 
 ### Exclusion: election by close company
 
@@ -72,6 +72,7 @@
 - Section CX 17(3) heading: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 68(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CX 17(4)﻿(a): amended, on 23 March 2020, by section 101 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 17(4)﻿(a): amended (with effect on 1 April 2008), on 7 September 2010, by section 17(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 17(4)﻿(b): replaced, on 1 April 2026, by section 26 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CX 17(4B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 68(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CX 17(4B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 68(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CX 17(4C) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 68(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

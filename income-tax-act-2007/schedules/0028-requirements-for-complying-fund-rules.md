@@ -64,7 +64,7 @@
 
 ### Minimum contributions
 
-- **(7)** The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 3% of gross *salary or wages* (as defined in section 4 of the KiwiSaver Act 2006).
+- **(7)** The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 3.5% of gross *salary or wages* (as defined in section 4 of the KiwiSaver Act 2006), unless the employee has directed the trustee or agreed as a term of membership that the rate will be 3%.
 
 ### Funding benefits
 
@@ -74,6 +74,8 @@
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
 
+> Schedule 28: amended, on 1 April 2026, by section 143(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
 > Schedule 28: amended, on 1 April 2020, by section 188 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 > Schedule 28: amended, on 1 July 2019, by section 289(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -81,8 +83,6 @@
 > Schedule 28: amended, on 1 July 2019, by section 289(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 28: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-
-> Schedule 28: amended, on 1 April 2013 (applying for the payments of salary or wages for pay periods beginning on or after that date), by section 166(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 28: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 

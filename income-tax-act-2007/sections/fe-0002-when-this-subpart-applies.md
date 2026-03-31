@@ -68,6 +68,10 @@
 
     - **(iii)** control of a company described in paragraph (e) or (f) by any other means.
 
+### Persons to whom this subpart does not apply
+
+- **(1BA)** Despite subsection (1), this subpart does not apply, except to the extent provided in section FE 7B or FE 7C, to public project debt or an eligible infrastructure entity when a person chooses to apply section FE 7B or FE 7C.
+
 ### Non-resident owning bodies
 
 - **(1B)** For the purposes of this subpart and the definition of **non-resident owning body**,—
@@ -96,7 +100,7 @@
 
 - **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)﻿(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
-*Defined in this Act: associated person, attributable FIF income method, CFC, company, double tax agreement, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, non-resident owning body, ownership interest, relative, resident in New Zealand, settlement, trustee*
+*Defined in this Act: associated person, attributable FIF income method, CFC, company, double tax agreement, eligible infrastructure entity, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, non-resident owning body, ownership interest, public project debt, relative, resident in New Zealand, settlement, trustee*
 
 ## History
 
@@ -112,6 +116,8 @@
 - Section FE 2(1)﻿(g): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2(1)﻿(g)﻿(ib): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1)﻿(g)﻿(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2(1BA) heading: inserted, on 1 April 2026, by section 81(1) (and see section 81(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section FE 2(1BA): inserted, on 1 April 2026, by section 81(1) (and see section 81(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section FE 2(1B) heading: inserted, on 30 March 2017, by section 101(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B): inserted, on 30 March 2017, by section 101(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 97 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -124,8 +130,10 @@
 - Section FE 2 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *double tax agreement*: inserted, on 30 March 2017, by section 101(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FE 2 list of defined terms *eligible infrastructure entity*: inserted, on 1 April 2026, by section 81(2) (and see section 81(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section FE 2 list of defined terms *FIF*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 51(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *New Zealand banking group*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 51(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *non-resident owning body*: inserted, on 1 April 2015, by section 106(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 106(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2 list of defined terms *public project debt*: inserted, on 1 April 2026, by section 81(2) (and see section 81(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

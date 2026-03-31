@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 ceases to apply; or
+    - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43B ceases to apply; or
 
     - **(ii)** the person starts having FIF income or loss from the rights because they incur a cost on an attributing interest in a FIF and exceed the $50,000 threshold in sections CQ 5(1)﻿(d) or (e) (When FIF income arises) and DN 6(1)﻿(d) or (e) (When FIF loss arises).
 
@@ -46,7 +46,7 @@
 
   - **(b)** either—
 
-    - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 starts to apply; or
+    - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43B starts to apply; or
 
     - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)﻿(d) or (e) and DN 6(1)﻿(d) or (e).
 
@@ -80,10 +80,12 @@
 
 ## History
 
+- Section EX 65(1)﻿(b)﻿(i): amended, on 1 April 2026, by section 74(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 65(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 65(2): amended (with effect on 1 April 2025), on 30 March 2026, by section 74(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 65(2)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 65(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65(5)﻿(b)﻿(i): amended, on 1 April 2026, by section 74(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 65(5)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 65(6): amended (with effect on 1 April 2025), on 30 March 2026, by section 74(4) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 65(6)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -26,6 +26,8 @@ Part 2
 
 Statutes Amendment Act 2025 (2025 No 74): section 49
 
+Income Tax (Tax Credit) Order 2025
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 41
@@ -55,8 +57,6 @@ Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 N
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
-
-Income Tax (Tax Credit) Order 2023
 
 Education and Training Amendment Act 2023 (2023 No 45): section 43
 

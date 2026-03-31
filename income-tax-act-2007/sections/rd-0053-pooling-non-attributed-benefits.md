@@ -12,7 +12,9 @@
 
   - **(d)** an attributed benefit to which section RD 49(2) applies; or
 
-  - **(e)** subsidised transport to which section RD 49(3) applies.
+  - **(e)** subsidised transport to which section RD 49(3) applies; or
+
+  - **(f)** payment of an insurance premium or contribution to an insurance fund to which section RD 49(3B) applies.
 
 ### Pooling value
 
@@ -38,5 +40,6 @@
 
 ## History
 
+- Section RD 53(1)﻿(f): inserted, on 1 April 2026, by section 122 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RD 53(4)﻿(a): amended, on 1 April 2021, by section 9(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 53(4)﻿(b): amended, on 1 April 2021, by section 9(2) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).

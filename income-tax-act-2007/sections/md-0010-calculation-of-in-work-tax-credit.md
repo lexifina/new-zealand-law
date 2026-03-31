@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **amount A** is $5,070:
+  - **(a)** **amount A** is $7,670:
 
   - **(b)** **amount B** is $780:
 
@@ -40,6 +40,7 @@
 
 - Section MD 10 heading: amended, on 1 April 2008, by section 475(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(1): amended, on 1 April 2008, by section 475(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)﻿(a): amended, on 1 April 2026, by section 105(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section MD 10(3)﻿(a): amended, on 31 July 2024, by section 27 of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section MD 10(3)﻿(c)﻿(ii): amended, on 1 April 2008, by section 475(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)﻿(d)﻿(i): amended, on 1 April 2021, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).

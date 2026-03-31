@@ -18,9 +18,9 @@
 
 - **(4)** **Prescribed amount** is the sum of the following amounts:
 
-  - **(a)** for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $7,524; and
+  - **(a)** for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $7,921; and
 
-  - **(b)** for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $6,130.
+  - **(b)** for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $6,454.
 
 ### Days
 
@@ -41,9 +41,9 @@
 - Section MD 3 heading: amended, on 1 April 2008, by section 468(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by section 468(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(4)﻿(a): replaced (with effect on 1 July 2018), on 18 March 2019, by section 234(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section MD 3(4)﻿(a): amended, on 1 April 2024, by clause 4(1) (and see clause 4(3) for application) of the Income Tax (Tax Credit) Order 2023 (SL 2023/288).
+- Section MD 3(4)﻿(a): amended, on 1 April 2026, by clause 4(1) (and see clause 4(3) for application) of the Income Tax (Tax Credit) Order 2025 (SL 2025/260).
 - Section MD 3(4)﻿(b): replaced (with effect on 1 July 2018), on 18 March 2019, by section 234(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section MD 3(4)﻿(b): amended, on 1 April 2024, by clause 4(2) (and see clause 4(3) for application) of the Income Tax (Tax Credit) Order 2023 (SL 2023/288).
+- Section MD 3(4)﻿(b): amended, on 1 April 2026, by clause 4(2) (and see clause 4(3) for application) of the Income Tax (Tax Credit) Order 2025 (SL 2025/260).
 - Section MD 3(6): amended (with effect on 1 July 2018), on 18 March 2019, by section 234(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 3(7): amended, on 1 April 2008, by section 468(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms *family support*: repealed, on 1 April 2008, by section 468(5)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

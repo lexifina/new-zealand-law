@@ -7,7 +7,7 @@
 ### Non-refundable credits
 
 - **(2)** A non-refundable tax credit is extinguished.
-  However, this subsection does not apply to a tax credit for income tax and foreign income tax paid in relation to foreign attributed income used under section LK 4 (Use of remaining credits).
+  However, this subsection does not apply to a tax credit for income tax and foreign income tax paid in relation to foreign attributed income used under section LK 4 (Use of remaining credits) or to a tax credit for TSWT refundable under section RM 8B (Overpaid TSWT).
 
 ### Credits for supplementary dividends
 
@@ -60,6 +60,7 @@
 
 ## History
 
+- Section LA 5(2): amended, on 1 April 2026, by section 103 of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section LA 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 85 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LA 5(4B) heading: inserted, on 1 April 2019, by section 9(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section LA 5(4B): replaced (with effect on 1 April 2019), on 25 March 2020, by section 15(1) (and see section 15(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).

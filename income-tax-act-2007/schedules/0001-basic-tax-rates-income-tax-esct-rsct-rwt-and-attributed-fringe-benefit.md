@@ -164,6 +164,12 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 > Schedule 1 part A clause 16: inserted (with effect on 1 April 2024), on 29 March 2025, by section 146(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
+## 17: Schedular taxable income: assessable withdrawal amounts
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is an assessable withdrawal amount for which the person chooses to have a transfer scheme pay an amount of TSWT under subpart RI (Transfer scheme withholding tax) is 0.28.
+
+> Schedule 1 part A clause 17: inserted, on 1 April 2026, by section 146(4) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
 ### Part B: Low income amount
 
 > Schedule 1 part B: repealed (with effect from 1 April 2008), on 29 May 2008, by section 50(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

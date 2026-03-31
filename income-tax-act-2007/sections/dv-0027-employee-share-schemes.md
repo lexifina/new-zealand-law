@@ -26,7 +26,7 @@
 
 ### Deduction for benefit
 
-- **(6)** If the person is the employing or contracting company for an employee share scheme beneficiary described in section CE 7(a)﻿(i) or (ii) (Meaning of employee share scheme) (the *employee*), the person has an amount of expenditure or loss calculated using the formula in subsection (7).
+- **(6)** If the person is the employing or contracting company for an employee share scheme beneficiary described in section CE 7(a)﻿(i) or (ii) (Meaning of employee share scheme) (the *employee*), the person has an amount of expenditure or loss, arising on the share scheme taxing date, calculated using the formula in subsection (7).
 
 ### Formula
 
@@ -55,8 +55,10 @@
 - **(10)** Subsection (4) supplements the general permission.
   Subsection (4) overrides the employment limitation.
 
-*Defined in this Act: amount, associated person, company, deduction, employee share scheme, employee share scheme beneficiary, employment income, employment limitation, general permission, income, income year, interest, loan, share*
+*Defined in this Act: amount, associated person, company, deduction, employee share scheme, employee share scheme beneficiary, employment income, employment limitation, general permission, income, income year, interest, loan, share, share scheme taxing date*
 
 ## History
 
 - Section DV 27: inserted, on 29 September 2018, by section 61 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DV 27(6): amended, on 1 April 2026, by section 50(1) (and see section 50(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section DV 27 list of defined terms *share scheme taxing date*: inserted, on 1 April 2026, by section 50(2) (and see section 50(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

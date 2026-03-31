@@ -18,7 +18,7 @@
 
   - **(b)** *days* is the number of days in the entitlement period excluding—
 
-    - **(i)** the days on which the dependent child is less than 1 year old:
+    - **(i)** the days on which the dependent child is less than 1 year old, if the dependent child was born before 1 April 2026:
 
     - **(ii)** the days of any calendar months in which the person receives protected Best Start tax credit as described in section MG 4.
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section MG 3: inserted, on 1 July 2018, by section 22 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MG 3(2)﻿(b)﻿(i): replaced, on 1 April 2026, by section 8 of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MG 3 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -38,6 +38,10 @@
 
   - **(e)** the period described in subsection (3) has not ended.
 
+### Treatment of non-resident visitors
+
+- **(2B)** For the purposes of determining if a person is a transitional resident under subsection (2), if the person is a non-resident visitor, section YD 1(3) is applied as modified by section YD 1(13) and (14).
+
 ### Period of transitional residence
 
 - **(3)** The period for a person—
@@ -76,7 +80,7 @@
 
   - **(b)** if the person, their tax agent, or their representative applies for it, a further time allowed by the Commissioner.
 
-*Defined in this Act: apply, foreign-sourced amount, New Zealand resident, non-resident, notice, representative, resident in New Zealand, tax credit, transitional resident*
+*Defined in this Act: apply, foreign-sourced amount, New Zealand resident, non-resident, non-resident visitor, notice, representative, resident in New Zealand, tax credit, transitional resident*
 
 ## History
 
@@ -85,6 +89,8 @@
 - Section HR 8(1)﻿(a): amended, on 1 April 2014, by section 93 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HR 8(2) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(2B) heading: inserted, on 1 April 2026, by section 92(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section HR 8(2B): inserted, on 1 April 2026, by section 92(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section HR 8(3) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(4) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -94,4 +100,5 @@
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7)﻿(b): amended, on 18 March 2019, by section 220(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section HR 8 list of defined terms *non-resident visitor*: inserted, on 1 April 2026, by section 92(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section HR 8 list of defined terms *representative*: inserted, on 18 March 2019, by section 220(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

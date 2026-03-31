@@ -26,7 +26,7 @@
 
 ### Applying New Zealand rules
 
-- **(4)** The company is treated as resident in the country in which—
+- **(4)** Subject to section YD 2(1C), the company is treated as resident in the country in which—
 
   - **(a)** it is incorporated:
 
@@ -48,4 +48,5 @@
 
 ## History
 
+- Section YD 3(4): amended, on 1 April 2026, by section 139 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section YD 3(4)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 572(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

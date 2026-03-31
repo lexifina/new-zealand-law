@@ -26,6 +26,10 @@
 
   - **(d)** a right or requirement in relation to the transfer of shares, if the right or requirement is 1 that also applies to shares not under the employee share scheme.
 
+### Meaning for employee deferred shares
+
+- **(3)** Despite subsections (1) and (2), if the shares are employee deferred shares under section EA 4B (Deferred tax for unlisted employee share schemes), the share scheme taxing date is the liquidity event date.
+
 > Example 1 – Simple vesting period
 >
 > Acme Limited transfers shares worth $10,000 to a trustee on trust for an employee, Alice, of Acme Limited.
@@ -42,8 +46,13 @@
 > The risk that Bob will be dismissed for serious misconduct within 3 years is not material.
 > Consequently, the share scheme taxing date for Bob’s shares is the date when the shares are transferred to the trustee.
 
-*Defined in this Act: associated person, consideration, employee share scheme, employee share scheme beneficiary, market value, share*
+*Defined in this Act: associated person, consideration, employee deferred shares, employee share scheme, employee share scheme beneficiary, liquidity event date, market value, share, share scheme taxing date*
 
 ## History
 
 - Section CE 7B: inserted, on 29 September 2018, by section 22 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 7B(3) heading: inserted, on 1 April 2026, by section 10(1) (and see section 10(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CE 7B(3): inserted, on 1 April 2026, by section 10(1) (and see section 10(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CE 7B list of defined terms *employee deferred shares*: inserted, on 1 April 2026, by section 10(2) (and see section 10(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CE 7B list of defined terms *liquidity event date*: inserted, on 1 April 2026, by section 10(2) (and see section 10(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CE 7B list of defined terms *share scheme taxing date*: inserted, on 1 April 2026, by section 10(2) (and see section 10(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

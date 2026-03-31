@@ -68,9 +68,13 @@
 
   **pension**—
 
-  - **(a)** includes a gratuitous payment made to a person in return for services that the person, or their parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant, provided to the payer when the payment would not have been made if the services had not been provided; and
+  - **(a)** includes a gratuitous payment made to a person or a trustee of their estate if that person, or their parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant, provided services to the payer when the payment would not have been made if the services had not been provided; and
 
-  - **(b)** does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
+  - **(b)** does not include a payment made to—
+
+    - **(i)** the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant:
+
+    - **(ii)** a trustee of the person’s estate because of, and within 1 year after, the person’s death.
 
 *Defined in this Act: accident compensation payment, amount, chief executive of the administering department, education grant, income, main benefit, New Zealand superannuation, pay, pension, personal service rehabilitation payment, veteran’s pension, year*
 
@@ -95,6 +99,8 @@
 - Section CF 1(2) *accident compensation payment* paragraph (h): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) *accident compensation payment* paragraph (i): repealed, on 31 March 2015, by section 11(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(2) *education grant*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section CF 1(2) *pension* paragraph (a): amended, on 1 April 2026, by section 11(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section CF 1(2) *pension* paragraph (b): replaced, on 1 April 2026, by section 11(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section CF 1 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CF 1 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms *main benefit*: inserted, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

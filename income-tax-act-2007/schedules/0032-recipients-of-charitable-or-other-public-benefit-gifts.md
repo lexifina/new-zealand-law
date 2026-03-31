@@ -78,8 +78,6 @@ Emergency Alliance
 
 Engineers Without Borders New Zealand
 
-Engineers Without Borders New Zealand Incorporated
-
 Every Home Global Concern Incorporated
 
 Face Nepal Charitable Trust Board New Zealand
@@ -309,8 +307,6 @@ Triyog Himalaya Trust
 
 UN Women Aotearoa New Zealand
 
-UN Women Aotearoa New Zealand Incorporated
-
 Volunteer Service Abroad:
 Te Tūao Tāwāhi Incorporated
 
@@ -422,7 +418,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Engineers Without Borders New Zealand*: inserted (with effect on 5 March 2025), on 30 March 2026, by section 144(9) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
-> Schedule 32 *Engineers Without Borders New Zealand Incorporated*: inserted (with effect on 1 April 2022), on 31 March 2023, by section 119(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+> Schedule 32 *Engineers Without Borders New Zealand Incorporated*: repealed, on 1 April 2026, by section 144(14)﻿(a) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *Every Home Global Concern Incorporated*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 149(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -690,7 +686,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *UN Women Aotearoa New Zealand*: inserted (with effect on 1 April 2025), on 30 March 2026, by section 144(10)﻿(d) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
-> Schedule 32 *UN Women Aotearoa New Zealand Incorporated*: inserted (with effect on 4 May 2020), on 30 March 2022, by section 178(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+> Schedule 32 *UN Women Aotearoa New Zealand Incorporated*: repealed, on 1 April 2026, by section 144(14)﻿(b) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 > Schedule 32 *UN Women National Committee Aotearoa New Zealand Incorporated*: repealed (with effect on 4 May 2020), on 30 March 2022, by section 178(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 

@@ -10,7 +10,7 @@
 
   - **(a)** provisional tax other than under the AIM method:
 
-  - **(b)** terminal tax:
+  - **(b)** terminal tax, other than terminal tax for a person to whom section RC 3(2)﻿(e) or (f) (Who is required to pay provisional tax?) applies:
 
   - **(c)** an increased amount of tax described in subsection (3):
 
@@ -190,6 +190,7 @@
 - Section RP 17B: inserted, on 6 October 2009, by section 551 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 17B(2): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(2)﻿(a): amended, on 1 April 2018, by section 44(1) (and see section 44(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 17B(2)﻿(b): replaced, on 1 April 2026, by section 128(1) (and see section 128(2) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section RP 17B(2)﻿(d): amended, on 1 April 2019, by section 272(1) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(2)﻿(e): inserted, on 1 April 2019, by section 272(1) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(2)﻿(f): inserted, on 30 March 2022, by section 169(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).

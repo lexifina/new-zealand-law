@@ -13,7 +13,13 @@
 
   - **(b)** for a variable principal debt instrument, the amount owing by or to the person under the financial arrangement:
 
-  - **(c)** for a financial arrangement to which the old financial arrangements rules apply, the value determined under those rules.
+  - **(c)** for a financial arrangement to which the old financial arrangements rules apply, the value determined under those rules:
+
+  - **(d)** for a financial arrangement denominated in a foreign currency, the value calculated by converting the value of the arrangement into New Zealand dollars at the exchange rate applying on the date the person first became a party to the arrangement and,—
+
+    - **(i)** if the principal amount of the arrangement increases, the value of the arrangement is calculated by converting the amount of the increase into New Zealand dollars at the exchange rate applying on the date of the change and adding it to the original New Zealand dollar value of the arrangement:
+
+    - **(ii)** if the principal amount of the arrangement decreases, the value of the arrangement is calculated by converting the amount of the reduction into New Zealand dollars at the exchange rate applying on the date the person first became a party to the arrangement and subtracting it from the original New Zealand dollar value.
 
 ### Deferral threshold
 
@@ -61,6 +67,7 @@
 - Section EW 57(2): amended (with effect on 1 April 2025), on 30 March 2026, by section 57(3) (and see section 57(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EW 57(2): amended (with effect on 1 April 2025), on 30 March 2026, by section 57(4) (and see section 57(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EW 57(2): amended, on 1 April 2009, by section 11(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(2)﻿(d): inserted, on 1 April 2026, by section 57(5) (and see section 57(10) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EW 57(3) heading: repealed (with effect on 1 April 2025), on 30 March 2026, by section 57(6) (and see section 57(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EW 57(3): repealed (with effect on 1 April 2025), on 30 March 2026, by section 57(6) (and see section 57(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EW 57(4) heading: repealed (with effect on 1 April 2025), on 30 March 2026, by section 57(6) (and see section 57(9) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

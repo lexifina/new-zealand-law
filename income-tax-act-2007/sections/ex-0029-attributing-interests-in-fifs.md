@@ -6,7 +6,7 @@
 
   - **(a)** the person holds rights in 1 of the categories of rights described in subsections (2) to (4); and
 
-  - **(b)** none of the exemptions in sections EX 31 to EX 43 applies to those rights.
+  - **(b)** none of the exemptions in sections EX 31 to EX 43B applies to those rights.
 
 ### Category 1: direct income interest in foreign company
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section EX 29(1)﻿(b): amended, on 1 April 2026, by section 60 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 29(1)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 166 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 29(3) heading: replaced, on 1 April 2014, by section 53(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EX 29(3): replaced, on 1 April 2014, by section 53(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

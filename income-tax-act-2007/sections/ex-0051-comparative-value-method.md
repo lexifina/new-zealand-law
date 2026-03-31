@@ -49,7 +49,15 @@
 
 - **(8)** If, in the absence of this subsection, the person would have under subsection (1) a total FIF loss for the income year from all the person's affected interests, the FIF loss for the income year for the person from each affected interest is reduced to the extent necessary for the total FIF loss from the affected interests to be zero.
 
-*Defined in this Act: amount, attributing interest, calculation method, comparative value method, FIF, FIF income, FIF loss, foreign company, foreign withholding tax, income year, loss, market value, pay, tax*
+### Treatment of attributing interests subject to returning share transfer
+
+- **(9)** For a person using the comparative value method to calculate FIF income for an attributing interest in a FIF that is an original share subject to a returning share transfer, the attributing interest is treated as being held by the share supplier, except if—
+
+  - **(a)** the share user is related to the share supplier:
+
+  - **(b)** the returning share transfer is, or is part of, a structured arrangement.
+
+*Defined in this Act: amount, attributing interest, calculation method, comparative value method, FIF, FIF income, FIF loss, foreign company, foreign withholding tax, income year, loss, market value, original share, pay, related, returning share transfer, share supplier, share user, structured arrangement, tax*
 
 ## History
 
@@ -60,4 +68,12 @@
 - Section EX 51(7): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 36(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 51(8) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51(8): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(9) heading: inserted, on 1 April 2026, by section 65(1) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 51(9): inserted, on 1 April 2026, by section 65(1) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section EX 51 list of defined terms *direct income interest*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 36(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 51 list of defined terms *original share*: inserted, on 1 April 2026, by section 65(2) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 51 list of defined terms *related*: inserted, on 1 April 2026, by section 65(2) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 51 list of defined terms *returning share transfer*: inserted, on 1 April 2026, by section 65(2) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 51 list of defined terms *share supplier*: inserted, on 1 April 2026, by section 65(2) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 51 list of defined terms *share user*: inserted, on 1 April 2026, by section 65(2) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section EX 51 list of defined terms *structured arrangement*: inserted, on 1 April 2026, by section 65(2) (and see section 65(3) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
