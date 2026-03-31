@@ -14,7 +14,7 @@
 
   - **(a)** any item of property that exceeds $25,000 in value, or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this paragraph; or
 
-  - **(b)** any income or benefit in excess, in any one year, of $40,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this paragraph.
+  - **(b)** any income or benefit in excess, in any one year, of $41,200 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this paragraph.
 
 - **(3)** Every person who administers any property, income, or benefit pursuant to an order made under this section shall do so in such a way as to enable or encourage the person for whom he or she is acting to exercise and develop such capacity as that person has to the greatest extent possible.
 
@@ -28,5 +28,5 @@
 
 - Section 11(2): substituted, on 28 July 1997, by section 2 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 - Section 11(2)﻿(a): $25,000 is the prescribed amount, on 3 October 2024, by clause 4 of the Protection of Personal and Property Rights Order 2024 (SL 2024/185).
-- Section 11(2)﻿(b): $40,000 is the prescribed amount, on 1 April 2025, by clause 6(1) of the Protection of Personal and Property Rights Order 2024 (SL 2024/185).
+- Section 11(2)﻿(b): $41,200 is the prescribed amount, on 1 April 2026, by clause 7(1) of the Protection of Personal and Property Rights Order 2024 (SL 2024/185).
 - Section 11(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
