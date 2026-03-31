@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): section 238(2)
+
 Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6):
 Part 1
 
