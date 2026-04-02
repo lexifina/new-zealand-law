@@ -2,7 +2,7 @@
 
 - **(1)** The requirement to have a manager on duty at all times when alcohol is being sold or supplied to the public on any licensed premises does not apply to—
 
-  - **(a)** premises for which a club licence is held; or
+  - **(a)** premises for which a club licence is held, except when alcohol is being sold or supplied to persons other than authorised customers for consumption on the premises under section 47A(3A); or
 
   - **(b)** premises for which an on-licence endorsed under section 37 is held; or
 
@@ -25,3 +25,7 @@
 - **(3)** A manager in respect of those premises is only required to be on duty if it is a condition of the licence or a condition of the endorsement of the licence and only for the days and times that may be specified.
 
 - **(4)** If it is a condition of the licence or the endorsement of the licence that a manager be on duty at any particular time, section 214(2) to (4) applies to a manager of the premises when he or she is on duty.
+
+## History
+
+- Section 215(1)﻿(a): amended, on 3 April 2026, by section 9 of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).

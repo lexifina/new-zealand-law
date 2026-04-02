@@ -87,6 +87,7 @@
 - [Section 43: Default national maximum trading hours](sections/0043-default-national-maximum-trading-hours.md)
 - [Section 44: Permitted trading hours for premises without relevant local alcohol policy](sections/0044-permitted-trading-hours-for-premises-without-relevant-local-alcohol-po.md)
 - [Section 45: Permitted trading hours for premises with relevant local alcohol policy](sections/0045-permitted-trading-hours-for-premises-with-relevant-local-alcohol-polic.md)
+- [Section 45A: Trading hours on Anzac Day morning, Good Friday, Easter Sunday, and Christmas day: on-licences](sections/0045a-trading-hours-on-anzac-day-morning-good-friday-easter-sunday-and-chris.md)
 
 *Rugby World Cup 2023 extended trading hours*
 
@@ -122,9 +123,9 @@
 *Restrictions relating to trading hours*
 
 - [Section 46: No sale or supply outside permitted trading hours: all licences](sections/0046-no-sale-or-supply-outside-permitted-trading-hours-all-licences.md)
-- [Section 47: Sale and supply on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: on-licences](sections/0047-sale-and-supply-on-anzac-day-morning-good-friday-easter-sunday-and-chr.md)
+- [Section 47: Sale and supply on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: on-licences](sections/0047-sale-and-supply-on-anzac-day-morning-good-friday-easter-sunday-and-chr.md) *(repealed)*
 - [Section 47A: Anzac Day trading hours for licensed RNZRSA clubs](sections/0047a-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md)
-- [Section 48: Sale on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: off-licences](sections/0048-sale-on-anzac-day-morning-good-friday-easter-sunday-and-christmas-day.md)
+- [Section 48: Sale on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: off-licences](sections/0048-sale-on-anzac-day-morning-good-friday-easter-sunday-and-christmas-day.md)
 - [Section 49: Remote sales exempted from trading hours restrictions](sections/0049-remote-sales-exempted-from-trading-hours-restrictions.md)
 
 *Requirements on holders of on-licences and club licences*

@@ -1,11 +1,11 @@
-# Section 48: Sale on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: off-licences
+# Section 48: Sale on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: off-licences
 
-The holder of an off-licence must ensure that—
+The holder of an off-licence must ensure that no alcohol is sold on or delivered from the premises on Good Friday, Easter Sunday, or Christmas Day, or before 1 pm on Anzac Day, unless it is wine made—
 
-- **(a)** no alcohol is sold on or delivered from the premises on Good Friday, or Christmas Day, or before 1 pm on Anzac Day; and
+- **(a)** on the premises; or
 
-- **(b)** no alcohol is sold on or delivered from the premises at any time on Easter Sunday unless it is grape wine or fruit or vegetable wine made—
+- **(b)** from produce harvested from land on which the premises are situated.
 
-  - **(i)** on the premises; or
+## History
 
-  - **(ii)** from produce harvested from land on which the premises are situated.
+- Section 48: replaced, on 3 April 2026, by section 8 of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
