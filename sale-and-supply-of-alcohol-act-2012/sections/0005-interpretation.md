@@ -320,7 +320,7 @@
 
   - **(b)** in relation to any licensed premises or the licensee or a manager of any licensed premises, means an area of those premises that is designated (under this Act or a former licensing Act) as an area to which minors must not be admitted
 
-  **RNZRSA** means the Royal New Zealand Returned and Services’ Association that is incorporated under the Incorporated Societies Act 1908 and is registered as a charity under the Charities Act 2005
+  **RNZRSA** means the Royal New Zealand Returned and Services’ Association that is incorporated under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022 and is registered as a charity under the Charities Act 2005
 
   **RNZRSA club** means a club that is a member or an affiliate of RNZRSA
 
@@ -392,6 +392,7 @@
 - Section 5(1) *permitted trading hours* paragraph (b): amended, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *permitted trading hours* paragraph (c): inserted, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *RNZRSA*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) *RNZRSA*: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 5(1) *RNZRSA club*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *trade competitor*: inserted, on 31 August 2023, by section 4 of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 5(1) *winery cellar door*: inserted, on 2 August 2024, by section 4 of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
