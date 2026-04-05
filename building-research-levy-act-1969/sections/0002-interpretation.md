@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicable auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
-**association** means the Building Research Association of New Zealand (Incorporated), a society incorporated under the Incorporated Societies Act 1908; and, where appropriate, includes the board of the association
+**association** means the Building Research Association of New Zealand (Incorporated), a society incorporated under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022; and, where appropriate, includes the board of the association
 
 **builder**, in relation to any construction work, means—
 
@@ -43,6 +43,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 *association*: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2 *builder*: substituted, on 9 October 1975, by section 2(1) of the Building Research Levy Amendment Act 1975 (1975 No 62).
 - Section 2 *building consent*: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 2 *building consent*: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

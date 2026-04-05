@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
