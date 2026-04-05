@@ -30,6 +30,8 @@ Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31
 
 Civil Aviation Act 2023 (2023 No 10): section 486
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): sections 28–30

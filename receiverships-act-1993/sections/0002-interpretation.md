@@ -102,7 +102,7 @@
 
   - **(b)** a society registered under the Industrial and Provident Societies Act 1908, means the Registrar of Industrial and Provident Societies:
 
-  - **(c)** a society registered under the Incorporated Societies Act 1908, means the Registrar of Incorporated Societies:
+  - **(c)** a society registered under the Incorporated Societies Act 2022, means the Registrar of Incorporated Societies:
 
   - **(d)** a friendly society or a credit union registered or incorporated under the Friendly Societies and Credit Unions Act 1982, means the Registrar of Friendly Societies and Credit Unions:
 
@@ -136,6 +136,7 @@
 - Section 2(1) *purchase money security interest*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) *Registrar* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *Registrar* paragraph (c): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2(1) *Registrar* paragraph (d): amended, on 1 April 2019, by section 61(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2(1) *related company*: inserted, on 1 September 2020, by section 60(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) *security agreement*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
