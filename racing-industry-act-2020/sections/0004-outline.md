@@ -14,7 +14,7 @@
 
   - **(d)** support the transfer of surplus venues of racing clubs to the racing codes with which they are registered by agreement and enable the vesting of surplus venues in the codes by Order in Council if agreement cannot be reached; and
 
-  - **(e)** provide for the dissolution of racing clubs that are no longer racing; and
+  - **(e)** provide for racing clubs that are no longer racing to be removed from the register of incorporated societies or dissolved under the Charitable Trusts Act 1957; and
 
   - **(f)** require each racing code to have racing rules regulating the conduct of racing by the code and require racing clubs and participants registered with the codes to comply with those rules; and
 
@@ -27,3 +27,7 @@
 - **(5)** Part 4 deals with betting conducted by TAB NZ and racing clubs under this Act and gambling conducted by TAB NZ at its venues.
 
 - **(6)** Part 5 provides for the payment of offshore betting charges by offshore betting operators and other matters, including the repeal of the Racing Act 2003, consequential amendments to other enactments, and miscellaneous matters.
+
+## History
+
+- Section 4(3)﻿(e): replaced, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).

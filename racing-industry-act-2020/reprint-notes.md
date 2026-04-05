@@ -30,6 +30,8 @@ Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 202
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Racing Industry Act Commencement Order 2021

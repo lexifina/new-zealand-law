@@ -51,7 +51,7 @@
 
 *Transfer of assets*
 
-- [Section 24: Transfer of assets on dissolution of club](sections/0024-transfer-of-assets-on-dissolution-of-club.md)
+- [Section 24: Transfer of assets when club ceases to exist or is dissolved](sections/0024-transfer-of-assets-when-club-ceases-to-exist-or-is-dissolved.md)
 - [Section 25: Transfer of assets if racing clubs combine](sections/0025-transfer-of-assets-if-racing-clubs-combine.md)
 
 *Transfer of surplus venues*
@@ -65,11 +65,13 @@
 - [Section 32: Effect of transfer of surplus venue](sections/0032-effect-of-transfer-of-surplus-venue.md)
 - [Section 33: Racing codes must prepare property investment strategy in respect of transferred assets and venues](sections/0033-racing-codes-must-prepare-property-investment-strategy-in-respect-of-t.md)
 
-#### Subpart 3: Dissolution of racing clubs no longer racing
+#### Subpart 3: Removal from register or dissolution of racing clubs no longer racing
+
+> Subpart 3 heading: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 
 - [Section 34: Racing code may determine that racing club is no longer racing](sections/0034-racing-code-may-determine-that-racing-club-is-no-longer-racing.md)
 - [Section 35: Appeal to High Court](sections/0035-appeal-to-high-court.md)
-- [Section 36: Racing club no longer racing may be dissolved](sections/0036-racing-club-no-longer-racing-may-be-dissolved.md)
+- [Section 36: Racing club no longer racing may be removed from register or dissolved](sections/0036-racing-club-no-longer-racing-may-be-removed-from-register-or-dissolved.md)
 
 #### Subpart 4: Racing integrity system
 

@@ -192,7 +192,7 @@
 
     - **(ii)** every racing club registered with the New Zealand Greyhound Racing Association Incorporated
 
-  **Registrar** means the Registrar of Incorporated Societies appointed under section 32 of the Incorporated Societies Act 1908
+  **Registrar** means the Registrar of Incorporated Societies appointed under section 240 of the Incorporated Societies Act 2022
 
   **Registrar-General** means the Registrar-General of Land appointed under section 231 of the Land Transfer Act 2017
 
@@ -256,4 +256,5 @@
 
 ## History
 
+- Section 5(1) *Registrar*: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

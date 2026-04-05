@@ -4,7 +4,7 @@
 
 - **(2)** The proposed statement of intent must set out, for each racing year to which it relates,—
 
-  - **(a)** the code’s rules, as required by section 6 of the Incorporated Societies Act 1908; and
+  - **(a)** the code’s rules, as required by subpart 3 of Part 3 of the Incorporated Societies Act 2022; and
 
   - **(b)** the objectives of the code; and
 
@@ -19,3 +19,7 @@
 - **(3)** In preparing its statement of intent, each racing code must consult racing clubs registered with the code.
 
 - **(4)** Each racing code must publish a copy of its statement of intent on an Internet site maintained by or on behalf of the code.
+
+## History
+
+- Section 16(2)﻿(a): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
