@@ -28,6 +28,8 @@ Part 10
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39):
 Part 3
 
