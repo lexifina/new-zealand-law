@@ -26,6 +26,8 @@ Heavy Engineering Research Levy Act Amendment Order 2025
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 13
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Heavy Engineering Research Levy Act Amendment Order 2021
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
