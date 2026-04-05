@@ -58,9 +58,9 @@
 > *Example 1:
 > Clean zone and clean period*
 >
-> The final game of the Football World Cup is to be held at the rugby stadium located in Phillipstown in Christchurch between 3 pm and 7 pm on Saturday, 9 June 2007.
+> The final game of the Football World Cup is to be held at the rugby stadium located in Phillipstown in Christchurch between 3 pm and 7 pm on Saturday, 9 June 2007.
 >
-> The Police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007.
+> The Police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007.
 > Falsgrove Street (between Lismore Street and Stevens Street) will also be closed for parts of that day.
 >
 > After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
@@ -70,7 +70,7 @@
 > The stadium and its surrounds, including the stadium car park, (all of which are within the area described above) are included in the clean zone.
 > However, none of the private land or private buildings within the area described above is included in the clean zone.
 >
-> The Minister declares the clean period for this clean zone to start at 12.01 am on Saturday, 9 June 2007 and finish at 11.59 pm on Saturday, 9 June 2007.
+> The Minister declares the clean period for this clean zone to start at 12.01 am on Saturday, 9 June 2007 and finish at 11.59 pm on Saturday, 9 June 2007.
 >
 > *Example 2:
 > Clean transport routes and clean periods*
@@ -86,7 +86,7 @@
 > It appears that very few people will be using the railway lines to the north of State Highway 73 to travel to or from the clean zone.
 > Therefore, the Minister decides not to declare this railway line to be a clean transport route.
 >
-> The clean period for the clean transport routes is declared to start at 8 am on Saturday, 9 June 2007 and finish at 11 pm on Saturday, 9 June 2007.
+> The clean period for the clean transport routes is declared to start at 8 am on Saturday, 9 June 2007 and finish at 11 pm on Saturday, 9 June 2007.
 
 ## History
 

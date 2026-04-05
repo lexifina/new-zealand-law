@@ -4,7 +4,7 @@ Section 28 does not apply to the display, exhibition, or use of any emblem or wo
 
 - **(a)** the display, exhibition, or use is expressly authorised by or under any Act or by the Governor-General by Order in Council; or
 
-- **(b)** immediately before 18 December 1998, either—
+- **(b)** immediately before 18 December 1998, either—
 
   - **(i)** that display, exhibition, or use was expressly authorised by any consent, permission, approval, or authority given by a person lawfully entitled to give it; or
 

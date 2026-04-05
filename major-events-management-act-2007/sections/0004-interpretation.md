@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the chief executive under the Charities Act 2005:
 
-- **(b)** the Registrar of Incorporated Societies under the Incorporated Societies Act 1908:
+- **(b)** the Registrar of Incorporated Societies under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022:
 
 - **(c)** the Registrar of Industrial and Provident Societies under the Industrial and Provident Societies Act 1908:
 
@@ -81,3 +81,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Economic Development Minister*: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4 *Minister*: inserted, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4 *registering authority* paragraph (a): amended, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 4 *registering authority* paragraph (b): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).

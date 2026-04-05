@@ -13,7 +13,7 @@
 > *Example 1*
 >
 > Richard is a hot dog vendor.
-> Richard sets up his hot dog cart and starts selling hot dogs on the footpath of Stevens Street on Saturday, 9 June 2007.
+> Richard sets up his hot dog cart and starts selling hot dogs on the footpath of Stevens Street on Saturday, 9 June 2007.
 >
 > Richard does not have the written authorisation of the major event organiser for Richard's street trading in the clean zone during the clean period.
 >
@@ -23,7 +23,7 @@
 >
 > Richard shifts his hot dog cart and sets it up on private property that is not part of the clean zone.
 > Richard starts selling hot dogs over the fence of the property to people standing in the clean zone.
-> It is still Saturday, 9 June 2007.
+> It is still Saturday, 9 June 2007.
 >
 > Richard does not have the written authorisation of the major event organiser for Richard's street trading with a person in the clean zone during the clean period.
 >
@@ -32,7 +32,7 @@
 > *Example 3*
 >
 > Richard shifts his hot dog cart to the footpath of Moorhouse Avenue, about 100 m outside the clean zone, and starts selling hot dogs.
-> It is still Saturday, 9 June 2007.
+> It is still Saturday, 9 June 2007.
 >
 > Richard does not have the written authorisation of the major event organiser for his street trading.
 >
