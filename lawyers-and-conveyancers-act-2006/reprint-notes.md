@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

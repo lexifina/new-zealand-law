@@ -584,7 +584,7 @@
 - [Section 374: Power to transfer assets of District Law Society library](sections/0374-power-to-transfer-assets-of-district-law-society-library.md)
 - [Section 375: Power of incorporated society to provide law library](sections/0375-power-of-incorporated-society-to-provide-law-library.md)
 - [Section 376: Power to contribute to funding of law libraries](sections/0376-power-to-contribute-to-funding-of-law-libraries.md)
-- [Section 377: Members to have no right to property on dissolution of incorporated society](sections/0377-members-to-have-no-right-to-property-on-dissolution-of-incorporated-so.md)
+- [Section 377: Members to have no right to property on dissolution of incorporated society](sections/0377-members-to-have-no-right-to-property-on-dissolution-of-incorporated-so.md) *(repealed)*
 - [Section 378: Consequential provisions in relation to assets, money, and property](sections/0378-consequential-provisions-in-relation-to-assets-money-and-property.md)
 - [Section 379: Records relating to regulatory activities](sections/0379-records-relating-to-regulatory-activities.md)
 - [Section 380: Administration of solicitor's trust account](sections/0380-administration-of-solicitor-s-trust-account.md)
