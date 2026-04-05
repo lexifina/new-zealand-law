@@ -1050,7 +1050,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(e)** includes a statutory producer board:
 
-- **(f)** includes a society registered under the Incorporated Societies Act 1908:
+- **(f)** includes a society registered under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022:
 
 - **(g)** includes a society registered under the Industrial and Provident Societies Act 1908:
 
@@ -7024,7 +7024,7 @@ PIE investments and retirement scheme contributions)
 
   - **(ii)** the Commissioner, having regard to the terms of the statute by which the body is established, is satisfied that it would be appropriate to treat the body as a special corporate entity for the purposes of those provisions of this Act whose application is dependent on the measurement of voting and market value interests:
 
-- **(j)** any body incorporated under the Incorporated Societies Act 1908, for an income year in which the body on no day in the income year has shares on issue to the members of the body
+- **(j)** any body incorporated under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022, for an income year in which the body on no day in the income year has shares on issue to the members of the body
 
 **special excluded depreciable property** is defined in section EE 67 (Other definitions)
 
@@ -8179,6 +8179,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *company* paragraph (ac): repealed (with effect on 1 April 2008), on 31 March 2023, by section 114(6)﻿(b) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *company* paragraph (ad): repealed (with effect on 1 April 2008), on 31 March 2023, by section 114(6)﻿(c) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 *company* paragraph (c): amended, on 29 March 2018, by section 243(6)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *company* paragraph (f): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section YA 1 *company* paragraph (k): inserted, on 29 March 2018, by section 243(6)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *company dividend statement*: amended, on 1 April 2020, by section 243(7) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *compensation*: inserted, on 1 April 2025, by section 134(22) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -9435,6 +9436,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *source in New Zealand*: amended, on 21 December 2010, by section 132(43) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *special account*: repealed, on 2 June 2016, by section 71(11) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *special corporate entity* paragraph (gb): inserted (with effect on 12 January 2026), on 30 March 2026, by section 131(38) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *special corporate entity* paragraph (j): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section YA 1 *special excluded depreciable property*: inserted, on 1 April 2024, by section 118(46) (and see section 118(55) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *special excluded depreciable property*: repealed, on 1 April 2020, by section 29(8) (and see section 29(10) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *special home ownership account*: repealed, on 2 June 2016, by section 71(12) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
