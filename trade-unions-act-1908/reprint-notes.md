@@ -12,6 +12,8 @@ This consolidation is not an official version of the legislation under section 7
 
 ### 3: Amendments incorporated in this consolidation
 
+Incorporated Societies Act 2022 (2022 No 12) section 270(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Companies Amendment Act 2013 (2013 No 111): section 14
