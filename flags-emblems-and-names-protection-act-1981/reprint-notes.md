@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): section 7
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Racing Industry Act 2020 (2020 No 28): section 129
@@ -76,7 +78,7 @@ New Zealand Antarctic Institute Act 1996 (1996 No 38): section 18
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
-Ship Registration Act 1992 (1992 No 89): section 88(2)
+Ship Registration Act 1992 (1992 No 89): section 88(2)
 
 Crown Research Institutes Act 1992 (1992 No 47): section 46(1)
 

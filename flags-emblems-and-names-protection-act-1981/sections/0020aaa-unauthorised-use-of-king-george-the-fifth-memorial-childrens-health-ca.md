@@ -1,6 +1,6 @@
 # Section 20AAA: Unauthorised use of King George the Fifth Memorial Children’s Health Camps Federation emblem
 
-- **(1)** In this section, **Foundation** means the charitable trust established by deed dated 31 March 1999 with the name Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development.
+- **(1)** In this section, **Foundation** means the charitable trust established by deed dated 31 March 1999 with the name Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development.
 
 - **(2)** Despite the repeal of section 14 of the Children’s Health Camps Board Dissolution Act 1999, the emblem of the King George the Fifth Memorial Children's Health Camps Federation is to be the emblem of the Foundation.
 

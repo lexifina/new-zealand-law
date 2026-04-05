@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **registering authority** includes—
 
-- **(a)** the Registrar of Incorporated Societies under the Incorporated Societies Act 1908:
+- **(a)** the Registrar of Incorporated Societies under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022:
 
 - **(b)** the Registrar of Industrial and Provident Societies under the Industrial and Provident Societies Act 1908:
 
@@ -54,6 +54,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 
 - Section 2 *Minister*: replaced, on 22 October 2003, by section 3(1) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 *Ministry*: inserted, on 22 October 2003, by section 3(2) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 *registering authority* paragraph (a): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2 *registering authority* paragraph (d): replaced, on 22 October 2003, by section 3(3) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 *registering authority* paragraph (f): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 2 *registering authority* paragraph (g): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
