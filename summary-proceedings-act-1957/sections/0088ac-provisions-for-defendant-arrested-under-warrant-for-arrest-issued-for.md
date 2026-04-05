@@ -8,7 +8,7 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 
 - **(c)** the defendant is bailable as of right:
 
-- **(d)** section 168 of the Criminal Procedure Act 2011 and Part 3 of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar or a District Court Judge or Community Magistrate constituted part of the hearing of a charge:
+- **(d)** section 168 of the Criminal Procedure Act 2011 and Part 3 of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar or a District Court Judge or Community Magistrate constituted part of the hearing of a charge:
 
 - **(e)** if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge, or a Community Magistrate, then a Police employee or a bailiff may grant bail to the defendant, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under section 21(1) of that Act.
 

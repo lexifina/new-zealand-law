@@ -168,7 +168,7 @@
 - Section 79(1) *secured party*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *security agreement*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *security interest*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
-- Section 79(1) *substituted sentence*: editorial change made by the PCO, on 17 March 2026, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
+- Section 79(1) *substituted sentence*: editorial change made by the PCO, on 17 March 2026, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
 - Section 79(1) *traffic offence* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(1) *traffic offence* paragraph (a): amended, on 26 March 2015, by section 6 of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 79(1) *traffic offence* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

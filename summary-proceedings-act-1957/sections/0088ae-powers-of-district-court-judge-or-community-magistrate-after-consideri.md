@@ -8,11 +8,11 @@
 
   - **(b)** subject to section 106E, direct that a warrant of commitment in the prescribed form be issued; or
 
-  - **(c)** subject to sections 80A to 80ZM of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of home detention; or
+  - **(c)** subject to sections 80A to 80ZM of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of home detention; or
 
-  - **(d)** subject to sections 69B to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of community detention; or
+  - **(d)** subject to sections 69B to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of community detention; or
 
-  - **(e)** subject to sections 55 to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to community work; or
+  - **(e)** subject to sections 55 to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to community work; or
 
   - **(f)** direct that action be taken for a lesser amount than the fine due; or
 

@@ -44,6 +44,8 @@ Civil Aviation Act 2023 (2023 No 10): section 486
 
 Data and Statistics Act 2022 (2022 No 39): section 106
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): section 29
 
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48):

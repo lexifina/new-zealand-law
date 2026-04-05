@@ -20,15 +20,15 @@
 
 - **(5)** A District Court Judge or Community Magistrate must not sentence a defendant to a sentence of community detention in accordance with subsection (2) unless—
 
-  - **(a)** a pre-sentence report has been provided in accordance with section 26A of the Sentencing Act 2002; and
+  - **(a)** a pre-sentence report has been provided in accordance with section 26A of the Sentencing Act 2002; and
 
-  - **(b)** the Judge or Community Magistrate is satisfied of the matters in section 69C of the Sentencing Act 2002.
+  - **(b)** the Judge or Community Magistrate is satisfied of the matters in section 69C of the Sentencing Act 2002.
 
 - **(6)** A District Court Judge must not sentence a defendant to a sentence of home detention in accordance with subsection (3)﻿(a) unless—
 
-  - **(a)** a pre-sentence report has been provided in accordance with section 26A of the Sentencing Act 2002; and
+  - **(a)** a pre-sentence report has been provided in accordance with section 26A of the Sentencing Act 2002; and
 
-  - **(b)** the Judge is satisfied of the matters in section 80A(2)﻿(a) of the Sentencing Act 2002; and
+  - **(b)** the Judge is satisfied of the matters in section 80A(2)﻿(a) of the Sentencing Act 2002; and
 
   - **(c)** either of the following applies:
 
@@ -38,7 +38,7 @@
 
 - **(7)** A District Court Judge must not issue, or direct the issue of, a warrant of commitment for the imprisonment of a defendant in accordance with subsection (3)﻿(b) unless—
 
-  - **(a)** the defendant has had the same opportunity for legal representation as is available to a defendant who is liable to a sentence of imprisonment under section 30 of the Sentencing Act 2002; and
+  - **(a)** the defendant has had the same opportunity for legal representation as is available to a defendant who is liable to a sentence of imprisonment under section 30 of the Sentencing Act 2002; and
 
   - **(b)** the warrant of commitment can be executed immediately; and
 
