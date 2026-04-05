@@ -116,7 +116,7 @@
 
   **corporate society** means 1 society that is—
 
-  - **(a)** incorporated under the Incorporated Societies Act 1908; or
+  - **(a)** incorporated under the Incorporated Societies Act 2022; or
 
   - **(b)** incorporated as a board under the Charitable Trusts Act 1957; or
 
@@ -611,6 +611,7 @@
 - Section 4(1) *authorised purpose* paragraph (a)﻿(iii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *bookmaking* paragraph (b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *class 4 venue*: amended, on 3 March 2015, by section 5(3) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *corporate society* paragraph (a): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 4(1) *distribute*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *EFTPOS device*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *gambling assets*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).

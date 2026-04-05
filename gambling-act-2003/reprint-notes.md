@@ -25,6 +25,8 @@ Racing Industry Amendment Act 2025 (2025 No 32): sections 21, 22
 
 Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
