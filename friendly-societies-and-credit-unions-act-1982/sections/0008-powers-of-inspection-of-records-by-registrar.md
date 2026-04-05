@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 8(1): amended, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 8(2): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 8(3): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(1): amended, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(2): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(3): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 8(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

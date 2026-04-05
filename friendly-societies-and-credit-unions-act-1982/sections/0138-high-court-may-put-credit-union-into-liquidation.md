@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 138: substituted, on 22 November 2006, by section 10 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 138: substituted, on 22 November 2006, by section 10 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 138 heading: amended, on 1 April 2019, by section 39(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 138(1): amended, on 1 April 2019, by section 39(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 138(1): amended, on 1 April 2019, by section 39(3) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).

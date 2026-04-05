@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 107(1): amended, on 17 December 1985, by section 2 of the Friendly Societies and Credit Unions Amendment Act (No 2) 1985 (1985 No 177).
+- Section 107(1): amended, on 17 December 1985, by section 2 of the Friendly Societies and Credit Unions Amendment Act (No 2) 1985 (1985 No 177).

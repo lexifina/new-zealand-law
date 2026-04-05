@@ -35,6 +35,6 @@
 
 > Schedule 3 item 6: amended, on 1 April 2014, by section 85 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-> Schedule 3 item 9: replaced, on 15 April 2004, by section 6 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+> Schedule 3 item 9: replaced, on 15 April 2004, by section 6 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 
 > Schedule 3 item 14: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

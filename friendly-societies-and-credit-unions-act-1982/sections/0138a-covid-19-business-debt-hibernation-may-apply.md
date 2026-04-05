@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 138A: repealed, on the close of 31 May 2022, by section 138A(2).
+- Section 138A: repealed, on the close of 31 May 2022, by section 138A(2).

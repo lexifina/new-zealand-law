@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 81(3): substituted, on 1 March 1989, by section 82(2) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 81(3): substituted, on 1 March 1989, by section 82(2) of the Disputes Tribunals Act 1988 (1988 No 110).
 - Section 81(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 84: substituted, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 84: substituted, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).

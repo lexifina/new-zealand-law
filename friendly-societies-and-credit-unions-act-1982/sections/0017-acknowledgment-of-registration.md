@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 17(1)﻿(b): repealed, on 20 September 2007, by section 7(1) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
-- Section 17(3): amended, on 20 September 2007, by section 7(2) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 17(1)﻿(b): repealed, on 20 September 2007, by section 7(1) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 17(3): amended, on 20 September 2007, by section 7(2) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).

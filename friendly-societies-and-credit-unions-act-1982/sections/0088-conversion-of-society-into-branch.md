@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 88(4)﻿(b): amended, on 20 September 2007, by section 9(a) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
-- Section 88(4)﻿(b): amended, on 20 September 2007, by section 9(b) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 88(4)﻿(b): amended, on 20 September 2007, by section 9(a) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 88(4)﻿(b): amended, on 20 September 2007, by section 9(b) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).

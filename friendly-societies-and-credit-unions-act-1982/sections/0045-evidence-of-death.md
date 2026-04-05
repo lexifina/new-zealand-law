@@ -12,9 +12,9 @@
 
 ## History
 
-- Section 45(1)﻿(a): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 45(1)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Section 45(1)﻿(ab): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 45(1)﻿(a): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 45(1)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 45(1)﻿(ab): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(1)﻿(ab): amended, on 31 January 2018, by section 11 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 45(2): amended, on 5 April 2023, by section 36 of the Coroners Amendment Act 2023 (2023 No 8).
-- Section 45(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 45(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

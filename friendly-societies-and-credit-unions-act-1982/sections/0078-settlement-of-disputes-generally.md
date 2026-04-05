@@ -8,9 +8,9 @@
 
 - **(2)** Subject to this Act, every dispute between—
 
-  - **(a)** a member, or a person claiming through a member (unless that member or person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013) or under the rules of a registered society or branch, and the society or branch or an officer of the society or branch; or
+  - **(a)** a member, or a person claiming through a member (unless that member or person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013) or under the rules of a registered society or branch, and the society or branch or an officer of the society or branch; or
 
-  - **(b)** any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013), and the society or branch or an officer of the society or branch; or
+  - **(b)** any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013), and the society or branch or an officer of the society or branch; or
 
   - **(c)** any registered branch of any society or branch and the society or branch of which it is a branch; or
 

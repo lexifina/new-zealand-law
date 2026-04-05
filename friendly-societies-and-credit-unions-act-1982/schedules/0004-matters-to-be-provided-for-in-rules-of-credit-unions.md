@@ -51,7 +51,7 @@
 
 > Schedule 4 item 9A: inserted, on 1 April 2019, by section 53(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
-> Schedule 4 item 13: substituted, on 15 April 2004, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+> Schedule 4 item 13: substituted, on 15 April 2004, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 
 > Schedule 4 item 16A: inserted, on 1 April 2019, by section 53(3) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 

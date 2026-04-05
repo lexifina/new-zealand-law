@@ -22,4 +22,4 @@
 
 - Section 49(1): amended, on 30 May 2017, by section 103 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 49(2): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
-- Section 49(2): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 49(2): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

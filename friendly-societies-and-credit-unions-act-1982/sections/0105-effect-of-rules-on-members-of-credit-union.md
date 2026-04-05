@@ -22,4 +22,4 @@
 
 - Section 105(1): replaced, on 1 April 2019, by section 21 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 105(1A): inserted, on 1 April 2019, by section 21 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
-- Section 105(4): substituted, on 22 November 2006, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 105(4): substituted, on 22 November 2006, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 107A: inserted, on 31 August 2012, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 107A: inserted, on 31 August 2012, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 107A(1): amended, on 1 April 2019, by section 25 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 107A(5): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

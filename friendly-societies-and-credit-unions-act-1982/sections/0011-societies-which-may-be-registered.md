@@ -33,6 +33,6 @@
 ## History
 
 - Section 11(1)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 11(3B): inserted, on 30 March 2025, by section 116 of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 11(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

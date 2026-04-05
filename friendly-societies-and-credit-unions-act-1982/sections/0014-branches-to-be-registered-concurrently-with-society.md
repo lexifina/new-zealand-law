@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 14(1)﻿(d): amended, on 20 September 2007, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 14(1)﻿(d): amended, on 20 September 2007, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
