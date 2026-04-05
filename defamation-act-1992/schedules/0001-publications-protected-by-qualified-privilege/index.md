@@ -37,7 +37,7 @@ In this Schedule, unless the context otherwise requires,—
 - [Clause 6](0006-part-0002.md)
 - [Clause 7](0007-part-0002.md)
 - [Clause 8](0008.md)
-- [Clause 9(1)](0009-0001.md)
+- [Clause *9*](0009.md)
 - [Clause 10](0010.md)
 - [Clause 11](0011.md)
 - [Clause 12](0012.md)

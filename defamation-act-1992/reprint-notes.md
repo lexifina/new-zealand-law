@@ -25,6 +25,9 @@ Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
+Incorporated Societies Act 2022 (2022 No 12):
+Section 270(1)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Parliamentary Privilege Act 2014 (2014 No 58): section 34
