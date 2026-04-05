@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
+Incorporated Societies Act 2022 (2022 No 12): section 270(1)
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 Trusts Act 2019 (2019 No 38): section 161

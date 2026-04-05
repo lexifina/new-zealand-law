@@ -6,7 +6,7 @@ In this section and sections 87 to 96, unless the context otherwise requires,—
 
 **integrated river management plan** has the same meaning as in section 35 of the Waikato-Tainui Act
 
-**Raukawa co-management deed** means the deed between Raukawa, the Raukawa Settlement Trust, and the Crown in relation to the Waikato River dated 17 December 2009
+**Raukawa co-management deed** means the deed between Raukawa, the Raukawa Settlement Trust, and the Crown in relation to the Waikato River dated 17 December 2009
 
 **Raukawa** and **Raukawa Settlement Trust** have the meanings given in section 7(2) of the 2010 Act
 

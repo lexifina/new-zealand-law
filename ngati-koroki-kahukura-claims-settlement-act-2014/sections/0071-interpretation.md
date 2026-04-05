@@ -28,7 +28,7 @@
 
   **Raukawa Settlement Trust** means the trust of that name established by a trust deed dated 17 October 2009
 
-  **Te Arataura** means the executive board of Waikato-Tainui Te Kauhanganui Incorporated being a body corporate under the Incorporated Societies Act 1908
+  **Te Arataura** means the executive board of Waikato-Tainui Te Kauhanganui Incorporated being a body corporate under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022
 
   **Te Hapori o Maungatautari** means the Maungatautari community comprising iwi with customary interests in Maungatautari and members of the wider community connected with Maungatautari
 
@@ -39,3 +39,7 @@
   **Waikato-Tainui** has the meaning given to Waikato in section 7 of the Waikato Raupatu Claims Settlement Act 1995.
 
 - **(2)** For the purposes of sections 72(3), 78(6), 79(3) and (5), and 80(3), the Registrar-General must, when creating or registering a computer freehold register in the name of Te Hapori o Maungatautari, create or register the computer freehold register in the name of Te Hapori o Maungatautari by citing the full definition of that term from subsection (1).
+
+## History
+
+- Section 71(1) *Te Arataura*: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
