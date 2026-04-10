@@ -29,3 +29,9 @@
   - **(a)** negotiations under section 26 that have not been concluded; or
 
   - **(b)** a transfer proposal under section 27 that has not been determined.
+
+- **(5)** Nothing in this section or sections 35 and 36 applies to a greyhound racing club.
+
+## History
+
+- Section 34(5): inserted, on 10 April 2026, by section 8 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).

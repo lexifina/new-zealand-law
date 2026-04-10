@@ -71,3 +71,13 @@
 > Schedule 1 Part 2: inserted, on 28 June 2025, by section 18(a) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
 - [Clause 29: Chief executive may require offshore betting operator to provide relevant information for purpose of assessing financial viability of collecting consumption charges](0029-chief-executive-may-require-offshore-betting-operator-to-provide-relev.md)
+
+### Part 3: Provisions relating to Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026
+
+> Schedule 1 Part 3: inserted, on 10 April 2026, by section 13(a) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+- [Clause 30: Interpretation](0030-interpretation.md)
+- [Clause 31: Annual report of Agency for 2025–26 racing year](0031-annual-report-of-agency-for-202526-racing-year.md)
+- [Clause 32: Disestablishment of Agency](0032-disestablishment-of-agency.md)
+- [Clause 33: Continuation of Board’s functions and powers in respect of former greyhound racing](0033-continuation-of-boards-functions-and-powers-in-respect-of-former-greyh.md)
+- [Clause 34: Review of amendments relating to betting conducted by TAB NZ on overseas greyhound races](0034-review-of-amendments-relating-to-betting-conducted-by-tab-nz-on-overse.md)

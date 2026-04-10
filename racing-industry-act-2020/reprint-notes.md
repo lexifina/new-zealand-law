@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026
+
 Racing Industry Amendment Act 2025 (2025 No 32):
 Part 1
 

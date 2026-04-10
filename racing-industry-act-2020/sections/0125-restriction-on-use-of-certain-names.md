@@ -18,7 +18,9 @@
 
   - **(h)** “Trotting Conference” or “Harness Racing New Zealand”; or
 
-  - **(i)** “New Zealand Greyhound Racing Association”.
+  - **(i)** “New Zealand Greyhound Racing Association”; or
+
+  - **(j)** “Greyhound Racing Transition Agency”.
 
 - **(2)** If an Act provides for the registration of any association of persons, the registering authority may refuse registration if, in its opinion, the use of the name by which the association wishes to be registered is prohibited by subsection (1).
 
@@ -37,3 +39,7 @@
 - **(9)** Subsection (1)﻿(i) does not apply to the New Zealand Greyhound Racing Association Incorporated.
 
 - **(10)** This section does not prevent a racing club from having or using a name containing the word or words “racing”, “thoroughbred racing”, “harness racing”, “trotting”, or “greyhound racing” in any form except those specified in subsection (1).
+
+## History
+
+- Section 125(1)﻿(j): inserted, on 10 April 2026, by section 11 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).

@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **Agency member** means a member of the governing body of the Agency
+
   **approved evidence of age document** has the same meaning as in section 5(1) of the Sale and Supply of Alcohol Act 2012
 
   **assets**—
@@ -64,9 +66,17 @@
 
   **Gambling Commission** means the Commission established by section 220 of the Gambling Act 2003
 
-  **governing body**, in relation to TAB NZ, means the governing body appointed under section 55
+  **governing body**,—
+
+  - **(a)** in relation to the Agency, means the governing body appointed under section 53E:
+
+  - **(b)** in relation to TAB NZ, means the governing body appointed under section 55
 
   **greyhound race** means a competitive pursuit of a lure by 2 or more greyhounds
+
+  **Greyhound Racing Transition Agency** or **Agency** means the Greyhound Racing Transition Agency established by section 53B
+
+  **GRNZ** has the meaning given in section 53A(4)
 
   **harm** has the same meaning as in section 4(1) of the Gambling Act 2003
 
@@ -202,6 +212,8 @@
 
   **small racing club** means a racing club that holds 3 or fewer betting licences in a racing year
 
+  **specified greyhound** has the meaning given in section 53A(4)
+
   **sporting event** means any lawful organised game, competition, or other event involving human competitors, held in or outside New Zealand, to which one of the following applies:
 
   - **(a)** a New Zealand national sporting organisation administers the sport concerned in New Zealand:
@@ -240,7 +252,9 @@
 
   - **(a)** bets are made by means of a totalisator on horses or greyhounds competing in 1 or more races; and
 
-  - **(b)** the dividends payable are determined in the manner prescribed by the relevant racing betting rules.
+  - **(b)** the dividends payable are determined in the manner prescribed by the relevant racing betting rules
+
+  **transition plan** means the plan developed and issued under section 53F.
 
 - **(2)** A reference in this Act to a named body is a reference to the body in existence with that name immediately before the commencement of section 2(1), whether or not the body subsequently changes its name, and nothing in this Act prevents the body from changing its name.
 
@@ -256,5 +270,11 @@
 
 ## History
 
+- Section 5(1) *Agency member*: inserted, on 10 April 2026, by section 6(2) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) *governing body*: replaced, on 10 April 2026, by section 6(1) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) *Greyhound Racing Transition Agency* or *Agency*: inserted, on 10 April 2026, by section 6(2) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) *GRNZ*: inserted, on 10 April 2026, by section 6(2) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) *Registrar*: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 5(1) *specified greyhound*: inserted, on 10 April 2026, by section 6(2) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) *transition plan*: inserted, on 10 April 2026, by section 6(2) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

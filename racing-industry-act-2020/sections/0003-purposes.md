@@ -12,4 +12,10 @@ The purposes of this Act are to—
 
   - **(iv)** ensure that the value of racing property is retained in the industry and is used for maximum industry benefit; and
 
+- **(aa)** establish the Greyhound Racing Transition Agency to oversee the closure of the greyhound racing industry, including the dissolution of GRNZ and greyhound racing clubs; and
+
 - **(b)** prevent and minimise harm from gambling conducted under this Act, including harm associated with problem gambling.
+
+## History
+
+- Section 3(aa): inserted, on 10 April 2026, by section 4 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).

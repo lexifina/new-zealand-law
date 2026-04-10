@@ -26,10 +26,14 @@
 
   - **(a)** means a greyhound that is or was registered with GRNZ in accordance with racing rules made under section 37 before, on, or after the commencement of this section; and
 
-  - **(b)** includes the offspring of a breeding female, whether born before, on, or after the commencement of this section
+  - **(b)** includes the offspring of a breeding female, whether born before, on, or after the commencement of this section; but
+
+  - **(c)** does not include a greyhound that the Agency considers on reasonable grounds to have been successfully rehomed.
 
   **veterinarian** has the meaning given by section 4 of the Veterinarians Act 2005.
 
 ## History
 
 - Section 53A: inserted, on 11 December 2024, by section 4 of the Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024 (2024 No 51).
+- Section 53A(4) *specified greyhound* paragraph (b): amended, on 10 April 2026, by section 9(a) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 53A(4) *specified greyhound* paragraph (c): inserted, on 10 April 2026, by section 9(b) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).

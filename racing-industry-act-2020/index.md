@@ -108,6 +108,43 @@
 
 - [Section 53A: Offence relating to unlawful destruction of specified greyhound](sections/0053a-offence-relating-to-unlawful-destruction-of-specified-greyhound.md)
 
+#### Subpart 6: Closure of greyhound racing industry
+
+> Subpart 6: inserted, on 10 April 2026, by section 10 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+> Heading: inserted, on 10 April 2026, by section 10 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+> Heading: inserted, on 10 April 2026, by section 10 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+> Heading: inserted, on 10 April 2026, by section 10 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+
+*Greyhound Racing Transition Agency*
+
+- [Section 53B: Greyhound Racing Transition Agency established](sections/0053b-greyhound-racing-transition-agency-established.md)
+- [Section 53C: Objectives of Agency](sections/0053c-objectives-of-agency.md)
+- [Section 53D: Functions, duties, and powers of Agency](sections/0053d-functions-duties-and-powers-of-agency.md)
+- [Section 53E: Governing body of Agency](sections/0053e-governing-body-of-agency.md)
+- [Section 53F: Transition plan for GRNZ](sections/0053f-transition-plan-for-grnz.md)
+- [Section 53G: Ministerial directions](sections/0053g-ministerial-directions.md)
+- [Section 53H: Funding of Agency](sections/0053h-funding-of-agency.md)
+- [Section 53I: Annual report](sections/0053i-annual-report.md)
+
+*Provisions relating to GRNZ*
+
+- [Section 53J: GRNZ must comply with transition plan](sections/0053j-grnz-must-comply-with-transition-plan.md)
+- [Section 53K: Agency may determine that GRNZ has no further functions to perform](sections/0053k-agency-may-determine-that-grnz-has-no-further-functions-to-perform.md)
+- [Section 53L: Dissolution of GRNZ or removal from register](sections/0053l-dissolution-of-grnz-or-removal-from-register.md)
+- [Section 53M: Transfer of surplus assets to Agency](sections/0053m-transfer-of-surplus-assets-to-agency.md)
+- [Section 53N: Other consequences of dissolution of GRNZ or removal from register](sections/0053n-other-consequences-of-dissolution-of-grnz-or-removal-from-register.md)
+
+*Provisions relating to greyhound racing clubs*
+
+- [Section 53O: Greyhound racing clubs in existence on 1 August 2026 declared to be no longer racing](sections/0053o-greyhound-racing-clubs-in-existence-on-1-august-2026-declared-to-be-no.md)
+- [Section 53P: Dissolution of greyhound racing club or removal from register](sections/0053p-dissolution-of-greyhound-racing-club-or-removal-from-register.md)
+- [Section 53Q: Transfer of surplus assets to GRNZ](sections/0053q-transfer-of-surplus-assets-to-grnz.md)
+- [Section 53R: Issue of betting licences to greyhound racing clubs](sections/0053r-issue-of-betting-licences-to-greyhound-racing-clubs.md)
+
 ### Part 3: TAB New Zealand
 
 - [Section 54: TAB New Zealand established](sections/0054-tab-new-zealand-established.md)
@@ -264,6 +301,7 @@
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1A: Provisions relating to Greyhound Racing Transition Agency](schedules/0001a-provisions-relating-to-greyhound-racing-transition-agency/index.md)
 - [Schedule 2: Provisions relating to adjudicative committees and appeals tribunals](schedules/0002-provisions-relating-to-adjudicative-committees-and-appeals-tribunals/index.md)
 - [Schedule 3: Provisions relating to TAB NZ](schedules/0003-provisions-relating-to-tab-nz.md)
 - [Schedule 4: Provisions relating to performance and efficiency audit of TAB NZ](schedules/0004-provisions-relating-to-performance-and-efficiency-audit-of-tab-nz.md)

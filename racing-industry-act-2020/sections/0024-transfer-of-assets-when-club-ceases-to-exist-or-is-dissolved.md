@@ -6,6 +6,8 @@
 
 - **(3)** The code must consider whether any action (for example, a payment) is warranted to recognise the community interest (if any) in any racing venue or venues of the racing club that are vested in the code.
 
+- **(4)** Nothing in this section applies to a greyhound racing club.
+
 - **(4)** This section applies despite anything to the contrary in—
 
   - **(a)** the Incorporated Societies Act 2022 (in particular, sections 215 to 224 of that Act do not apply to a racing club); or
@@ -16,4 +18,5 @@
 
 - Section 24 heading: amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 24(1): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 24(4): inserted, on 10 April 2026, by section 7 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 24(4): inserted, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
