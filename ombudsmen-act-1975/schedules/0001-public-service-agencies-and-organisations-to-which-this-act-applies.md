@@ -442,6 +442,8 @@ Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
 
+Greyhound Racing Transition Agency
+
 Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation
 
 Health and Disability Commissioner
@@ -881,6 +883,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Government Superannuation Fund Authority and any subsidiary of that authority: inserted, on 2 October 2001, by section 36 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 > Schedule 1 Part 2 Government Supply Brokerage Corporation (NZ) Limited: repealed, on 17 March 1992, by section 11(1) of the Finance Act 1991 (1991 No 93).
+
+> Schedule 1 Part 2 Greyhound Racing Transition Agency: inserted, on 10 April 2026, by section 16 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 
 > Schedule 1 Part 2 Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation: inserted, on 5 June 2024, by section 11 of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 

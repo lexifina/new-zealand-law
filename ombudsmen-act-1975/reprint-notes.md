@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): section 16
+
 Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026
 
 Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026
