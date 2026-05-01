@@ -55,15 +55,17 @@
 - [Section 12Q: Interest on unpaid casino duty](sections/0012q-interest-on-unpaid-casino-duty.md) *(repealed)*
 - [Section 12R: Assessments, challenges, and recovery of duty](sections/0012r-assessments-challenges-and-recovery-of-duty.md)
 
-### Part 2C: Offshore gambling duty
+### Part 2C: Online gambling duty
 
 > Part 2C: inserted, on 1 July 2024, by section 180 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
+> Part 2C heading: amended, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+
 - [Section 12S: Interpretation](sections/0012s-interpretation.md)
-- [Section 12T: Offshore gambling profits](sections/0012t-offshore-gambling-profits.md)
-- [Section 12U: Offshore gambling duty](sections/0012u-offshore-gambling-duty.md)
+- [Section 12T: Online gambling profits](sections/0012t-online-gambling-profits.md)
+- [Section 12U: Online gambling duty](sections/0012u-online-gambling-duty.md)
 - [Section 12V: Quarterly returns to be furnished to Commissioner](sections/0012v-quarterly-returns-to-be-furnished-to-commissioner.md)
-- [Section 12W: Payment of offshore gambling duty](sections/0012w-payment-of-offshore-gambling-duty.md)
+- [Section 12W: Payment of online gambling duty](sections/0012w-payment-of-online-gambling-duty.md)
 - [Section 12X: Assessments, challenges, and recovery of duty](sections/0012x-assessments-challenges-and-recovery-of-duty.md)
 
 ### Part 3: Miscellaneous provisions
