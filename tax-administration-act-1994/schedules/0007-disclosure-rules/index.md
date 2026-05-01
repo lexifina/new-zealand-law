@@ -66,6 +66,7 @@
 - [Clause 33: Credit reporting agencies](0033-credit-reporting-agencies.md)
 - [Clause 34: Agencies for gambling levy](0034-agencies-for-gambling-levy.md)
 - [Clause 34A: Department of Internal Affairs: offshore betting charges](0034a-department-of-internal-affairs-offshore-betting-charges.md)
+- [Clause 34B: Department of Internal Affairs: online gambling duty](0034b-department-of-internal-affairs-online-gambling-duty.md)
 - [Clause 35: NZ Film Commission: government screen production payments](0035-nz-film-commission-government-screen-production-payments.md)
 - [Clause 36: Registrar of Companies: offences under Companies Act 1993](0036-registrar-of-companies-offences-under-companies-act-1993.md)
 - [Clause 37: KiwiSaver providers: KiwiSaver details](0037-kiwisaver-providers-kiwisaver-details.md)
