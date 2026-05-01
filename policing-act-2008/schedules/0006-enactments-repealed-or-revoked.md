@@ -4,11 +4,11 @@
 
 ### Part 1: Acts repealed
 
-### Crimes and Misconduct (Overseas Operations) Act 2004 (2004 No 17)
+### Crimes and Misconduct (Overseas Operations) Act 2004 (2004 No 17)
 
-### Police Act 1958 (1958 No 109)
+### Police Act 1958 (1958 No 109)
 
-### United Nations (Police) Act 1964 (1964 No 1)
+### United Nations (Police) Act 1964 (1964 No 1)
 
 ### Part 2: Regulations revoked
 

@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 44(4): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 44(4): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
