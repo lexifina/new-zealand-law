@@ -20,6 +20,8 @@
 
   - **(g)** any other matters necessary or desirable to calculate, administer, collect, and enforce the levy.
 
+- **(3A)** The regulations may impose the levy on an online casino operator regardless of whether the operator is in or outside New Zealand.
+
 - **(4)** Regulations under this section—
 
   - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
@@ -32,6 +34,7 @@
 
 ## History
 
+- Section 319(3A): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 319(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 319(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 319(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

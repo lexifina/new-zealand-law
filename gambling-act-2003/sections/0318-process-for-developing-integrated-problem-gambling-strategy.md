@@ -24,6 +24,8 @@
 
     - **(iii)** at least 1 representative of casino licence holders; and
 
+    - **(iiia)** at least 1 representative of online casino operators; and
+
     - **(iv)** TAB NZ; and
 
     - **(v)** the New Zealand Lotteries Commission; and
@@ -55,4 +57,5 @@
 ## History
 
 - Section 318(1)﻿(e): replaced, on 3 March 2015, by section 106 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 318(1)﻿(h)﻿(iiia): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 318(1)﻿(h)﻿(iv): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

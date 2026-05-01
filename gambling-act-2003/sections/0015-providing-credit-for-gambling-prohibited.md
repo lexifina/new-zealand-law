@@ -12,6 +12,9 @@
 
 - **(4)** The Gambling Commission may approve circumstances in which an offer or provision of credit may be made by the holder of a casino operator’s licence to a person.
 
+- **(5)** This section does not apply to a person conducting online casino gambling (*see* section 42 of the Online Casino Gambling Act 2026).
+
 ## History
 
 - Section 15(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 15(5): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).

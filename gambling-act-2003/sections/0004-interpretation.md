@@ -396,6 +396,10 @@
 
     - **(iii)** a person who is involved in the care, management, or control of the place, whether or not the person is the physical occupier
 
+  **online casino gambling** has the same meaning as in section 5 of the Online Casino Gambling Act 2026
+
+  **online casino operator** has the same meaning as operator in section 5 of the Online Casino Gambling Act 2026
+
   **operator’s licence** means a class 3 operator’s licence, a class 4 operator’s licence, or a casino operator’s licence
 
   **organiser**, in relation to a class 2 or class 3 gambling activity, means the natural person who conducts the activity
@@ -524,7 +528,9 @@
 
     - **(ii)** gambling authorised under the Racing Industry Act 2020; or
 
-    - **(iii)** subject to section 74AAA of the Racing Industry Act 2020, gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
+    - **(iia)** online casino gambling; or
+
+    - **(iii)** subject to section 74AAA of the Racing Industry Act 2020, gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand that is not online casino gambling; or
 
     - **(iv)** a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
 
@@ -634,6 +640,8 @@
 - Section 4(1) *management services provider*: inserted, on 21 October 2015, by section 4(3) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *net proceeds*: replaced, on 21 October 2015, by section 4(4) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *New Zealand lottery* paragraph (a): amended, on 3 March 2015, by section 5(11) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *online casino gambling*: inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 4(1) *online casino operator*: inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 4(1) *previous racing Acts*: inserted, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *racing club*: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *racing code*: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
@@ -644,6 +652,8 @@
 - Section 4(1) *remote interactive gambling* paragraph (a): replaced, on 3 March 2015, by section 5(13) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(i): amended, on 3 March 2015, by section 5(14) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *remote interactive gambling* paragraph (b)﻿(iia): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 4(1) *remote interactive gambling* paragraph (b)﻿(iii): amended, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(iii): amended, on 28 June 2025, by section 21 of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(v): inserted, on 1 November 2024, by section 4 of the Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024 (2024 No 44).
 - Section 4(1) *responsible gambling*: replaced, on 3 March 2015, by section 5(15) of the Gambling Amendment Act 2015 (2015 No 3).

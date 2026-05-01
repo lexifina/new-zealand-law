@@ -24,6 +24,8 @@
 
     - **(ii)** the Racing Industry Act 2020 or the previous racing Acts (and any rules of racing made under any of those Acts); and
 
+    - **(iia)** the Online Casino Gambling Act 2026 (including secondary legislation made, and licences granted, under that Act); and
+
     - **(iii)** previous gaming Acts, and regulations made under previous gaming Acts; and
 
     - **(iv)** a licence or a site approval issued under a previous gaming Act; and
@@ -39,5 +41,6 @@
 - Section 68(1)﻿(a)﻿(v): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)﻿(a)﻿(vi): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)﻿(c)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 68(1)﻿(c)﻿(iia): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 68(1)﻿(c)﻿(iv): amended, on 21 October 2015, by section 15(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 68(1)﻿(d): inserted, on 21 October 2015, by section 15(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

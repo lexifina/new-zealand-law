@@ -30,6 +30,8 @@
 
     - **(iii)** for a casino operator, has the same meaning as casino win in section 12M of the Gaming Duties Act 1971; and
 
+    - **(iiia)** for an online casino operator, means turnover less prizes paid and payable; and
+
     - **(iv)** for the Lotteries Commission, means turnover less prizes paid and payable:
 
   - **(b)** the proposed amounts of A and B, and the periods to which they apply, must take into account the latest, most reliable, and most appropriate sources of information from—
@@ -66,6 +68,7 @@
 - Section 320(3)﻿(a)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)﻿(a)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)﻿(a)﻿(ii): amended, on 3 March 2015, by section 107(5) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)﻿(a)﻿(iiia): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 320(3)﻿(b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)﻿(b)﻿(i): amended, on 3 March 2015, by section 107(6) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3)﻿(c): replaced, on 3 March 2015, by section 107(7) of the Gambling Amendment Act 2015 (2015 No 3).
