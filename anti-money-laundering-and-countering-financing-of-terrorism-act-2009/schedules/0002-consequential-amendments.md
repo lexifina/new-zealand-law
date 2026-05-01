@@ -12,19 +12,19 @@ Definition of **cash**: omit except in Part 5 of this Act,.
 
 ### Part 2: Amendments to other enactments
 
-### Crimes Act 1961 (1961 No 43)
+### Crimes Act 1961 (1961 No 43)
 
 Section 244: insert after paragraph (b):
 
 - **(ba)** the enforcement or intended enforcement of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
-### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
+### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
 
 Definition of **financial institution** in section 5(1): repeal and substitute:
 
 **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-### Customs and Excise Act 1996 (1996 No 27)
+### Customs and Excise Act 1996 (1996 No 27)
 
 Section 166A(b)﻿(ii): repeal and substitute:
 
@@ -66,19 +66,19 @@ Section 28: insert after paragraph (d):
 
 Section 56(1)﻿(b): omit Parts 2 and 5 of this Act and substitute Part 2.
 
-### Misuse of Drugs Act 1975 (1975 No 116)
+### Misuse of Drugs Act 1975 (1975 No 116)
 
 Section 12B(6): insert after paragraph (b):
 
 - **(ba)** the enforcement or intended enforcement of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
-### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
+### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
 
 Definition of **financial institution** in section 2(1): repeal and substitute:
 
 **financial institution** means either a person within the meaning of financial institution as defined in section 3 of the Financial Transactions Reporting Act 1996 or as defined in section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-### Reserve Bank of New Zealand Act 1989 (1989 No 157)
+### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
 Section 41(1): add and the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
 
@@ -90,7 +90,7 @@ Section 51: add:
 
 - **(9)** To avoid doubt, the Governor's functions and powers include his or her functions and powers under the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
 
-### Terrorism Suppression Act 2002 (2002 No 34)
+### Terrorism Suppression Act 2002 (2002 No 34)
 
 Section 44(1)﻿(b): insert or by a reporting entity after by a financial institution.
 

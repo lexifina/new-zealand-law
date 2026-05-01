@@ -8,7 +8,7 @@
 
   - **(c)** for designated non-financial businesses or professions and high-value dealers, the Department of Internal Affairs, or another AML/CFT supervisor prescribed for the purpose, is the relevant AML/CFT supervisor:
 
-  - **(d)** for TAB NZ, casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
+  - **(d)** for TAB NZ, casinos, online casino operators, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
 
 - **(1A)** For the purposes of subsection (1)﻿(b), the persons are any of the following:
 
@@ -18,7 +18,7 @@
 
     - **(ii)** section 5(1)﻿(k) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
 
-  - **(b)** statutory supervisors within the meaning of section 5 of the Retirement Villages Act 2003.
+  - **(b)** statutory supervisors within the meaning of section 5 of the Retirement Villages Act 2003.
 
 - **(2)** If the products or services provided by a particular reporting entity are covered by more than 1 AML/CFT supervisor,—
 
@@ -42,6 +42,7 @@
 - Section 130(1)﻿(b): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 130(1)﻿(c): replaced, on 11 August 2017, by section 46 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 130(1)﻿(d): inserted, on 11 August 2017, by section 46 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 130(1)﻿(d): amended, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 130(1)﻿(d): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 130(1A): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 130(1A)﻿(a)﻿(i): replaced, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

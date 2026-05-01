@@ -358,7 +358,7 @@
 
     - **(iii)** the beneficiary institution
 
-  **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+  **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **law enforcement purposes** means—
 
@@ -454,6 +454,10 @@
 
   - **(b)** an occasional activity
 
+  **online casino gambling** has the same meaning as in section 5 of the Online Casino Gambling Act 2026
+
+  **online casino operator** has the same meaning as operator in section 5 of the Online Casino Gambling Act 2026
+
   **ordering institution**—
 
   - **(a)** means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
@@ -534,6 +538,8 @@
 
     - **(i)** a casino:
 
+    - **(ia)** an online casino operator:
+
     - **(ii)** a designated non-financial business or profession:
 
     - **(iii)** a financial institution:
@@ -562,7 +568,7 @@
 
   **shell bank** has the meaning set out in section 39(2)
 
-  **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+  **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **suspicious activity report**—
 
@@ -594,9 +600,17 @@
 
   - **(c)** excludes the following:
 
-    - **(i)** the placing of any bet unless authorised under the Racing Industry Act 2020:
+    - **(i)** the placing of any bet unless—
 
-    - **(ii)** participation in gambling (as defined in section 4(1) of the Gambling Act 2003) unless authorised under the Racing Industry Act 2020:
+      - **(A)** authorised under the Racing Industry Act 2020; or
+
+      - **(B)** the bet is placed in the course of online casino gambling:
+
+    - **(ii)** participation in gambling (as defined in section 4(1) of the Gambling Act 2003) unless—
+
+      - **(A)** authorised under the Racing Industry Act 2020; or
+
+      - **(B)** the gambling is online casino gambling:
 
     - **(iii)** a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
 
@@ -680,6 +694,8 @@
 - Section 5(1) *occasional transaction* paragraph (a): amended, on 11 August 2017, by section 5(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *occasional transaction* paragraph (c)﻿(i): amended, on 27 November 2025, by section 9 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 5(1) *occasional transaction or activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *online casino gambling*: inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) *online casino operator*: inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *prescribed transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *prescribed transaction* paragraph (a): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *prescribed transaction* paragraph (b): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -690,6 +706,7 @@
 - Section 5(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 5(1) *regulator*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *reporting entity* paragraph (a): replaced, on 11 August 2017, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *reporting entity* paragraph (a)﻿(ia): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *reporting entity* paragraph (a)﻿(v): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(1) *search warrant*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *security*: repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
@@ -697,8 +714,8 @@
 - Section 5(1) *suspicious activity report*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *suspicious transaction report*: repealed, on 11 August 2017, by section 5(9) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *transaction* paragraph (c): replaced, on 11 August 2017, by section 5(10) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 5(1) *transaction* paragraph (c)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
-- Section 5(1) *transaction* paragraph (c)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(1) *transaction* paragraph (c)﻿(i): replaced, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) *transaction* paragraph (c)﻿(ii): replaced, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *trust and company service provider*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *trustee*: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) *wire transfer*: replaced, on 11 August 2017, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -38,6 +38,8 @@
 
   - **(p)** the Non-bank Deposit Takers Act 2013:
 
+  - **(paaa)** the Online Casino Gambling Act 2026:
+
   - **(pa)** the Overseas Investment Act 2005:
 
   - **(q)** the Proceeds of Crime Act 1991:
@@ -68,6 +70,7 @@
 - Section 140(2)﻿(e): repealed, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 140(2)﻿(paaa): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 140(2)﻿(pa): inserted, on 16 June 2020, by section 58 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 140(2)﻿(r): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 140(2)﻿(t): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

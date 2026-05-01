@@ -54,6 +54,8 @@
 
       - **(I)** must audit its AML/CFT compliance obligations under section 59A if requested by an AML/CFT supervisor:
 
+  - **(da)** in the case of an online casino operator, the operator carries out activities that may give rise to a risk of money laundering or financing of terrorism:
+
   - **(e)** in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism.
 
 - **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
@@ -64,4 +66,5 @@
 - Section 6(3)﻿(d): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)﻿(b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 6(4)﻿(da): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 6(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

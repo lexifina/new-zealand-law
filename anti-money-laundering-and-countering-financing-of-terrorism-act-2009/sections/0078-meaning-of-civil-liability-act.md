@@ -23,4 +23,4 @@ In this Part, a **civil liability act** occurs when a reporting entity fails to 
 ## History
 
 - Section 78(da): inserted, on 1 July 2017, by section 11 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 78(h): inserted, on 5 April 2023, by section 28 of the Criminal Activity Intervention Legislation Act 2023 (2023 No  7).
+- Section 78(h): inserted, on 5 April 2023, by section 28 of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
