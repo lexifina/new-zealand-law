@@ -21,16 +21,14 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026
+
 Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024
 
-Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
-
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
 
 Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021
 
 Privacy Act 2020 (2020 No 31): section 217
-
-Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017

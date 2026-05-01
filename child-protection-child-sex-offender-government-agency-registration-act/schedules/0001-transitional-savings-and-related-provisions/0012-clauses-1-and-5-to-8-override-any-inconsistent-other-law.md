@@ -10,7 +10,7 @@
 
   - **(a)** section 6(1) and (2) of the Sentencing Act 2002:
 
-  - **(b)** sections 25(g) and 26(2) of the New Zealand Bill of Rights Act 1990:
+  - **(b)** sections 25(g) and 26(2) of the New Zealand Bill of Rights Act 1990:
 
   - **(c)** *D (SC 31/2019) v New Zealand Police* [2021] NZSC 2.
 

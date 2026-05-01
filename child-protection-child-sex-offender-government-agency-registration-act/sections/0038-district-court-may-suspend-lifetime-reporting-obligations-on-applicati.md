@@ -1,6 +1,6 @@
 # Section 38: District Court may suspend lifetime reporting obligations on application
 
-- **(1)** A registrable offender who is subject to lifetime reporting obligations under section 35(1)﻿(a), and who is eligible under subsection (2), may apply to a District Court to have his or her reporting obligations indefinitely suspended.
+- **(1)** A registrable offender who is subject to lifetime reporting obligations under section 35(1)﻿(a), and who is eligible under subsection (2), may apply to a District Court to have their reporting obligations indefinitely suspended.
 
 - **(2)** A registrable offender is eligible under this subsection if—
 
@@ -12,7 +12,7 @@
 
 - **(3)** Police and the Department of Corrections are parties to an application made under subsection (1) and are entitled to be heard on the application.
 
-- **(4)** The court may make an order indefinitely suspending the reporting obligations of the offender only if the offender satisfies the court that he or she does not pose a risk to the lives or sexual safety of 1 or more children, or of children generally.
+- **(4)** The court may make an order indefinitely suspending the reporting obligations of the offender only if the offender satisfies the court that they do not pose a risk to the lives or sexual safety of 1 or more children, or of children generally.
 
 - **(5)** For the purpose of assessing the risk posed by the offender, the court must consider the following matters:
 
@@ -43,3 +43,8 @@
 - **(8)** The court may grant an application under subsection (7) by making an order to revoke a suspension granted under subsection (4) only if the Police or the Department of Corrections satisfy the court that the offender poses a risk to the lives or sexual safety of 1 or more children, or of children generally.
 
 - **(9)** The hearing and determination of an application under this section are an exercise of the court’s criminal jurisdiction.
+
+## History
+
+- Section 38(1): amended, on 1 May 2026, by section 44 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+- Section 38(4): amended, on 1 May 2026, by section 44 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).

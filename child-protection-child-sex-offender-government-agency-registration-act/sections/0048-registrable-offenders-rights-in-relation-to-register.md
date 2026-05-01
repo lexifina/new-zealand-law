@@ -9,3 +9,9 @@
 - **(4)** The Commissioner must take reasonable steps to notify the registrable offender as to whether the Commissioner will comply with a request under subsection (3).
 
 - **(5)** If the Commissioner denies a request made under subsection (3), the Commissioner must ensure that the details of the request and the denial of the request are recorded in the register.
+
+- **(6)** In this section, **reportable information** means information reported by the registrable offender under subpart 2 of Part 2.
+
+## History
+
+- Section 48(6): inserted, on 1 May 2026, by section 36 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).

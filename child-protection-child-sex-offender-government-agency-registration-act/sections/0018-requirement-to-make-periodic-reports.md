@@ -10,4 +10,11 @@
 
   - **(b)** has not changed since the offender made the last report.
 
-- **(4)** If the registrable offender has been in custody since he or she last reported his or her relevant personal information under this section, the details he or she must report include details of when and where that custody occurred.
+- **(4)** Subsection (5) applies if, since a registrable offender last reported their relevant personal information under section 17 or this section, the registrable offender has entered, and ceased to be in, custody.
+
+- **(5)** The registrable offender must, at the same time as making a periodic report, report to the Commissioner details of when and where that custody occurred.
+
+## History
+
+- Section 18(4): replaced, on 1 May 2026, by section 14 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+- Section 18(5): inserted, on 1 May 2026, by section 14 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).

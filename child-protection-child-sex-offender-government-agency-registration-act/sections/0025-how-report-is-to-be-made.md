@@ -1,33 +1,41 @@
 # Section 25: How report is to be made
 
-- **(1)** A registrable offender must attend in person to make the following reports under this subpart:
+### Most reports to be made in manner permitted by Commissioner or prescribed by regulations
 
-  - **(a)** a report required by section 17 (initial report):
+- **(1)** A registrable offender required to make a report under this subpart must do so in accordance with subsection (2), except as provided by subsections (3) to (6).
 
-  - **(b)** a report required by section 18 (periodic report):
+- **(2)** The registrable offender must make the report in a manner permitted by the Commissioner or prescribed by the regulations, either generally or in a particular case (including by phone or by email or other form of electronic transmission).
 
-  - **(c)** a report of a change of address of the premises at which he or she generally resides or, if he or she does not generally reside at any particular premises, of the localities in which he or she can generally be found:
+### Reports to be made in person
 
-  - **(d)** a report of the acquisition of, removal of, or change to any tattoo or permanent distinguishing mark:
+- **(3)** Subsection (4) applies to a registrable offender required to make any of the following reports under this subpart:
 
-  - **(e)** a report required by section 21(4):
+  - **(a)** a report under section 17 (an initial report):
 
-  - **(f)** a report required by section 23(2).
+  - **(b)** a report under section 18 (a periodic report):
 
-- **(2)** However, a registrable offender may, with the approval of the Commissioner, make any other report required under this subpart in a manner permitted by the Commissioner or by the regulations, either generally or in a particular case (including by email or other form of electronic transmission).
+  - **(c)** a report under section 20B about a change in the registrable offender’s relevant personal information specified in section 16(1)﻿(d) (details of any tattoos, scars, or permanent distinguishing marks that the registrable offender has).
 
-- **(3)** If a report under this subpart—
+- **(4)** The registrable offender must attend in person to make the report.
 
-  - **(a)** is a report referred to in subsection (1)﻿(a), (b), (e), or (f), only a constable may receive it:
+### Reports to be made in writing
 
-  - **(b)** is a report referred to in subsection (1)﻿(c) or (d) and is made in person, only a constable or an authorised person may receive it:
+- **(5)** Subsection (6) applies to a registrable offender required to make a report under section 20B about a change in the registrable offender’s relevant personal information specified in section 16(1)﻿(l) to (o) (information about the registrable offender’s nationality and citizenship).
 
-  - **(c)** is not made in person but is made in accordance with subsection (2), only a constable or an authorised person may receive it.
+- **(6)** The registrable offender must make the report—
 
-- **(4)** If a registrable offender has a disability that makes it impossible or impracticable for him or her to make a report in the manner required, the registrable offender will be taken to make the report if a parent, guardian, carer, or other adult person nominated by the offender and approved by the Commissioner makes the report (so far as is reasonably possible) on the offender’s behalf.
+  - **(a)** by writing sent by post or transmitted electronically to—
 
-- **(5)** A report made on the offender’s behalf under subsection (4) must be made—
+    - **(i)** the Commissioner; or
 
-  - **(a)** by both the registrable offender and the person reporting on his or her behalf attending in person; or
+    - **(ii)** any other address prescribed by the regulations; or
 
-  - **(b)** in another manner permitted by the Commissioner or by the regulations, either generally or in a particular case (including by email or other form of electronic transmission).
+  - **(b)** in any other manner prescribed by the regulations.
+
+### Who may receive report
+
+- **(7)** A report made under this section or section 25A may be received by a constable or an authorised person.
+
+## History
+
+- Section 25: replaced, on 1 May 2026, by section 17 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).

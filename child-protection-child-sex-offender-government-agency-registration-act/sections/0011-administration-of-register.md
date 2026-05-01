@@ -1,11 +1,7 @@
 # Section 11: Administration of register
 
-- **(1)** The Commissioner is responsible for the administration of the register.
+*[repealed]*
 
-- **(2)** Before making significant operational decisions about the way in which the register is administered, the Commissioner must consult with the chief executive of the Department of Corrections.
+## History
 
-- **(3)** For the purpose of administering the register, the Commissioner may appoint any of the following to be authorised persons:
-
-  - **(a)** 1 or more Police employees (within the meaning of section 4 of the Policing Act 2008):
-
-  - **(b)** 1 or more employees of the Department of Corrections nominated by the chief executive of the Department.
+- Section 11: repealed, on 1 May 2026, by section 9 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).

@@ -53,3 +53,41 @@
 - [Clause 14: Application of amendments about overseas travel reporting requirements](0014-application-of-amendments-about-overseas-travel-reporting-requirements.md)
 - [Clause 15: Application of amendments about information sharing between government agencies in interest of public safety](0015-application-of-amendments-about-information-sharing-between-government.md)
 - [Clause 16: Clauses 14 and 15 override any inconsistent other law](0016-clauses-14-and-15-override-any-inconsistent-other-law.md)
+
+### Part 3: Provisions relating to Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026
+
+> Schedule 1 Part 3: inserted, on 1 May 2026, by section 42(a) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+
+- [Clause 17: Interpretation of this Part](0017-interpretation-of-this-part.md)
+
+#### Subpart 1: How Act applies to, and transitional reporting arrangements for, specified registrable offenders
+
+> Subpart 1: inserted, on 1 May 2026, by section 42(a) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+
+- [Clause 18: Application of Act as amended by amendment Act](0018-application-of-act-as-amended-by-amendment-act.md)
+- [Clause 19: Pre-existing registrable offenders must report additional relevant personal information](0019-pre-existing-registrable-offenders-must-report-additional-relevant-per.md)
+- [Clause 20: Clauses 18, 19, and 21 to 27 override any inconsistent other law](0020-clauses-18-19-and-21-to-27-override-any-inconsistent-other-law.md)
+
+#### Subpart 2: Transitional and savings provisions relating to changes in reporting requirements
+
+> Subpart 2: inserted, on 1 May 2026, by section 42(a) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+
+- [Clause 21: When sections 20 to 20C apply on and after commencement](0021-when-sections-20-to-20c-apply-on-and-after-commencement.md)
+- [Clause 22: Transitional arrangement for changes required to be reported under section 20(2) and (3)](0022-transitional-arrangement-for-changes-required-to-be-reported-under-sec.md)
+- [Clause 23: When section 21 applies on and after commencement](0023-when-section-21-applies-on-and-after-commencement.md)
+- [Clause 24: When section 21A applies on and after commencement](0024-when-section-21a-applies-on-and-after-commencement.md)
+- [Clause 25: Transitional arrangement for changes required to be reported under sections 21A(2) and (3) and 25(2)](0025-transitional-arrangement-for-changes-required-to-be-reported-under-sec.md)
+- [Clause 26: When section 22 applies on and after commencement](0026-when-section-22-applies-on-and-after-commencement.md)
+- [Clause 27: When section 23 applies on and after commencement](0027-when-section-23-applies-on-and-after-commencement.md)
+
+#### Subpart 3: Appointment as authorised person continues
+
+> Subpart 3: inserted, on 1 May 2026, by section 42(a) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+
+- [Clause 28: Appointment as authorised person continues](0028-appointment-as-authorised-person-continues.md)
+
+#### Subpart 4: Amendments to Schedule 2 (qualifying offences)
+
+> Subpart 4: inserted, on 1 May 2026, by section 42(a) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+
+- [Clause 29: Offences affected by amendments](0029-offences-affected-by-amendments.md)

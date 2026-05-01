@@ -8,7 +8,7 @@
 
   - **(c)** any registrable offender who is the subject of an order in force under this section declaring that the offender is a person to whom this section applies.
 
-- **(2)** This section (except subsections (4) to (7)) also applies to a registrable offender who is receiving protection under a foreign witness protection law or foreign witness protection scheme specified by the regulations for the purposes of this subsection, or who has the same status as such a person under an order made under a corresponding Act specified by the regulations for the purposes of this subsection.
+- **(2)** This section (except subsections (4) to (7)) also applies to a registrable offender who is receiving protection under a foreign witness protection law or foreign witness protection scheme prescribed by the regulations for the purposes of this subsection, or who has the same status as such a person under an order made under a corresponding Act prescribed by the regulations for the purposes of this subsection.
 
 - **(3)** It is sufficient compliance with the requirements of this Part—
 
@@ -32,6 +32,11 @@
 
   - **(a)** must review the order, and confirm or reverse it; and
 
-  - **(b)** before making a decision on the matter, must give the applicant a reasonable opportunity to state his or her case; and
+  - **(b)** before making a decision on the matter, must give the applicant a reasonable opportunity to state their case; and
 
   - **(c)** after making a decision on the matter, must given written notice of the decision to the applicant.
+
+## History
+
+- Section 33(2): amended, on 1 May 2026, by section 23 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+- Section 33(7)﻿(b): amended, on 1 May 2026, by section 44 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).

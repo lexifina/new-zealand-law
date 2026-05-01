@@ -22,6 +22,10 @@
 
   - **(b)** in the case of an offender who has not been sentenced to imprisonment for the corresponding offence of which the offender was convicted, when the offender was convicted of that offence.
 
-- **(4)** A registrable offender remains on the register for the duration of his or her reporting period, including (despite section 36(5)) any period during which his or her reporting obligations are suspended.
+- **(4)** A registrable offender remains on the register for the duration of their reporting period, including (despite section 36(5)) any period during which their reporting obligations are suspended.
 
 - **(5)** If a registrable offender has reporting obligations in respect of more than 1 qualifying offence or corresponding offence, the reporting periods for each of those offences run concurrently (to the extent that they overlap), not cumulatively.
+
+## History
+
+- Section 35(4): amended, on 1 May 2026, by section 44 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
