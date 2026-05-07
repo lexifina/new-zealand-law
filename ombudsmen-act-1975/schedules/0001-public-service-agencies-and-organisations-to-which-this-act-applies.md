@@ -364,6 +364,8 @@ AsureQuality Limited
 
 Auckland Light Rail Limited
 
+Auckland Regional Transport Committee and its permanent advisors
+
 Aviation Security Service
 
 Board established by section 8 of the Charities Act 2005
@@ -693,6 +695,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 At Work Insurance Limited: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
 > Schedule 1 Part 2 Auckland Light Rail Limited: inserted, on 6 October 2022, by clause 4 of the Ombudsmen (Auckland Light Rail Limited) Order 2022 (SL 2022/272).
+
+> Schedule 1 Part 2 Auckland Regional Transport Committee and its permanent advisors: inserted, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 
 > Schedule 1 Part 2 Authority for Advanced Vocational Awards: repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 
