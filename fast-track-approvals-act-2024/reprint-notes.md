@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026
 
 Fast-track Approvals Amendment Act 2025
