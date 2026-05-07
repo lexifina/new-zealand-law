@@ -54,7 +54,7 @@
 
 - **(8)**
 
-- **(9)** Despite subsections (1) to (3), 2 or more adjoining regional councils or Auckland Transport and 1 or more adjoining regional councils may agree in writing to establish a joint regional transport committee and prepare a regional land transport plan, in which case subsections (4), (6), and (7) apply with all necessary modifications.
+- **(9)** Despite subsections (1) to (3), 2 or more adjoining regional councils may agree in writing to establish a joint regional transport committee and prepare a regional land transport plan, in which case subsections (4), (6), and (7) apply with all necessary modifications.
 
 - **(9A)** Despite subsections (1) to (3), the parties to a joint regional transport committee established under subsection (9) must appoint to the committee—
 
@@ -62,21 +62,17 @@
 
   - **(b)** 1 person to represent each territorial authority in the region of each regional council that is a party to the agreement:
 
-  - **(c)** 1 person to represent the Agency:
+  - **(c)** 1 person to represent the Agency.
 
-  - **(d)** 2 persons to represent Auckland Transport if Auckland Transport is a party to the agreement.
+  - **(d)**
 
 - **(9B)** The agreement to establish a joint regional transport committee must specify the procedure for appointing the chair and deputy chair of the committee.
 
-- **(9C)** The chair and deputy chair of a joint regional transport committee established under subsection (9) must,—
-
-  - **(a)** in the case of a joint regional transport committee made up of adjoining regional councils, both be persons who represent a regional council:
-
-  - **(b)** in the case of a joint regional transport committee made up of Auckland Transport and adjoining regional councils, both be persons who represent Auckland Transport or a regional council.
+- **(9C)** The chair and deputy chair of a joint regional transport committee established under subsection (9) must both be persons who represent a regional council.
 
 - **(10)** If a regional transport committee is established under subsection (9), any reference in Part 2 to a regional council is to be read as a reference to each of the regional councils that have established the committee.
 
-- **(10A)** If Auckland Transport establishes a joint regional transport committee with 1 or more adjoining regional councils under subsection (9), any reference to a regional council in Part 2 must be treated as a reference to Auckland Transport and each of those adjoining regional councils.
+- **(10A)**
 
 - **(10B)** If a joint regional transport committee is established under subsection (9), references to a region in Part 2 must be treated as references to each of the regions that are represented on the joint regional transport committee.
 
@@ -111,10 +107,12 @@
 - Section 105(5): repealed, on 12 July 2013, by section 67(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(8): repealed, on 12 July 2013, by section 67(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(9): replaced, on 12 July 2013, by section 67(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(9): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 105(9A): inserted, on 12 July 2013, by section 67(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(9A)﻿(d): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 105(9B): inserted, on 12 July 2013, by section 67(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(9C): inserted, on 12 July 2013, by section 67(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(10A): inserted, on 12 July 2013, by section 67(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(9C): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 105(10A): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 105(10B): inserted, on 12 July 2013, by section 67(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(11): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 105(13): repealed, on 12 July 2013, by section 67(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).

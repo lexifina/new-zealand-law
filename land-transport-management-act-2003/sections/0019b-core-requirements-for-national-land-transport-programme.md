@@ -20,9 +20,9 @@ The Agency must, in preparing a national land transport programme,—
 
   - **(iv)** national energy efficiency and conservation strategy; and
 
-  - **(v)** relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991.
+  - **(v)** relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991; and
 
-  - **(vi)**
+  - **(vi)** 30-year transport plan for Auckland.
 
 ## History
 
@@ -34,4 +34,4 @@ The Agency must, in preparing a national land transport programme,—
 - Section 19B(b)﻿(ii): repealed, on 13 June 2013, by section 29(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)﻿(iii): amended, on 13 June 2013, by section 29(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)﻿(v): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 19B(b)﻿(vi): repealed, on 13 June 2013, by section 29(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19B(b)﻿(vi): inserted, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

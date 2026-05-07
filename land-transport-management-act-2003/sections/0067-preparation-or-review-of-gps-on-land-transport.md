@@ -10,7 +10,7 @@
 
     - **(ii)** any relevant national policy statement that is in force under the Resource Management Act 1991; and
 
-    - **(iii)**
+    - **(iii)** any 30-year transport plan for Auckland; and
 
   - **(c)** have regard to the views of Local Government New Zealand and representative groups of land transport users and providers.
 
@@ -24,4 +24,4 @@
 
 - Section 67: replaced, on 13 June 2013, by section 55(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 67(1)﻿(b)﻿(ii): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 67(1)﻿(b)﻿(iii): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 67(1)﻿(b)﻿(iii): inserted, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

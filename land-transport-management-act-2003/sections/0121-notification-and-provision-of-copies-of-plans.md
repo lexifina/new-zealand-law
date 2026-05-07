@@ -24,7 +24,7 @@
 
       - **(F)** the relevant regional transport committee:
 
-      - **(G)** in the case of a plan or a variation adopted by Auckland Transport, the Auckland Council; and
+      - **(G)** in the case of a plan or a variation adopted by the Auckland Council, the ARTC; and
 
     - **(ii)** ensure that—
 
@@ -38,3 +38,4 @@
 
 - Section 121: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 121(1)﻿(c)﻿(i)﻿(EA): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 121(1)﻿(c)﻿(i)﻿(G): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

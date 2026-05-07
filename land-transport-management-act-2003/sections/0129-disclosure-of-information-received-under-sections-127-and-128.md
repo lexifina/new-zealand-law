@@ -1,6 +1,6 @@
 # Section 129: Disclosure of information received under sections 127 and 128
 
-- **(1)** If a regional council or the Auckland Council (an **organisation**) receives under section 127 or 128 fare revenue data that may, in the organisation’s opinion, be withheld under section 7(2)﻿(b) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
+- **(1)** If a regional council (an **organisation**) receives under section 127 or 128 fare revenue data that may, in the organisation’s opinion, be withheld under section 7(2)﻿(b) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
 
   - **(a)** to registered tenderers under section 127(1)﻿(c); or
 
@@ -10,7 +10,7 @@
 
   - **(d)** to the Agency, in accordance with section 128(2); or
 
-  - **(e)** in the case of information received by Auckland Transport, to the Auckland Council, in accordance with section 128(4); or
+  - **(e)**
 
   - **(f)** subject to subsection (2), in response to a request made under the Local Government Official Information and Meetings Act 1987; or
 
@@ -55,7 +55,9 @@
 ## History
 
 - Section 129: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 129(1): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 129(1): amended, on 31 August 2023, by section 22(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 129(1)﻿(e): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 129(1)﻿(h)﻿(i): amended, on 31 August 2023, by section 22(1) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 129(3): amended, on 31 August 2023, by section 22(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 129(3)﻿(d)﻿(i): amended, on 31 August 2023, by section 22(2) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).

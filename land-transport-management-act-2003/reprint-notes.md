@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): sections 4, 5
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -49,7 +51,7 @@ Part 1
 
 Privacy Act 2020 (2020 No 31): section 217
 
-Local Government Act 2002 Amendment Act 2019 (2019 No 54): sections 40, 43
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 40
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018
 

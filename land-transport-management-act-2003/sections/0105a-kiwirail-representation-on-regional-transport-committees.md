@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **regional transport committee** means—
 
-  - **(a)** the regional transport committee for Auckland; and
+  - **(a)**
 
   - **(b)** the regional transport committee for the Wellington region (or any joint committee that includes members for the Wellington region); and
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 105A: inserted, on 1 July 2020, by section 15 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 105A(1)﻿(a): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

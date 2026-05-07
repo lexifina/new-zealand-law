@@ -1,7 +1,7 @@
 # Section 18C: Reasons for not including activities in Auckland's regional land transport plan
 
-If Auckland Transport decides not to include in its regional land transport plan an activity proposed by the Auckland Council or the Agency, Auckland Transport must, when forwarding its plan to the Agency, give the Auckland Council or the Agency (as the case may require) written advice of the decision and the reasons for the decision.
+*[repealed]*
 
 ## History
 
-- Section 18C: replaced, on 13 June 2013, by section 21 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18C: repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

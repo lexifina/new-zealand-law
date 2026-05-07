@@ -6,9 +6,9 @@
 
   - **(b)** approve the regional land transport plan by a date appointed by the Agency.
 
-- **(2)** Every 6 financial years, Auckland Transport, in the case of Auckland, must—
+- **(2)** Every 6 financial years, Auckland Council, in the case of Auckland, must—
 
-  - **(a)** prepare an Auckland regional land transport plan; and
+  - **(a)** ensure that the ARTC prepares, on Auckland Council’s behalf, a regional land transport plan; and
 
   - **(b)** approve the Auckland regional land transport plan by a date appointed by the Agency.
 
@@ -26,10 +26,7 @@
 - Section 13(1): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 13(1)﻿(a): amended, on 13 June 2013, by section 13(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 13(1)﻿(b): amended, on 13 June 2013, by section 13(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 13(2): amended, on 13 June 2013, by section 13(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 13(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 13(2)﻿(a): amended, on 13 June 2013, by section 13(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 13(2)﻿(b): amended, on 13 June 2013, by section 13(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 13(2): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 13(3): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 13(4): repealed, on 13 June 2013, by section 13(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 13(5): repealed, on 13 June 2013, by section 13(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).

@@ -63,13 +63,14 @@
 - [Section 12A: Authority's land transport programme](sections/0012a-authority-s-land-transport-programme.md) *(repealed)*
 - [Section 13: Responsibility for preparing and approving regional land transport plans](sections/0013-responsibility-for-preparing-and-approving-regional-land-transport-pla.md)
 - [Section 14: Core requirements of regional land transport plans](sections/0014-core-requirements-of-regional-land-transport-plans.md)
+- [Section 15: Additional requirements for Auckland regional land transport plan](sections/0015-additional-requirements-for-auckland-regional-land-transport-plan.md)
 - [Section 15: Core requirements of regional land transport programmes prepared by Auckland Transport](sections/0015-core-requirements-of-regional-land-transport-programmes-prepared-by-au.md) *(repealed)*
 - [Section 16: Form and content of regional land transport plans](sections/0016-form-and-content-of-regional-land-transport-plans.md)
 - [Section 17: Form and content of Auckland Transport's regional land transport programmes](sections/0017-form-and-content-of-auckland-transport-s-regional-land-transport-progr.md) *(repealed)*
 - [Section 18: Consultation requirements](sections/0018-consultation-requirements.md)
 - [Section 18A: Combining consultation processes](sections/0018a-combining-consultation-processes.md)
 - [Section 18B: Process for approving regional land transport plans prepared for regional councils](sections/0018b-process-for-approving-regional-land-transport-plans-prepared-for-regio.md)
-- [Section 18C: Reasons for not including activities in Auckland's regional land transport plan](sections/0018c-reasons-for-not-including-activities-in-auckland-s-regional-land-trans.md)
+- [Section 18C: Reasons for not including activities in Auckland's regional land transport plan](sections/0018c-reasons-for-not-including-activities-in-auckland-s-regional-land-trans.md) *(repealed)*
 - [Section 18CA: Review of regional land transport plans](sections/0018ca-review-of-regional-land-transport-plans.md)
 - [Section 18D: Variation of regional land transport plans](sections/0018d-variation-of-regional-land-transport-plans.md)
 - [Section 18E: Changes to certain activities or combinations of activities](sections/0018e-changes-to-certain-activities-or-combinations-of-activities.md)

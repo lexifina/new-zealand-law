@@ -26,7 +26,7 @@
 
   **specified agency** means any of the following entities:
 
-  - **(a)** Auckland Transport:
+  - **(a)** the ARTC:
 
   - **(b)** the Civil Aviation Authority of New Zealand:
 
@@ -58,3 +58,4 @@
 
 - Section 109B: inserted, on 1 September 2020, by section 21 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 109B(5): amended, on 1 April 2021, by section 57(9) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 109B(7) *specified agency* paragraph (a): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

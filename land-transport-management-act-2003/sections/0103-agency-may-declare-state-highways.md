@@ -32,11 +32,7 @@
 
 - **(7)** Subsection (6) does not limit the ability of the Agency to take similar action in respect of any other population group.
 
-- **(8)** Before making a declaration under subsection (1) or varying or revoking a declaration under subsection (4), the Agency must consult any regional council or territorial authority that may be affected by the proposed declaration, variation, or revocation and,—
-
-  - **(a)** if the road concerned is within Auckland, the Agency must also consult Auckland Transport and the Auckland Council; and
-
-  - **(b)** if the road concerned is within a project area for a specified development project, the Agency must also consult Kāinga Ora–Homes and Communities.
+- **(8)** Before making a declaration under subsection (1) or varying or revoking a declaration under subsection (4), the Agency must consult any regional council or territorial authority that may be affected by the proposed declaration, variation, or revocation and, if the road concerned is within a project area for a specified development project, the Agency must also consult Kāinga Ora–Homes and Communities.
 
 - **(9)** A declaration, variation, or revocation made under this section comes into force on a date to be specified in the relevant *Gazette* notice.
 
@@ -50,4 +46,4 @@
 - Section 103(3): amended, on 13 June 2013, by section 66(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(3)﻿(b): amended, on 13 June 2013, by section 66(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(4): amended, on 13 June 2013, by section 66(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 103(8): replaced, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 103(8): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

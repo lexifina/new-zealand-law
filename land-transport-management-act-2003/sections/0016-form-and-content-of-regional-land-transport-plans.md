@@ -14,19 +14,19 @@
 
 - **(3)** For the purpose of seeking payment from the national land transport fund, a regional land transport plan must contain, for the first 6 financial years to which the plan relates,—
 
-  - **(a)** for regions other than Auckland, activities proposed by approved organisations in the region relating to local road maintenance, local road renewals, local road minor capital works, and existing public transport services; and
+  - **(a)** activities proposed by approved organisations in the region relating to local road maintenance, local road renewals, local road minor capital works, and existing public transport services; and
 
-  - **(b)** in the case of Auckland, activities proposed by Auckland Transport; and
+  - **(b)**
 
-  - **(c)** the following activities that the regional transport committee decides to include in the regional land transport plan:
+  - **(c)** the following activities that the regional transport committee or, in the case of Auckland, the ARTC decides to include in the regional land transport plan:
 
-    - **(i)** activities proposed by approved organisations in the region or, in the case of Auckland, by the Auckland Council, other than those activities specified in paragraphs (a) and (b); and
+    - **(i)** activities proposed by approved organisations in the region, other than those activities specified in paragraph (a); and
 
     - **(ii)** activities relating to State highways in the region that are proposed by the Agency; and
 
     - **(iii)** activities, other than those relating to State highways, that the Agency may propose for the region and that the Agency wishes to see included in the regional land transport plan; and
 
-  - **(d)** the order of priority of the significant activities that a regional transport committee includes in the regional land transport plan under paragraphs (a), (b), and (c); and
+  - **(d)** the order of priority of the significant activities that a regional transport committee or, in the case of Auckland, the ARTC includes in the regional land transport plan under paragraphs (a), (b), and (c); and
 
   - **(e)** an assessment of each activity prepared by the organisation that proposes the activity under paragraph (a), (b), or (c) that includes—
 
@@ -46,9 +46,9 @@
 
 - **(5)** For the purpose of the inclusion of activities in a national land transport programme,—
 
-  - **(a)** a regional land transport plan must be in the form and contain the detail that the Agency may prescribe in writing to regional transport committees; and
+  - **(a)** a regional land transport plan must be in the form and contain the detail that the Agency may prescribe in writing to regional transport committees or, in the case of Auckland, the ARTC; and
 
-  - **(b)** the assessment under subsection (3)﻿(e) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under paragraph (a).
+  - **(b)** the assessment under subsection (3)﻿(e) must be in a form and contain the detail required by the regional transport committee or, in the case of Auckland, by the ARTC, taking account of any prescription made by the Agency under paragraph (a).
 
 - **(6)** A regional land transport plan must also include—
 
@@ -64,7 +64,7 @@
 
   - **(f)** a summary of the consultation carried out in the preparation of the regional land transport plan; and
 
-  - **(g)** a summary of the policy relating to significance adopted by the regional transport committee under section 106(2); and
+  - **(g)** a summary of the policy relating to significance adopted by the regional transport committee or, in the case of Auckland, by the ARTC under section 106(2); and
 
   - **(ga)** in the case of the plan for Auckland, a list of any significant rail activities or combinations of rail activities proposed by KiwiRail for Auckland; and
 
@@ -81,6 +81,14 @@
 ## History
 
 - Section 16: replaced, on 13 June 2013, by section 16 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 16(3)﻿(a): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(3)﻿(b): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(3)﻿(c): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(3)﻿(c)﻿(i): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(3)﻿(d): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(5)﻿(a): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(5)﻿(b): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 16(6)﻿(g): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 16(6)﻿(ga): inserted, on 1 July 2020, by section 9(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 16(6)﻿(gb): inserted, on 1 July 2020, by section 9(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 16(6)﻿(gc): inserted, on 1 July 2020, by section 9(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
