@@ -10,8 +10,6 @@ In this Act, unless the context otherwise requires,—
 
 **amenity values** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
-**Auckland Transport** means the entity established by section 38 of the Local Government (Auckland Council) Act 2009
-
 **authorised person** is defined in section 279 for the purposes of subpart 1 of Part 6
 
 **building consent** has the same meaning as in section 7 of the Building Act 2004
@@ -354,11 +352,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** every relevant territorial authority for the project
 
-**relevant territorial authority**,—
-
-- **(a)** in relation to a specified development project (or a project being assessed as a potential specified development project), means every territorial authority whose district includes land in the project area (or proposed project area):
-
-- **(b)** for the purposes of subpart 4 of Part 3, is defined in section 142(1) as including, in Auckland, Auckland Transport
+**relevant territorial authority**, in relation to a specified development project (or a project being assessed as a potential specified development project), means every territorial authority whose district includes land in the project area (or proposed project area)
 
 **requiring authority** has the same meaning as in section 166 of the Resource Management Act 1991 and includes Kāinga Ora, subject to section 131(2) and (3)
 
@@ -474,6 +468,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 *amenity values*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *amenity values*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 *Auckland Transport*: repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 9 *coastal marine area*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *combined planning instrument*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *combined planning instrument*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
@@ -512,6 +507,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *regional policy statement*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *regional policy statement*: repealed, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9 *regional spatial strategy*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9 *relevant territorial authority*: replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 9 *requiring authority*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *resource consent*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 *stormwater network*: inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).

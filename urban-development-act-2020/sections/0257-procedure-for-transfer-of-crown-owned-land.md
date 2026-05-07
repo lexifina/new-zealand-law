@@ -24,4 +24,4 @@
 
 - **(3)** The Minister for Land Information must make the transfer by declaration under section 20 of the Public Works Act 1981, except that title to the land must be transferred to Kāinga Ora.
 
-- **(4)** In this section, **Tāmaki Makaurau Protocol** means the Department of Building and Housing Protocol set out in Part 7 of the Property Redress Schedule to the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Deed signed on 5 December 2012.
+- **(4)** In this section, **Tāmaki Makaurau Protocol** means the Department of Building and Housing Protocol set out in Part 7 of the Property Redress Schedule to the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Deed signed on 5 December 2012.

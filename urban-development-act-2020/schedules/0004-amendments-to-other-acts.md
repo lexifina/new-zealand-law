@@ -2,25 +2,25 @@
 
 *Made under s 300*
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 No 122)
 
 After section 24A(4), insert:
 
 - **(5)** In subsection (3), a reference to a district plan includes a reference to a development plan under the Urban Development Act 2020.
 
-### Environmental Protection Authority Act 2011 (2011 No 14)
+### Environmental Protection Authority Act 2011 (2011 No 14)
 
 After section 13(c)﻿(iia), insert:
 
 - **(iib)** to provide support services to an IHP established under Schedule 3 of the Urban Development Act 2020:
 
-### Gas Act 1992 (1992 No 124)
+### Gas Act 1992 (1992 No 124)
 
 After section 25A(4), insert:
 
 - **(5)** In subsection (3), a reference to a district plan includes a reference to a development plan under the Urban Development Act 2020.
 
-### Kāinga Ora–Homes and Communities Act 2019 (2019 No 50)
+### Kāinga Ora–Homes and Communities Act 2019 (2019 No 50)
 
 In section 5(1), replace the definition of **development** with:
 
@@ -50,7 +50,7 @@ In section 5(1), insert in its appropriate alphabetical order:
 
 - **(a)** includes any premises (whether owned by the Crown, Kāinga Ora–Homes and Communities, or any other person) that—
 
-  - **(i)** are let by or on behalf of Kāinga Ora–Homes and Communities under a residential tenancy that was granted before 14 April 2014; or
+  - **(i)** are let by or on behalf of Kāinga Ora–Homes and Communities under a residential tenancy that was granted before 14 April 2014; or
 
   - **(ii)** are, or are intended to be, let by or on behalf of Kāinga Ora–Homes and Communities under a residential tenancy to a tenant who is assessed under the Public and Community Housing Management Act 1992 as eligible for social housing within the meaning of section 2(1) of that Act; or
 
@@ -74,7 +74,7 @@ In section 20, insert as subsection (2):
 
 - **(2)** Kāinga Ora–Homes and Communities and Housing New Zealand Limited may not use the exception in section 11(1)﻿(c)﻿(i) of the Waikato Raupatu Claims Settlement Act 1995.
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 In section 5(1), insert in their appropriate alphabetical order:
 
@@ -106,7 +106,7 @@ After section 125(1)﻿(g), insert:
 
 - **(h)** if there are any specified development projects in the region, Kāinga Ora–Homes and Communities.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 After section 198(4A), insert:
 
@@ -120,7 +120,7 @@ In section 208, insert as subsections (2) and (3):
 
 - **(3)** Kāinga Ora–Homes and Communities may, as appropriate and by agreement with the local authority, exercise the power under the relevant paragraph on the local authority's behalf.
 
-### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 Before section 44A(2)﻿(d), insert:
 
@@ -132,7 +132,7 @@ Before section 44A(2)﻿(d), insert:
 
   - **(iii)** amounts of any unpaid targeted rates under that Act:
 
-### Local Government (Rating) Act 2002 (2002 No 6)
+### Local Government (Rating) Act 2002 (2002 No 6)
 
 After section 19, insert:
 
@@ -180,7 +180,7 @@ After section 46(5), insert:
 
 - **(6)** *See* section 203 of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 After section 23(1), insert:
 
@@ -190,7 +190,7 @@ In section 41, insert as subsection (2):
 
 - **(2)** This section is subject to subpart 5 of Part 5 of the Urban Development Act 2020 (transfer or disposal of former Māori land).
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 In section 66(2)﻿(c), above to the extent that their content, insert:
 
@@ -226,7 +226,7 @@ In Schedule 1, after clause 83(2), insert:
 
 - **(2A)** *See also* section 99 of the Urban Development Act 2020 (which requires notice of plan changes, at least 20 working days before submitting, to Kāinga Ora–Homes and Communities, in certain circumstances).
 
-### Te Ture Whenua Maori Act 1993 (1993 No 4)
+### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 In section 4, insert in their appropriate alphabetical order:
 
@@ -248,7 +248,7 @@ After section 325(5), insert:
 
 - **(6)** In subsection (1), **territorial authority having control of the road at the time of closure** means Kāinga Ora–Homes and Communities to the extent that Kāinga Ora had roading powers in relation to the road at the time of closure.
 
-### Telecommunications Act 2001 (2001 No 103)
+### Telecommunications Act 2001 (2001 No 103)
 
 In section 117(2), after Resource Management Act 1991, insert or a development plan under the Urban Development Act 2020.
 

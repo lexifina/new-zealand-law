@@ -52,7 +52,7 @@
 
   - **(b)** General land owned by Māori that was previously Māori freehold land, but ceased to have that status under—
 
-    - **(i)** an order of the Māori Land Court made on or after 1 July 1993; or
+    - **(i)** an order of the Māori Land Court made on or after 1 July 1993; or
 
     - **(ii)** Part 1 of the Maori Affairs Amendment Act 1967:
 

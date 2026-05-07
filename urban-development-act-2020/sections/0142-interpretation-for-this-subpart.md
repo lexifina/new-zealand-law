@@ -8,8 +8,6 @@
 
   **owner**, in relation to land that is a road and the exercise of water-related infrastructure powers, means the person that has jurisdiction over the road (and, if Kāinga Ora has the roading powers in relation to the road, means Kāinga Ora)
 
-  **relevant territorial authority**, in Auckland, includes Auckland Transport
-
   **water-related infrastructure** means infrastructure associated with, or necessary for, any of the following:
 
   - **(a)** three waters services:
@@ -28,4 +26,5 @@
 
 ## History
 
+- Section 142(1) *relevant territorial authority*: repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 142(1) *water-related infrastructure*: replaced, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
