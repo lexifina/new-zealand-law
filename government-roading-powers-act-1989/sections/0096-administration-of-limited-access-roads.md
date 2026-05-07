@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 96(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

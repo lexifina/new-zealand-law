@@ -90,29 +90,29 @@
 
 ## History
 
-- Section 61 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2A): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 61(2A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2B): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2A): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61(2A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2B): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 61(2B): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 61(2B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2B): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 61(2B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2B): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 61(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 61(3): amended, on 17 December 2016, by section 53 of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 61(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(3A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 61(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(4)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(4)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(4)﻿(j): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(5A): inserted, on 6 August 2010, by section 24 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
-- Section 61(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4)﻿(j): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(5A): inserted, on 6 August 2010, by section 24 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 61(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(8): amended, on 6 February 2021, by section 91(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 61(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(8A): inserted, on 6 February 2021, by section 91(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 61(9A): inserted, on 6 February 2021, by section 91(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 61(9B): inserted, on 6 February 2021, by section 91(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

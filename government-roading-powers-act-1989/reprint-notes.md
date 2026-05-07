@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Statutes Amendment Act 2022 (2022 No 75):
@@ -55,38 +57,36 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 
-Limitation Act 2010 (2010 No 110): section 58
+Limitation Act 2010 (2010 No 110): section 58
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): sections 22–25
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
-
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
-Land Transport Management Amendment Act 2004 (2004 No 97): section 19(1)
+Land Transport Management Amendment Act 2004 (2004 No 97): section 19(1)
 
-Land Transport Management Act 2003 (2003 No 118): sections 44, 90, 91(2)
+Land Transport Management Act 2003 (2003 No 118): sections 44, 90, 91(2)
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): section 76
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): section 76
 
-Land Transport Act 1998 (1998 No 110): section 215(1)
+Land Transport Act 1998 (1998 No 110): section 215(1)
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
+Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Transit New Zealand Amendment Act 1995
 
-Land Transport Act 1993 (1993 No 88): section 35(1)
+Land Transport Act 1993 (1993 No 88): section 35(1)
 
-Transit New Zealand Amendment Act (No 2) 1992 (1992 No 73)
+Transit New Zealand Amendment Act (No 2) 1992 (1992 No 73)
 
-Crown Minerals Act 1991 (1991 No 70): section 121
+Crown Minerals Act 1991 (1991 No 70): section 121
 
-Resource Management Act 1991 (1991 No 69): section 362
+Resource Management Act 1991 (1991 No 69): section 362
 
-Transit New Zealand Amendment Act 1990 (1990 No 122)
+Transit New Zealand Amendment Act 1990 (1990 No 122)

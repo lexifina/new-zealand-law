@@ -26,12 +26,12 @@ Subject to the restrictions specified in this Part and subject to section 17, th
 
 ## History
 
-- Section 73: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 73(d): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 73: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 73(b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 73(d): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 73(e): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 73(f): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 73(h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(j): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(k): amended, on 29 July 1995, by section 10 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 73(h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 73(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 73(j): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 73(k): amended, on 29 July 1995, by section 10 of the Transit New Zealand Amendment Act 1995 (1995 No 42).

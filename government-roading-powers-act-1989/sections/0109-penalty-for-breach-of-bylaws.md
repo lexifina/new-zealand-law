@@ -18,4 +18,4 @@
 
 - Section 109(1): amended, on 11 August 2017, by section 102(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 109(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 109(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 109(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

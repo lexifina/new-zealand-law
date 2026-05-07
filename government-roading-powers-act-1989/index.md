@@ -11,7 +11,7 @@
 
 ### Part 1A: Transfund New Zealand
 
-> Part 1A: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Part 1A: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 - [Section 3A: Constitution of Transfund New Zealand](sections/0003a-constitution-of-transfund-new-zealand.md) *(repealed)*
 - [Section 3B: Principal objective of Board](sections/0003b-principal-objective-of-board.md) *(repealed)*
@@ -26,13 +26,13 @@
 
 ### Part 1: Transfund and Transit
 
-> Part 1: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 1: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *Overview*
@@ -56,17 +56,17 @@
 
 ### Part 2: Funding of capital projects and outputs
 
-> Part 2: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Part 2: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 
 *Land transport funding*
@@ -117,15 +117,15 @@
 
 ### Part 3: Safety (administration) and roading programmes
 
-> Part 3: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Part 3: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
-> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 
 *Safety (administration) programme*
@@ -241,11 +241,11 @@
 
 ### Part 5: Excise duty
 
-> Part 5: repealed, on 9 September 2004, by section 44 of the Land Transport Management Act 2003 (2003 No 118).
+> Part 5: repealed, on 9 September 2004, by section 44 of the Land Transport Management Act 2003 (2003 No 118).
 
 - [Section 99: Interpretation](sections/0099-interpretation.md) *(repealed)*
 - [Section 100: Apportionment of excise duty](sections/0100-apportionment-of-excise-duty.md) *(repealed)*
-- [Section 100A: Apportionment of excise duty after 30 June 1992](sections/0100a-apportionment-of-excise-duty-after-30-june-1992.md) *(repealed)*
+- [Section 100A: Apportionment of excise duty after 30 June 1992](sections/0100a-apportionment-of-excise-duty-after-30-june-1992.md) *(repealed)*
 - [Section 101: Refund of excise duty](sections/0101-refund-of-excise-duty.md) *(repealed)*
 - [Section 102: Procedure for obtaining refund](sections/0102-procedure-for-obtaining-refund.md) *(repealed)*
 - [Section 103: Amount of excise duty and refunds may be altered by Order in Council](sections/0103-amount-of-excise-duty-and-refunds-may-be-altered-by-order-in-council.md) *(repealed)*

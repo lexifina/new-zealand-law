@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 61A: inserted, on 29 July 1995, by section 8(1) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61A: inserted, on 29 July 1995, by section 8(1) of the Transit New Zealand Amendment Act 1995 (1995 No 42).

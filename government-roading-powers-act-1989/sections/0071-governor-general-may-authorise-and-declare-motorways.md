@@ -26,10 +26,10 @@
 
 ## History
 
-- Section 71(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 71(3): replaced, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 71(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 71(3)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 71(3A): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 71(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(3): replaced, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 71(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(3)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(3A): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 71(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 71(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

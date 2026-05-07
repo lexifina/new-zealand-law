@@ -4,4 +4,4 @@ Whenever any difference of opinion arises as to the class or classes of traffic 
 
 ## History
 
-- Section 69: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 69: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

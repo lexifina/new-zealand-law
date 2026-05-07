@@ -26,12 +26,12 @@
 
 ## History
 
-- Section 50(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 50(2): replaced, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 50(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 50(2): replaced, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 - Section 50(3): amended, on 6 February 2021, by section 89(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 50(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 50(3A): inserted, on 6 February 2021, by section 89(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 50(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 50(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(5A): inserted, on 6 February 2021, by section 89(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 50(5B): inserted, on 6 February 2021, by section 89(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 50(5C): inserted, on 6 February 2021, by section 89(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

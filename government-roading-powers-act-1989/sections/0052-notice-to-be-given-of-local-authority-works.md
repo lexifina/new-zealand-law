@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 52(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 52(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 52(2A): inserted, on 6 August 2010, by section 23(1) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
-- Section 52(4): inserted, on 6 August 2010, by section 23(2) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 52(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 52(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 52(2A): inserted, on 6 August 2010, by section 23(1) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 52(4): inserted, on 6 August 2010, by section 23(2) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

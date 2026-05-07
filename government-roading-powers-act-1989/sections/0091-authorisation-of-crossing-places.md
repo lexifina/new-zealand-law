@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 91(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 91(2): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
-- Section 91(3): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(3): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 91(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 91(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 91(5): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

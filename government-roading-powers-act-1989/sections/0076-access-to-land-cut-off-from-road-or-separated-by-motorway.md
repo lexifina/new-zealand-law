@@ -30,11 +30,11 @@
 
 ## History
 
-- Section 76(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 76(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 76(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 76(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(4): amended, on 6 February 2021, by section 93(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 76(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 76(4): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Section 76(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 76(4): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Section 76(5): inserted, on 6 February 2021, by section 93(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 76(6): inserted, on 6 February 2021, by section 93(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 76(7): inserted, on 6 February 2021, by section 93(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

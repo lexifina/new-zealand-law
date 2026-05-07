@@ -55,7 +55,7 @@
 
 ## History
 
-- Section 54(1) *controlling authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 54(1) *controlling authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 54(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 54(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 54(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

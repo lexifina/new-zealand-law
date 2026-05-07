@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 103: repealed, on 16 May 1998, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 103: repealed, on 16 May 1998, by section 35(1) of the Land Transport Act 1993 (1993 No 88).

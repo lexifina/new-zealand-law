@@ -8,4 +8,4 @@ Subject to the provisions of this Part, the provisions of this Act and of every 
 
 ## History
 
-- Section 89(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

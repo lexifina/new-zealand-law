@@ -85,8 +85,8 @@
 - Section 48(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(2): amended, on 17 December 2016, by section 52 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 48(2A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 48(3A): inserted, on 6 August 2010, by section 22 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
-- Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(3A): inserted, on 6 August 2010, by section 22 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 48(6): amended, on 6 February 2021, by section 88(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(6A): inserted, on 6 February 2021, by section 88(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(7A): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

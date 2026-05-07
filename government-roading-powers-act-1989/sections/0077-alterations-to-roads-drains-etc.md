@@ -16,9 +16,9 @@
 
 ## History
 
-- Section 77(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 77(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 77(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 77(3): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Section 77(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 77(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(3): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Section 77(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
