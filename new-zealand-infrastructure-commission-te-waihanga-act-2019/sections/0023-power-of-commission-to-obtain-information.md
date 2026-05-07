@@ -32,7 +32,7 @@
 
   - **(f)** a council-controlled organisation, as defined in section 6 of the Local Government Act 2002 (but disregarding subsection (4) of that section):
 
-  - **(g)** Auckland Transport, as defined in section 4(1) of the Local Government (Auckland Council) Act 2009.
+  - **(g)** the transport CCO, as defined in section 4(1) of the Local Government (Auckland Council) Act 2009.
 
 - **(7)** In subsection (1), **information** does not include—
 
@@ -46,5 +46,6 @@
 
 - Section 23(6)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 23(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 23(6)﻿(g): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 23(7)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 23(7)﻿(b): amended, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).

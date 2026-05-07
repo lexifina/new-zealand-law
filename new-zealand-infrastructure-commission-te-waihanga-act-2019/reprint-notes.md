@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Public Service Act 2020 (2020 No 40): section 135
