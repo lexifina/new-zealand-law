@@ -1099,7 +1099,7 @@
 - Section 2(1) *medical expenses*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *medical expenses*: amended, on 7 November 2018, by section 4(3) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *medical laboratory technologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *medical laboratory technologist*: amended, on 1 August 2011, by clause 8(2) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+- Section 2(1) *medical laboratory technologist*: amended, on 1 August 2011, by clause 8(2) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
 - Section 2(1) *medical officer*: replaced, on 7 November 2018, by section 4(4) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

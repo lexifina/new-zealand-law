@@ -38,7 +38,7 @@
 
   - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-  - **(b)** if made under subsection (1), must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+  - **(b)** if made under subsection (1), must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
 ## History
 

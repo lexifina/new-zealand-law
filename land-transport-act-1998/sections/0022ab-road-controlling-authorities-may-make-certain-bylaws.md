@@ -162,6 +162,8 @@
 
   - **(c)** limits the power to make bylaws conferred on a road controlling authority under any other Act.
 
+- **(5A)** *See* section 47D of the Local Government (Auckland Council) Act 2009, which relates to the making of bylaws and resolutions by the Auckland Council under this section.
+
 - **(6)** In this section,—
 
   **keeper**, in relation to a mobile or travelling shop, means the person by whom or on whose behalf any business is carried on by means of the mobile or travelling shop
@@ -232,5 +234,6 @@
 - Section 22AB(3A): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22AB(3B): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(5A): inserted, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 22AB(6): substituted, on 10 May 2011, by section 10(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

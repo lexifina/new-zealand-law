@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73):
 Part 1
 
@@ -131,7 +133,7 @@ Criminal Procedure Act 2011 (2011 No 81): sections 393, 413
 
 Land Transport Amendment Act 2011
 
-Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): clause 8(2)
+Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): clause 8(2)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011
 
