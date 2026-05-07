@@ -21,10 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24):
 Part 1
 
-Secondary Legislation Act 2021 (2021 No 7): section 3
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 District Court Act 2016 (2016 No 49): section 261
 

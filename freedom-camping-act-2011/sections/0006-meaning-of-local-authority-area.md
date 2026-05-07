@@ -22,7 +22,7 @@
 
     - **(i)** controlled or managed by the Auckland Council under any enactment; or
 
-    - **(ii)** controlled or managed by Auckland Transport; or
+    - **(ii)**
 
     - **(iii)** an area of NZTA land declared to be a local authority area in accordance with a bylaw made under section 10A; and
 
@@ -30,9 +30,11 @@
 
   - **(c)** does not include an area of land referred to in paragraph (a) or (b) that is permanently covered by water.
 
-- **(3)** In subsection (2), **Auckland** and **Auckland Transport** have the meanings given in section 4(1) of the Local Government (Auckland Council) Act 2009.
+- **(3)** In subsection (2), **Auckland** has the meaning given in section 4(1) of the Local Government (Auckland Council) Act 2009.
 
 ## History
 
 - Section 6(1)﻿(a): replaced, on 7 June 2023, by section 7(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 6(2)﻿(a): replaced, on 7 June 2023, by section 7(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 6(2)﻿(a)﻿(ii): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 6(3): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
