@@ -1,15 +1,7 @@
 # Section 38: Establishment of Auckland Transport
 
-- **(1)** This section establishes Auckland Transport.
-
-- **(2)** Auckland Transport is—
-
-  - **(a)** a body corporate with perpetual succession; and
-
-  - **(b)** a council-controlled organisation of the Auckland Council.
-
-- **(3)** For the purposes of the Local Government Act 2002, the Auckland Council must be treated as if it were the sole shareholder of Auckland Transport.
+*[repealed]*
 
 ## History
 
-- Section 38: substituted, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 38: repealed, on 7 May 2026, by section 13 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

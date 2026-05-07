@@ -6,8 +6,9 @@
 
   - **(b)** a member of a local board.
 
-- **(2)** Section 43(2)﻿(a) prevails over this section.
+- **(2)** However, section 45(4) prevails in relation to an appointment of a director of the transport CCO.
 
 ## History
 
 - Section 93: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 93(2): replaced, on 7 May 2026, by section 16 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

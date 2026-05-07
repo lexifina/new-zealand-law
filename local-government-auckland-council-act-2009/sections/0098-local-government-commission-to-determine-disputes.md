@@ -1,18 +1,26 @@
 # Section 98: Local Government Commission to determine disputes
 
-- **(1)** Promptly after receiving an application under section 97(3), the Local Government Commission must notify the mayor and the chief executive of the application and request them to provide, within 7 days, copies of all reports, correspondence, and other information held by them that is relevant to the matter.
+- **(1)** As soon as practicable after receiving an application under section 97(3), the Local Government Commission must notify the following persons of the application and request them to provide, within 7 days, copies of all reports, correspondence, and other information held by them that is relevant to the matter:
 
-- **(2)** After receiving the information from the mayor and the chief executive, the Commission must—
+  - **(a)** the mayor:
 
-  - **(a)** consider the information it has received from them, and from the local board or boards concerned under section 97(4); and
+  - **(b)** the Council’s chief executive:
+
+  - **(c)** in the case of an application made under section 97(3)﻿(b), the local board or boards concerned.
+
+- **(2)** After receiving the information specified under subsection (1), the Commission must—
+
+  - **(a)** consider that information and the information provided in the application under section 97(4); and
 
   - **(b)** determine the matter, having regard to—
 
     - **(i)** the requirements of this Act; and
 
-    - **(ii)** the current and future well-being of the communities of Auckland, and the interests and preferences of the communities within each affected local board area; and
+    - **(ii)** in the case of an application made under section 97(3)﻿(a), the current and future well-being of the communities of Auckland, and the interests and preferences of the communities within each affected local board area; and
 
-    - **(iii)** any other matter that the Commission considers on reasonable grounds to be relevant.
+    - **(iii)** in the case of an application made under section 97(3)﻿(b), whether the disputed decision obstructs the regionally significant transport projects or services concerned (*see* section 47B(2)); and
+
+    - **(iv)** any other matter that the Commission considers on reasonable grounds to be relevant.
 
 - **(3)** For the purposes of making a determination, the Commission—
 
@@ -37,6 +45,8 @@
 ## History
 
 - Section 98: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 98(1): replaced, on 7 May 2026, by section 19 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 98(2): replaced, on 7 May 2026, by section 19 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 98(6)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 98(6)﻿(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 98(7): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

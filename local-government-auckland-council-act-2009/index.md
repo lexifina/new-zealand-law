@@ -12,6 +12,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
+- [Section 4B: Act binds the Crown](sections/0004b-act-binds-the-crown.md)
 - [Section 5: Relationship between this Act and Local Government Act 2002, Local Government Act 1974, Local Electoral Act 2001, and Land Transport Management Act 2003](sections/0005-relationship-between-this-act-and-local-government-act-2002-local-gove.md)
 
 ### Part 2: Auckland Council
@@ -108,51 +109,177 @@
 
 > Part 4: substituted, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
-> Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
 - [Section 37: Interpretation](sections/0037-interpretation.md)
+
+#### Subpart 1: Auckland Regional Transport Committee
+
+> Subpart 1: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: repealed, on 7 May 2026, by section 13 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+
+*Functions and membership of ARTC*
+
+- [Section 38: Auckland Regional Transport Committee](sections/0038-auckland-regional-transport-committee.md)
 
 *Auckland Transport*
 
-- [Section 38: Establishment of Auckland Transport](sections/0038-establishment-of-auckland-transport.md)
-- [Section 39: Purpose of Auckland Transport](sections/0039-purpose-of-auckland-transport.md)
-- [Section 40: Operating principles](sections/0040-operating-principles.md)
-- [Section 41: Status and powers of Auckland Transport](sections/0041-status-and-powers-of-auckland-transport.md)
-- [Section 42: Auckland Transport's status as council-controlled organisation and application of Part 5 of Local Government Act 2002](sections/0042-auckland-transport-s-status-as-council-controlled-organisation-and-app.md)
+- [Section 38: Establishment of Auckland Transport](sections/0038-establishment-of-auckland-transport.md) *(repealed)*
+- [Section 38A: Functions of ARTC](sections/0038a-functions-of-artc.md)
+- [Section 38B: Delegation to ARTC](sections/0038b-delegation-to-artc.md)
+- [Section 38C: Regulations prescribing ARTC functions](sections/0038c-regulations-prescribing-artc-functions.md)
+- [Section 38D: Membership of ARTC](sections/0038d-membership-of-artc.md)
+- [Section 38E: Appointment of chairperson](sections/0038e-appointment-of-chairperson.md)
+- [Section 38F: Appointment of members by Minister of Transport or mayor](sections/0038f-appointment-of-members-by-minister-of-transport-or-mayor.md)
+- [Section 38G: Term of office of members](sections/0038g-term-of-office-of-members.md)
+
+*Resignation, removal, vacation of office, remuneration, etc, of members*
+
+- [Section 39: Resignation of members](sections/0039-resignation-of-members.md)
+- [Section 39: Purpose of Auckland Transport](sections/0039-purpose-of-auckland-transport.md) *(repealed)*
+- [Section 39A: Removal of members](sections/0039a-removal-of-members.md)
+- [Section 39B: Vacation of office](sections/0039b-vacation-of-office.md)
+- [Section 39C: Vacancies](sections/0039c-vacancies.md)
+- [Section 39D: No compensation for loss of office](sections/0039d-no-compensation-for-loss-of-office.md)
+- [Section 39E: Remuneration of members](sections/0039e-remuneration-of-members.md)
+- [Section 39F: Expenses of members](sections/0039f-expenses-of-members.md)
+
+*Duties of members, conflicts of interest, and validity of appointments and acts*
+
+- [Section 40: General duties of members](sections/0040-general-duties-of-members.md)
+- [Section 40: Operating principles](sections/0040-operating-principles.md) *(repealed)*
+- [Section 40A: Conflicts of interest](sections/0040a-conflicts-of-interest.md)
+- [Section 40B: Validity of appointments](sections/0040b-validity-of-appointments.md)
+- [Section 40C: Validity of members’ acts](sections/0040c-validity-of-members-acts.md)
+
+*Meetings, decision making, and reporting*
+
+- [Section 41: Meetings of ARTC](sections/0041-meetings-of-artc.md)
+- [Section 41: Status and powers of Auckland Transport](sections/0041-status-and-powers-of-auckland-transport.md) *(repealed)*
+- [Section 41A: Permanent advisors](sections/0041a-permanent-advisors.md)
+- [Section 41B: Voting at meetings](sections/0041b-voting-at-meetings.md)
+- [Section 41C: Subcommittees](sections/0041c-subcommittees.md)
+- [Section 41D: Standing orders](sections/0041d-standing-orders.md)
+- [Section 41E: Minutes of decisions](sections/0041e-minutes-of-decisions.md)
+- [Section 41F: Reporting](sections/0041f-reporting.md)
+
+#### Subpart 2: 30-year transport plan for Auckland
+
+> Subpart 2: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+- [Section 42: 30-year transport plan for Auckland](sections/0042-30-year-transport-plan-for-auckland.md)
+- [Section 42: Auckland Transport's status as council-controlled organisation and application of Part 5 of Local Government Act 2002](sections/0042-auckland-transport-s-status-as-council-controlled-organisation-and-app.md) *(repealed)*
+- [Section 42A: Publication of plan](sections/0042a-publication-of-plan.md)
+- [Section 42B: Preparation of plan](sections/0042b-preparation-of-plan.md)
+- [Section 42C: Content of plan](sections/0042c-content-of-plan.md)
+- [Section 42D: Consultation on plan](sections/0042d-consultation-on-plan.md)
+- [Section 42E: Minor or technical amendments](sections/0042e-minor-or-technical-amendments.md)
+- [Section 42F: Review of plan](sections/0042f-review-of-plan.md)
+- [Section 42G: LTP must take plan into account](sections/0042g-ltp-must-take-plan-into-account.md)
+
+#### Subpart 3: Transport CCO for Auckland
+
+> Subpart 3: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: repealed, on 7 May 2026, by section 13 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: repealed, on 7 May 2026, by section 13 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+
+*Status, purpose, etc, of transport CCO*
+
+- [Section 43: Transport CCO for Auckland continues](sections/0043-transport-cco-for-auckland-continues.md)
 
 *Governing body of Auckland Transport*
 
-- [Section 43: Governing body of Auckland Transport](sections/0043-governing-body-of-auckland-transport.md)
-- [Section 44: Duties of directors](sections/0044-duties-of-directors.md)
+- [Section 43: Governing body of Auckland Transport](sections/0043-governing-body-of-auckland-transport.md) *(repealed)*
+- [Section 43A: Purpose of transport CCO](sections/0043a-purpose-of-transport-cco.md)
+- [Section 43B: Operating principles of transport CCO](sections/0043b-operating-principles-of-transport-cco.md)
+- [Section 43C: Status and powers of transport CCO](sections/0043c-status-and-powers-of-transport-cco.md)
+- [Section 43D: Transport CCO’s status as council-controlled organisation and application of Part 5 of Local Government Act 2002](sections/0043d-transport-ccos-status-as-council-controlled-organisation-and-applicati.md)
+
+*Functions, powers, etc, of transport CCO*
+
+- [Section 44: Functions of transport CCO](sections/0044-functions-of-transport-cco.md)
+- [Section 44: Duties of directors](sections/0044-duties-of-directors.md) *(repealed)*
+- [Section 44A: Transport CCO may delegate certain powers, functions, etc](sections/0044a-transport-cco-may-delegate-certain-powers-functions-etc.md)
+
+*Governing body of transport CCO*
+
+- [Section 45: Governing body of transport CCO](sections/0045-governing-body-of-transport-cco.md)
 
 *Functions, powers, etc, of Auckland Transport*
 
-- [Section 45: Functions of Auckland Transport](sections/0045-functions-of-auckland-transport.md)
-- [Section 46: Functions and powers of Auckland Transport acting as local authority or other statutory body](sections/0046-functions-and-powers-of-auckland-transport-acting-as-local-authority-o.md)
-- [Section 47: Auckland Transport is requiring authority](sections/0047-auckland-transport-is-requiring-authority.md)
-- [Section 48: Limitations on Auckland Transport acting under section 46(1)﻿(c) or 47](sections/0048-limitations-on-auckland-transport-acting-under-section-46-1-c-or-47.md)
+- [Section 45: Functions of Auckland Transport](sections/0045-functions-of-auckland-transport.md) *(repealed)*
+- [Section 45A: Duties of transport CCO governing body directors](sections/0045a-duties-of-transport-cco-governing-body-directors.md)
+- [Section 45B: Validity of office holders’ acts](sections/0045b-validity-of-office-holders-acts.md)
+
+#### Subpart 4: Provisions relating to Auckland Council
+
+> Subpart 4: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: inserted, on 7 May 2026, by section 14 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: repealed, on 7 May 2026, by section 13 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+> Heading: repealed, on 7 May 2026, by section 13 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+
+*Auckland Council’s relationship with transport CCO*
+
+- [Section 46: Transport CCO to undertake public transport activities specified by Council](sections/0046-transport-cco-to-undertake-public-transport-activities-specified-by-co.md)
+- [Section 46: Functions and powers of Auckland Transport acting as local authority or other statutory body](sections/0046-functions-and-powers-of-auckland-transport-acting-as-local-authority-o.md) *(repealed)*
+- [Section 46A: Council may delegate certain powers, functions, etc](sections/0046a-council-may-delegate-certain-powers-functions-etc.md)
+- [Section 46B: Council may make operating rules for transport CCO](sections/0046b-council-may-make-operating-rules-for-transport-cco.md)
+- [Section 46C: Restriction on Council’s ability to undertake public transport activities](sections/0046c-restriction-on-councils-ability-to-undertake-public-transport-activiti.md)
+- [Section 46D: Restriction on borrowing](sections/0046d-restriction-on-borrowing.md)
+
+*Division of transport responsibilities within Auckland Council*
+
+- [Section 47: Auckland Council is road controlling authority](sections/0047-auckland-council-is-road-controlling-authority.md)
+- [Section 47: Auckland Transport is requiring authority](sections/0047-auckland-transport-is-requiring-authority.md) *(repealed)*
+- [Section 47A: Division of responsibilities between governing body and local boards in respect of transport matters](sections/0047a-division-of-responsibilities-between-governing-body-and-local-boards-i.md)
+- [Section 47B: Governing body and local boards must consider certain matters when exercising powers, etc](sections/0047b-governing-body-and-local-boards-must-consider-certain-matters-when-exe.md)
+- [Section 47C: Powers of local boards in respect of transport matters](sections/0047c-powers-of-local-boards-in-respect-of-transport-matters.md)
+- [Section 47D: Division of responsibility in relation to bylaws under section 22AB of Land Transport Act 1998](sections/0047d-division-of-responsibility-in-relation-to-bylaws-under-section-22ab-of.md)
+
+*Miscellaneous provisions*
+
+- [Section 48: Council must develop Auckland Roading Classification Framework](sections/0048-council-must-develop-auckland-roading-classification-framework.md)
+- [Section 48: Limitations on Auckland Transport acting under section 46(1)﻿(c) or 47](sections/0048-limitations-on-auckland-transport-acting-under-section-46-1-c-or-47.md) *(repealed)*
+- [Section 48A: Auckland Council’s review of performance of transport functions, etc](sections/0048a-auckland-councils-review-of-performance-of-transport-functions-etc.md)
 
 *Auckland Council's role in transport matters*
 
-- [Section 49: Council may make operating rules for Auckland Transport](sections/0049-council-may-make-operating-rules-for-auckland-transport.md)
-- [Section 50: Council prohibited from performing functions and exercising powers conferred on Auckland Transport under sections 46 and 47](sections/0050-council-prohibited-from-performing-functions-and-exercising-powers-con.md)
-- [Section 51: Council's powers under Public Works Act 1981 fettered for works relating to Auckland transport system](sections/0051-council-s-powers-under-public-works-act-1981-fettered-for-works-relati.md)
-- [Section 52: Council's jurisdiction in respect of roads defined more widely than in Local Government Act 1974](sections/0052-council-s-jurisdiction-in-respect-of-roads-defined-more-widely-than-in.md)
+- [Section 49: Council may make operating rules for Auckland Transport](sections/0049-council-may-make-operating-rules-for-auckland-transport.md) *(repealed)*
+- [Section 50: Council prohibited from performing functions and exercising powers conferred on Auckland Transport under sections 46 and 47](sections/0050-council-prohibited-from-performing-functions-and-exercising-powers-con.md) *(repealed)*
+- [Section 51: Council's powers under Public Works Act 1981 fettered for works relating to Auckland transport system](sections/0051-council-s-powers-under-public-works-act-1981-fettered-for-works-relati.md) *(repealed)*
+- [Section 52: Council's jurisdiction in respect of roads defined more widely than in Local Government Act 1974](sections/0052-council-s-jurisdiction-in-respect-of-roads-defined-more-widely-than-in.md) *(repealed)*
 
 *Miscellaneous provisions relating to Auckland Transport*
 
-- [Section 53: Validity of directors' acts](sections/0053-validity-of-directors-acts.md)
-- [Section 54: Delegations](sections/0054-delegations.md)
-- [Section 55: Restriction on borrowing](sections/0055-restriction-on-borrowing.md)
-- [Section 56: Auckland Transport's jurisdiction in respect of roads defined more widely than in Local Government Act 1974](sections/0056-auckland-transport-s-jurisdiction-in-respect-of-roads-defined-more-wid.md)
+- [Section 53: Validity of directors' acts](sections/0053-validity-of-directors-acts.md) *(repealed)*
+- [Section 54: Delegations](sections/0054-delegations.md) *(repealed)*
+- [Section 55: Restriction on borrowing](sections/0055-restriction-on-borrowing.md) *(repealed)*
+- [Section 56: Auckland Transport's jurisdiction in respect of roads defined more widely than in Local Government Act 1974](sections/0056-auckland-transport-s-jurisdiction-in-respect-of-roads-defined-more-wid.md) *(repealed)*
 
 ### Part 5: Water supply and wastewater services for Auckland
 
@@ -294,7 +421,7 @@
 
 *Disputes between local boards and governing body*
 
-- [Section 97: Disputes about allocation of decision-making responsibilities or proposed bylaws](sections/0097-disputes-about-allocation-of-decision-making-responsibilities-or-propo.md)
+- [Section 97: Disputes about allocation of decision-making responsibilities, proposed bylaws, or transport matters](sections/0097-disputes-about-allocation-of-decision-making-responsibilities-proposed.md)
 - [Section 98: Local Government Commission to determine disputes](sections/0098-local-government-commission-to-determine-disputes.md)
 - [Section 99: Local Government Commission may delegate duty to determine dispute](sections/0099-local-government-commission-may-delegate-duty-to-determine-dispute.md)
 
@@ -332,3 +459,5 @@
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Matters to be addressed by Local Government Commission when making determination in relation to southern boundary of Auckland](schedules/0001-matters-to-be-addressed-by-local-government-commission-when-making-det/index.md)
 - [Schedule 2: Provisions relating to board promoting issues of significance for mana whenua groups and mataawaka of Tamaki Makaurau](schedules/0002-provisions-relating-to-board-promoting-issues-of-significance-for-mana/index.md)
+- [Schedule 3: Conflicts of interest](schedules/0003-conflicts-of-interest/index.md)
+- [Schedule 4: Local boards’ powers, functions, and responsibilities in relation to local roads and collector roads in Auckland](schedules/0004-local-boards-powers-functions-and-responsibilities-in-relation-to-loca.md)

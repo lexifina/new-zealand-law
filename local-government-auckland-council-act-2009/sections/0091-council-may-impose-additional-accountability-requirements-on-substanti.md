@@ -18,7 +18,7 @@
 
   - **(d)** comply with any specified requirements for the management of the assets of the organisation identified by the Council as strategic assets and processes for the approval of major transactions in relation to them.
 
-- **(2)** The Council may not require Auckland Transport to prepare and adopt a plan under subsection (1)﻿(c).
+- **(2)** The Council may not require the transport CCO to prepare and adopt a plan under subsection (1)﻿(c).
 
 - **(3)** This section does not limit or affect the application of Part 5 of the Local Government Act 2002 to a substantive council-controlled organisation.
 
@@ -26,3 +26,4 @@
 
 - Section 91: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 91(1): amended, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 91(2): amended, on 7 May 2026, by section 15 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

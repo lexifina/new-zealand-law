@@ -1,6 +1,6 @@
 # Section 100: Development contributions for transport infrastructure
 
-- **(1)** The Council may include in a policy under section 106 of the Local Government Act 2002 a requirement for development contributions to fund the Council’s contribution to the total cost of capital expenditure by Auckland Transport.
+- **(1)** The Council may include in a policy under section 106 of the Local Government Act 2002 a requirement for development contributions to fund the Council’s contribution to the total cost of capital expenditure by the transport CCO.
 
 - **(2)** Subsection (1) applies only if the capital expenditure is capital expenditure that could be funded by development contributions if it were incurred by the Council itself.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 100: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 100(1): amended, on 7 May 2026, by section 20 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

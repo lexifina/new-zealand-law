@@ -14,9 +14,13 @@
 
   - **(d)** commence, or be a party to, or be heard in legal proceedings.
 
-- **(4)** Nothing in this section limits the responsibility of a local board to make the decisions of the Auckland Council that are allocated to it in accordance with section 16.
+- **(4)** Nothing in this section limits—
+
+  - **(a)** the responsibility of a local board to make the decisions of the Auckland Council that are allocated to it in accordance with section 16:
+
+  - **(b)** the ability of a local board to exercise a power, or perform a function or responsibility, that is conferred on it under sections 47A to 47D.
 
 ## History
 
 - Section 12(3): replaced, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 12(4): inserted, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 12(4): replaced, on 7 May 2026, by section 7 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

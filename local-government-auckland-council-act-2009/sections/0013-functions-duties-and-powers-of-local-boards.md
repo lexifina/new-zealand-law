@@ -10,13 +10,19 @@
 
   - **(c)** must communicate with community organisations and special interest groups within its local board area; and
 
-  - **(d)** must undertake any responsibilities or duties that are delegated to it by the governing body under section 31 or Auckland Transport under section 54; and
+  - **(d)** must undertake any responsibilities or duties that are delegated to it by the governing body under section 31; and
+
+  - **(da)** must undertake any functions and responsibilities conferred on it under sections 47A to 47D; and
+
+  - **(db)** may exercise any of the powers conferred on it under sections 47A to 47D; and
 
   - **(e)** may consider and report on any matter of interest or concern to the local board, whether or not the matter is referred to it by the governing body; and
 
-  - **(f)** may exercise any powers that are delegated to it by the governing body under section 31 or Auckland Transport under section 54.
+  - **(f)** may exercise any powers that are delegated to it by the governing body under section 31.
 
 ## History
 
-- Section 13(2)﻿(d): amended, on 1 November 2010, by section 14(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 13(2)﻿(f): amended, on 1 November 2010, by section 14(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 13(2)﻿(d): amended, on 7 May 2026, by section 8(1) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 13(2)﻿(da): inserted, on 7 May 2026, by section 8(2) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 13(2)﻿(db): inserted, on 7 May 2026, by section 8(2) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 13(2)﻿(f): amended, on 7 May 2026, by section 8(3) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).

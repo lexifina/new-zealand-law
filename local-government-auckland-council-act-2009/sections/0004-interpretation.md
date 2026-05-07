@@ -2,11 +2,11 @@
 
 - **(1)** In this Act, unless the context requires another meaning,—
 
+  **accessible format** means a copy of a document in an alternative form that gives persons who have a print disability access to the document
+
   **Auckland** means the area within the boundaries determined by the Local Government Commission under section 33(1) (as that determination is given effect to by Order in Council under section 35(1))
 
   **Auckland Council** or **Council** means the unitary authority established under section 6
-
-  **Auckland Transport** means the entity established by section 38
 
   **Auckland water organisation** means Watercare Services Limited, and includes any subsidiary of Watercare Services Limited
 
@@ -62,7 +62,9 @@
 
     - **(ii)** owns or manages assets with a value of more than $10 million; and
 
-  - **(b)** includes Auckland Transport
+  - **(b)** includes the transport CCO
+
+  **transport CCO** means the entity continued by section 43
 
   **water supply and wastewater services**—
 
@@ -82,7 +84,8 @@
 
 ## History
 
-- Section 4(1) *Auckland Transport*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *accessible format*: inserted, on 7 May 2026, by section 4(3) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 4(1) *Auckland Transport*: repealed, on 7 May 2026, by section 4(1) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 4(1) *Auckland water organisation*: replaced, on 1 July 2025, by section 108 of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 4(1) *local board plan*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) *LTCCP*: repealed, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -91,4 +94,6 @@
 - Section 4(1) *mataawaka*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) *selection body*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) *substantive council-controlled organisation*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *substantive council-controlled organisation* paragraph (b): amended, on 7 May 2026, by section 4(2) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 4(1) *transport CCO*: inserted, on 7 May 2026, by section 4(3) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 4(1) *water supply and wastewater services*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
