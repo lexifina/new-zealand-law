@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8):
 Part 3
 
@@ -130,8 +132,6 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 Affordable Housing:
 Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): section 5
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
-
 Taxation (Budget Measures) Act 2010 (2010 No 27): sections 45–47, 50–53
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 145–147
@@ -165,8 +165,6 @@ Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79):
 Goods and Services Tax Amendment Act 2005
 
 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): sections 144–162
-
-Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 47
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 

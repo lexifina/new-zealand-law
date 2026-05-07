@@ -4,9 +4,9 @@
 
   - **(a)** each member agrees in writing to become a flow-through joint venture; and
 
-  - **(b)** a nominated member of the joint venture notifies the Commissioner in the prescribed form before 1 April 2027.
+  - **(b)** a nominated member of the joint venture notifies the Commissioner in the prescribed form before 1 April 2027.
 
-- **(2)** An election made under section 57B(2) takes effect on 1 April 2026, or a later date notified by the joint venture, and cannot be revoked.
+- **(2)** An election made under section 57B(2) takes effect on 1 April 2026, or a later date notified by the joint venture, and cannot be revoked.
 
 - **(3)** If the joint venture does not notify the Commissioner as required by subsection (1)﻿(b), but otherwise fulfils the criteria in subsection (1), the Commissioner may treat the joint venture as a flow-through joint venture with effect on a date the Commissioner determines.
 

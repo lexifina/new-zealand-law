@@ -4,9 +4,9 @@
 
   - **(a)** a joint venture and not a partnership; and
 
-  - **(b)** registered before 1 April 2026.
+  - **(b)** registered before 1 April 2026.
 
-- **(2)** Despite section 57B(2) applying to an ordinary joint venture, the unincorporated body may, before 1 April 2027, request the Commissioner to cancel its registration and make an election to become a flow-through joint venture under section 57B(2) if—
+- **(2)** Despite section 57B(2) applying to an ordinary joint venture, the unincorporated body may, before 1 April 2027, request the Commissioner to cancel its registration and make an election to become a flow-through joint venture under section 57B(2) if—
 
   - **(a)** each member agrees in writing to become a flow-through joint venture; and
 

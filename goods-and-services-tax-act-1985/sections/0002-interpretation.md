@@ -228,9 +228,9 @@
 
     - **(vi)** the Otago Museum Trust Board continued in existence by section 5(1) of the Otago Museum Trust Board Act 1996:
 
-    - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
+    - **(vii)** the transport CCO (as continued by section 43 of the Local Government (Auckland Council) Act 2009):
 
-    - **(viii)** Auckland Regional Holdings established by section 18 of the Local Government (Auckland) Amendment Act 2004:
+    - **(viii)**
 
     - **(ix)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009:
 
@@ -635,9 +635,8 @@
 - Section 2(1) *listed services*: inserted, on 1 April 2024, by section 121(4) (and see section 121(9) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) *listing intermediary*: inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(6) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 2(1) *local authority* paragraph (b)﻿(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 2(1) *local authority* paragraph (b)﻿(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1)*local authority* paragraph (b)﻿(vii): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 2(1) *local authority* paragraph (b)﻿(viii): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 2(1) *local authority* paragraph (b)﻿(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *local authority* paragraph (b)﻿(x): inserted (with effect on 1 April 2024), on 29 March 2025, by section 203(7) (and see section 203(14) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

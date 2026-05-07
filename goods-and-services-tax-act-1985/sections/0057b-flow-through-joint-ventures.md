@@ -47,7 +47,7 @@
 
   - **(b)** section 93 (Joint ventures applying flow-through treatment before 1 April 2026):
 
-  - **(c)** section 94 (Transitional rule to become flow-through joint venture before 1 April 2027).
+  - **(c)** section 94 (Transitional rule to become flow-through joint venture before 1 April 2027).
 
 ## History
 
