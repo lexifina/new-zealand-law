@@ -18,7 +18,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(b)** the Police:
 
-- **(c)** any local authority (and, if the scheme is in Auckland, Auckland Transport) that is specified in an Order in Council made under section 65H as being an enforcement authority
+- **(c)** any local authority that is specified in an Order in Council made under section 65H as being an enforcement authority
 
 **registered person** means, in relation to a motor vehicle, the person registered under Part 17 of the Land Transport Act 1998 in respect of the motor vehicle
 
@@ -116,9 +116,9 @@ The purpose of a time of use charging scheme is to improve traffic flow in order
 
   - **(a)** must carry out public consultation in the scheme region; and
 
-  - **(b)** must consult any local authority in the scheme region that is not a member of the scheme; and
+  - **(b)** must consult any local authority in the scheme region that is not a member of the scheme.
 
-  - **(c)** if the scheme is in Auckland, must consult Auckland Transport.
+  - **(c)**
 
 - **(2)** When carrying out public consultation under subsection (1)﻿(a), the scheme board must make the impact assessment produced under section 65ZD(1)﻿(a) available to the public.
 
@@ -170,9 +170,9 @@ The purpose of a time of use charging scheme is to improve traffic flow in order
 
   - **(d)** set out a methodology by which the maximum charge payable in respect of each charging class of motor vehicle under the time of use charging scheme may be increased over time; and
 
-  - **(e)** specify any local authorities (and, if the scheme is in Auckland, Auckland Transport) that are an enforcement authority for the purposes of the time of use charging scheme; and
+  - **(e)** specify any local authorities that are an enforcement authority for the purposes of the time of use charging scheme; and
 
-  - **(f)** specify the local authorities (and, if the scheme is in Auckland, Auckland Transport) that may exercise the powers described in section 65ZJ; and
+  - **(f)** specify the local authorities that may exercise the powers described in section 65ZJ; and
 
   - **(g)** identify the anticipated change in service level caused by the time of use charging scheme, including a representative sample of travel times and travel volumes for trips in the scheme region affected by the scheme; and
 
@@ -208,7 +208,7 @@ The purpose of a time of use charging scheme is to improve traffic flow in order
 
   - **(b)** describing the places within each time of use charging area at which a time of use charge must be paid.
 
-- **(2)** The Agency may make a notice under subsection (1) only if satisfied that the scheme board has publicly consulted on the proposed time of use charging area (including consulting with local authorities that are not members of the scheme and, if the scheme is in Auckland, Auckland Transport).
+- **(2)** The Agency may make a notice under subsection (1) only if satisfied that the scheme board has publicly consulted on the proposed time of use charging area (including consulting with local authorities that are not members of the scheme ).
 
 - **(3)** A notice made under subsection (1) must not come into force less than 28 days before a land transport record is created in respect of the information in that notice.
 
@@ -242,7 +242,7 @@ The purpose of a time of use charging scheme is to improve traffic flow in order
 
   - **(d)** any other information that the responsible Minister considers necessary.
 
-- **(3)** The request must include a report by the scheme board on the views of any local authorities within the scheme region (and, if the scheme is in Auckland, Auckland Transport) that are not members of the scheme.
+- **(3)** The request must include a report by the scheme board on the views of any local authorities within the scheme region that are not members of the scheme.
 
 - **(4)** The responsible Minister may, in their complete discretion after considering a request for a time of use charging scheme to be terminated,—
 
@@ -550,9 +550,9 @@ The provisions of the Local Government Official Information and Meetings Act 198
 
     - **(ii)** a local authority that is a member of the scheme; or
 
-    - **(iii)** a local authority that is not a member of the scheme; or
+    - **(iii)** a local authority that is not a member of the scheme.
 
-    - **(iv)** if the scheme is in Auckland, Auckland Transport.
+    - **(iv)**
 
 - **(5)** Each local authority receiving funds under subsection (4) must—
 
@@ -706,7 +706,7 @@ Despite the allocation of voting rights in section 65Y, the following decisions 
 
 ## 65ZJ: What works may be done in relation to a time of use charging scheme
 
-- **(1)** This section applies to the Agency, and any local authority (or, if the scheme is in Auckland, Auckland Transport) specified in an order made under section 65H.
+- **(1)** This section applies to the Agency, and any local authority specified in an order made under section 65H.
 
 - **(2)** The powers in this section do not apply to a private road (within the meaning of section 315 of the Local Government Act 1974).
 
@@ -838,3 +838,7 @@ The Agency may set technical specifications relating to data and security for th
   - **(e)** providing for anything incidental that is necessary for carrying out, or giving full effect to, this subpart.
 
 - **(2)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 4: amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
