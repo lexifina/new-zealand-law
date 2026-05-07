@@ -1382,7 +1382,7 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(viii)**
 
-- **(b)** does not include Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004 or the New Zealand Local Government Funding Agency Limited
+- **(b)** does not include the transport CCO (as continued by section 43 of the Local Government (Auckland Council) Act 2009) or the New Zealand Local Government Funding Agency Limited
 
 **counted associate** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -4077,9 +4077,9 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(vi)** the Otago Museum Trust Board continued in existence by section 5(1) of the Otago Museum Trust Board Act 1996:
 
-  - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
+  - **(vii)** the transport CCO (as continued by section 43 of the Local Government (Auckland Council) Act 2009):
 
-  - **(viii)** other than for the purposes of section CW 39(4) (Local authorities), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004:
+  - **(viii)**
 
   - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002:
 
@@ -8234,8 +8234,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *cost price* paragraph (a): amended (with effect on 1 April 2017), on 30 March 2021, by section 135(17) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *council-controlled organisation* paragraph (a)﻿(vii): replaced, on 29 March 2024, by section 118(17) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 *council-controlled organisation* paragraph (a)﻿(viii): repealed, on 29 March 2024, by section 118(17) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 *council-controlled organisation* paragraph (b): amended, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section YA 1 *council-controlled organisation* paragraph (b): amended, on 2 December 2011, by section 14(1) of the Local Government Borrowing Act 2011 (2011 No 77).
-- Section YA 1 *council-controlled organisation* paragraph (b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *country-by-country report*: inserted, on 1 July 2018, by section 49(6) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *cover review period*: inserted, on 1 July 2010, by section 557(33) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *COVID-19 New Zealanders Stranded Overseas Support Programme*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(3) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
@@ -8792,7 +8792,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *Lloyd’s of London*: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 243(44) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *loan* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *loan* paragraph (c): repealed, on 1 April 2014, by section 127(18) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section YA 1 *local authority* paragraph (b)﻿(vii): replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section YA 1 *local authority* paragraph (b)﻿(viii): repealed, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section YA 1 *local authority* paragraph (b)﻿(ix): added, on 2 December 2011, by section 14(2) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 *local authority* paragraph (b)﻿(ixa): repealed, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section YA 1 *local authority* paragraph (b)﻿(x): inserted (with effect on 1 November 2010), on 2 November 2012, by section 154(22) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

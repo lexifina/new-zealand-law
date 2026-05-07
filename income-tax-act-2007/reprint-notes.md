@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
+
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8):
 Part 2
 
@@ -293,8 +295,6 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 Part 2
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
-
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
 Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40, 59–61, 63–72, 75–94, 96(2)–(5), (7)–(9), 97–99
 
