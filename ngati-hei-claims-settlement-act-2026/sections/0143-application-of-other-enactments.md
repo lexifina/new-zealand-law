@@ -1,0 +1,15 @@
+# Section 143: Application of other enactments
+
+- **(1)** This section applies to the transfer to the trustees of the fee simple estate in the commercial redress property or a deferred selection property.
+
+- **(2)** The transfer is a disposition for the purposes of Part 4A of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+
+- **(3)** The Crown Minerals Act 1991 applies subject to subpart 2.
+
+- **(4)** The permission of a council under section 348 of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way required to fulfil the terms of the deed of settlement in relation to the transfer.
+
+- **(5)** Section 11 and Part 10 of the Resource Management Act 1991 do not apply to the transfer or to any matter incidental to, or required for the purpose of, the transfer.
+
+- **(6)** In exercising the powers conferred by section 138, the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
+
+- **(7)** Subsection (6) is subject to subsections (2) and (3).
