@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): sections 129–130
+
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): clause 6
