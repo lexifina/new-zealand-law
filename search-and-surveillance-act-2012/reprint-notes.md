@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): section 134
+
 Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75): section 69
 
 Statutes Amendment Act 2025 (2025 No 74):
