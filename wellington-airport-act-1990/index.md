@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Incorporation of company to own and operate Wellington International Airport](sections/0004-incorporation-of-company-to-own-and-operate-wellington-international-a.md)
 - [Section 4A: Provisions relating to holding of securities by Minister](sections/0004a-provisions-relating-to-holding-of-securities-by-minister.md)
@@ -19,3 +20,7 @@
 - [Section 11: Airport reserves](sections/0011-airport-reserves.md)
 - [Section 12: Duty to act in furtherance of objects of Act](sections/0012-duty-to-act-in-furtherance-of-objects-of-act.md)
 - [Section 13: Supply of information](sections/0013-supply-of-information.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)

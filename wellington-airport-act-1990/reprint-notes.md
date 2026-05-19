@@ -21,15 +21,17 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): section 138–140
+
 Civil Aviation Act 2023 (2023 No 10): section 486
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
 Wellington Airport Amendment Act 1996
 
-Civil Aviation Amendment Act 1992 (1992 No 75): section 39
+Civil Aviation Amendment Act 1992 (1992 No 75): section 39
 
 Wellington Airport Act Order 1992
 

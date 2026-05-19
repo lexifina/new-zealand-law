@@ -52,5 +52,5 @@
 
 ## History
 
-- Section 7(2)﻿(d): amended, on 1 February 1998, by section 3 of the Wellington Airport Amendment Act 1996 (1996 No 95).
+- Section 7(2)﻿(d): amended, on 1 February 1998, by section 3 of the Wellington Airport Amendment Act 1996 (1996 No 95).
 - Section 7(11): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

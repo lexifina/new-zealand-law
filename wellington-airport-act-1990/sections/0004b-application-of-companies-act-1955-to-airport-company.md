@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 4B: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 4B(3)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4B: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4B(3)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

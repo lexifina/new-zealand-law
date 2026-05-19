@@ -45,4 +45,4 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *local authority*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 2 *Ministers*: substituted, on 1 February 1998, by section 2 of the Wellington Airport Amendment Act 1996 (1996 No 95).
+- Section 2 *Ministers*: substituted, on 1 February 1998, by section 2 of the Wellington Airport Amendment Act 1996 (1996 No 95).
