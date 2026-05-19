@@ -1,6 +1,6 @@
 # Section 28: Photographic driver licence
 
-- **(1)** A driver licence must be in the prescribed form and must have on it—
+- **(1)** A driver licence must, in the prescribed manner, include—
 
   - **(a)** a photographic image of the holder; and
 
@@ -22,7 +22,13 @@
 
   - **(j)** an indication of any condition the holder must comply with while driving a motor vehicle; and
 
-  - **(k)** such other features as may be specified in the rules for the purposes of verifying or protecting the integrity of the licence.
+  - **(k)** any other features that may be specified in the regulations or rules—
+
+    - **(i)** for the purposes of verifying or protecting the integrity of the driver licence; or
+
+    - **(ii)** for the specific format of the driver licence.
+
+- **(1A)** Different prescribed forms may be prescribed for different types of driver licences, including different formats of driver licences.
 
 - **(2)** In addition, a driver licence may show the holder's address if the holder requests that those details be shown.
 
@@ -60,7 +66,10 @@
 
 ## History
 
+- Section 28(1): amended, on 19 May 2026, by section 15(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 28(1)﻿(g): amended, on 16 January 2006, by section 14(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(1)﻿(k): replaced, on 19 May 2026, by section 15(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 28(1A): inserted, on 19 May 2026, by section 15(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 28(4): amended, on 16 January 2006, by section 14(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4A): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4B): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).

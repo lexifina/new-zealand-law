@@ -10,19 +10,21 @@
 
   - **(d)** setting the maximum penalty for each offence prescribed under paragraph (a), which,—
 
-    - **(i)** in the case of an individual, may be a fine not exceeding $10,000; or
+    - **(i)** in the case of an individual, may be a fine not exceeding $15,000; or
 
     - **(ii)** in the case of a body corporate, may be a fine not exceeding $50,000:
 
-  - **(e)** setting the infringement fee for each offence prescribed under paragraph (b), which,—
+  - **(e)** setting the infringement fee for each offence prescribed under paragraph (b) and for infringement offences in this Act, which,—
 
-    - **(i)** in the case of an individual, may not exceed $2,000; or
+    - **(i)** in the case of an individual, may not exceed $3,000; or
 
     - **(ii)** in the case of a body corporate, may not exceed $10,000; or
 
     - **(iii)**
 
     - **(iv)** in the case of an overloading or over-dimension offence, may not exceed $15,000:
+
+  - **(ea)** setting an infringement fee, a maximum infringement fee, or a range of infringement fees, for an infringement offence involving parking in breach of a bylaw and in excess of a period fixed by a meter or otherwise:
 
   - **(f)** setting the penalty for each overloading or over-dimension infringement offence against section 43:
 
@@ -36,7 +38,7 @@
 
   - **(h)** creating offences against any regulations made under this Act; and setting the maximum penalty for each offence, which,—
 
-    - **(i)** in the case of an individual, may not exceed $10,000; or
+    - **(i)** in the case of an individual, may not exceed $15,000; or
 
     - **(ii)** in the case of a body corporate, may not exceed $50,000:
 
@@ -124,12 +126,17 @@
 
 ## History
 
+- Section 167(1)﻿(d)﻿(i): amended, on 19 May 2026, by section 50(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 167(1)﻿(e): amended, on 19 May 2026, by section 50(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 167(1)﻿(e)﻿(i): amended, on 19 May 2026, by section 50(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)﻿(e)﻿(iii): repealed, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 167(1)﻿(e)﻿(iv): added, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(e)﻿(iv): amended, on 11 August 2017, by section 60(1)﻿(a) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)﻿(e)﻿(iv): amended, on 11 August 2017, by section 60(1)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 167(1)﻿(ea): inserted, on 19 May 2026, by section 50(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)﻿(f): amended, on 11 August 2017, by section 60(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)﻿(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 167(1)﻿(h)﻿(i): amended, on 19 May 2026, by section 50(5) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)﻿(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(1)﻿(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

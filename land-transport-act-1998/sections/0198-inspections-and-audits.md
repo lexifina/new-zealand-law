@@ -1,6 +1,10 @@
 # Section 198: Inspections and audits
 
-- **(1)** The Director may in writing require any person who holds a land transport document that authorises the provision of a service in the land transport system to undergo such inspections and audits as the Director reasonably considers necessary in the interests of land transport safety (including inspections and audits of vehicles operated by such persons).
+- **(1)** The Director may in writing require any of the following persons to undergo any inspections and audits that the Director reasonably considers necessary in the interests of land transport safety (including inspections and audits of vehicles operated by such persons):
+
+  - **(a)** a person who holds a land transport document that authorises the provision of a service in the land transport system:
+
+  - **(b)** a person who the Director has reasonable grounds to believe is carrying on a transport service specified in section 30J without holding a transport service licence.
 
 - **(2)** The Director may carry out such inspections and audits as the Director reasonably considers necessary in the interests of land transport safety.
 
@@ -10,6 +14,6 @@
 
 ## History
 
-- Section 198(1): amended, on 1 April 2021, by section 122 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 198(1): replaced, on 19 May 2026, by section 52 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 198(2): amended, on 1 April 2021, by section 122 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 198(3): amended, on 1 April 2021, by section 122 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

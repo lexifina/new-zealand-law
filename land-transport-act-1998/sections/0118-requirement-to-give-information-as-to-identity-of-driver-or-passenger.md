@@ -10,7 +10,15 @@
 
 - **(5)** Subsection (4) does not apply if the registered person or hirer has been arrested or detained in relation to the suspected offence.
 
-- **(6)** If the holder of a transport service licence employs any person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing the driver’s full name, full address, and electronic address (if the driver has an electronic address).
+- **(6)** If the holder of a transport service licence employs a person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing, the driver’s—
+
+  - **(a)** full name; and
+
+  - **(b)** full address; and
+
+  - **(c)** electronic address (if the driver has an electronic address); and
+
+  - **(d)** mobile phone number (if the driver has a mobile phone number).
 
 ## History
 
@@ -24,6 +32,5 @@
 - Section 118(3): amended, on 1 October 2007, by section 66(2)﻿(b) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118(4): replaced, on 1 March 2024, by section 21(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 118(5): amended, on 1 March 2024, by section 21(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 118(6): added, on 1 October 2007, by section 66(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 118(6): amended, on 1 March 2024, by section 21(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(6): replaced, on 19 May 2026, by section 41 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 118 compare note: substituted, on 1 October 2007, by section 66(4) of the Land Transport Amendment Act 2005 (2005 No 77).

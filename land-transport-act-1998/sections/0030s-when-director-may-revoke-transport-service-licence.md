@@ -8,7 +8,9 @@
 
   - **(c)** any representative who lives in New Zealand is not a fit and proper person to be a representative; or
 
-  - **(d)** any driver is not a fit and proper person.
+  - **(d)** any driver is not a fit and proper person; or
+
+  - **(e)** a new person has control of the transport service in contravention of section 30LA.
 
 - **(1A)** Subsection (1)﻿(c) does not apply in relation to drivers who are facilitated to connect with passengers under a facilitated cost-sharing arrangement.
 
@@ -22,4 +24,5 @@
 - Section 30S(1)﻿(b): replaced, on 1 October 2017, by section 70(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30S(1)﻿(c): inserted, on 1 October 2017, by section 70(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30S(1)﻿(d): inserted, on 1 October 2017, by section 70(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30S(1)﻿(e): inserted, on 19 May 2026, by section 19 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30S(1A): inserted, on 1 October 2017, by section 70(2) of the Land Transport Amendment Act 2017 (2017 No 34).

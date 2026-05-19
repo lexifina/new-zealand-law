@@ -4,7 +4,7 @@
 
 - **(1A)** Subsection (1) is subject to—
 
-  - **(a)** subsections (2), (3), and (4):
+  - **(a)** subsections (2) to (4B):
 
   - **(b)** section 141 of the Intelligence and Security Act 2017:
 
@@ -23,6 +23,16 @@
   - **(b)** only if the person who is seeking access to the photographic image satisfies the Agency that the person is the individual’s next of kin.
 
 - **(4)** A person who is acting in the course of the person’s official duties as an employee of a specified agency may access or use any photographic image stored under section 28(5) to verify the identity of a particular individual for the purpose of law enforcement.
+
+- **(4A)** A person whose photographic image is stored under section 28(5) may access the photographic image when accessing or using the person’s electronic driver licence, including in order to provide the photographic image to a third party for the purposes of identification or verification, or both.
+
+- **(4B)** The Agency may provide a third party with a copy of, or access to, a photographic image stored under section 28(5) for the following purposes:
+
+  - **(a)** creating or maintaining a driver licence, or both:
+
+  - **(b)** creating or maintaining a driver identification card, or both:
+
+  - **(c)** maintaining the driver licence register.
 
 - **(5)** For the purposes of this section,—
 
@@ -45,5 +55,8 @@
 - Section 200: replaced, on 22 August 2017, by section 41 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 200(1): replaced, on 28 September 2017, by section 282 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 200(1A): inserted, on 28 September 2017, by section 282 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 200(1A)﻿(a): amended, on 19 May 2026, by section 55(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 200(1A)﻿(c): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 200(3)﻿(a)﻿(i): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 200(4A): inserted, on 19 May 2026, by section 55(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 200(4B): inserted, on 19 May 2026, by section 55(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

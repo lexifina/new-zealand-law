@@ -6,7 +6,7 @@
 
   - **(a)** removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section 115, unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)﻿(b) or section 110(3)﻿(a)﻿(ii) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
 
-  - **(b)** drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under section 96(1D)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
+  - **(b)** drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under section 96(1D)) before new evidence of vehicle inspection has been obtained for, and is displayed on, or is electronically available (if the regulations or rules allow) for, the vehicle; or
 
   - **(c)** fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer (except for any described in section 52A); or
 
@@ -35,6 +35,7 @@
 - Section 52(1)﻿(aa): repealed, on 11 August 2017, by section 40(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(1)﻿(a): amended, on 16 January 2006, by section 30(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 52(1)﻿(a): amended, on 2 May 2003, by section 7(a) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 52(1)﻿(b): amended, on 19 May 2026, by section 26 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 52(1)﻿(b): amended, on 2 May 2003, by section 7(b) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 52(1)﻿(c): amended, on 11 August 2017, by section 40(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(3): repealed, on 11 August 2017, by section 40(1) of the Land Transport Amendment Act 2017 (2017 No 34).

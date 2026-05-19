@@ -83,7 +83,7 @@
 - [Section 29: Certain driver licences have no effect](sections/0029-certain-driver-licences-have-no-effect.md)
 - [Section 29A: Persons convicted of specified serious offences prohibited from holding passenger endorsement](sections/0029a-persons-convicted-of-specified-serious-offences-prohibited-from-holdin.md)
 - [Section 29B: Passenger endorsement may be reinstated in certain cases](sections/0029b-passenger-endorsement-may-be-reinstated-in-certain-cases.md)
-- [Section 30: Driver licences are property of Agency and are to be surrendered in certain circumstances](sections/0030-driver-licences-are-property-of-agency-and-are-to-be-surrendered-in-ce.md)
+- [Section 30: Driver licences are property of Agency and are to be surrendered or access is to be prevented in certain circumstances](sections/0030-driver-licences-are-property-of-agency-and-are-to-be-surrendered-or-ac.md)
 
 ### Part 4A: Transport services licensing
 
@@ -126,8 +126,9 @@
 - [Section 30J: Transport service operators must be licensed](sections/0030j-transport-service-operators-must-be-licensed.md)
 - [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md)
 - [Section 30L: Grant of licence](sections/0030l-grant-of-licence.md)
+- [Section 30LA: New person in control of licensed transport service must be fit and proper person](sections/0030la-new-person-in-control-of-licensed-transport-service-must-be-fit-and-pr.md)
 - [Section 30M: Conditions of goods service licence](sections/0030m-conditions-of-goods-service-licence.md)
-- [Section 30N: Transfer, assignment, or lease of transport service licence prohibited](sections/0030n-transfer-assignment-or-lease-of-transport-service-licence-prohibited.md)
+- [Section 30N: Transfer of transport service licence prohibited](sections/0030n-transfer-of-transport-service-licence-prohibited.md)
 - [Section 30O: Term of transport service licence](sections/0030o-term-of-transport-service-licence.md)
 - [Section 30P: Driver must have or drive under transport service licence](sections/0030p-driver-must-have-or-drive-under-transport-service-licence.md)
 - [Section 30Q: Records to be kept by facilitator of facilitated cost-sharing arrangement](sections/0030q-records-to-be-kept-by-facilitator-of-facilitated-cost-sharing-arrangem.md)
@@ -140,6 +141,7 @@
 - [Section 30S: When Director may revoke transport service licence](sections/0030s-when-director-may-revoke-transport-service-licence.md)
 - [Section 30T: Procedure Director must follow before revoking transport service licence](sections/0030t-procedure-director-must-follow-before-revoking-transport-service-licen.md)
 - [Section 30U: Suspension of transport service licence or imposition of conditions](sections/0030u-suspension-of-transport-service-licence-or-imposition-of-conditions.md)
+- [Section 30UA: Immediate suspension of transport service licence for significant health and safety reasons](sections/0030ua-immediate-suspension-of-transport-service-licence-for-significant-heal.md)
 
 #### Subpart 5: Adverse decisions
 
@@ -430,7 +432,9 @@
 - [Section 79C: Failure to present vehicle for inspection](sections/0079c-failure-to-present-vehicle-for-inspection.md)
 - [Section 79D: Contravention of section 30K](sections/0079d-contravention-of-section-30k.md)
 - [Section 79E: Liability of persons who use unlicensed transport service](sections/0079e-liability-of-persons-who-use-unlicensed-transport-service.md)
+- [Section 79EA: Contravention of section 30LA](sections/0079ea-contravention-of-section-30la.md)
 - [Section 79F: Contravention of section 30M](sections/0079f-contravention-of-section-30m.md)
+- [Section 79FA: Contravention of section 30N](sections/0079fa-contravention-of-section-30n.md)
 - [Section 79G: Contravention of section 87G](sections/0079g-contravention-of-section-87g.md)
 - [Section 79H: Contravention of section 128A](sections/0079h-contravention-of-section-128a.md)
 - [Section 79HA: Failure to keep or produce records](sections/0079ha-failure-to-keep-or-produce-records.md)
@@ -965,6 +969,8 @@
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
 - [Section 209AA: Expiry and repeal of section 209(2A) to (2C)](sections/0209aa-expiry-and-repeal-of-section-209-2a-to-2c.md)
 - [Section 209A: Analysing oral fluid or blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-oral-fluid-or-blood-specimens-for-statistical-or-research-pu.md)
+- [Section 209B: Director may extend term of land transport documents in emergency](sections/0209b-director-may-extend-term-of-land-transport-documents-in-emergency.md)
+- [Section 209C: Effect of extension under section 209B](sections/0209c-effect-of-extension-under-section-209b.md)
 - [Section 210: How notices and requests are given, served, or made](sections/0210-how-notices-and-requests-are-given-served-or-made.md)
 - [Section 210A: Transfer of responsibilities between regional councils and territorial authorities](sections/0210a-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)

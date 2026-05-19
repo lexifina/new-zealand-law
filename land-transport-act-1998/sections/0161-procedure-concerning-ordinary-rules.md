@@ -10,11 +10,15 @@
 
 - **(2)** Before making an ordinary rule, the Minister must—
 
-  - **(a)** publish a notice of his or her intention to make the rule; and
+  - **(a)** publish a notice of their proposal to make the rule, which must specify a reasonable time for interested persons to make submissions on the proposal; and
 
-  - **(b)** give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
+  - **(b)** consult any persons that the Minister considers appropriate, which may include—
 
-  - **(c)** consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Minister in each case considers appropriate.
+    - **(i)** representative groups within the land transport system or elsewhere; and
+
+    - **(ii)** government departments; and
+
+    - **(iii)** Crown entities.
 
 - **(3)**
 
@@ -22,6 +26,6 @@
 
 ## History
 
-- Section 161(2)﻿(a): substituted, on 10 May 2011, by section 83(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 161(2): replaced, on 19 May 2026, by section 49 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 161(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161(4): repealed, on 10 May 2011, by section 83(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

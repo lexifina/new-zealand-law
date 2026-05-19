@@ -12,9 +12,13 @@
 
   - **(aa)** the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
 
+  - **(ab)** the driver’s or rider’s mobile phone number (if the driver or rider has a mobile phone number); and
+
   - **(b)** the name and address of the owner of the vehicle; and
 
   - **(ba)** the owner’s electronic address (if the owner has an electronic address); and
+
+  - **(bb)** the owner’s mobile phone number (if the owner has a mobile phone number); and
 
   - **(c)** if the vehicle concerned is a motor vehicle, the number or letters or other expression on the registration plates assigned to the vehicle.
 
@@ -25,6 +29,8 @@
   - **(a)** the driver's or rider's name and address; and
 
   - **(aa)** the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
+
+  - **(ab)** the driver’s or rider’s mobile phone number (if the driver or rider has a mobile phone number); and
 
   - **(b)** the number on the registration plates assigned to the motor vehicle; and
 
@@ -41,11 +47,14 @@
 ## History
 
 - Section 22(2)﻿(aa): inserted, on 1 March 2024, by section 5(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(2)﻿(ab): inserted, on 19 May 2026, by section 11(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22(2)﻿(ba): inserted, on 1 March 2024, by section 5(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(2)﻿(bb): inserted, on 19 May 2026, by section 11(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22(3): amended, on 1 March 2024, by section 5(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(3): amended, on 1 October 2008, by section 124(2) of the Policing Act 2008 (2008 No 72).
 - Section 22(4): amended, on 1 March 2024, by section 5(4)﻿(a) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(4): amended, on 1 March 2024, by section 5(4)﻿(b) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(4)﻿(aa): inserted, on 1 March 2024, by section 5(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(4)﻿(ab): inserted, on 19 May 2026, by section 11(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22(5): amended, on 1 October 2008, by section 124(3) of the Policing Act 2008 (2008 No 72).
 - Section 22(8): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

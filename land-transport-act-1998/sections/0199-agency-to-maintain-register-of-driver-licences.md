@@ -4,7 +4,7 @@
 
 - **(2)** The national register must show for each driver licence the following information:
 
-  - **(a)** the holder's full name, address, electronic address (if they have an electronic address that is known to the Agency), gender, date of birth, place of birth (if known to the Agency), and signature:
+  - **(a)** the holder's full name, address, electronic address (if they have an electronic address that is known to the Agency), mobile phone number (if they have a mobile phone number that is known to the Agency), gender, date of birth, place of birth (if known to the Agency), and signature:
 
   - **(b)** the number of the licence:
 
@@ -42,6 +42,8 @@
 
   - **(q)** organ donor information about the holder.
 
+- **(2A)** The national register may show for each driver licence the format or formats of driver licence that are held by the holder.
+
 - **(3)** The national register must also show information identifying whether a person is disqualified from holding or obtaining a driver licence.
 
 - **(4)** A person (being the licence holder or another person who obtains the consent of the licence holder) who applies to the Agency and pays the prescribed fee (if any), is entitled to information about the driver licence that is referred to in subsection (2)﻿(b) or (p).
@@ -68,6 +70,7 @@
 
 - Section 199 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(2)﻿(a): amended, on 19 May 2026, by section 53(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199(2)﻿(a): amended, on 1 March 2024, by section 31 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 199(2)﻿(a): amended, on 10 May 2011, by section 90(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -77,6 +80,7 @@
 - Section 199(2)﻿(l): amended, on 1 October 2007, by section 82(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(2)﻿(m): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 199(2)﻿(na): inserted, on 1 November 2013, by section 17(2) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 199(2A): inserted, on 19 May 2026, by section 53(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199(3): amended, on 1 December 2009, by section 35 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 199(4): substituted, on 10 May 2011, by section 90(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

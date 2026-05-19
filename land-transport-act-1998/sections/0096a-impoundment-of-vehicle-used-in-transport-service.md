@@ -20,9 +20,13 @@
 
     - **(ia)** the driver’s electronic address (if the driver has an electronic address); and
 
+    - **(ib)** the driver’s mobile phone number (if the driver has a mobile phone number); and
+
     - **(ii)** the full name and full address of the transport service operator, if different from the driver; and
 
     - **(iia)** the transport service operator’s electronic address (if the transport service operator is different from the driver and has an electronic address); and
+
+    - **(iib)** the transport service operator’s mobile phone number (if the transport service operator has a mobile phone number); and
 
     - **(iii)** the year of manufacture and make of the vehicle, and its registration plate details or vehicle identification number; and
 
@@ -42,15 +46,17 @@
 
   - **(e)** retain a copy of the notice for 12 months.
 
-- **(2AAA)** For the purposes of subsection (2)﻿(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+- **(2AAA)** For the purposes of subsection (2)﻿(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, give the notice to the registered person in one of the following ways:
 
-  - **(a)** by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+  - **(a)** by sending a copy of the notice to the registered person by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
 
-  - **(b)** by electronic means addressed to that person at—
+  - **(b)** by sending a copy of the notice to the registered person by electronic means to—
 
     - **(i)** an electronic address that the person has given to an enforcement authority; or
 
-    - **(ii)** otherwise, the person’s last known electronic address.
+    - **(ii)** if no electronic address is given, the person’s last known electronic address; or
+
+  - **(c)** by sending an electronic notification to the registered person that states where they can access the notice electronically (if the registered person has agreed to that method of electronic notification and access).
 
 - **(2A)** The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
@@ -66,7 +72,7 @@
 
     - **(iv)** occupation; and
 
-    - **(v)** telephone number; and
+    - **(v)** mobile phone number (if the driver has a mobile phone number) or otherwise another phone number (if the driver has another phone number); and
 
     - **(vi)** driver licence number:
 
@@ -80,7 +86,7 @@
 
     - **(iii)** date of birth (if an individual); and
 
-    - **(iv)** telephone number.
+    - **(iv)** mobile phone number (if the transport service operator has a mobile phone number) or otherwise another phone number (if the transport service operator has another phone number).
 
 - **(3)** The relevant person specified in subsection (7) has the rights of appeal provided in sections 102 and 110.
 
@@ -121,15 +127,19 @@
 - Section 96A: inserted, on 1 October 2007, by section 51 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96A(2)﻿(a)﻿(i): amended, on 1 December 2009, by section 23(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)﻿(a)﻿(ia): inserted, on 1 March 2024, by section 14(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)﻿(a)﻿(ib): inserted, on 19 May 2026, by section 36(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2)﻿(a)﻿(ii): amended, on 1 December 2009, by section 23(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)﻿(a)﻿(iia): inserted, on 1 March 2024, by section 14(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)﻿(a)﻿(iib): inserted, on 19 May 2026, by section 36(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2)﻿(c): replaced, on 1 March 2024, by section 14(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2)﻿(d): replaced, on 1 March 2024, by section 14(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2)﻿(da): inserted, on 1 March 2024, by section 14(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 96A(2AAA): inserted, on 1 March 2024, by section 14(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2AAA): replaced, on 19 May 2026, by section 36(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2A): inserted, on 1 December 2009, by section 23(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2A)﻿(a)﻿(iia): inserted, on 1 March 2024, by section 14(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2A)﻿(a)﻿(v): replaced, on 19 May 2026, by section 36(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2A)﻿(b)﻿(iia): inserted, on 1 March 2024, by section 14(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2A)﻿(b)﻿(iv): replaced, on 19 May 2026, by section 36(5) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(3): amended, on 1 March 2024, by section 14(7) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(4): substituted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4): amended, on 1 March 2024, by section 14(8) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

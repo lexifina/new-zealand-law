@@ -26,6 +26,8 @@
 
   - **(c)** an electronic address that the person has given to an enforcement authority (or, otherwise, the person’s last known electronic address):
 
+  - **(ca)** a mobile phone number that the person has given to an enforcement authority (or, otherwise, the person’s last known mobile phone number):
+
   - **(d)** if the person is an individual, their date of birth and driver licence number:
 
   - **(e)** any other information about the person that is on the register
@@ -79,4 +81,5 @@
 - Section 233(1) *motor vehicle (synthetic greenhouse gas) levy*: inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) *motorcycle*: repealed, on 10 May 2011, by section 96(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) *personal information*: replaced, on 1 March 2024, by section 35 of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 233(1) *personal information* paragraph (ca): inserted, on 19 May 2026, by section 58 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 233(1) *trade plate*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

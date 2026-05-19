@@ -6,10 +6,19 @@
 
 - **(3)** A person operating a motor vehicle that is required to have current evidence of vehicle inspection or a certificate of loading must comply with the provisions in the regulations and the rules concerning such evidence or certificate, and the operation of the vehicle.
 
-- **(4)** Evidence of vehicle inspection must be displayed on the vehicle to which it applies.
+- **(4)** Evidence of vehicle inspection must be—
 
-- **(5)** A certificate of loading must be displayed on the vehicle to which it applies if required by the rules.
+  - **(a)** displayed on the vehicle to which it applies; or
+
+  - **(b)** electronically available in a manner prescribed by the regulations or rules.
+
+- **(5)** A certificate of loading must, if required by the regulations or rules, be—
+
+  - **(a)** displayed on the vehicle to which it applies; or
+
+  - **(b)** electronically available in a manner prescribed by the regulations or rules.
 
 ## History
 
-- Section 6(5): inserted, on 11 August 2017, by section 47 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 6(4): replaced, on 19 May 2026, by section 8(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 6(5): replaced, on 19 May 2026, by section 8(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

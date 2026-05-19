@@ -64,6 +64,8 @@
 
     - **(vii)** providing for the removal of vehicles from parking places or transport stations or roads where those vehicles are using those places or stations in breach of the bylaws, and requiring the payment of the reasonable cost of such removal:
 
+    - **(viii)** prescribing an infringement fee for any infringement offence involving parking in breach of a bylaw and in excess of a period fixed by a meter or otherwise:
+
 ### Signs and markings
 
   - **(p)** providing that, subject to the erection of the prescribed signs, vehicles on roads must travel in 1 specified direction only:
@@ -152,6 +154,16 @@
 
 - **(3B)** If, under subsection (3A), a parking place or transport station is limited to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes, no person in charge of any other vehicle may allow the vehicle to stand in the parking place or transport station.
 
+- **(3C)** For the purposes of subsection (1)﻿(o)﻿(viii),—
+
+  - **(a)** the infringement fee must not exceed the relevant fee prescribed by regulations, or must be within the range of fees prescribed if a range is prescribed; but
+
+  - **(b)** if the road controlling authority has not made a bylaw prescribing an infringement fee, the relevant fee is—
+
+    - **(i)** the fee prescribed by regulations, in the case of regulations prescribing a single fee; or
+
+    - **(ii)** the minimum fee prescribed by regulations, in the case of regulations prescribing a range of fees.
+
 - **(4)** A copy of every bylaw made under this section by a road controlling authority must, within 1 week after being made, be sent by the road controlling authority to the Minister, who may at any time disallow the bylaw or any part of the bylaw under section 22AC.
 
 - **(5)** Nothing in this section—
@@ -203,6 +215,7 @@
 - Section 22AB(1)﻿(n): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(o): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(o)﻿(ii): amended, on 30 November 2022, by section 64 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 22AB(1)﻿(o)﻿(viii): inserted, on 19 May 2026, by section 12(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22AB(1)﻿(p) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(p): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(q): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -234,6 +247,7 @@
 - Section 22AB(3A): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22AB(3B): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(3C): inserted, on 19 May 2026, by section 12(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22AB(5A): inserted, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 22AB(6): substituted, on 10 May 2011, by section 10(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -6,7 +6,11 @@
 
   - **(b)** has affixed to it and displayed in the manner prescribed by regulations made under this Part the registration plates issued for it; and
 
-  - **(c)** has displayed in the manner prescribed by regulations made under this Part a current licence issued for it and appropriate for its use under section 244.
+  - **(c)** has a current licence issued for it and appropriate for its use under section 244 that is—
+
+    - **(i)** displayed in the manner prescribed by regulations or rules made under this Part; or
+
+    - **(ii)** electronically available in the manner prescribed by the regulations or rules.
 
 - **(2)** The person registered in respect of a motor vehicle in accordance with this Part must—
 
@@ -22,4 +26,4 @@
 
 - Section 242: inserted, on 1 May 2011, by section 32(5) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 242(1)﻿(b): replaced, on 11 August 2017, by section 100 of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 242(1)﻿(c): inserted, on 11 August 2017, by section 100 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 242(1)﻿(c): replaced, on 19 May 2026, by section 59 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

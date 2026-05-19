@@ -6,9 +6,11 @@
 
   - **(b)** may, in relation to enforcing the provisions of any stationary vehicle offence or special vehicle lane offence, direct any person on any road, and apparently in charge of or in any vehicle, to—
 
-    - **(i)** provide the person’s full name and full address and give any other identifying particulars required as to the person’s identity (for example, the person’s date of birth, occupation, and telephone number):
+    - **(i)** provide the person’s full name, full address, and electronic address (if the person has an electronic address):
 
-    - **(ii)** give any information that is within the person’s knowledge and that may lead to the identification of the driver or person in charge of any vehicle (for example, the other person’s full name, full address, date of birth, occupation, and telephone number):
+    - **(ii)** give any other particulars required as to the person’s identity (for example, the person’s date of birth, occupation, mobile phone number, or any other phone number):
+
+    - **(iii)** give any information that the person has that may lead to the identification of the driver or person in charge of any vehicle (for example, the full name, full address, electronic address, date of birth, occupation, mobile phone number, or any other phone number of the driver or person in charge of the vehicle):
 
   - **(c)** may direct the driver or person in charge of any vehicle on any road to remove the vehicle from the road or any specified part of any road, if the parking warden believes on reasonable grounds that—
 
@@ -42,5 +44,8 @@
 
 - Section 128E: inserted, on 10 May 2011, by section 71 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 128E(1)﻿(b): replaced, on 1 August 2012, by section 12 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 128E(1)﻿(b)﻿(i): replaced, on 19 May 2026, by section 42 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 128E(1)﻿(b)﻿(ii): replaced, on 19 May 2026, by section 42 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 128E(1)﻿(b)﻿(iii): inserted, on 19 May 2026, by section 42 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 128E(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 128E(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

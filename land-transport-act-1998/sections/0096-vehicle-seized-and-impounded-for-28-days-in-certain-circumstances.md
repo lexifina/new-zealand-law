@@ -58,6 +58,8 @@
 
     - **(ia)** the driver’s electronic address (if the driver has an electronic address); and
 
+    - **(ib)** the driver’s mobile phone number (if the driver has a mobile phone number); and
+
     - **(ii)** the year and make of the vehicle, and its registration plate details or vehicle identification number; and
 
     - **(iia)** if subsection (1A) applies, the date and time of the alleged offence; and
@@ -78,15 +80,17 @@
 
   - **(e)** retain a copy of the notice for 12 months.
 
-- **(2AAA)** For the purposes of subsection (2)﻿(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+- **(2AAA)** For the purposes of subsection (2)﻿(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, give the notice to the registered person in one of the following ways:
 
-  - **(a)** by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+  - **(a)** by sending a copy of the notice to the registered person by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
 
-  - **(b)** by electronic means addressed to that person at—
+  - **(b)** by sending a copy of the notice to the registered person by electronic means to—
 
     - **(i)** an electronic address that the person has given to an enforcement authority; or
 
-    - **(ii)** otherwise, the person’s last known electronic address.
+    - **(ii)** if no electronic address is given, the person’s last known electronic address; or
+
+  - **(c)** by sending an electronic notification to the registered person that states where they can access the notice electronically (if the registered person has agreed to that method of electronic notification and access).
 
 - **(2A)** The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
@@ -102,7 +106,7 @@
 
     - **(iv)** occupation; and
 
-    - **(v)** telephone number; and
+    - **(v)** mobile phone number (if the driver has a mobile phone number) or otherwise another phone number (if the driver has another phone number); and
 
     - **(vi)** driver licence number:
 
@@ -118,7 +122,7 @@
 
     - **(iv)** occupation; and
 
-    - **(v)** telephone number.
+    - **(v)** mobile phone number (if the registered person has a mobile phone number) or otherwise another phone number (if the registered person has another phone number).
 
 - **(3)** The relevant person specified in subsection (6B) has the rights of appeal provided in sections 102 and 110.
 
@@ -199,14 +203,17 @@
 - Section 96(2): amended, on 1 March 2024, by section 12(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)﻿(a)﻿(i): amended, on 1 December 2009, by section 22(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2)﻿(a)﻿(ia): inserted, on 1 March 2024, by section 12(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2)﻿(a)﻿(ib): inserted, on 19 May 2026, by section 35(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(2)﻿(a)﻿(iia): inserted, on 2 May 2003 by section 8(3) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(2)﻿(c): replaced, on 1 March 2024, by section 12(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)﻿(d): replaced, on 1 March 2024, by section 12(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)﻿(da): inserted, on 1 March 2024, by section 12(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 96(2AAA): inserted, on 1 March 2024, by section 12(7) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2AAA): replaced, on 19 May 2026, by section 35(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(2A): inserted, on 1 December 2009, by section 22(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2A)﻿(a)﻿(iia): inserted, on 1 March 2024, by section 12(8) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2A)﻿(a)﻿(v): replaced, on 19 May 2026, by section 35(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(2A)﻿(b)﻿(iia): inserted, on 1 March 2024, by section 12(9) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2A)﻿(b)﻿(v): replaced, on 19 May 2026, by section 35(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(3): amended, on 1 March 2024, by section 12(10) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(4): substituted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4): amended, on 1 March 2024, by section 12(11) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

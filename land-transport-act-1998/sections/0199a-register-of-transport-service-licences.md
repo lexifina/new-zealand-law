@@ -12,9 +12,13 @@
 
   - **(ca)** the holder’s business or personal electronic address (if they have an electronic address that is known to the Agency):
 
+  - **(cb)** the holder’s business or personal mobile phone number (if they have a mobile phone number that is known to the Agency):
+
   - **(d)** the full name and address of any person in control:
 
   - **(da)** the business or personal electronic address of any person in control (if they have an electronic address that is known to the Agency):
+
+  - **(db)** the business or personal mobile phone number of any person in control (if they have a mobile phone number that is known to the Agency):
 
   - **(e)** the number of the licence:
 
@@ -55,7 +59,9 @@
 - Section 199A: inserted, on 1 October 2007, by section 83 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199A(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(2)﻿(ca): inserted, on 1 March 2024, by section 32(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 199A(2)﻿(cb): inserted, on 19 May 2026, by section 54(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199A(2)﻿(da): inserted, on 1 March 2024, by section 32(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 199A(2)﻿(db): inserted, on 19 May 2026, by section 54(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199A(3): repealed, on 1 October 2017, by section 88(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(4)﻿(b): replaced, on 1 October 2017, by section 88(2) of the Land Transport Amendment Act 2017 (2017 No 34).

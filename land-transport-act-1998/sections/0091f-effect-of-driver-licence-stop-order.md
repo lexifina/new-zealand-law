@@ -4,7 +4,9 @@
 
   - **(a)** if the order is served personally on the defendant, immediately after the order is so served:
 
-  - **(b)** if the order is served, but is not served personally, on the defendant and the defendant posts or delivers the driver licence to an employee or agent of the Ministry of Justice, immediately after that employee or agent receives the defendant's driver licence.
+  - **(b)** if the order is served, but is not served personally, on a defendant who holds a physical driver licence and the defendant posts or delivers the physical driver licence to an employee or agent of the Ministry of Justice, immediately after that employee or agent receives the defendant’s physical driver licence:
+
+  - **(c)** if the order is served, but is not served personally, on a defendant who holds an electronic driver licence, immediately after the Director prevents access to, or amends, the licence in accordance with section 30(4C).
 
 - **(2)** A driver licence stop order that is in effect continues in effect until it is cancelled under section 91G or terminated under section 91H.
 
@@ -21,4 +23,6 @@
 ## History
 
 - Section 91F: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91F(1)﻿(b): replaced, on 19 May 2026, by section 31 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 91F(1)﻿(c): inserted, on 19 May 2026, by section 31 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91F(4): amended, on 1 April 2021, by section 84 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

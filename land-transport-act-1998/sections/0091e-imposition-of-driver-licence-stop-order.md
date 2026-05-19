@@ -16,9 +16,9 @@
 
   - **(d)** that, immediately after the order takes effect, any driver licence held by the defendant, including any limited licence issued under section 105, is suspended until the driver licence stop order is cancelled in accordance with section 91G or terminated in accordance with section 91H; and
 
-  - **(e)** that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer (including at the roadside), the defendant must surrender any driver licence held by the defendant to that employee, agent, or enforcement officer; and
+  - **(e)** that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer (including at the roadside), the defendant must surrender any physical driver licence held by the defendant to that employee, agent, or enforcement officer; and
 
-  - **(f)** that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
+  - **(f)** that if the order is served, but is not served personally, the defendant must post or deliver any physical driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
 
   - **(g)** if the defendant does not hold a current driver licence when the order takes effect, that—
 
@@ -43,5 +43,7 @@
 - Section 91E(3): amended, on 14 November 2018, by section 150(2) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)﻿(b): replaced, on 14 November 2018, by section 150(3) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)﻿(e): replaced, on 14 November 2018, by section 150(4) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91E(3)﻿(e): amended, on 19 May 2026, by section 30(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 91E(3)﻿(f): amended, on 19 May 2026, by section 30(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91E(3)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 91E(3)﻿(g)﻿(ii): amended, on 1 April 2021, by section 83 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

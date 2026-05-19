@@ -60,9 +60,9 @@
 
   - **(b)** may, when a driver licence stop order is cancelled under section 91G or terminated under section 91H, be reissued or issued (as the case may be) unless the person is otherwise disqualified from holding a limited licence.
 
-- **(8)** A person who holds a limited licence that is revoked under subsection (7) must immediately surrender their photographic driver licence to the court by which the person was convicted, to an enforcement officer, or at an office of the Agency (whether or not demand is made on the person).
+- **(8)** A person who holds a limited licence that is revoked under subsection (7) must immediately surrender any physical driver licence to the court by which the person was convicted, to an enforcement officer, or at an office of the Agency (whether or not demand is made on the person).
 
-- **(8A)** The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
+- **(8A)** The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender any physical driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
 - **(9)** Despite section 104(3)﻿(b), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
@@ -77,5 +77,7 @@
 - Section 105(7)﻿(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(7A): inserted, on 1 November 2013, by section 11(3) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): replaced, on 1 April 2021, by section 96(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 105(8): amended, on 19 May 2026, by section 37(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 105(8A): inserted, on 1 November 2013, by section 11(5) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(8A): amended, on 19 May 2026, by section 37(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 105(9): added, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

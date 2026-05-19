@@ -8,7 +8,9 @@
 
   - **(a)** issue licences for a period not exceeding 11 years in cases provided for by the rules:
 
-  - **(b)** extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months.
+  - **(b)** extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months:
+
+  - **(c)** extend, in accordance with section 209B, the term of a driver licence (including a driver licence that has been issued in accordance with paragraph (a) or further extended in accordance with paragraph (b)).
 
 - **(4)** All driver licences in force immediately before this subsection comes into force continue in force and expire on a date to be determined in accordance with the rules, even though they may have been valid for more than 10 years when issued.
 
@@ -16,3 +18,4 @@
 
 - Section 23(1): amended, on 1 April 2021, by section 29 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 23(3): amended, on 1 April 2021, by section 29 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 23(3)﻿(c): inserted, on 19 May 2026, by section 14 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

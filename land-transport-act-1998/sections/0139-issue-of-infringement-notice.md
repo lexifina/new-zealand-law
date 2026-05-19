@@ -10,17 +10,21 @@
 
   - **(ba)** by delivering it, or a copy of it, personally to the person who appears to be in charge of the vehicle to which the notice relates; or
 
-  - **(c)** by sending it, or a copy of it, to the person who appears to have committed the infringement offence—
+  - **(c)** by sending to the person who appears to have committed the infringement offence—
 
-    - **(i)** by post addressed to the person at their last known place of residence or business or last known postal address; or
+    - **(i)** the infringement notice (or a copy of it) by post, addressed to the person at their last known place of residence or business or last known postal address; or
 
-    - **(ii)** by electronic means addressed to the person at their electronic address; or
+    - **(ii)** the infringement notice (or a copy of it) to the person’s electronic address; or
 
-  - **(d)** if the person is the holder of a land transport document, by serving it, or a copy of it, on that person—
+    - **(iii)** an electronic notification that states where the person can access the infringement notice (or a copy of it) by electronic means (if the person has agreed to that method of electronic notification and access); or
 
-    - **(i)** by post at the last address the person provided for service for the purposes of that land transport document; or
+  - **(d)** if the person is the holder of a land transport document, by sending to the person—
 
-    - **(ii)** by electronic means at their electronic address.
+    - **(i)** the infringement notice (or a copy of it) by post to the last address the person provided for the purposes of that land transport document; or
+
+    - **(ii)** the infringement notice (or a copy of it) to the person’s electronic address; or
+
+    - **(iii)** an electronic notification that states where the person can access the infringement notice (or a copy of it) by electronic means (if the person has agreed to that method of electronic notification and access).
 
 - **(3)** An infringement notice that—
 
@@ -28,7 +32,11 @@
 
   - **(b)** is sent to a person by post under subsection (2)﻿(c)﻿(i) or (d)﻿(i) must be treated as having been served on the person when it would have been delivered in the ordinary course of post:
 
-  - **(c)** is sent electronically to a person under subsection (2)﻿(c)﻿(ii) or (d)﻿(ii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notice first enters an information system that is outside the control of the enforcement officer.
+  - **(c)** is sent to an electronic address under subsection (2)﻿(c)﻿(ii) or (d)﻿(ii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notice first enters an information system that is outside the control of the enforcement officer:
+
+  - **(d)** is served in the way described in subsection (2)﻿(c)﻿(iii) or (d)﻿(iii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notification of the infringement notice is listed as sent in the information system used to send the electronic communication.
+
+- **(4)** For the purposes of subsection (3)﻿(c) and (d), in proving the sending of any electronic communication, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
 - **(4)**
 
@@ -42,7 +50,7 @@
 
 ### Service of reminder notice
 
-- **(6A)** Despite section 24(1)﻿(e) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of section 21(2) of that Act by serving the notice in accordance with subsection (2)﻿(c)﻿(ii) or (d)﻿(ii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
+- **(6A)** Despite section 24(1)﻿(e) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of section 21(2) of that Act by serving the notice in accordance with subsection (2)﻿(c)﻿(ii) or (iii) or (d)﻿(ii) or (iii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
 
 - **(7)**
 
@@ -67,19 +75,23 @@
 ## History
 
 - Section 139(2)﻿(ba): inserted, on 11 August 2017, by section 96(1) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 139(2)﻿(c): replaced, on 1 March 2024, by section 25(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 139(2)﻿(d): replaced, on 1 March 2024, by section 25(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(2)﻿(c): replaced, on 19 May 2026, by section 46(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 139(2)﻿(d): replaced, on 19 May 2026, by section 46(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 139(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(3)﻿(a): replaced, on 11 August 2017, by section 96(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 139(3)﻿(a): amended, on 1 March 2024, by section 25(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(3)﻿(b): amended, on 1 March 2024, by section 25(3) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(3)﻿(c): inserted, on 1 March 2024, by section 25(4) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(3)﻿(c): amended, on 19 May 2026, by section 46(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 139(3)﻿(d): inserted, on 19 May 2026, by section 46(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 139(4): inserted, on 19 May 2026, by section 46(5) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 139(4): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(6A) heading: inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(6A): inserted, on 1 March 2024, by section 25(5) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(6A): amended, on 19 May 2026, by section 46(6) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 139(7): repealed, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 139(8): inserted, on 1 March 2024, by section 25(6) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).

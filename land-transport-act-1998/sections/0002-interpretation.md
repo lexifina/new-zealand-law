@@ -138,13 +138,21 @@
 
   **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
 
-  **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
+  **driver licence** means a licence to drive that is issued or has effect under this Act, and includes—
+
+  - **(a)** an electronic driver licence; and
+
+  - **(b)** a physical driver licence; and
+
+  - **(c)** an endorsement on a driver licence
 
   **driver licence stop order** means an order imposed under section 91E
 
   **elective oral fluid sample** means a sample of oral fluid taken from a person under section 71DC(2)
 
   **electronic address** includes an email address
+
+  **electronic driver licence** means a driver licence in electronic format
 
   **enforcement authority**, in relation to an infringement offence, means (except in relation to Part 17)—
 
@@ -388,7 +396,7 @@
 
     - **(i)** is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
 
-    - **(ii)** is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
+    - **(ii)** is powered solely by a motor that has a maximum continuous power output not exceeding 1 500 W; or
 
   - **(b)** a vehicle that the Agency has declared under section 168A(1) to be a mobility device
 
@@ -551,6 +559,8 @@
   **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice (*see* subsection (6))
 
   **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
+
+  **physical driver licence** means a driver licence in physical format, whether or not the licence contains an electronic element (such as a chip)
 
   **point-to-point average speed system** means a system that—
 
@@ -1028,9 +1038,11 @@
 - Section 2(1) *Director* or *Director of Land Transport*: inserted, on 1 April 2021, by section 24(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *doctor’s surgery*: repealed, on 7 November 2018, by section 4(1) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 2(1) *driver licence*: replaced, on 19 May 2026, by section 7(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *driver licence stop order*: inserted, on 1 November 2013, by section 4 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) *elective oral fluid sample*: inserted, on 15 December 2025, by section 4(2) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) *electronic address*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 2(1) *electronic driver licence*: inserted, on 19 May 2026, by section 7(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *enforcement authority* paragraph (b): replaced, on 1 September 2020, by section 24(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -1106,6 +1118,7 @@
 - Section 2(1) *member*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *mobility device*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *mobility device* paragraph (a)﻿(ii): amended, on 19 May 2026, by section 7(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *mobility device* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *moped*: replaced, on 11 August 2017, by section 89(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(ii): repealed, on 22 June 2005, by section 4(9) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1141,6 +1154,7 @@
 - Section 2(1) *passive breath-testing device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: replaced, on 1 September 2020, by section 24(12) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *physical driver licence*: inserted, on 19 May 2026, by section 7(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *point-to-point average speed system*: inserted, on 1 March 2024, by section 4(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) *positive*: replaced, on 11 March 2023, by section 4(3) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) *positive* paragraph (b): replaced, on 15 December 2025, by section 4(5) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).

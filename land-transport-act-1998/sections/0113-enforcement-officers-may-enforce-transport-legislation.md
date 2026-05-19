@@ -14,7 +14,7 @@
 
     - **(i)** the brakes or any other part of a vehicle on a road or any associated equipment; or
 
-    - **(ii)** a land transport document, or a document resembling a land transport document, displayed or carried on the vehicle:
+    - **(ii)** a land transport document, or a document resembling a land transport document, displayed, electronically available (if the regulations or rules allow), or carried on the vehicle:
 
   - **(c)** if the enforcement officer believes on reasonable grounds that a vehicle on a road causes an obstruction in the road or to a vehicle entrance to any property or that the removal of the vehicle is desirable in the interests of road safety or for the convenience or in the interests of the public,—
 
@@ -50,4 +50,5 @@
 - Section 113(1)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 113(2)﻿(a): amended, on 1 March 2024, by section 19(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 113(2)﻿(a): amended, on 1 December 2009, by section 29 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 113(2)﻿(b)﻿(ii): amended, on 19 May 2026, by section 39 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 113(2)﻿(f): added, on 1 October 2007, by section 62 of the Land Transport Amendment Act 2005 (2005 No 77).

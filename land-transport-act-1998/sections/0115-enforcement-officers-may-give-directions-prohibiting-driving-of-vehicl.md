@@ -12,7 +12,7 @@
 
   - **(b)** the person is satisfied that the vehicle has been made to comply with the regulations and the rules or with the particular requirement of the regulations or the rules; and
 
-  - **(c)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+  - **(c)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle or electronically available (if the regulations or rules allow).
 
 - **(2A)** Despite subsection (2), the enforcement officer may specify that the notice in subsection (1) continues in force until—
 
@@ -30,7 +30,7 @@
 
     - **(ii)** the person is satisfied that the vehicle is in a safe condition for driving on the road; and
 
-    - **(iii)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+    - **(iii)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle or electronically available (if the regulations or rules allow).
 
 - **(3A)** When issuing a notice under subsection (3), an enforcement officer may direct the driver or owner of the vehicle to comply with any applicable requirements with respect to the noise emitted by the vehicle's exhaust system if the enforcement officer believes on reasonable grounds that the vehicle does not comply with those requirements.
 
@@ -49,11 +49,13 @@
 - Section 115(1)﻿(b): amended, on 7 August 2011, by section 68(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(2): substituted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(2)﻿(a): amended, on 1 April 2021, by section 103(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(2)﻿(c): amended, on 19 May 2026, by section 40(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 115(2)﻿(c): amended, on 1 April 2021, by section 103(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(2A): inserted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(3)﻿(a): amended, on 7 August 2011, by section 68(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(3)﻿(b): amended, on 1 April 2021, by section 103(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(3)﻿(b)﻿(i): amended, on 1 April 2021, by section 103(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(3)﻿(b)﻿(iii): amended, on 19 May 2026, by section 40(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 115(3)﻿(b)﻿(iii): amended, on 1 April 2021, by section 103(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(3A): inserted, on 1 December 2009, by section 31 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(3B): inserted, on 1 December 2009, by section 31 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

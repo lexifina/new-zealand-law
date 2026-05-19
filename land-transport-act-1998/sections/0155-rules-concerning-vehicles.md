@@ -16,7 +16,7 @@
 
   - **(d)** require and provide for vehicle identification numbers to be assigned to motor vehicles being operated in New Zealand:
 
-  - **(e)** provide for the periodical or other examination of motor vehicles and the issue of evidence of vehicle inspection and certificates of loading:
+  - **(e)** provide for the periodical or other examination of motor vehicles, including the requirement for a vehicle or class of vehicles to present for inspection if a safety issue has been identified, and the issue of evidence of vehicle inspection and certificates of loading:
 
   - **(ea)** provide for the periodical or other examination of traction engines and the issue of a certificate of compliance for boilers and other pressure vessels:
 
@@ -36,6 +36,7 @@
 
 ## History
 
+- Section 155(1)﻿(e): amended, on 19 May 2026, by section 48 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 155(1)﻿(ea): inserted, on 16 January 2006, by section 75 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 155(1)﻿(f): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 155(1)﻿(g): inserted, on 23 February 2022, by section 5 of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).

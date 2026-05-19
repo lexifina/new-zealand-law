@@ -36,7 +36,7 @@
 
       - **(A)** the full name and full address of the other person; and
 
-      - **(B)** any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, telephone number, or electronic address); or
+      - **(B)** any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, mobile phone number or any other phone number, or electronic address); or
 
     - **(ii)** establishes that the person making the declaration was unable to identify the other person after taking all reasonable steps to do so.
 
@@ -48,4 +48,5 @@
 - Section 133A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133A(4)﻿(a)﻿(i): amended, on 1 March 2024, by section 24(1) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133A(4)﻿(c): replaced, on 1 August 2012, by section 14 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 133A(4)﻿(c)﻿(i)﻿(B): amended, on 19 May 2026, by section 45 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 133A(4)﻿(c)﻿(i)﻿(B): amended, on 1 March 2024, by section 24(2) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).

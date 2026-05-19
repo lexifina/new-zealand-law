@@ -12,7 +12,7 @@
 
   - **(c)** is the driver of a motor vehicle and fails to produce his or her driver licence for inspection without delay after being required to do so by an enforcement officer; or
 
-  - **(d)** fails to surrender or return his or her driver licence to—
+  - **(d)** fails to surrender or return his or her physical driver licence to—
 
     - **(i)** the Agency, a person appointed by the Agency, a court, a constable, or an enforcement officer when required to do so by section 30(2), (3), (3A), or (4A):
 
@@ -25,3 +25,4 @@
 - Section 31 heading: amended, on 14 November 2018, by section 148(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 31(1)﻿(a): substituted, on 22 June 2005, by section 20(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 31(1)﻿(d): replaced, on 14 November 2018, by section 148(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 31(1)﻿(d): amended, on 19 May 2026, by section 23 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

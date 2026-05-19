@@ -2,7 +2,7 @@
 
 - **(1)** Without limiting the general power to make rules under section 152, ordinary rules may—
 
-  - **(a)** put in place a system or provide for the licensing of drivers of motor vehicles, including provisions for the issue, endorsement, alteration, replacement, renewal, surrender, suspension, expiry, and revocation of licences:
+  - **(a)** put in place a system or provide for the licensing of drivers of motor vehicles, including provisions for the issue, production, endorsement, alteration, replacement, renewal, surrender, suspension, expiry, and revocation of driver licences:
 
   - **(b)** specify different requirements for drivers of different age groups or experience, including requirements concerning the issue and expiry of licences:
 
@@ -28,5 +28,7 @@
 
 ## History
 
+- Section 154(1)﻿(a): amended, on 19 May 2026, by section 47(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 154(1)﻿(a): amended, on 19 May 2026, by section 47(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 154(1)﻿(h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 154(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
