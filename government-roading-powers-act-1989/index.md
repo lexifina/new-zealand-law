@@ -190,6 +190,7 @@
 
 - [Section 60: Authority may declare State highways](sections/0060-authority-may-declare-state-highways.md) *(repealed)*
 - [Section 61: Powers and duties of Agency in relation to State highways](sections/0061-powers-and-duties-of-agency-in-relation-to-state-highways.md)
+- [Section 61AA: Agency may close State highways](sections/0061aa-agency-may-close-state-highways.md)
 - [Section 61A: Controlling authority may grant lease, etc, of certain land](sections/0061a-controlling-authority-may-grant-lease-etc-of-certain-land.md)
 - [Section 62: Delegation of powers and duties to territorial authorities](sections/0062-delegation-of-powers-and-duties-to-territorial-authorities.md)
 - [Section 63: Delegations](sections/0063-delegations.md)
