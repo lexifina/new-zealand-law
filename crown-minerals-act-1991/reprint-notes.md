@@ -21,6 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ngāti Hei Claims Settlement Act 2026 (2026 No 20): section 162
+
+Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19): section 104
+
+Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18): section 134
+
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): section 169
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): section 78
