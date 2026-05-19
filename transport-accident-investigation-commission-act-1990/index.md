@@ -30,7 +30,7 @@
 - [Section 11: Powers of Commission](sections/0011-powers-of-commission.md)
 - [Section 12: Powers of entry and investigation](sections/0012-powers-of-entry-and-investigation.md)
 - [Section 12A: Offences in respect of certain powers of investigation](sections/0012a-offences-in-respect-of-certain-powers-of-investigation.md)
-- [Section 13: Accidents to be investigated](sections/0013-accidents-to-be-investigated.md)
+- [Section 13: Accidents and incidents to be investigated](sections/0013-accidents-and-incidents-to-be-investigated.md)
 - [Section 14: Conduct of investigation](sections/0014-conduct-of-investigation.md)
 
 ### Part 3: Disclosure and admissibility of transport accident and incident investigation information

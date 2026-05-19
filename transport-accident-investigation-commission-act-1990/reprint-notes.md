@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): section 136
+
 Civil Aviation Act 2023 (2023 No 10): sections 481, 486
 
 Coroners Amendment Act 2023 (2023 No 8): section 36
