@@ -4,7 +4,7 @@
 
   - **(a)** it establishes a business relationship with one of the customers specified in subsection (2); or
 
-  - **(b)** one of the customers specified in subsection (2) conducts an occasional transaction or activity through the reporting entity; or
+  - **(b)** one of the persons specified in subsection (2) conducts an occasional transaction or activity through the reporting entity; or
 
   - **(c)** a customer conducts a transaction or obtains a product or service specified in regulations through the reporting entity.
 
@@ -68,6 +68,7 @@
 
 ## History
 
+- Section 18(1)﻿(b): amended, on 19 May 2026, by section 7 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 18(1)﻿(b): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(1)﻿(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by section 12(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

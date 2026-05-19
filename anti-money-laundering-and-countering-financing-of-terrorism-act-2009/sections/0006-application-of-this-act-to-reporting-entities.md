@@ -56,7 +56,9 @@
 
   - **(da)** in the case of an online casino operator, the operator carries out activities that may give rise to a risk of money laundering or financing of terrorism:
 
-  - **(e)** in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism.
+  - **(e)** in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism:
+
+  - **(f)** in the case of a reporting entity specified in paragraphs (a) to (e) that, in the ordinary course of business, carries out an activity (or activities) of another type of reporting entity specified in those paragraphs, it carries out activities of the other type of reporting entity.
 
 - **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -67,4 +69,5 @@
 - Section 6(4)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)﻿(b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)﻿(da): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 6(4)﻿(f): inserted, on 19 May 2026, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 6(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

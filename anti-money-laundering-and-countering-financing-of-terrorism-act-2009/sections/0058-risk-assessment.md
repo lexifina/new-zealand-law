@@ -26,4 +26,10 @@
 
   - **(b)** describe how the reporting entity will ensure that the assessment remains current; and
 
+  - **(ba)** incorporate all relevant risks that are identified by any risk assessments produced under sections 131 and 142; and
+
   - **(c)** enable the reporting entity to determine the level of risk involved in relation to relevant obligations under this Act and regulations.
+
+## History
+
+- Section 58(3)﻿(ba): inserted, on 19 May 2026, by section 15 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).

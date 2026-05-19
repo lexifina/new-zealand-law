@@ -4,7 +4,7 @@
 
   - **(a)** if the reporting entity establishes a business relationship with a new customer:
 
-  - **(b)** if a customer seeks to conduct an occasional transaction or activity through the reporting entity:
+  - **(b)** if a person seeks to conduct an occasional transaction or activity through the reporting entity:
 
   - **(c)** if, in relation to an existing customer, and according to the level of risk involved,—
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 14(1)﻿(b): amended, on 19 May 2026, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 14(1)﻿(b): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 14(1)﻿(d): replaced, on 11 August 2017, by section 10(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 14(2): inserted, on 11 August 2017, by section 10(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

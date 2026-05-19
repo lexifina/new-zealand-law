@@ -8,7 +8,7 @@
 
   - **(b)** determine from publicly available information the reputation of the respondent and whether and to what extent the respondent is supervised for AML/CFT purposes, including whether the respondent has been subject to a money laundering or financing of terrorism investigation or regulatory action; and
 
-  - **(c)** assess the respondent’s anti-money laundering and countering financing of terrorism controls to ascertain that those controls are adequate and effective; and
+  - **(c)** assess the respondent’s anti-money laundering and countering financing of terrorism controls to ascertain that those controls are adequate; and
 
   - **(d)** have approval from its senior management before establishing a new correspondent banking relationship; and
 
@@ -36,4 +36,5 @@
 
 ## History
 
+- Section 29(2)﻿(c): amended, on 19 May 2026, by section 11 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 29(3): amended, on 11 August 2017, by section 19 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

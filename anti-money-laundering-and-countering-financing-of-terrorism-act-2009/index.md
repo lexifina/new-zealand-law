@@ -134,10 +134,13 @@
 
 - [Section 67A: Prohibition on certain cash transactions](sections/0067a-prohibition-on-certain-cash-transactions.md)
 
-#### Subpart 6: Cross-border transportation of cash
+#### Subpart 6: Cross-border transportation of cash or stored value instrument
 
-- [Section 68: Reports about movement of cash into or out of New Zealand](sections/0068-reports-about-movement-of-cash-into-or-out-of-new-zealand.md)
-- [Section 69: Reports about receipt of cash from outside New Zealand](sections/0069-reports-about-receipt-of-cash-from-outside-new-zealand.md)
+> Subpart 6 heading: amended, on 19 May 2026, by section 16 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+
+- [Section 67B: Meaning of stored value instrument](sections/0067b-meaning-of-stored-value-instrument.md)
+- [Section 68: Reports about movement of cash or stored value instruments into or out of New Zealand](sections/0068-reports-about-movement-of-cash-or-stored-value-instruments-into-or-out.md)
+- [Section 69: Reports about receipt of cash or stored value instruments from outside New Zealand](sections/0069-reports-about-receipt-of-cash-or-stored-value-instruments-from-outside.md)
 - [Section 70: Reporting requirements](sections/0070-reporting-requirements.md)
 - [Section 71: Information to be forwarded to Commissioner](sections/0071-information-to-be-forwarded-to-commissioner.md)
 
@@ -189,6 +192,7 @@
 *Pecuniary penalties*
 
 - [Section 90: Pecuniary penalties for civil liability act](sections/0090-pecuniary-penalties-for-civil-liability-act.md)
+- [Section 90A: Court must order that recovery from pecuniary penalty be applied to AML/CFT supervisor’s actual costs](sections/0090a-court-must-order-that-recovery-from-pecuniary-penalty-be-applied-to-am.md)
 
 #### Subpart 3: Offences
 

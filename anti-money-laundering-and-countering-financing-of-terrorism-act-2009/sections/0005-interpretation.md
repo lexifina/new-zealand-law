@@ -46,11 +46,19 @@
 
   - **(g)** any other instrument prescribed by regulations
 
-  **beneficial owner** means the individual who—
+  **beneficial owner**—
 
-  - **(a)** has effective control of a customer or person on whose behalf a transaction is conducted; or
+  - **(a)** means the individual who—
 
-  - **(b)** owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted
+    - **(i)** has effective control of a customer or person on whose behalf a transaction is conducted; or
+
+    - **(ii)** owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted; and
+
+  - **(b)** includes an individual—
+
+    - **(i)** with ultimate ownership or control of the customer, whether directly or indirectly; or
+
+    - **(ii)** who is a customer of a customer, and on whose behalf the transaction is conducted, but only if the individual meets the requirement set out in subparagraph (i)
 
   **beneficiary institution**, in relation to a wire transfer from an ordering institution, means any person who receives those funds and then makes those funds available to a person (the **payee**) by—
 
@@ -166,11 +174,11 @@
 
     - **(iii)** providing a registered office or a business address, a correspondence address, or an administrative address for a company, or a partnership, or for any other legal person or arrangement, unless the office or address is provided solely as an ancillary service to the provision of other services (being services that do not constitute an activity listed in this subparagraph or subparagraphs (i), (ii), and (iv) to (vi)):
 
-    - **(iv)** managing client funds (other than sums paid as fees for professional services), accounts, securities, or other assets:
+    - **(iv)** managing client funds (other than sums paid as fees for professional services provided by the business or profession), accounts, securities, or other assets:
 
     - **(v)** providing real estate agency work (within the meaning of section 4(1) of the Real Estate Agents Act 2008) to effect a transaction (within the meaning of section 4(1) of the Real Estate Agents Act 2008):
 
-    - **(vi)** engaging in or giving instructions on behalf of a customer to another person for—
+    - **(vi)** carrying out, preparing to carry out, or giving instructions on behalf of a customer to another person for—
 
       - **(A)** any conveyancing (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) to effect a transaction (within the meaning of section 4(1) of the Real Estate Agents Act 2008), namely,—
 
@@ -178,7 +186,7 @@
 
         the grant, sale, or purchase or any other disposal or acquisition of a leasehold estate or interest in land (other than a tenancy to which the Residential Tenancies Act 1986 applies):
 
-        the grant, sale, or purchase or any other disposal or acquisition of a licence that is registrable under the Land Transfer Act 1952:
+        the grant, sale, or purchase or any other disposal or acquisition of a licence that is registrable under the Land Transfer Act 2017:
 
         the grant, sale, or purchase or any other disposal or acquisition of an occupation right agreement within the meaning of section 5 of the Retirement Villages Act 2003:
 
@@ -422,6 +430,16 @@
 
   **money laundering offence** means an offence against section 243 of the Crimes Act 1961 or section 12B of the Misuse of Drugs Act 1975 or any act committed overseas that, if committed in New Zealand, would be an offence under those sections of those Acts
 
+  **money or value transfer service**—
+
+  - **(a)** means a service that—
+
+    - **(i)** accepts, or is involved in the acceptance of, funds or value, whether in cash, in other physical forms, or by electronic or other non-physical means; and
+
+    - **(ii)** pays, or arranges for the payment of, a corresponding sum in cash, in other physical forms, or by electronic or other non-physical means to a beneficiary by means of a communication, message, or transfer, or through a clearing network to which the operator of the service belongs; and
+
+  - **(b)** includes transactions that involve 1 or more intermediaries and a final payment to a third party
+
   **non-bank deposit taker** has the meaning given to NBDT by section 5 of the Non-bank Deposit Takers Act 2013
 
   **occasional activity**—
@@ -614,7 +632,11 @@
 
     - **(iii)** a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
 
-  **trust and company service provider** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)﻿(i) to (vi) of the definition of designated non-financial business or profession
+  **trust and company service provider**—
+
+  - **(a)** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)﻿(i) to (vi) of the definition of designated non-financial business or profession; but
+
+  - **(b)** excludes a person that is a financial institution if the only activity described in paragraphs (a)﻿(i) to (vi) of the definition of designated non-financial business or profession carried out by the financial institution is managing client funds (other than sums paid as fees for professional services provided by the business or profession), accounts, securities, or other assets
 
   **trustee** has the same meaning as in section 9 of the Trusts Act 2019
 
@@ -662,12 +684,16 @@
 
 - Section 5(1) *accounting practice*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *approved entity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *beneficial owner*: replaced, on 19 May 2026, by section 4(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *conveyancing practitioner*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *customer* paragraph (b)﻿(ii): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *designated business group*: replaced, on 11 August 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *designated business group* paragraph (d)﻿(iii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *designated non-financial business or profession*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *designated non-financial business or profession* paragraph (a)﻿(iv): amended, on 19 May 2026, by section 4(2)﻿(a) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) *designated non-financial business or profession* paragraph (a)﻿(vi): amended, on 19 May 2026, by section 4(2)﻿(b) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) *designated non-financial business or profession* paragraph (a)﻿(vi)﻿(A): amended, on 19 May 2026, by section 4(2)﻿(c) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *existing customer*: replaced, on 11 August 2017, by section 5(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -689,6 +715,7 @@
 - Section 5(1) *lawyer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *legal arrangement*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) *money or value transfer service*: inserted, on 19 May 2026, by section 4(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *non-bank deposit taker*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *occasional activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *occasional transaction* paragraph (a): amended, on 11 August 2017, by section 5(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -716,7 +743,7 @@
 - Section 5(1) *transaction* paragraph (c): replaced, on 11 August 2017, by section 5(10) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *transaction* paragraph (c)﻿(i): replaced, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *transaction* paragraph (c)﻿(ii): replaced, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
-- Section 5(1) *trust and company service provider*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *trust and company service provider*: replaced, on 19 May 2026, by section 4(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *trustee*: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) *wire transfer*: replaced, on 11 August 2017, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

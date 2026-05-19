@@ -8,9 +8,9 @@
 
 - **(2)** A reporting entity must designate an employee as an AML/CFT compliance officer to administer and maintain its AML/CFT programme.
 
-- **(3)** In the case of a reporting entity that does not have employees, the reporting entity must appoint a person to act as its AML/CFT compliance officer.
+- **(3)** In the case of a reporting entity that does not have employees, the reporting entity must appoint an individual to act as its AML/CFT compliance officer.
 
-- **(4)** The AML/CFT compliance officer must report to a senior manager of the reporting entity.
+- **(4)** The AML/CFT compliance officer must be a senior manager or report to a senior manager of the reporting entity.
 
 - **(5)** Despite subsections (2) to (4), if a reporting entity is a partnership,—
 
@@ -20,4 +20,6 @@
 
 ## History
 
+- Section 56(3): amended, on 19 May 2026, by section 14(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 56(4): amended, on 19 May 2026, by section 14(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 56(5): inserted, on 8 September 2018, by section 6 of the Statutes Amendment Act 2018 (2018 No 27).

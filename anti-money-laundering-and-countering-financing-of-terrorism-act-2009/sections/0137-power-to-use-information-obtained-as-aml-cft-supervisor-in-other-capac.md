@@ -14,6 +14,8 @@
 
 - **(7)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Gambling Act 2003, the Online Casino Gambling Act 2026, the Racing Industry Act 2020, and the Charities Act 2005.
 
+- **(8)** Nothing in this section limits the Privacy Act 2020 (which permits certain disclosures in addition to those authorised under this section).
+
 ## History
 
 - Section 137(2): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -36,3 +38,4 @@
 - Section 137(7): amended, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 137(7): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(7): amended, on 11 August 2017, by section 49(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 137(8): inserted, on 19 May 2026, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).

@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16):
+Part 1
+
 Online Casino Gambling Act 2026 (2026 No 14) section 88
 
 Statutes Amendment Act 2025 (2025 No 74):

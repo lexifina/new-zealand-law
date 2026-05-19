@@ -20,9 +20,11 @@
 
   - **(d)** co-operate and share information in accordance with sections 46, 48, and 137 to 140 by communicating or making arrangements to communicate information obtained by the AML/CFT supervisor in the performance of its functions and the exercise of its powers under this Act; and
 
-  - **(e)** in accordance with this Act and any other enactment, initiate and act on requests from any overseas counterparts; and
+  - **(e)** in accordance with this Act and any other enactment, initiate and act on requests from any overseas counterparts, including (but not limited to) conducting inquiries in accordance with this Act on behalf of any overseas counterparts; and
 
-  - **(f)** approve the formation of, and addition of members to, designated business groups.
+  - **(f)** approve the formation of, and addition of members to, designated business groups; and
+
+  - **(g)** recover costs and penalties awarded in proceedings taken under this Act.
 
 - **(3)** An AML/CFT supervisor may only use the powers conferred on it under this Act and regulations for the purposes of this Act.
 
@@ -31,4 +33,6 @@
 ## History
 
 - Section 132(1): amended, on 11 August 2017, by section 47(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 132(2)﻿(e): amended, on 19 May 2026, by section 24(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 132(2)﻿(g): inserted, on 19 May 2026, by section 24(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 132(4): inserted, on 11 August 2017, by section 47(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

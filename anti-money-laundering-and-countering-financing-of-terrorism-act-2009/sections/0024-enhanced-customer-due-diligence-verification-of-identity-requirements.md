@@ -22,8 +22,15 @@
 
   - **(c)** verification of identity is completed as soon as is practicable once the business relationship has been established.
 
+- **(4)** However, a reporting entity is not required to comply with subsection (1)﻿(b) if the customer or person is a trust described in section 22(1)﻿(a)﻿(i) or (b)﻿(i) and the reporting entity is satisfied that any risks have been mitigated by conducting—
+
+  - **(a)** standard customer due diligence under sections 15 and 16; and
+
+  - **(b)** enhanced customer due diligence under sections 23 and 25.
+
 ## History
 
 - Section 24(1)﻿(b): replaced, on 27 November 2025, by section 11 of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 24(2): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(3)﻿(b): amended, on 11 August 2017, by section 16 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 24(4): inserted, on 19 May 2026, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
