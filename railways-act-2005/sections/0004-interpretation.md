@@ -62,7 +62,13 @@
 
   - **(b)** property at risk of significant damage
 
+  **information system**, in relation to an electronic communication, means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications
+
   **infrastructure owner** means a person who owns, or leases for a period of 7 years or more, any railway infrastructure, whether or not that person engages rail personnel to exercise or assist in exercising the rights and duties of ownership on its behalf; but does not include those rail personnel
+
+  **inspector** means a person appointed under section 72Z
+
+  **issuing officer** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
 
   **level crossing**—
 
@@ -258,6 +264,8 @@
 
   - **(b)** there is a need for an early determination of the nature and extent of the action that the Director would require the rail participant to take to mitigate that risk
 
+  **State services** has the same meaning as in section 5 of the Public Service Act 2020
+
   **transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance.
 
 - **(2)** In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
@@ -291,6 +299,9 @@
 - Section 4(1) *enforcement officer* paragraph (a)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) *enforcement officer* paragraph (a)﻿(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) *health and safety regulator*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *information system*: inserted, on 19 May 2026, by section 106 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 4(1) *inspector*: inserted, on 19 May 2026, by section 106 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 4(1) *issuing officer*: inserted, on 19 May 2026, by section 106 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 4(1) *ordinary safety assessment*: amended, on 1 April 2021, by section 130(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) *prime mover*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *railway* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -299,5 +310,6 @@
 - Section 4(1) *road* paragraph (b)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *special safety assessment*: amended, on 1 April 2021, by section 130(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) *special safety assessment* paragraph (b): amended, on 1 April 2021, by section 130(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 4(1) *State services*: inserted, on 19 May 2026, by section 106 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 4(1) *transmission machinery*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *WorkSafe*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

@@ -8,6 +8,8 @@
 
   - **(b)** the holder's address:
 
+  - **(ba)** the holder’s electronic address (if the holder has an electronic address):
+
   - **(c)** the number of the licence:
 
   - **(d)** the date of issue of the licence:
@@ -25,5 +27,6 @@
 ## History
 
 - Section 20(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 20(2)﻿(ba): inserted, on 19 May 2026, by section 107 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 20(2)﻿(h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 20(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

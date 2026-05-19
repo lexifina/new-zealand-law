@@ -134,6 +134,71 @@
 - [Section 71: Appeal to High Court on question of law](sections/0071-appeal-to-high-court-on-question-of-law.md)
 - [Section 72: Further appeal to Court of Appeal](sections/0072-further-appeal-to-court-of-appeal.md)
 
+### Part 2A: Investigating accidents and incidents
+
+> Part 2A: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+
+#### Subpart 1: Powers to enter, inspect, and obtain information
+
+> Subpart 1: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+- [Section 72A: Powers in this Part are subject to section 14(3) of Transport Accident Investigation Commission Act 1990](sections/0072a-powers-in-this-part-are-subject-to-section-14-3-of-transport-accident.md)
+- [Section 72B: Director and other persons investigating accident or incident must co-ordinate investigations](sections/0072b-director-and-other-persons-investigating-accident-or-incident-must-co.md)
+- [Section 72C: Powers to obtain information](sections/0072c-powers-to-obtain-information.md)
+- [Section 72D: Powers of entry and inspection](sections/0072d-powers-of-entry-and-inspection.md)
+- [Section 72E: Power to enter homes or marae](sections/0072e-power-to-enter-homes-or-marae.md)
+- [Section 72F: Notice of entry](sections/0072f-notice-of-entry.md)
+- [Section 72G: Power to take samples and other objects and things](sections/0072g-power-to-take-samples-and-other-objects-and-things.md)
+- [Section 72H: Power of entry (by consent or under warrant) if Director suspects contravention](sections/0072h-power-of-entry-by-consent-or-under-warrant-if-director-suspects-contra.md)
+- [Section 72I: Continuation of powers of entry and inspection without search warrants](sections/0072i-continuation-of-powers-of-entry-and-inspection-without-search-warrants.md)
+- [Section 72J: Power to require name, address, and date of birth](sections/0072j-power-to-require-name-address-and-date-of-birth.md)
+- [Section 72K: Offence to fail to comply with or assist, or to intentionally obstruct, inspector](sections/0072k-offence-to-fail-to-comply-with-or-assist-or-to-intentionally-obstruct.md)
+- [Section 72L: Immunity of inspectors and persons assisting inspectors or Director](sections/0072l-immunity-of-inspectors-and-persons-assisting-inspectors-or-director.md)
+
+#### Subpart 2: Improvement notices and non-disturbance notices
+
+> Subpart 2: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+> Heading: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+> Heading: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+> Heading: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+
+*Improvement notices*
+
+- [Section 72M: Power to issue improvement notices](sections/0072m-power-to-issue-improvement-notices.md)
+- [Section 72N: Content of improvement notices](sections/0072n-content-of-improvement-notices.md)
+- [Section 72O: Compliance with improvement notice](sections/0072o-compliance-with-improvement-notice.md)
+- [Section 72P: Extension of time for compliance with improvement notices](sections/0072p-extension-of-time-for-compliance-with-improvement-notices.md)
+
+*Non-disturbance notices*
+
+- [Section 72Q: Power to issue non-disturbance notice](sections/0072q-power-to-issue-non-disturbance-notice.md)
+- [Section 72R: Content of non-disturbance notice](sections/0072r-content-of-non-disturbance-notice.md)
+- [Section 72S: Compliance with non-disturbance notice](sections/0072s-compliance-with-non-disturbance-notice.md)
+- [Section 72T: Issue of subsequent non-disturbance notices](sections/0072t-issue-of-subsequent-non-disturbance-notices.md)
+
+*General provisions relating to improvement notices and non-disturbance notices*
+
+- [Section 72U: Improvement notices and non-disturbance notices must be in writing and may be addressed in certain way](sections/0072u-improvement-notices-and-non-disturbance-notices-must-be-in-writing-and.md)
+- [Section 72V: Inspector may vary or cancel improvement notice or non-disturbance notice](sections/0072v-inspector-may-vary-or-cancel-improvement-notice-or-non-disturbance-not.md)
+- [Section 72W: Formal irregularities or defects in improvement notice or non-disturbance notice](sections/0072w-formal-irregularities-or-defects-in-improvement-notice-or-non-disturba.md)
+- [Section 72X: Display of notice by person issued with improvement notice or non-disturbance notice](sections/0072x-display-of-notice-by-person-issued-with-improvement-notice-or-non-dist.md)
+- [Section 72Y: Inspector may display improvement notice or non-disturbance notice](sections/0072y-inspector-may-display-improvement-notice-or-non-disturbance-notice.md)
+
+#### Subpart 3: Inspectors
+
+> Subpart 3: inserted, on 19 May 2026, by section 114 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+- [Section 72Z: Appointment of inspectors](sections/0072z-appointment-of-inspectors.md)
+- [Section 72ZA: Identity cards](sections/0072za-identity-cards.md)
+- [Section 72ZB: Suspension and ending of appointment of inspectors](sections/0072zb-suspension-and-ending-of-appointment-of-inspectors.md)
+- [Section 72ZC: Inspectors subject to Director’s directions](sections/0072zc-inspectors-subject-to-directors-directions.md)
+- [Section 72ZD: Director has powers of inspector](sections/0072zd-director-has-powers-of-inspector.md)
+
 ### Part 3: Rail corridor
 
 

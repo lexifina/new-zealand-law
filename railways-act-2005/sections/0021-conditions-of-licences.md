@@ -22,7 +22,7 @@
 
   - **(c)** a rail vehicle that has suffered serious damage may not be used until it has been approved in accordance with the rail operator's safety system and approved safety case:
 
-  - **(d)** the rail operator must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name and address of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
+  - **(d)** the rail operator must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name, address, and electronic address (if any) of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
 
 - **(4)** Without limiting subsection (1), every licence held by an access provider has the following conditions:
 
@@ -32,7 +32,7 @@
 
   - **(c)** any railway infrastructure that has suffered serious damage may not be used until it has been approved in accordance with the access provider's safety system and approved safety case:
 
-  - **(d)** the access provider must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name and address of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
+  - **(d)** the access provider must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name, address, and electronic address (if any) of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
 
 - **(5)** Without limiting subsection (1), every licence has the condition that the licence holder must provide the Director with—
 
@@ -53,7 +53,9 @@
 - Section 21(2)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 21(2)﻿(c): amended, on 1 April 2021, by section 138(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 21(3)﻿(b): amended, on 1 April 2021, by section 138(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 21(3)﻿(d): amended, on 19 May 2026, by section 108 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 21(3)﻿(d): amended, on 1 April 2021, by section 138(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 21(4)﻿(b): amended, on 1 April 2021, by section 138(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 21(4)﻿(d): amended, on 19 May 2026, by section 108 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 21(4)﻿(d): amended, on 1 April 2021, by section 138(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 21(5): amended, on 1 April 2021, by section 138(6) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

@@ -2,6 +2,8 @@
 
 - **(1)** The Director may, by written notice, require a rail participant to prepare a safety improvement plan in respect of the rail activities specified in the notice if the Director has reason to believe that the rail participant has failed to take appropriate remedial action under sections 42 to 44.
 
+- **(1A)** The Director may require a rail participant to prepare a safety improvement plan under subsection (1) despite an improvement notice also being issued to the rail participant under section 72M.
+
 - **(2)** As soon as practicable but not later than 20 working days after receiving a plan under subsection (1), the Director must advise the rail participant by written notice—
 
   - **(a)** whether the Director has approved the plan; and
@@ -21,6 +23,7 @@
 ## History
 
 - Section 36(1): amended, on 1 April 2021, by section 153(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 36(1A): inserted, on 19 May 2026, by section 111 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 36(2): amended, on 1 April 2021, by section 153(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 36(2)﻿(a): amended, on 1 April 2021, by section 153(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 36(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

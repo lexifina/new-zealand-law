@@ -46,6 +46,8 @@
 
     - **(iii)** if appropriate, the right of appeal under section 68.
 
+- **(5A)** If the adverse decision in question is a decision to issue an improvement notice under section 72M, references to the Director in this section are to be treated as references to the person who issues or proposes to issue an improvement notice under section 72M.
+
 - **(6)** In this section, unless the context otherwise requires,—
 
   **adverse decision** means a decision of the Director—
@@ -60,7 +62,9 @@
 
   - **(e)** to revoke a licence under section 26(2)﻿(b); or
 
-  - **(f)** to give notice of the requirement for remedial action under section 42(1)
+  - **(f)** to give notice of the requirement for remedial action under section 42(1); or
+
+  - **(g)** to issue an improvement notice under section 72M
 
   **affected licence holder**, in relation to a person directly affected by an adverse decision, means the holder of, or the applicant for, the licence
 
@@ -77,4 +81,6 @@
 - Section 27(4)﻿(b): amended, on 1 April 2021, by section 144(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 27(4)﻿(c): amended, on 1 April 2021, by section 144(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 27(5): amended, on 1 April 2021, by section 144(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 27(5A): inserted, on 19 May 2026, by section 109(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 27(6) *adverse decision*: amended, on 1 April 2021, by section 144(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 27(6) *adverse decision* paragraph (g): inserted, on 19 May 2026, by section 109(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

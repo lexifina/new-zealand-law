@@ -32,6 +32,8 @@
 
   - **(h)** the nature and extent of any recent accidents or incidents that the licence holder has reported to the Director under section 13(3):
 
+  - **(ha)** the result of any investigation into an accident or incident under Part 2A:
+
   - **(i)** any other recent reports or information that the Director has received on—
 
     - **(i)** the overall safety of the rail participant's rail activities; or
@@ -49,5 +51,6 @@
 - Section 37(2)﻿(b): amended, on 1 April 2021, by section 154(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2)﻿(c): amended, on 1 April 2021, by section 154(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2)﻿(h): amended, on 1 April 2021, by section 154(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 37(2)﻿(ha): inserted, on 19 May 2026, by section 112 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 37(2)﻿(i): amended, on 1 April 2021, by section 154(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2)﻿(j): amended, on 1 April 2021, by section 154(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

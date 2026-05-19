@@ -8,6 +8,10 @@
 
   - **(b)** give written notice to the licence holder of the Director’s decision.
 
+- **(2A)** The Director may require further information from the licence holder if the information is reasonably necessary in order to make a decision under subsection (2)﻿(a).
+
+- **(2B)** If the Director requires and receives further information from the licence holder, any working days that fall between the day on which the Director requires the information and the day on which the Director receives the information are excluded from the 20-working-day time frames specified in subsections (1) and (2).
+
 - **(3)** The Director may approve an application, or confirm a requirement, in whole or in part and subject to any conditions that the Director considers appropriate.
 
 - **(4)** If the Director has refused to approve an application, or has confirmed a requirement, the Director must, in the written notice given under subsection (2)﻿(b), inform the licence holder of—
@@ -23,5 +27,7 @@
 - Section 35(1): amended, on 1 April 2021, by section 152(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 35(2): amended, on 1 April 2021, by section 152(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 35(2)﻿(b): amended, on 1 April 2021, by section 152(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 35(2A): inserted, on 19 May 2026, by section 110 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 35(2B): inserted, on 19 May 2026, by section 110 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 35(3): amended, on 1 April 2021, by section 152(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 35(4): amended, on 1 April 2021, by section 152(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

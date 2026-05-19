@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21):
+Part 5
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Statutes Amendment Act 2022 (2022 No 75):
@@ -45,8 +48,6 @@ Health and Safety at Work Act 2015 (2015 No 70): section 232
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Railways Amendment Act 2011
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): section 26
 
