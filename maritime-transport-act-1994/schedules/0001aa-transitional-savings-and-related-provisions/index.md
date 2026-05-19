@@ -41,6 +41,14 @@
 - [Clause 10: Exemptions granted under section 40AA or 395](0010-exemptions-granted-under-section-40aa-or-395.md)
 - [Clause 11: Transport instruments](0011-transport-instruments.md)
 
+### Part 4: Provisions relating to Regulatory Systems (Transport) Amendment Act 2026
+
+> Schedule 1AA Part 4: inserted, on 19 May 2026, by section 104(a) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+- [Clause 12: Interpretation](0012-interpretation.md)
+- [Clause 13: Savings provision relating to Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009](0013-savings-provision-relating-to-local-government-infringement-fees-for-o.md)
+- [Clause 14: Savings provision relating to Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](0014-savings-provision-relating-to-lake-taupo-crown-facilities-permits-and.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 15 June 2018, by section 27 of the Maritime Transport Amendment Act 2017 (2017 No 48).

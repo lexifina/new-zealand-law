@@ -14,13 +14,13 @@
 
   - **(f)** prescribing the penalty for each offence prescribed under paragraph (d) which,—
 
-    - **(i)** in the case of an individual, shall be a fine not exceeding $10,000; or
+    - **(i)** in the case of an individual, shall be a fine not exceeding $15,000; or
 
     - **(ii)** in the case of any other person, shall be a fine not exceeding $50,000:
 
   - **(g)** prescribing the infringement fee for each offence prescribed under paragraph (e) which,—
 
-    - **(i)** in the case of an individual, shall be a fine not exceeding $2,000; or
+    - **(i)** in the case of an individual, shall be a fine not exceeding $3,000; or
 
     - **(ii)** in the case of any other person, shall be a fine not exceeding $12,000:
 
@@ -40,8 +40,9 @@
 
 ## History
 
-- Section 394(1)﻿(f)﻿(i): amended, on 1 April 2021, by section 39(1) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)﻿(f)﻿(i): amended, on 19 May 2026, by section 99(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 394(1)﻿(f)﻿(ii): amended, on 1 April 2021, by section 39(2) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)﻿(g)﻿(i): amended, on 19 May 2026, by section 99(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 394(1)﻿(h)﻿(i): amended, on 1 April 2021, by section 39(3) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)﻿(h)﻿(ii): amended, on 1 April 2021, by section 39(4) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

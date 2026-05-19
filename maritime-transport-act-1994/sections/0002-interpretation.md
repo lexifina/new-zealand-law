@@ -44,8 +44,6 @@
 
   **aircraft** has the same meaning as in the Civil Aviation Act 2023
 
-  **Articles of Agreement** means an agreement between an employer and 1 or more seafarers setting out the terms and conditions of the seafarers’ employment
-
   **Authority** means the authority continued by section 429
 
   **ballast water** has the meaning given to it in section 246A(1)
@@ -60,13 +58,19 @@
 
   **continental shelf** or **continental shelf of New Zealand** has the same meaning as in the Continental Shelf Act 1964
 
-  **conventions**, in relation to this Part and Parts 2 to 15, means such conventions as may be declared for the purposes of any such Part by Order in Council pursuant to subsection (2); and includes the amendments to such conventions, being amendments to which New Zealand is a party that are declared in the same manner
+  **convention**, in relation to this Part and Parts 3 to 15,—
+
+  - **(a)** means a convention, protocol, or agreement declared for the purposes of any of those Parts by Order in Council under subsection (2); and
+
+  - **(b)** includes every amendment to, or revision of, those instruments, being an amendment or a revision to which New Zealand is a party
 
   **crew** means the persons employed or engaged in any capacity on board a ship (except a master, a pilot, or a person temporarily employed on the ship while it is in port)
 
   **demise charter** has the same meaning as in section 2(1) of the Ship Registration Act 1992
 
   **Director** means the person who is for the time being the Director of Maritime New Zealand under section 439
+
+  **electronic address** includes an email address
 
   **emergency rules** means emergency maritime rules or emergency marine protection rules
 
@@ -93,6 +97,8 @@
   **hazard** means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether or not arising or caused on board a ship) that is an actual or potential cause or source of harm; and **hazardous** has a corresponding meaning
 
   **incident** means any occurrence, other than an accident, that is associated with the operation of a ship and affects or could affect the safety of operation
+
+  **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications
 
   **internal waters of New Zealand** means the internal waters of New Zealand as defined by section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
@@ -292,6 +298,12 @@
 
   - **(b)** does not include a pilot or any person temporarily employed on a ship while it is in port
 
+  **seafarer recruitment and placement service** means a person engaged in—
+
+  - **(a)** recruiting a person as a seafarer on behalf of an owner of a ship; or
+
+  - **(b)** placing a person as a seafarer with an owner of a ship
+
   **seaplane** includes a flying boat and any other aircraft designed to manoeuvre on the water
 
   **Secretary** means the chief executive of the Ministry
@@ -318,7 +330,7 @@
 
   **transport instrument** means an instrument made under section 452B
 
-  **unit of account** means 1 special drawing right as defined by the International Monetary Fund, the calculation of which, in New Zealand currency, is in accordance with section 88
+  **unit of account** means 1 special drawing right as defined by the International Monetary Fund
 
   **voyage** means a journey by water from one port—
 
@@ -338,11 +350,11 @@
 
   - **(c)** does not include any ship operated by the New Zealand Defence Force that operates, for the time being, for a commercial purpose.
 
-- **(2)** The Governor-General may from time to time, by Order in Council, declare—
+- **(2)** The Governor-General may from time to time, by Order in Council, declare a specified international convention, protocol, or agreement to be a convention, protocol, or agreement for the purposes of 1 or more specified provisions of this Part and Parts 3 to 15 only if—
 
-  - **(a)** that any specified international convention relating to maritime transport, to which New Zealand is a party, shall be a convention for the purposes of this Part and Parts 2 to 15, or such of them (or their provisions) as may be specified in the order:
+  - **(a)** the convention, protocol, or agreement relates to maritime transport; and
 
-  - **(b)** that any specified amendment to any such convention shall form part of that convention for any such purposes.
+  - **(b)** New Zealand is a party to the convention, protocol, or agreement.
 
 - **(3)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -350,12 +362,17 @@
 
 - Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *Articles of Agreement*: repealed, on 19 May 2026, by section 66(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *Authority*: substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *ballast water*: inserted, on 8 September 2017, by section 86(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(1) *convention*: inserted, on 19 May 2026, by section 66(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 2(1) *conventions*: repealed, on 19 May 2026, by section 66(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *demise charter*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) *Director*: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *electronic address*: inserted, on 19 May 2026, by section 66(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *harbour*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *harbourmaster*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *information system*: inserted, on 19 May 2026, by section 66(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *maritime Act*: inserted, on 1 April 2021, by section 31 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -367,9 +384,12 @@
 - Section 2(1) *pleasure craft*: replaced, on 23 October 2013, by section 5(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *port*: replaced, on 23 October 2013, by section 5(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *reward* paragraph (b): replaced, on 23 October 2013, by section 5(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *seafarer recruitment and placement service*: inserted, on 19 May 2026, by section 66(4) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) *Secretary*: inserted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *serious harm*: replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *territorial sea of New Zealand* or *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *transport instrument*: inserted, on 1 April 2021, by section 31 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(1) *unit of account*: amended, on 19 May 2026, by section 66(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 2(2): replaced, on 19 May 2026, by section 66(5) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

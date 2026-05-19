@@ -52,6 +52,8 @@
 
   - **(p)** technical standards or requirements relating to the health and safety of seafarers:
 
+  - **(pa)** standards or requirements for seafarer recruitment and placement services:
+
   - **(q)** the format of maritime documents, forms, and applications:
 
   - **(r)** the requirements and criteria for determining the tonnage measurement, length, and size of any ship:
@@ -72,7 +74,7 @@
 
     - **(i)** to enable New Zealand to become a party to any international convention, protocol, or agreement relating to maritime transport:
 
-    - **(ii)** to implement such international practices or standards relating to maritime transport as may, from time to time, be recommended by the International Maritime Organisation:
+    - **(ii)** to implement any international practices or standards relating to maritime transport or maritime labour that may, from time to time, be recommended by the International Maritime Organization or the International Labour Organization:
 
   - **(v)** assisting maritime safety and security, including (but not limited to) personal security:
 
@@ -131,6 +133,7 @@
 - Section 36(1)﻿(n): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(o): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(p): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(pa): inserted, on 19 May 2026, by section 79(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 36(1)﻿(q): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(r): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(s): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
@@ -144,6 +147,7 @@
 - Section 36(1)﻿(td): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 36(1)﻿(td): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(u): amended, on 16 December 2017, by section 33(5) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(u)﻿(ii): replaced, on 19 May 2026, by section 79(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 36(1)﻿(v): substituted, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)﻿(w): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)﻿(x): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).

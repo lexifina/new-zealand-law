@@ -14,7 +14,7 @@
 
   - **(e)** every delegation, authorisation, notification of recognition of a document as a maritime document or marine protection document, and exemption granted in writing under this Act:
 
-  - **(f)** the address for service of—
+  - **(f)** the address for service (including the electronic address for service) of—
 
     - **(i)** every current applicant for a maritime document or marine protection document; and
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 189(2)﻿(f): amended, on 19 May 2026, by section 90 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 189(2)﻿(h): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 189(4): added, on 15 December 2005, by section 7 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 189(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

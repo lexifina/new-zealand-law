@@ -26,9 +26,9 @@
 
   - **(f)** cause any floating, submerged, or stranded object that the harbourmaster considers to be a hazard to navigation to be moored, unmoored, anchored, secured, unsecured, placed, or removed:
 
-  - **(g)** require any person appearing to be in charge of any ship or seaplane to stop, and to give his or her name and address:
+  - **(g)** require any person appearing to be in charge of any ship or seaplane to stop, and to give their name, address, and electronic address:
 
-  - **(h)** require any person found committing an offence against this Act (or any secondary legislation (including bylaws) made under this Act) to give his or her name and address:
+  - **(h)** require any person found committing an offence against this Act (or any secondary legislation (including bylaws) made under this Act) to give their name, address, and electronic address:
 
   - **(i)** on informing the owner of a ship or seaplane of an alleged offence against this Act (or any secondary legislation (including bylaws) made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
 
@@ -78,6 +78,8 @@
 
 - Section 33F: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 33F(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33F(1)﻿(g): amended, on 19 May 2026, by section 72 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 33F(1)﻿(h): amended, on 19 May 2026, by section 72 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 33F(1)﻿(h): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33F(1)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33F(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

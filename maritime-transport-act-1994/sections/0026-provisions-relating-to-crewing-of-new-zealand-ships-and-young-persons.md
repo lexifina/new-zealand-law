@@ -4,10 +4,17 @@
 
 - **(2)** No person shall employ on any New Zealand ship—
 
-  - **(a)** any person of an age that requires that person to be enrolled at a school; or
+  - **(a)** any person under the age of 16 years; or
 
-  - **(b)** any person under the age of 18 years as a trimmer or stoker.
+  - **(b)** any person under the age of 18 years to undertake work that is likely to jeopardise the health or safety of the person.
 
-- **(3)** Notwithstanding subsection (2), where an employer has not been able, after taking all reasonable steps, to obtain a person over 18 years of age as a trimmer or stoker in a port, the employer may employ on a New Zealand ship a person over the age of 16 years as a trimmer or stoker in that port, but in any such case 2 persons over the age of 16 years shall be employed to do the work which would otherwise have been performed by 1 person over the age of 18 years.
+- **(3)**
 
-- **(4)** Nothing in subsection (2) applies to the employment of a person to carry out work on a training ship if the carrying out of such work by a person of that age is approved by the Director.
+- **(4)**
+
+## History
+
+- Section 26(2)﻿(a): amended, on 19 May 2026, by section 70(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 26(2)﻿(b): amended, on 19 May 2026, by section 70(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 26(3): repealed, on 19 May 2026, by section 70(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 26(4): repealed, on 19 May 2026, by section 70(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

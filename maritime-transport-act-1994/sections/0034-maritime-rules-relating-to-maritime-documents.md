@@ -20,6 +20,8 @@
 
     - **(iii)** the design, manufacture, or maintenance of ships or maritime products:
 
+  - **(fa)** seafarer recruitment and placement services:
+
   - **(g)** shipping operations and management:
 
   - **(h)** shipping containers:
@@ -37,6 +39,7 @@
 ## History
 
 - Section 34(1)﻿(b): amended, on 9 June 1999, by section 3(a) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(1)﻿(fa): inserted, on 19 May 2026, by section 77 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 34(1)﻿(j): amended, on 23 October 2013, by section 8 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 34(1)﻿(j): amended, on 9 June 1999, by section 3(b) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 34(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

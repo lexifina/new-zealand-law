@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21):
+Part 4
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 26
 
@@ -133,8 +136,6 @@ Maritime Transport Amendment Act 1998
 Maritime Transport Act Commencement Order 1997
 
 Maritime Transport Act Commencement Order 1996
-
-Fisheries Act 1996 (1996 No 88): section 316(1)
 
 Maritime Transport Amendment Act 1996 (1996 No 79)
 

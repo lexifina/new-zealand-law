@@ -70,12 +70,13 @@
 
 *Duties in relation to crewing*
 
-- [Section 22: Employer’s duties in relation to seafarers of New Zealand ships on overseas voyages](sections/0022-employers-duties-in-relation-to-seafarers-of-new-zealand-ships-on-over.md)
-- [Section 23: Employer’s duties in relation to seafarers on New Zealand ships](sections/0023-employers-duties-in-relation-to-seafarers-on-new-zealand-ships.md)
+- [Section 21A: Owner’s duty to enter into seafarer employment agreement](sections/0021a-owners-duty-to-enter-into-seafarer-employment-agreement.md)
+- [Section 22: Owner’s duties in relation to returning seafarer of New Zealand ship on overseas voyage](sections/0022-owners-duties-in-relation-to-returning-seafarer-of-new-zealand-ship-on.md)
+- [Section 23: Owner’s duties in relation to seafarers on New Zealand ships](sections/0023-owners-duties-in-relation-to-seafarers-on-new-zealand-ships.md)
 - [Section 24: Inspection of provisions](sections/0024-inspection-of-provisions.md)
 - [Section 25: Body and effects of deceased seafarer](sections/0025-body-and-effects-of-deceased-seafarer.md)
 - [Section 26: Provisions relating to crewing of New Zealand ships and young persons](sections/0026-provisions-relating-to-crewing-of-new-zealand-ships-and-young-persons.md)
-- [Section 27: Prohibition on receiving remuneration for placing seafarers in employment](sections/0027-prohibition-on-receiving-remuneration-for-placing-seafarers-in-employm.md)
+- [Section 27: Restrictions on charging seafarers for recruitment and placement services](sections/0027-restrictions-on-charging-seafarers-for-recruitment-and-placement-servi.md)
 
 *Liens on ships by crew and masters*
 
@@ -157,6 +158,7 @@
 
 - [Section 33W: Crown harbours and facilities](sections/0033w-crown-harbours-and-facilities.md)
 - [Section 33X: Delegation or transfer of council's responsibilities](sections/0033x-delegation-or-transfer-of-council-s-responsibilities.md)
+- [Section 33Y: Minister of Conservation’s powers and responsibilities in relation to specified areas](sections/0033y-minister-of-conservations-powers-and-responsibilities-in-relation-to-s.md)
 
 ### Part 4: Further regulation of maritime activity
 
@@ -166,7 +168,7 @@
 *Maritime rules*
 
 - [Section 34: Maritime rules relating to maritime documents](sections/0034-maritime-rules-relating-to-maritime-documents.md)
-- [Section 35: Application for maritime document](sections/0035-application-for-maritime-document.md)
+- [Section 35: Requirements related to holders of, and applications for, maritime documents](sections/0035-requirements-related-to-holders-of-and-applications-for-maritime-docum.md)
 - [Section 36: Maritime rules relating to other matters](sections/0036-maritime-rules-relating-to-other-matters.md)
 - [Section 36A: Power of Governor-General to make maritime rules](sections/0036a-power-of-governor-general-to-make-maritime-rules.md)
 - [Section 37: Power of Director to make emergency maritime rules](sections/0037-power-of-director-to-make-emergency-maritime-rules.md)
@@ -255,6 +257,7 @@
 *Inspection, investigation, detention, and rectification*
 
 - [Section 54: Inspections and audits](sections/0054-inspections-and-audits.md)
+- [Section 54AA: Inspections and audits of seafarer recruitment and placement services](sections/0054aa-inspections-and-audits-of-seafarer-recruitment-and-placement-services.md)
 - [Section 54A: Power of Director to investigate holder of maritime document](sections/0054a-power-of-director-to-investigate-holder-of-maritime-document.md)
 - [Section 55: Detention, etc, of ships and maritime products](sections/0055-detention-etc-of-ships-and-maritime-products.md)
 - [Section 56: Costs of detention, etc](sections/0056-costs-of-detention-etc.md)
@@ -345,7 +348,7 @@
 - [Section 86: Claims subject to limitation of liability](sections/0086-claims-subject-to-limitation-of-liability.md)
 - [Section 87: Calculation of limits of liability](sections/0087-calculation-of-limits-of-liability.md)
 - [Section 87A: Governor-General may notify amended limits](sections/0087a-governor-general-may-notify-amended-limits.md)
-- [Section 88: Units of account](sections/0088-units-of-account.md)
+- [Section 88: Certification of units of account for purposes of this Part](sections/0088-certification-of-units-of-account-for-purposes-of-this-part.md)
 - [Section 89: Court may consolidate claims](sections/0089-court-may-consolidate-claims.md) *(repealed)*
 - [Section 90: Part owners to account in respect of damages](sections/0090-part-owners-to-account-in-respect-of-damages.md) *(repealed)*
 - [Section 91: Release of ship where security given](sections/0091-release-of-ship-where-security-given.md) *(repealed)*
@@ -733,7 +736,7 @@
 
 *Powers of Director in relation to marine protection documents*
 
-- [Section 269: Application for marine protection document](sections/0269-application-for-marine-protection-document.md)
+- [Section 269: Requirements related to holders of, and applications for, marine protection documents](sections/0269-requirements-related-to-holders-of-and-applications-for-marine-protect.md)
 - [Section 270: Issue of marine protection documents and recognition of documents](sections/0270-issue-of-marine-protection-documents-and-recognition-of-documents.md)
 - [Section 271: Acceptance of documents](sections/0271-acceptance-of-documents.md)
 - [Section 272: Suspension of marine protection documents or imposition of conditions](sections/0272-suspension-of-marine-protection-documents-or-imposition-of-conditions.md)
@@ -1081,7 +1084,7 @@
 
 *Provisions in respect of rules under this Act*
 
-- [Section 446: Procedure for making of rules by Minister](sections/0446-procedure-for-making-of-rules-by-minister.md)
+- [Section 446: Procedure for Minister to make rules](sections/0446-procedure-for-minister-to-make-rules.md)
 - [Section 446A: Procedure for making of rules by Governor-General](sections/0446a-procedure-for-making-of-rules-by-governor-general.md)
 - [Section 447: Procedure for making of emergency rules by Director](sections/0447-procedure-for-making-of-emergency-rules-by-director.md)
 - [Section 448: Provisions in respect of rules generally](sections/0448-provisions-in-respect-of-rules-generally.md)

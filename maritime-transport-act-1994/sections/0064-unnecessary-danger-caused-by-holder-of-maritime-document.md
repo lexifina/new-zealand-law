@@ -4,12 +4,14 @@
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
-  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $150,000:
 
-  - **(b)** in the case of a body corporate, to a fine not exceeding $100,000:
+  - **(b)** in the case of a body corporate, to a fine not exceeding $1,500,000:
 
   - **(c)** in any case, to an additional penalty under section 409.
 
 ## History
 
 - Section 64(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(2)﻿(a): amended, on 19 May 2026, by section 83(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 64(2)﻿(b): amended, on 19 May 2026, by section 83(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

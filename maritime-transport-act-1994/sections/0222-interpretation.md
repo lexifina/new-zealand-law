@@ -54,7 +54,11 @@
 
   **marine operations** means any operations or operation for, or connected with, the exploration for, or the exploitation or associated processing of, any mineral in the sea or the seabed
 
-  **marine protection convention**, in relation to this Part and Parts 19 to 27, means any international convention, protocol, or agreement relating to the protection of the marine environment from pollution that is declared for the purposes of any such Part by Order in Council pursuant to subsection (4); and includes every amendment to, or revision of, any such instrument, being an amendment or revision to which New Zealand is a party that is declared in the same manner
+  **marine protection convention**, in relation to this Part and Parts 19 to 27,—
+
+  - **(a)** means any international convention, protocol, or agreement declared for the purposes of any of those Parts by Order in Council under subsection (4); and
+
+  - **(b)** includes every amendment to, or revision of, those instruments, being an amendment or a revision to which New Zealand is a party
 
   **marine protection document** means—
 
@@ -190,11 +194,11 @@
 
 - **(3)** Unless the context otherwise requires, any term defined in this section or any of sections 225, 247, 257, 281, 329, 342, and 370 shall have that meaning throughout Parts 19 to 28 and any regulations or rules made under any of those Parts.
 
-- **(4)** The Governor-General may from time to time, by Order in Council, declare—
+- **(4)** The Governor-General may from time to time, by Order in Council, declare a specified international convention, protocol, or agreement to be a marine protection convention for the purposes of 1 or more specified provisions of this Part and Parts 19 to 27 only if—
 
-  - **(a)** that any specified international convention, protocol, or agreement relating to the protection of the marine environment from pollution, to which New Zealand is a party, shall be a marine protection convention for the purposes of this Part and Parts 19 to 27, or such of them (or their provisions) as may be specified in the order:
+  - **(a)** the convention, protocol, or agreement relates to protecting the marine environment from pollution; and
 
-  - **(b)** that any specified amendment to, or revision of, any such instrument shall form part of that instrument for any such purposes.
+  - **(b)** New Zealand is a party to the convention, protocol, or agreement.
 
 - **(5)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -208,6 +212,7 @@
 - Section 222(1) *exclusive economic zone of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 222(1) *fuel oil*: inserted, on 16 November 2021, by section 4(1) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) *harbourmaster*: repealed, on 23 October 2013, by section 41(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *marine protection convention*: replaced, on 19 May 2026, by section 94(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 222(1) *marine protection document* paragraph (a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *marine protection document* paragraph (b): amended, on 1 October 2014, by section 91 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *marine protection product*: replaced, on 16 November 2021, by section 4(3) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
@@ -221,4 +226,5 @@
 - Section 222(1) *regional council* or *council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) *structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1A): inserted, on 16 November 2021, by section 4(5) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(4): replaced, on 19 May 2026, by section 94(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 222(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -12,7 +12,7 @@
 
   - **(d)** prohibit the use of a ship, craft, or seaplane in the designated area, if the enforcement officer considers its use in the designated area would pose an unreasonable risk to the safety of those on board or of other persons:
 
-  - **(e)** board a ship, craft, or seaplane, give directions for the purposes of this section to the person appearing to be in charge, and require that person to give his or her name and address:
+  - **(e)** board a ship, craft, or seaplane, give directions for the purposes of this section to the person appearing to be in charge, and require that person to give their name, address, and electronic address:
 
   - **(f)** exercise any power that a harbourmaster may exercise for the purposes of ensuring maritime safety under Part 3A.
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section 200B: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 200B(2)﻿(e): amended, on 19 May 2026, by section 92 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 200B(2)﻿(f): amended, on 23 October 2013, by section 39 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 200B(6)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 200B(6)﻿(a): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
