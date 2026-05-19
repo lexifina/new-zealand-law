@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Incorporation of company to own and operate Auckland International Airport](sections/0004-incorporation-of-company-to-own-and-operate-auckland-international-air.md)
 - [Section 4A: Provisions relating to holding of securities by Minister](sections/0004a-provisions-relating-to-holding-of-securities-by-minister.md)
@@ -25,4 +26,5 @@
 
 ### Schedules
 
-- [Schedule](schedules/schedule.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2](schedules/0002.md)

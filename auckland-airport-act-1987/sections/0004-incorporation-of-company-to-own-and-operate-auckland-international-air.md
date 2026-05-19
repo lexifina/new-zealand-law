@@ -20,10 +20,10 @@
 
 - **(6A)** Subsection (6) is subject to clause 39 of Schedule 1 of the Civil Aviation Act 2023.
 
-- **(7)** Nothing in section 134 of the Companies Act 1955, section 3A of the Airport Authorities Act 1966, or sections 228 to 230 of the Civil Aviation Act 2023 applies to the company.
+- **(7)** Nothing in section 134 of the Companies Act 1955 or section 3A of the Airport Authorities Act 1966 applies to the company.
 
 ## History
 
 - Section 4(5A): inserted, on 12 September 1990, by section 28(1) of the Finance Act (No 2) 1988 (1988 No 128).
 - Section 4(6A): inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 4(7): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4(7): amended, on 19 May 2026, by section 123 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21)

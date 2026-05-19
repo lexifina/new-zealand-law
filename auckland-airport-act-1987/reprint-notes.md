@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): sections 121–125
+
 Civil Aviation Act 2023 (2023 No 10): section 486
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

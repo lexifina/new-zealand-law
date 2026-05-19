@@ -20,9 +20,9 @@ In this Act, unless the context otherwise requires,—
 
 **company** means the company formed and registered under section 4
 
-**constituent authority** means a local authority specified in the Schedule
+**constituent authority** means a local authority specified in Schedule 2
 
-**contributing percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the second column of the Schedule
+**contributing percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the second column of Schedule 2
 
 **debt security** has the same meaning as in section 2(1) of the Securities Act 1978
 
@@ -44,14 +44,17 @@ In this Act, unless the context otherwise requires,—
 
 **Ministers** means the Minister of Finance and the Minister for State-Owned Enterprises acting on behalf of the Crown
 
-**shareholding percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the first column of the Schedule
+**shareholding percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the first column of Schedule 2
 
 **vesting day** means the date specified in the first Order in Council made by the Governor-General under section 6.
 
 ## History
 
+- Section 2 *constituent authority*: amended, on 19 May 2026, by section 121(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2 *contributing percentage*: inserted, on 28 March 1988, by section 2(1) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 2 *contributing percentage*: amended, on 19 May 2026, by section 121(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2 *local authority*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 *Ministers*: substituted, on 1 February 1998, by section 2 of the Auckland Airport Amendment Act 1996 (1996 No 94).
 - Section 2 *shareholding percentage*: inserted, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 2 *shareholding percentage*: amended, on 19 May 2026, by section 121(3) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2 *specified percentage*: repealed, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
