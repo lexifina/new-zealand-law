@@ -14,7 +14,7 @@
 
   - **(c)** the address to which the applicant wishes any certificate and related correspondence to be sent:
 
-  - **(d)** a photocopy of any form of official identification that contains a photograph of the applicant, such as a passport or driver licence, that is authenticated in the prescribed manner:
+  - **(d)** a photocopy of any form of official identification that contains a photograph of the applicant, such as a passport or driver licence, that is authenticated in the prescribed manner, or verification of identity by presenting an electronic driver licence in a manner that accords with the Land Transport Act 1998 and any regulations or rules made under that Act:
 
   - **(e)** 1 or more recent photographs of the applicant that comply with the prescribed requirements and are authenticated in the prescribed manner:
 
@@ -22,7 +22,7 @@
 
 - **(5)** The Registrar must issue a certificate to an applicant if—
 
-  - **(a)** the applicant pays the prescribed fee, supplies a properly completed application form, and attaches the required photocopy and photographs; and
+  - **(a)** the applicant pays the prescribed fee, supplies a properly completed application form, and attaches the required photographs and provides the required photocopy or presents an electronic driver licence; and
 
   - **(b)** the applicant is aged 18 years or older; and
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 35(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 35(4)﻿(d): amended, on 19 May 2026, by section 132(1) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 35(5)﻿(a): amended, on 19 May 2026, by section 132(2) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

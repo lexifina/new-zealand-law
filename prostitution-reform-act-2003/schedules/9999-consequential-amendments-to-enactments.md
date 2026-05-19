@@ -4,15 +4,15 @@
 
 ### Part 1: Acts amended
 
-### District Courts Act 1947 (1947 No 16)
+### District Courts Act 1947 (1947 No 16)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Summary Offences Act 1981 (1981 No 113)
+### Summary Offences Act 1981 (1981 No 113)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 *Amendment(s) incorporated in the Act(s)*.
 
