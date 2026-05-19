@@ -21,6 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ngāti Hei Claims Settlement Act 2026 (2026 No 20): section 16
+
+Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19): section 16
+
+Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18): section 16
+
 Ngāti Hāua Claims Settlement Act 2026 (2026 No 2): section 17(2)
 
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): section 16(2)

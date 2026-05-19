@@ -46,6 +46,8 @@ Ngāti Hauā Claims Settlement Act 2014, section 15(4) and (5)
 
 Ngāti Hāua Claims Settlement Act 2026, section 16(4) and (5)
 
+Ngāti Hei Claims Settlement Act 2026, section 15(4) and (5)
+
 Ngāti Hinerangi Claims Settlement Act 2021, section 15(4) and (5)
 
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022, section 15(4) and (5)
@@ -74,6 +76,8 @@ Ngati Porou Claims Settlement Act 2012, section 13(4) and (5)
 
 Ngāti Pūkenga Claims Settlement Act 2017, section 15(4) and (5)
 
+Ngāti Rāhiri Tumutumu Claims Settlement Act 2026, section 15(4) and (5)
+
 Ngāti Rangi Claims Settlement Act 2019, section 15(4) and (5)
 
 Ngāti Rangiteaorere Claims Settlement Act 2014, section 16(4) and (5)
@@ -87,6 +91,8 @@ Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
 Ngati Tama Claims Settlement Act 2003, section 12(3) and (4)
 
 Ngāti Tamaoho Claims Settlement Act 2018, section 15(4) and (5)
+
+Ngāti Tara Tokanui Claims Settlement Act 2026, section 15(4) and (5)
 
 Ngati Toa Rangatira Claims Settlement Act 2014, section 16(4) and (5)
 
@@ -147,6 +153,12 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
 Whakatōhea Claims Settlement Act 2024, section 15(4) to (6)
+
+> Schedule 3: amended, on 19 May 2026, by section 16(2) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
+
+> Schedule 3: amended, on 19 May 2026, by section 16(2) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
+
+> Schedule 3: amended, on 19 May 2026, by section 16(2) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
 
 > Schedule 3: amended, on 10 February 2026, by section 17(2) of the Ngāti Hāua Claims Settlement Act 2026 (2026 No 2).
 
