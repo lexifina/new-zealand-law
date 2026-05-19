@@ -10,7 +10,7 @@
 
   - **(a)** be in writing; and
 
-  - **(b)** include the full name, telephone number, and address of the applicant; and
+  - **(b)** include the applicant’s full name, address, and any mobile phone number, other phone number, and electronic address that the applicant has; and
 
   - **(c)** if the applicant is not the owner or operator to whom the assessment was issued, include a written authorisation from the owner or operator for the applicant to act on the owner or operator's behalf; and
 
@@ -29,3 +29,7 @@
   - **(b)** increases the amount of the original assessment of unpaid road user charges, the RUC collector must issue a new assessment under section 53(1) to the owner or operator of the RUC vehicle.
 
 - **(6)** For the purposes of subsection (5)﻿(b), the new assessment must be calculated using the rate of road user charges in force on the date on which the original assessment was issued.
+
+## History
+
+- Section 55(2)﻿(b): replaced, on 19 May 2026, by section 118 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).

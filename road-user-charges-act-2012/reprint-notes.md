@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21):
+Part 6
+
 Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12):
 Part 1
 
@@ -40,8 +43,6 @@ Land Transport Amendment Act 2017 (2017 No 34): sections 104, 110(2)
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27):
 Part 4
-
-Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
 
