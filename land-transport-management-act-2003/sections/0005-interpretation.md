@@ -292,11 +292,15 @@
 
   **road**—
 
-  - **(a)** means a road as defined in section 2(1) of the Government Roading Powers Act 1989; and
+  - **(a)** means—
 
-  - **(b)** despite the terms of that definition, includes a motorway as defined in that section; and
+    - **(i)** any land that is laid out by, or vested in, the Crown as a road:
 
-  - **(c)** includes toll booths and other toll-related infrastructure on a road
+    - **(ii)** a road as defined in section 2(1) of the Government Roading Powers Act 1989:
+
+    - **(iii)** a motorway as defined in section 2(1) of the Government Roading Powers Act 1989 (despite the definition of road in that section); and
+
+  - **(b)** includes toll booths and other toll-related infrastructure on a road
 
   **road controlling authority**, in relation to a road, means the Minister, department of State, Crown entity, State enterprise, or territorial authority that controls the road
 
@@ -476,7 +480,7 @@
 - Section 5(1) *regional transport committee*: replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 5(1) *registered owner*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) *registered service*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) *road*: replaced, on 13 June 2013, by section 6(10) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *road*: replaced, on 19 May 2026, by section 62 of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 5(1) *road controlling authority*: replaced, on 7 May 2026, by section 23 of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 5(1) *Route K*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).

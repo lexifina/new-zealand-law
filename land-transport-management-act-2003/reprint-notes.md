@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21):
+Part 3
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
 
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): sections 4, 5
@@ -60,10 +63,6 @@ Customs and Excise Act 2018 (2018 No 4): section 443(3)
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Land Transfer Act 2017 (2017 No 30): section 250
-
-Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
-
-Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Statutes Amendment Act 2016 (2016 No 104):
 Part 17

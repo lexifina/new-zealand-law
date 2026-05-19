@@ -12,7 +12,7 @@
 
   **Auckland RFT scheme** means the regional fuel tax scheme established by the Auckland RFT order
 
-  **end date** means the close of 30 June 2024
+  **end date** means the close of 30 June 2024
 
   **RFT regulations** means the Land Transport Management (Regional Fuel Tax) Regulations 2018.
 

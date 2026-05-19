@@ -524,6 +524,7 @@
 - [Section 102: Monitoring and reporting on delivery of approved Police activities or combinations of Police activities](sections/0102-monitoring-and-reporting-on-delivery-of-approved-police-activities-or.md)
 - [Section 102A: Monitoring and reporting on matters relating to rail network investment programme](sections/0102a-monitoring-and-reporting-on-matters-relating-to-rail-network-investmen.md)
 - [Section 103: Agency may declare State highways](sections/0103-agency-may-declare-state-highways.md)
+- [Section 103A: Validation of declarations](sections/0103a-validation-of-declarations.md)
 - [Section 104: Government Superannuation Fund](sections/0104-government-superannuation-fund.md)
 
 *Director of Land Transport*
