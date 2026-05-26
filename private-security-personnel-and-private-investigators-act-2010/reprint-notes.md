@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72):
+Part 2 subpart 5
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
