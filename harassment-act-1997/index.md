@@ -26,7 +26,9 @@
 
 ### Part 2: Criminal harassment
 
-- [Section 8: Criminal harassment](sections/0008-criminal-harassment.md)
+> Part 2: repealed, on 26 May 2026, by section 16 of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+- [Section 8: Criminal harassment](sections/0008-criminal-harassment.md) *(repealed)*
 
 ### Part 3: Civil harassment
 

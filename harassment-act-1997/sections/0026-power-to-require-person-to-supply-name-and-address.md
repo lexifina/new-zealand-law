@@ -6,7 +6,7 @@
 
   - **(b)** the person making the complaint does not know the name, or the address, or both, of the alleged harasser.
 
-- **(2)** It is not necessary, for the purposes of this section, that the harassment to which the complaint relates constitutes an offence against section 8.
+- **(2)**
 
 - **(3)** Where this section applies, and a constable has reasonable ground to suppose that the alleged harasser is harassing, or has harassed, the complainant,—
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 26(1)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 26(2): repealed, on 26 May 2026, by section 17 of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 26(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 26(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 26(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

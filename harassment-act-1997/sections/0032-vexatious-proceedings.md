@@ -6,6 +6,10 @@
 
 - **(3)** A court must not make an order under subsection (2) prohibiting a person from commencing proceedings without giving that person an opportunity to be heard.
 
-- **(4)** Nothing in this section applies in respect of criminal proceedings.
+- **(4)**
 
 - **(5)** Nothing in this section limits any other power of the court to dismiss proceedings.
+
+## History
+
+- Section 32(4): repealed, on 26 May 2026, by section 20 of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
