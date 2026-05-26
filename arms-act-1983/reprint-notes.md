@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72):
+Part 2 subpart 1
+
 Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025
 
 Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34):
