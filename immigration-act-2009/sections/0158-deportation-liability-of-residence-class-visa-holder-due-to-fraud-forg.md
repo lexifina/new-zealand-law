@@ -2,7 +2,7 @@
 
 - **(1)** A residence class visa holder is liable for deportation if—
 
-  - **(a)** the person is convicted of an offence where it is established that—
+  - **(a)** the person is convicted or found guilty of, or pleads guilty to, an offence where it is established that—
 
     - **(i)** any of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, or any relevant information was concealed; or
 
@@ -42,4 +42,5 @@
 
 - Section 158 heading: amended, on 7 May 2015, by section 42(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 158(1): replaced, on 7 May 2015, by section 42(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 158(1)﻿(a): amended, on 27 May 2026, by section 19 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 158(1A): inserted, on 7 May 2015, by section 42(2) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -12,6 +12,10 @@
 
   - **(a)** residents or permanent residents whose liability for deportation arises under section 156(1)﻿(a), 158(1)﻿(a), 158(2), or 161:
 
-  - **(b)** persons whose liability for deportation arises under section 162(1) and who have been convicted of an offence where it is established that the person acquired recognition as a refugee or a protected person by fraud, forgery, false or misleading representation, or concealment of relevant information:
+  - **(b)** persons whose liability for deportation arises under section 162(1) and who have been convicted or found guilty of, or pleaded guilty to, an offence where it is established that the person acquired recognition as a refugee or a protected person by fraud, forgery, false or misleading representation, or concealment of relevant information:
 
   - **(c)** persons whose liability for deportation arises by way of a deportation order under section 163.
+
+## History
+
+- Section 201(2)﻿(b): amended, on 27 May 2026, by section 24 of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).

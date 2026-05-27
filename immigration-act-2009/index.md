@@ -303,7 +303,7 @@
 - [Section 158: Deportation liability of residence class visa holder due to fraud, forgery, etc](sections/0158-deportation-liability-of-residence-class-visa-holder-due-to-fraud-forg.md)
 - [Section 159: Deportation liability of resident if visa conditions breached](sections/0159-deportation-liability-of-resident-if-visa-conditions-breached.md)
 - [Section 160: Deportation liability of residence class visa holder if new information as to character becomes available](sections/0160-deportation-liability-of-residence-class-visa-holder-if-new-informatio.md)
-- [Section 161: Deportation liability of residence class visa holder convicted of criminal offence](sections/0161-deportation-liability-of-residence-class-visa-holder-convicted-of-crim.md)
+- [Section 161: Deportation liability of residence class visa holder convicted or guilty of criminal offence](sections/0161-deportation-liability-of-residence-class-visa-holder-convicted-or-guil.md)
 - [Section 162: Deportation liability if refugee or protection status cancelled under section 146](sections/0162-deportation-liability-if-refugee-or-protection-status-cancelled-under.md)
 - [Section 163: Deportation liability of persons threatening security](sections/0163-deportation-liability-of-persons-threatening-security.md)
 - [Section 164: Limitation on deportation of persons recognised or claiming recognition as refugee or protected person](sections/0164-limitation-on-deportation-of-persons-recognised-or-claiming-recognitio.md)
@@ -836,7 +836,7 @@
 *Turnaround, revocation of permits, removal, deportation, and monitoring*
 
 - [Section 430: Person subject to section 128 or 128B of former Act](sections/0430-person-subject-to-section-128-or-128b-of-former-act.md)
-- [Section 431: Deportation liability of residence class visa holder convicted of criminal offence](sections/0431-deportation-liability-of-residence-class-visa-holder-convicted-of-crim.md)
+- [Section 431: Deportation liability of residence class visa holder convicted or guilty of criminal offence](sections/0431-deportation-liability-of-residence-class-visa-holder-convicted-or-guil.md)
 - [Section 432: Revocation of permits, removal orders, and deportation orders](sections/0432-revocation-of-permits-removal-orders-and-deportation-orders.md)
 - [Section 433: Permit granted prior to commencement of section 404 as result of administrative error](sections/0433-permit-granted-prior-to-commencement-of-section-404-as-result-of-admin.md)
 - [Section 434: Liability for deportation in respect of visa deemed to be held under section 415 or 417 of this Act](sections/0434-liability-for-deportation-in-respect-of-visa-deemed-to-be-held-under-s.md)

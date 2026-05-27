@@ -1,8 +1,8 @@
-# Section 161: Deportation liability of residence class visa holder convicted of criminal offence
+# Section 161: Deportation liability of residence class visa holder convicted or guilty of criminal offence
 
-- **(1)** A residence class visa holder is liable for deportation if he or she is convicted, in New Zealand or elsewhere,—
+- **(1)** A residence class visa holder is liable for deportation if they are convicted or found guilty of, or plead guilty to, in New Zealand or elsewhere,—
 
-  - **(a)** of an offence for which the court has the power to impose imprisonment for a term of 3 months or more if the offence was committed at any time—
+  - **(a)** an offence for which the court has the power to impose imprisonment for a term of 3 months or more if the offence was committed at any time—
 
     - **(i)** when the person was unlawfully in New Zealand; or
 
@@ -10,11 +10,11 @@
 
     - **(iii)** not later than 2 years after the person first held a residence class visa; or
 
-  - **(b)** of an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
+  - **(b)** an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
 
-  - **(c)** of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
+  - **(c)** an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
 
-  - **(d)** of an offence against section 350(1), 351, or 351A, if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
+  - **(d)** an offence against section 350(1), 351, or 351A, if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 - **(2)** A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
@@ -56,7 +56,13 @@
 
 ## History
 
+- Section 161 heading: amended, on 27 May 2026, by section 20(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1): amended, on 27 May 2026, by section 20(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1)﻿(a): amended, on 27 May 2026, by section 20(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1)﻿(b): amended, on 27 May 2026, by section 20(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1)﻿(c): amended, on 27 May 2026, by section 20(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(1)﻿(c): amended, on 7 May 2015, by section 43(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 161(1)﻿(d): inserted, on 7 May 2015, by section 43(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(1)﻿(d): amended, on 27 May 2026, by section 20(3) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(1)﻿(d): amended, on 28 November 2025, by section 20(4) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(3): amended, on 7 May 2015, by section 43(3) of the Immigration Amendment Act 2015 (2015 No 48).

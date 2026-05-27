@@ -13,8 +13,8 @@
 | Section 156 applies (visa granted on basis of false identity) |  | permanent prohibition |
 | Section 158 applies (fraud, forgery, etc, in relation to an application) |  | permanent prohibition |
 | Section 160 applies (new information as to character becomes available) |  | permanent prohibition |
+| Section 161 applies (residence class visa holder convicted or guilty of specified offence) |  | permanent prohibition |
 | Section 162 applies (refugee or protection status cancelled for fraud, forgery, etc) |  | permanent prohibition |
-| Section 161 applies (residence class visa holder convicted of specified offence) |  | permanent prohibition |
 | Section 163 applies (certified as person constituting threat or risk to security) |  | permanent prohibition |
 
 - **(2)** A person who is liable for deportation is not subject to any period of prohibition on entry if the person—
@@ -31,6 +31,8 @@
 
 ## History
 
+- Section 179(1) table: amended, on 27 May 2026, by section 23(1) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 179(1) table: amended, on 27 May 2026, by section 23(2) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 179(1) table: amended, on 7 May 2015, by section 51(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 179(2): replaced, on 7 May 2015, by section 51(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 179(3): inserted, on 7 May 2015, by section 51(2) of the Immigration Amendment Act 2015 (2015 No 48).
