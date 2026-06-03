@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to Acts
 
-### Accident Compensation Act 2001 (2001 No 49)
+### Accident Compensation Act 2001 (2001 No 49)
 
 In section 6(1), insert in its appropriate alphabetical order:
 
@@ -14,7 +14,7 @@ In section 116, replace Consumer with Consumers in each place.
 
 In section 388(4)﻿(a), replace Consumer with Consumers.
 
-### Child Support Act 1991 (1991 No 142)
+### Child Support Act 1991 (1991 No 142)
 
 In section 2(1), insert in its appropriate alphabetical order:
 
@@ -33,7 +33,7 @@ In Schedule 3, replace the item below the table relating to average weekly earni
 * Average weekly earnings (for all industries, males and females combined), published by Statistics New Zealand (or if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index) for the June quarter in the immediately preceding child support year.
 The weekly earnings are annualised.
 
-### Commerce Act 1986 (1986 No 5)
+### Commerce Act 1986 (1986 No 5)
 
 In section 2(1), insert in its appropriate alphabetical order:
 
@@ -43,7 +43,7 @@ In section 53O(b), replace Consumer with Consumers.
 
 In section 55F(2), replace New Zealand Consumer with Consumers.
 
-### Companies Act 1993 (1993 No 105)
+### Companies Act 1993 (1993 No 105)
 
 In Schedule 7, clause 3(2)﻿(c), replace Quarterly Employment Survey published by Statistics New Zealand (or, if that survey ceases to be published, any measure certified by the Government Statistician as an equivalent to that survey) with QES.
 
@@ -53,7 +53,7 @@ In Schedule 7, after clause 3(4)﻿(c), insert:
 
 - **(d)** **QES** means the Quarterly Employment Survey published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being an equivalent to that survey.
 
-### Customs and Excise Act 2018 (2018 No 4)
+### Customs and Excise Act 2018 (2018 No 4)
 
 In Schedule 3, clause 21(4),—
 
@@ -65,25 +65,25 @@ In Schedule 3, clause 21(6), insert in its appropriate alphabetical order:
 
 **Consumers Price Index (less credit services subgroup)** means the Consumers Price Index (less credit services subgroup) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
-### Education and Training Act 2020 (2020 No 38)
+### Education and Training Act 2020 (2020 No 38)
 
 In section 645(10), replace the definition of **CPI** with:
 
 **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 Replace section 266A(7) with:
 
 - **(7)** In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Financial Reporting Act 2013 (2013 No 101)
+### Financial Reporting Act 2013 (2013 No 101)
 
 Replace section 48(5) with:
 
 - **(5)** In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Government Superannuation Fund Act 1956 (1956 No 47)
+### Government Superannuation Fund Act 1956 (1956 No 47)
 
 In section 2(1), insert in its appropriate alphabetical order:
 
@@ -115,7 +115,7 @@ In section 86E(8), replace all groups index number of the New Zealand Consumer w
 
 In section 88P(2)﻿(b), replace all groups index number of the New Zealand Consumer with index number of the Consumers.
 
-### Government Superannuation Fund Amendment Act 1969 (1969 No 38)
+### Government Superannuation Fund Amendment Act 1969 (1969 No 38)
 
 In section 5(1A), (1C), and (1D), replace all groups index number of the New Zealand Consumers with index number of the Consumers in each place.
 
@@ -123,7 +123,7 @@ After section 5(5) , insert:
 
 - **(6)** In this section, **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 In section EY 28(8)﻿(b)﻿(i) and (c)﻿(ii), replace consumer price index with Consumers Price Index (all groups).
 
@@ -147,7 +147,7 @@ After section MF 7(5), insert:
 
 - **(6)** In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Infrastructure Funding and Financing Act 2020 (2020 No 47)
+### Infrastructure Funding and Financing Act 2020 (2020 No 47)
 
 In section 92(2), delete (All Groups) published by Statistics New Zealand.
 
@@ -155,7 +155,7 @@ After section 92(2), insert:
 
 - **(3)** In this section, **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Insolvency Act 2006 (2006 No 55)
+### Insolvency Act 2006 (2006 No 55)
 
 In section 3, insert in its appropriate alphabetical order:
 
@@ -179,7 +179,7 @@ In section 363(3), replace Consumer with Consumers.
 
 In Schedule 1AA, clause 12, replace New Zealand Consumers with Consumers.
 
-### Legislation Act 2019 (2019 No 58)
+### Legislation Act 2019 (2019 No 58)
 
 In section 96(3)﻿(b), replace New Zealand Consumers with Consumers.
 
@@ -187,7 +187,7 @@ After section 96(3), insert:
 
 - **(3A)** In subsection (3)﻿(b), **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 In section 106(2C)﻿(a)﻿(i), replace Producers Price Index Outputs for Construction provided by Statistics New Zealand with PPI.
 
@@ -201,7 +201,7 @@ Replace section 106(7) with:
 
 In section 259(3)﻿(a)﻿(ii), after Consumers Price Index, insert (all groups) or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
+### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
 In section 15(1), replace the definition of **CPI** with:
 
@@ -223,7 +223,7 @@ Replace section 16(2) with:
 
   **QES** means the Quarterly Employment Survey of wages published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey.
 
-### Oranga Tamariki Act 1989 (1989 No 24)
+### Oranga Tamariki Act 1989 (1989 No 24)
 
 In section 363(5) and (6), replace CPI with Consumers Price Index (all groups) in each place.
 
@@ -235,11 +235,11 @@ Replace section 363(9) with:
 
 - **(9)** In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 In section 72E(2)﻿(c), replace New Zealand Consumer Price Index with Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Residential Care and Disability Support Services Act 2018 (2018 No 33)
+### Residential Care and Disability Support Services Act 2018 (2018 No 33)
 
 In the heading to section 75, delete *New Zealand*.
 
@@ -251,7 +251,7 @@ After section 75(5), insert:
 
 - **(6)** In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Social Security Act 2018 (2018 No 32)
+### Social Security Act 2018 (2018 No 32)
 
 In section 452A(6), definition of **average ordinary time weekly earnings**, replace Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand with QES.
 
@@ -267,13 +267,13 @@ Replace section 453(6) with:
 
 - **(6)** In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
-### Telecommunications Act 2001 (2001 No 103)
+### Telecommunications Act 2001 (2001 No 103)
 
 In section 5, replace the definition of **CPI** with:
 
 **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
-### Veterans’ Support Act 2014 (2014 No 56)
+### Veterans’ Support Act 2014 (2014 No 56)
 
 In section 7, insert in its appropriate alphabetical order:
 

@@ -2,7 +2,7 @@
 
 *Made under s 107(1)*
 
-### Biosecurity Act 1993 (1993 No 95)
+### Biosecurity Act 1993 (1993 No 95)
 
 After section 100ZC(5), insert:
 
@@ -12,7 +12,7 @@ After section 142C(2)﻿(h), insert:
 
 - **(i)** to provide it to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### Citizenship Act 1977 (1977 No 61)
+### Citizenship Act 1977 (1977 No 61)
 
 After section 26C, insert:
 
@@ -20,13 +20,13 @@ After section 26C, insert:
 
 Nothing in this Act limits or prevents the provision of information recorded under this Act to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### Commodity Levies Act 1990 (1990 No 127)
+### Commodity Levies Act 1990 (1990 No 127)
 
 In section 7, insert as subsection (2):
 
 - **(2)** Nothing in a levy order limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### District Court Act 2016 (2016 No 49)
+### District Court Act 2016 (2016 No 49)
 
 After section 236(3), insert:
 
@@ -36,7 +36,7 @@ After section 236(3), insert:
 
   - **(b)** nothing in this Act limits or prevents the provision of Ministry of Justice information to the Government Statistician for the production of official statistics or research.
 
-### Education and Training Act 2020 (2020 No 38)
+### Education and Training Act 2020 (2020 No 38)
 
 In Schedule 24, after clause 5, insert:
 
@@ -44,7 +44,7 @@ In Schedule 24, after clause 5, insert:
 
 Nothing in this schedule limits or prevents the provision of information (including national student numbers) to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 After section 112, insert:
 
@@ -84,19 +84,19 @@ After section 112, insert:
 
 - **(2)** Despite subsection (1), the Electoral Commission must not provide to the Government Statistician information that is subject to a direction under section 115(1).
 
-### Energy Efficiency and Conservation Act 2000 (2000 No 14)
+### Energy Efficiency and Conservation Act 2000 (2000 No 14)
 
 After section 38(5), insert:
 
 - **(5A)** Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### Forests Act 1949 (1949 No 19)
+### Forests Act 1949 (1949 No 19)
 
 After section 15B(5), insert:
 
 - **(6)** Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### National Animal Identification and Tracing Act 2012 (2012 No 2)
+### National Animal Identification and Tracing Act 2012 (2012 No 2)
 
 After section 23A, insert:
 
@@ -104,7 +104,7 @@ After section 23A, insert:
 
 Nothing in this Act limits, prevents, or permits a fee to be charged for, the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### Reserve Bank of New Zealand Act 2021 (2021 No 31)
+### Reserve Bank of New Zealand Act 2021 (2021 No 31)
 
 In section 5, definition of **law enforcement or regulatory agency**, repeal paragraph (c).
 
@@ -112,7 +112,7 @@ After section 269(6), insert:
 
 - **(7)** Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the Data and Statistics Act 2022.
 
-### Senior Courts Act 2016 (2016 No 48)
+### Senior Courts Act 2016 (2016 No 48)
 
 After section 173(3), insert:
 

@@ -44,4 +44,8 @@ In this Act, unless the context otherwise requires,—
 
 **regulations** means regulations made under this Act
 
-**Statistician** means the Government Statistician referred to in section 12.
+**Statistician** means the Government Statistician appointed under section 12.
+
+## History
+
+- Section 6 *Statistician*: replaced, on 3 June 2026, by section 55 of the Public Service Amendment Act 2026 (2026 No 23).
