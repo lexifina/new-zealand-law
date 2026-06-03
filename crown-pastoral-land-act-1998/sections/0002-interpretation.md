@@ -230,7 +230,7 @@ and **natural resource** has a corresponding meaning
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-- **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
+- **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 ## History
 
@@ -255,7 +255,7 @@ and **natural resource** has a corresponding meaning
 - Section 2 *protective mechanism* paragraph (a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2 *protective mechanism* paragraph (b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2 *rent review date*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
-- Section 2 *rental value*: repealed, on 6 July 2012, by section 4(2) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *rental value*: repealed, on 6 July 2012, by section 4(2) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *stock unit*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *Surveyor-General*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *te Tiriti o Waitangi/the Treaty of Waitangi*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).

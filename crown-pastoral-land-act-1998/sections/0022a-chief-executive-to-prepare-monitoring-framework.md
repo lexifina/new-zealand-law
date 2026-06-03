@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive must—
 
-  - **(a)** prepare, regularly update, and make available to the public a framework (the **monitoring framework**) for the overall performance of the department in relation to the purpose of this Act and the exercise of the department’s stewardship responsibilities (under section 52(1)﻿(d) of the Public Service Act 2020) in relation to this Act; and
+  - **(a)** prepare, regularly update, and make available to the public a framework (the **monitoring framework**) for the overall performance of the department in relation to the purpose of this Act and the exercise of the department’s stewardship responsibilities (under section 11A(1)﻿(j) of the Public Service Act 2020) in relation to this Act; and
 
   - **(b)** regularly report on performance against the monitoring framework in relation to the purpose of this Act and those stewardship responsibilities.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 22A: inserted, on 17 November 2022, by section 8 of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 22A(1)﻿(a): amended, on 3 June 2026, by section 53 of the Public Service Amendment Act 2026 (2026 No 23).

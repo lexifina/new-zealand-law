@@ -2,7 +2,7 @@
 
 *Made under s 104*
 
-### Land Act 1948 (1948 No 64) (RS Vol 23, p 559)
+### Land Act 1948 (1948 No 64) (RS Vol 23, p 559)
 
 *Amendment(s) incorporated in the Act(s).*
 
