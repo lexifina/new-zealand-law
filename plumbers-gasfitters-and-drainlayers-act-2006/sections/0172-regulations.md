@@ -26,6 +26,14 @@
 
   - **(f)** restricting and regulating the performance of particular kinds of sanitary plumbing, gasfitting, or drainlaying, whether by reference to the nature of the work or by reference to the kind of premises, operations, equipment, materials, or substances involved, or otherwise:
 
+  - **(fa)** defining the following terms for the purposes of Part 2AA:
+
+    - **(i)** self-certifiable drainlaying:
+
+    - **(ii)** self-certifiable plumbing:
+
+  - **(fb)** prescribing the information that must be included in a certificate of compliance under section 87AE or in the accompanying supporting documents under section 87AF:
+
   - **(g)** prohibiting or restricting persons (whether or not they are registered persons), or any specified class of persons, or persons not possessing specified qualifications or not belonging to a specified class, from performing any specified kinds of sanitary plumbing, gasfitting, or drainlaying work:
 
   - **(ga)** prescribing sanitary plumbing and drainlaying for which a registered person or provisional licence holder must provide a record of work under section 27A:
@@ -60,6 +68,8 @@
 
 ## History
 
+- Section 172(1)﻿(fa): inserted, on 3 June 2026, by section 45 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 172(1)﻿(fb): inserted, on 3 June 2026, by section 45 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 172(1)﻿(ga): inserted, on 25 October 2025, by section 45 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 172(1)﻿(gb): inserted, on 25 October 2025, by section 45 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 172(1)﻿(m): replaced, on 7 June 2023, by section 52(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

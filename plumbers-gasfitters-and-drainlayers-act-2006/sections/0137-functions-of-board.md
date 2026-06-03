@@ -8,7 +8,11 @@ The functions of the Board are—
 
 - **(c)** to prescribe the minimum standards for registration for each of those classes that persons must meet in order to be registered as registered persons and to be issued with practising licences:
 
-- **(d)** to prescribe the terms and conditions subject to which persons are registered and licences are issued:
+- **(d)** to prescribe the terms and conditions subject to which persons are registered and licences are issued and endorsements are granted:
+
+- **(da)** to prescribe the minimum standards that a person must meet in order to be eligible for endorsement as a self-certification endorsed plumber or drainlayer:
+
+- **(db)** to assist the chief executive (as defined in section 7(1) of the Building Act 2004) in their monitoring of the impact of Part 2AA on the performance of the building sector under the Building Act 2004:
 
 - **(e)** to prescribe standards or requirements relating to competent and safe work practices and the testing of those practices:
 
@@ -56,6 +60,9 @@ The functions of the Board are—
 
 ## History
 
+- Section 137(d): amended, on 3 June 2026, by section 39(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(da): inserted, on 3 June 2026, by section 39(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(db): inserted, on 3 June 2026, by section 39(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2023 No 24).
 - Section 137(k): replaced, on 6 December 2023, by section 51(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 137(na): inserted, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 137(o): replaced, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

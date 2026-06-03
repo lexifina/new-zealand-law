@@ -8,7 +8,11 @@
 
   - **(c)** prescribe for each class of registration the terms and conditions subject to which practising licences are issued; and
 
+  - **(ca)** prescribe the terms and conditions subject to which endorsements are granted; and
+
   - **(d)** prescribe requirements relating to competent and safe work practices and the testing of those practices; and
+
+  - **(da)** prescribe the minimum standards that persons must meet in order to obtain an endorsement as a self-certification endorsed plumber or drainlayer, which must include standards relating to technical competency, experience, ability to meet potential civil liability, and business and administrative practices; and
 
   - **(e)** prescribe requirements relating to the completion of competence programmes in respect of persons who—
 
@@ -37,3 +41,5 @@
 ## History
 
 - Section 30(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30(1)﻿(ca): inserted, on 3 June 2026, by section 16(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 30(1)﻿(da): inserted, on 3 June 2026, by section 16(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).

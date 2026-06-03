@@ -162,6 +162,17 @@
 - [Section 86: Search purposes](sections/0086-search-purposes.md)
 - [Section 87: When search constitutes interference with privacy of individual](sections/0087-when-search-constitutes-interference-with-privacy-of-individual.md)
 
+### Part 2AA: Self-certification of self-certifiable plumbing and drainlaying
+
+> Part 2AA heading: inserted, on 3 June 2026, pursuant to section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+> Heading: inserted, on 3 June 2026, pursuant to section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+
+*Implementation and monitoring*
+
+- [Section 87AI: Chief executive to implement and monitor endorsements](sections/0087ai-chief-executive-to-implement-and-monitor-endorsements.md)
+
 ### Part 2A: Self-contained motor vehicles
 
 > Part 2A: inserted, on 6 December 2023, by section 48 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
@@ -358,8 +369,9 @@
 - [Section 141: Other officers](sections/0141-other-officers.md)
 - [Section 142: Board may prescribe fees](sections/0142-board-may-prescribe-fees.md)
 - [Section 143: Disciplinary and prosecution levy](sections/0143-disciplinary-and-prosecution-levy.md)
+- [Section 143A: Levy relating to endorsement](sections/0143a-levy-relating-to-endorsement.md)
 - [Section 144: Board may prescribe forms](sections/0144-board-may-prescribe-forms.md)
-- [Section 145: Further provisions relating to fees, levy, and forms](sections/0145-further-provisions-relating-to-fees-levy-and-forms.md)
+- [Section 145: Further provisions relating to fees, levies, and forms](sections/0145-further-provisions-relating-to-fees-levies-and-forms.md)
 - [Section 146: Application of money received by Board](sections/0146-application-of-money-received-by-board.md)
 - [Section 147: Fees and allowances](sections/0147-fees-and-allowances.md)
 - [Section 148: Unauthorised expenditure](sections/0148-unauthorised-expenditure.md)

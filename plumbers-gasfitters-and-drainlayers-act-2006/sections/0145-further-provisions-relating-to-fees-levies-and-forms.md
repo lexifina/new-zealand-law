@@ -1,6 +1,6 @@
-# Section 145: Further provisions relating to fees, levy, and forms
+# Section 145: Further provisions relating to fees, levies, and forms
 
-- **(1AAA)** A notice under section 142 or 143—
+- **(1AAA)** A notice under section 142, 143, or 143A—
 
   - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
@@ -10,7 +10,7 @@
 
 - **(2)**
 
-- **(3)** Every fee prescribed under section 142, and every levy imposed under section 143, is payable, and recoverable as a debt due, to the Board.
+- **(3)** Every fee prescribed under section 142, and every levy imposed under section 143 or 143A, is payable, and recoverable as a debt due, to the Board.
 
 - **(4)** All levies collected under section 14B of the former Act may—
 
@@ -20,6 +20,9 @@
 
 ## History
 
+- Section 145 heading: amended, on 3 June 2026, by section 42(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 145(1AAA): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 145(1AAA): amended, on 3 June 2026, by section 42(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 145(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 145(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 145(3): amended, on 3 June 2026, by section 42(3) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).

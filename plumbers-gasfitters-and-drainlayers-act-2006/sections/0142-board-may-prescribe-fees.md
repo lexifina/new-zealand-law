@@ -6,6 +6,10 @@
 
   - **(b)** an application for the renewal of any licence under Part 2:
 
+  - **(ba)** an application for an endorsement under Part 2:
+
+  - **(bb)** an application to renew an endorsement under Part 2:
+
   - **(c)** an addition or alteration to the register:
 
   - **(d)** the issue of any certificate, or a copy of any certificate:
@@ -33,4 +37,6 @@
 ## History
 
 - Section 142(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 142(1)﻿(ba): inserted, on 3 June 2026, by section 40 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 142(1)﻿(bb): inserted, on 3 June 2026, by section 40 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 142(1)﻿(ea): inserted, on 8 September 2018, by section 74 of the Statutes Amendment Act 2018 (2018 No 27).
