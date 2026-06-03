@@ -12,7 +12,7 @@
 
   - **(d)** workforce capacity and composition; and
 
-  - **(e)** pay equity and workforce diversity and inclusiveness; and
+  - **(e)**
 
   - **(f)** data and information held in the public service about agencies contracted to deliver services.
 
@@ -33,3 +33,7 @@
   - **(d)** organisations listed in Schedule 4, and companies listed in Schedule 4A, of the Public Finance Act 1989:
 
   - **(e)** the Reserve Bank of New Zealand.
+
+## History
+
+- Section 97(2)﻿(e): repealed, on 3 June 2026, by section 39 of the Public Service Amendment Act 2026 (2026 No 23).

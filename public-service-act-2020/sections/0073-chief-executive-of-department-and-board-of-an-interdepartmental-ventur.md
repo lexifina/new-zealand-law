@@ -8,7 +8,7 @@
 
   - **(c)** ensure its compliance with that policy (including its equal employment opportunities programme) and report in its annual report on the extent of its compliance.
 
-- **(2)** *See also* section 75 (which relates to promoting diversity and inclusiveness).
+- **(2)**
 
 - **(3)** In this section, a **good employer** is an employer who operates an employment policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including for—
 
@@ -32,14 +32,20 @@
 
   - **(g)** recognition of the employment requirements of women; and
 
-  - **(h)** recognition of the employment requirements of people with disabilities; and
+  - **(h)** recognition of the employment requirements of people with disabilities.
 
-  - **(i)** recognition of the importance of achieving pay equity between female and male employees; and
+  - **(i)**
 
-  - **(j)** recognition of the importance of decisions about remuneration being free from bias including, but not limited to, gender bias.
+  - **(j)**
 
 - **(4)** The chief executive of a departmental agency, or an interdepartmental executive board,—
 
   - **(a)** is entitled to use a policy developed by their host or servicing department (and need not develop their own); but
 
   - **(b)** in relation to employees carrying out the functions of the departmental agency or interdepartmental board, has the same duty under this section as the chief executive of a department.
+
+## History
+
+- Section 73(2): repealed, on 3 June 2026, by section 34(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 73(3)﻿(i): repealed, on 3 June 2026, by section 34(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 73(3)﻿(j): repealed, on 3 June 2026, by section 34(2) of the Public Service Amendment Act 2026 (2026 No 23).

@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 **departmental agency** means any of the agencies that are listed in the first column of the table in Part 2 of Schedule 2, and that are each part of the corresponding host department stated in the second column of that table
 
-**Deputy Commissioner** means a Deputy Public Service Commissioner appointed under section 47
+**Deputy Commissioner** means the Deputy Public Service Commissioner appointed under section 47
 
 **education service** has the same meaning as in section 10(7) of the Education and Training Act 2020
 
@@ -108,11 +108,11 @@ In this Act, unless the context otherwise requires,—
 
 **public service employee**,—
 
-- **(a)** for the purposes of sections 13 and 22, means employees who work in public service agencies and Crown agents:
+- **(a)** for the purposes of section 22, means employees who work in public service agencies and Crown agents:
 
 - **(b)** for all other purposes in this Act, has the meaning given in section 65
 
-**public service leader** means the Commissioner, a Deputy Commissioner, or a public service chief executive, and **public service leaders** means all people holding those roles at the relevant point in time
+**public service leader** means the Commissioner, the Deputy Commissioner, or a public service chief executive, and **public service leaders** means all people holding those roles at the relevant point in time
 
 **public service leadership team** means the leadership team established under section 59
 
@@ -159,3 +159,9 @@ In this Act, unless the context otherwise requires,—
 **tertiary education institution** has the same meaning as **institution** in section 10(1) of the Education and Training Act 2020
 
 **union** means a union registered under Part 4 of the Employment Relations Act 2000.
+
+## History
+
+- Section 5 *Deputy Commissioner*: amended, on 3 June 2026, by section 6(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 5 *public service employee* paragraph (a): amended, on 3 June 2026, by section 6(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 5 *public service leader*: amended, on 3 June 2026, by section 6(3) of the Public Service Amendment Act 2026 (2026 No 23).

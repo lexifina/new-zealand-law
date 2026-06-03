@@ -10,8 +10,20 @@
 - [Clause 1: General powers](0001-general-powers.md)
 - [Clause 2: Power to conduct investigations and inquiries](0002-power-to-conduct-investigations-and-inquiries.md)
 - [Clause 3: Power to obtain information](0003-power-to-obtain-information.md)
-- [Clause 4: Power to enter premises](0004-power-to-enter-premises.md)
+- [Clause 4: Power to require information, question employees, and enter premises](0004-power-to-require-information-question-employees-and-enter-premises.md)
 - [Clause 5: Functions and powers may be carried out for other State services](0005-functions-and-powers-may-be-carried-out-for-other-state-services.md)
+
+*Performance improvement reviews*
+
+- [Clause 5A: Power to conduct performance improvement review](0005a-power-to-conduct-performance-improvement-review.md)
+
+*Directions to manage risks to national interest and national security*
+
+- [Clause 5B: Meaning of classified security information](0005b-meaning-of-classified-security-information.md)
+- [Clause 5C: Power to issue direction to manage risks to national security and national interest](0005c-power-to-issue-direction-to-manage-risks-to-national-security-and-nati.md)
+- [Clause 5D: Commissioner may issue guidance to State services](0005d-commissioner-may-issue-guidance-to-state-services.md)
+- [Clause 5E: Affected person must be notified of direction](0005e-affected-person-must-be-notified-of-direction.md)
+- [Clause 5F: Proceedings involving classified security information](0005f-proceedings-involving-classified-security-information.md)
 
 *Delegation of functions or powers*
 

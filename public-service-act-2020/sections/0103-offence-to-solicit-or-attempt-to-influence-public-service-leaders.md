@@ -10,6 +10,10 @@
 
 - **(3)** In this section, **public service leader** has the meaning given in section 5, but—
 
-  - **(a)** includes a Deputy Commissioner only if they are carrying out functions of the Commissioner; and
+  - **(a)** includes the Deputy Commissioner only if they are carrying out functions of the Commissioner; and
 
   - **(b)** includes interdepartmental executive boards and the boards of interdepartmental ventures.
+
+## History
+
+- Section 103(3)﻿(a): amended, on 3 June 2026, by section 40 of the Public Service Amendment Act 2026 (2026 No 23).

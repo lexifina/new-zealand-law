@@ -1,11 +1,7 @@
 # Clause 9: Restriction of redundancy payments
 
-Sections 88(1) and (3) and 89 apply—
+*[repealed]*
 
-- **(a)** as if—
+## History
 
-  - **(i)** a reference to a public service employee were a reference to an employee of a Crown entity, department, or interdepartmental venture; and
-
-  - **(ii)** a reference to the employee’s current department or interdepartmental venture were a reference to the employee’s current Crown entity, department, or interdepartmental venture; and
-
-- **(b)** with all other necessary modifications.
+- Schedule 8 clause 9: repealed, on 3 June 2026, by section 47(3) of the Public Service Amendment Act 2026 (2026 No 23).

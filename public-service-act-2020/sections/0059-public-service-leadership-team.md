@@ -4,7 +4,7 @@ The Commissioner must establish a public service leadership team with the follow
 
 - **(a)** all chief executives of departments; and
 
-- **(b)** the 2 Deputy Commissioners; and
+- **(b)** the Deputy Commissioner; and
 
 - **(c)** 1 or more persons from 1 or more of the following categories, as the Commissioner thinks fit:
 
@@ -17,3 +17,7 @@ The Commissioner must establish a public service leadership team with the follow
   - **(iv)** the Commissioner of Police:
 
   - **(v)** the Chief of Defence Force.
+
+## History
+
+- Section 59(b): amended, on 3 June 2026, by section 31 of the Public Service Amendment Act 2026 (2026 No 23).

@@ -1,12 +1,14 @@
-# Clause 4: Power to enter premises
+# Clause 4: Power to require information, question employees, and enter premises
 
 - **(1)** For the purposes of carrying out the Commissioner’s functions, the Commissioner, or a person specifically or generally authorised by the Commissioner, may—
 
-  - **(a)** enter the premises of a public service agency; or
+  - **(a)**
 
   - **(b)** require the production of information, documents, or files in the custody of a public service agency or a functional chief executive hosted by a department, and examine that information, those documents, or those files; or
 
-  - **(c)** require an employee of a public service agency to answer questions to enable the Commissioner to carry out those functions.
+  - **(c)** require an employee of a public service agency to answer questions to enable the Commissioner to carry out those functions; or
+
+  - **(d)** enter the premises of a public service agency.
 
 - **(2)** An authorisation must be in writing and must contain—
 
@@ -15,6 +17,14 @@
   - **(b)** the full name of the authorised person; and
 
   - **(c)** a statement of the powers conferred on the authorised person.
+
+- **(2A)** A person has the same privileges as witnesses in courts of law when—
+
+  - **(a)** producing information, documents, and files; and
+
+  - **(b)** giving information or particulars; and
+
+  - **(c)** answering questions.
 
 - **(3)** The power to enter premises is subject to the following conditions:
 
@@ -36,13 +46,7 @@
 
   - **(f)** the person entering must, on first entering the premises, and, if requested, at a later time, produce to a representative of the public service agency the evidence referred to in paragraph (e).
 
-- **(4)** A person has the same privileges as witnesses in courts of law when—
-
-  - **(a)** producing information, documents, and files; and
-
-  - **(b)** giving information or particulars; and
-
-  - **(c)** answering questions.
+- **(4)**
 
 - **(5)** A person may exercise 1 or more of the powers in subclause (1)﻿(a) to (c) only if they have first given the chief executive or board responsible for the agency, or the functional chief executive, the opportunity of consulting the person about the exercise of those powers.
 
@@ -51,3 +55,11 @@
   - **(a)** the availability of any information; or
 
   - **(b)** the production or examination of any information, documents, or files.
+
+## History
+
+- Schedule 3 clause 4 heading: amended, on 3 June 2026, by section 43(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(1)﻿(a): repealed, on 3 June 2026, by section 43(3) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(1)﻿(d): inserted, on 3 June 2026, by section 43(4) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(2A): inserted, on 3 June 2026, by section 43(5) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(4): repealed, on 3 June 2026, by section 43(6) of the Public Service Amendment Act 2026 (2026 No 23).

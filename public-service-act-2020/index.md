@@ -20,7 +20,13 @@
 - [Section 8: Transitional, savings, and related provisions](sections/0008-transitional-savings-and-related-provisions.md)
 - [Section 9: Act binds the Crown](sections/0009-act-binds-the-crown.md)
 
-#### Subpart 2: Public service defined, purpose, public service principles, and spirit of service to community
+#### Subpart 2: Public service defined, purpose of the public service, principal responsibilities of chief executives, and public service principles
+
+> Subpart 2 heading: replaced, on 3 June 2026, by section 7 of the Public Service Amendment Act 2026 (2026 No 23).
+
+> Heading: repealed, on 3 June 2026, by section 8 of the Public Service Amendment Act 2026 (2026 No 23).
+
+> Heading: repealed, on 3 June 2026, by section 9 of the Public Service Amendment Act 2026 (2026 No 23).
 
 
 *Public service defined*
@@ -29,9 +35,10 @@
 
 *Purpose, public service principles, and spirit of service to the community*
 
-- [Section 11: Purpose](sections/0011-purpose.md)
+- [Section 11: Purpose of the public service](sections/0011-purpose-of-the-public-service.md)
+- [Section 11A: Principal responsibilities of chief executives of departments and departmental agencies](sections/0011a-principal-responsibilities-of-chief-executives-of-departments-and-depa.md)
 - [Section 12: Public service principles](sections/0012-public-service-principles.md)
-- [Section 13: Spirit of service to community](sections/0013-spirit-of-service-to-community.md)
+- [Section 13: Spirit of service to community](sections/0013-spirit-of-service-to-community.md) *(repealed)*
 
 #### Subpart 3: Crown’s relationships with Māori
 
@@ -44,7 +51,7 @@
 *Public service values and minimum standards of integrity and conduct*
 
 - [Section 16: Public service values](sections/0016-public-service-values.md)
-- [Section 17: Commissioner may set minimum standards of integrity and conduct](sections/0017-commissioner-may-set-minimum-standards-of-integrity-and-conduct.md)
+- [Section 17: Commissioner must set minimum standards of integrity and conduct](sections/0017-commissioner-must-set-minimum-standards-of-integrity-and-conduct.md)
 - [Section 18: Agencies must comply with minimum standards unless exception granted](sections/0018-agencies-must-comply-with-minimum-standards-unless-exception-granted.md)
 - [Section 19: Guidance on integrity and conduct](sections/0019-guidance-on-integrity-and-conduct.md)
 - [Section 20: Required content of guidance on political neutrality](sections/0020-required-content-of-guidance-on-political-neutrality.md)
@@ -96,15 +103,17 @@
 
 #### Subpart 1: Public Service Commission leaders and advisory committees
 
+> Heading: amended, on 3 June 2026, by section 20 of the Public Service Amendment Act 2026 (2026 No 23).
 
-*Public Service Commissioner and Deputy Public Service Commissioners*
+
+*Public Service Commissioner and Deputy Public Service Commissioner*
 
 - [Section 42: Public Service Commissioner](sections/0042-public-service-commissioner.md)
 - [Section 43: Commissioner’s role](sections/0043-commissioners-role.md)
 - [Section 44: Commissioner’s general functions](sections/0044-commissioners-general-functions.md)
 - [Section 45: Duty to act independently when making decisions about public service chief executives](sections/0045-duty-to-act-independently-when-making-decisions-about-public-service-c.md)
 - [Section 46: Other functions and powers of Commissioner in Schedule 3](sections/0046-other-functions-and-powers-of-commissioner-in-schedule-3.md)
-- [Section 47: Deputy Public Service Commissioners](sections/0047-deputy-public-service-commissioners.md)
+- [Section 47: Deputy Public Service Commissioner](sections/0047-deputy-public-service-commissioner.md)
 - [Section 48: Other terms and conditions of appointment in Schedule 4](sections/0048-other-terms-and-conditions-of-appointment-in-schedule-4.md)
 
 *Chief executive of Public Service Commission*
@@ -117,14 +126,20 @@
 
 #### Subpart 2: Public service chief executives, system leaders, and public service leadership team
 
+> Heading: inserted, on 3 June 2026, by section 30 of the Public Service Amendment Act 2026 (2026 No 23).
+
 
 *Public service chief executives*
 
 - [Section 51: Public service chief executives](sections/0051-public-service-chief-executives.md)
-- [Section 52: General responsibilities of chief executives of departments and departmental agencies](sections/0052-general-responsibilities-of-chief-executives-of-departments-and-depart.md)
+- [Section 52: General responsibilities of chief executives of departments and departmental agencies](sections/0052-general-responsibilities-of-chief-executives-of-departments-and-depart.md) *(repealed)*
 - [Section 53: Functional chief executives](sections/0053-functional-chief-executives.md)
 - [Section 54: Duty to act independently in employment matters](sections/0054-duty-to-act-independently-in-employment-matters.md)
 - [Section 55: Working arrangements between functional chief executives and host departments](sections/0055-working-arrangements-between-functional-chief-executives-and-host-depa.md)
+
+*Key positions*
+
+- [Section 55A: Key positions in the public service](sections/0055a-key-positions-in-the-public-service.md)
 
 *System leaders*
 
@@ -149,11 +164,22 @@
 
 #### Subpart 4: Public service workforce
 
+> Heading: repealed, on 3 June 2026, by section 35 of the Public Service Amendment Act 2026 (2026 No 23).
+
+> Heading: inserted, on 3 June 2026, by section 36 of the Public Service Amendment Act 2026 (2026 No 23).
+
+> Heading: inserted, on 3 June 2026, by section 37 of the Public Service Amendment Act 2026 (2026 No 23).
+
+> Heading: inserted, on 3 June 2026, by section 37 of the Public Service Amendment Act 2026 (2026 No 23).
+
+> Heading: inserted, on 3 June 2026, by section 38 of the Public Service Amendment Act 2026 (2026 No 23).
+
 
 *Public service employees*
 
 - [Section 65: Interpretation](sections/0065-interpretation.md)
 - [Section 66: Public service employees: departments](sections/0066-public-service-employees-departments.md)
+- [Section 66A: Public service employees: policy advisory group](sections/0066a-public-service-employees-policy-advisory-group.md)
 - [Section 67: Public service employees: interdepartmental ventures](sections/0067-public-service-employees-interdepartmental-ventures.md)
 - [Section 68: Public service employees: departmental agencies](sections/0068-public-service-employees-departmental-agencies.md)
 - [Section 69: Public service employees: interdepartmental executive boards](sections/0069-public-service-employees-interdepartmental-executive-boards.md)
@@ -168,7 +194,7 @@
 
 *Promoting diversity and inclusiveness*
 
-- [Section 75: Chief executives and boards to promote diversity and inclusiveness](sections/0075-chief-executives-and-boards-to-promote-diversity-and-inclusiveness.md)
+- [Section 75: Chief executives and boards to promote diversity and inclusiveness](sections/0075-chief-executives-and-boards-to-promote-diversity-and-inclusiveness.md) *(repealed)*
 
 *Application of Employment Relations Act 2000 to public service*
 
@@ -193,10 +219,24 @@
 *Other employment provisions*
 
 - [Section 85: Other employment provisions in Schedule 8](sections/0085-other-employment-provisions-in-schedule-8.md)
+
+*Transfer of employees between public service agencies and restrictions on redundancy payments*
+
 - [Section 86: Power to transfer employees between public service agencies](sections/0086-power-to-transfer-employees-between-public-service-agencies.md)
 - [Section 87: No redundancy payment for employee transferred under section 86](sections/0087-no-redundancy-payment-for-employee-transferred-under-section-86.md)
 - [Section 88: Other restrictions on redundancy payments](sections/0088-other-restrictions-on-redundancy-payments.md)
 - [Section 89: Certain provisions not to apply in relation to transfer or offer of alternative position](sections/0089-certain-provisions-not-to-apply-in-relation-to-transfer-or-offer-of-al.md)
+
+*Application of collective agreements to employees following reorganisations*
+
+- [Section 89A: Application of collective agreements to employees following reorganisations](sections/0089a-application-of-collective-agreements-to-employees-following-reorganisa.md)
+
+*Application of employee and reorganisation provisions to transfer of functions between public service agencies and Crown entities*
+
+- [Section 89B: Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities](sections/0089b-application-of-employee-and-reorganisation-provisions-to-transfers-of.md)
+- [Section 89C: Restriction of redundancy payments](sections/0089c-restriction-of-redundancy-payments.md)
+- [Section 89D: Application of reorganisation provisions to collective agreements](sections/0089d-application-of-reorganisation-provisions-to-collective-agreements.md)
+- [Section 89E: Application of collective agreements to employees following reorganisations](sections/0089e-application-of-collective-agreements-to-employees-following-reorganisa.md)
 
 *Employment in public service continuous for purpose of certain enactments*
 
@@ -205,6 +245,11 @@
 - [Section 92: Liability of public service agencies for remediation in relation to application of section 91](sections/0092-liability-of-public-service-agencies-for-remediation-in-relation-to-ap.md)
 - [Section 93: Further provision in relation to application of section 91 to annual holidays](sections/0093-further-provision-in-relation-to-application-of-section-91-to-annual-h.md)
 - [Section 94: Regulations relating to treatment of employment as continuous under section 91](sections/0094-regulations-relating-to-treatment-of-employment-as-continuous-under-se.md)
+
+*Notifying and reporting on misconduct or serious misconduct investigations*
+
+- [Section 94A: Notification of misconduct or serious misconduct investigations](sections/0094a-notification-of-misconduct-or-serious-misconduct-investigations.md)
+- [Section 94B: Reporting on misconduct or serious misconduct investigations](sections/0094b-reporting-on-misconduct-or-serious-misconduct-investigations.md)
 
 ### Part 4: Government workforce policy
 
@@ -317,7 +362,7 @@
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Public service agencies](schedules/0002-public-service-agencies.md)
 - [Schedule 3: Other functions and powers of Commissioner](schedules/0003-other-functions-and-powers-of-commissioner/index.md)
-- [Schedule 4: Other terms and conditions of appointment of Commissioner and Deputy Commissioners](schedules/0004-other-terms-and-conditions-of-appointment-of-commissioner-and-deputy-c/index.md)
+- [Schedule 4: Other terms and conditions of appointment of Commissioner and Deputy Commissioner](schedules/0004-other-terms-and-conditions-of-appointment-of-commissioner-and-deputy-c/index.md)
 - [Schedule 5: Functional chief executives and host departments](schedules/0005-functional-chief-executives-and-host-departments.md)
 - [Schedule 6: Other functions and powers of public service chief executives](schedules/0006-other-functions-and-powers-of-public-service-chief-executives/index.md)
 - [Schedule 7: Appointment and performance review of public service chief executives](schedules/0007-appointment-and-performance-review-of-public-service-chief-executives/index.md)

@@ -18,7 +18,7 @@
 
     - **(iv)** people working in the public service are meeting the required standards of integrity and conduct:
 
-    - **(v)** public service agencies are achieving workforce diversity and inclusiveness:
+    - **(v)**
 
   - **(b)** the risks and opportunities that are affecting the context in which the public service operates:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Schedule 3 clause 16(1): amended, on 27 November 2025, by section 130(2) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 3 clause 16(4)﻿(a)﻿(v): repealed, on 3 June 2026, by section 43(9) of the Public Service Amendment Act 2026 (2026 No 23).

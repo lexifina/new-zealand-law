@@ -1,10 +1,12 @@
-# Section 17: Commissioner may set minimum standards of integrity and conduct
+# Section 17: Commissioner must set minimum standards of integrity and conduct
 
-- **(1)** The Commissioner may set minimum standards of integrity and conduct, including standards relating to—
+- **(1)** The Commissioner must set minimum standards of integrity and conduct relating to—
 
-  - **(a)** the public service values:
+  - **(a)** the public service principles; and
 
-  - **(b)** the public service principles.
+  - **(b)** the public service values.
+
+- **(1A)** The Commissioner may set minimum standards of integrity and conduct relating to other matters consistent with section 11.
 
 - **(2)** Those minimum standards may apply in or to—
 
@@ -43,3 +45,9 @@
 - **(6)** All minimum standards must be notified to the agencies in or to which they apply and, if the Commissioner varies the application of a standard in any case, the variation must also be notified to the agency concerned.
 
 - **(7)** The Commissioner may also provide advice to agencies in the State services (except Crown Research Institutes and their subsidiaries) on matters that affect the integrity and conduct of individuals (including, for example, the interpretation of minimum standards in particular cases).
+
+## History
+
+- Section 17 heading: amended, on 3 June 2026, by section 14(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 17(1): replaced, on 3 June 2026, by section 14(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 17(1A): inserted, on 3 June 2026, by section 14(2) of the Public Service Amendment Act 2026 (2026 No 23).

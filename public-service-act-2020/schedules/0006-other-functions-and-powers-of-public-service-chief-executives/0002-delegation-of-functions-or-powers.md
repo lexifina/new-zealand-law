@@ -16,7 +16,13 @@
 
   - **(b)** a public service employee:
 
-  - **(c)** an individual working in the public service as a contractor or as a secondee from elsewhere in the State services in relation to a function of the public service:
+  - **(c)** an individual working in the public service as one of the following in relation to a function of the public service:
+
+    - **(i)** a secondee from elsewhere in the State services; or
+
+    - **(ii)** a contractor; or
+
+    - **(iii)** an employee of an employer who has a contract or other arrangement with the chief executive under which the employee performs work for the benefit of the chief executive and the chief executive is the controlling third party within the meaning given to that term in section 5 of the Employment Relations Act 2000:
 
   - **(d)** the holder of a specified office in the public service.
 
@@ -65,3 +71,7 @@
 - **(14)** A delegation or subdelegation may be made to a specified person or persons of a specified class, or to the holder or holders of a specified office or specified class of offices.
 
 - **(15)** A delegation or subdelegation does not affect or prevent the performance of a function or the exercise of a power by a chief executive or affect their responsibility for the actions of the person acting under the delegation or subdelegation.
+
+## History
+
+- Schedule 6 clause 2(4)﻿(c): replaced, on 3 June 2026, by section 45(1) of the Public Service Amendment Act 2026 (2026 No 23).

@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service Amendment Act 2026 (2026 No 23):
+Part 1
+
 Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026
 
 Statutes Amendment Act 2025 (2025 No 74):

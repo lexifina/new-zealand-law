@@ -16,7 +16,9 @@
 
   - **(c)** the power to designate the chairperson of the board of an interdepartmental venture under section 36; or
 
-  - **(d)** the powers under clauses 3 and 4 of Schedule 7 (relating to the appointment and reappointment of chief executives, respectively); or
+  - **(d)** the powers under clause 5C (relating to issuing a direction to manage risk to national security and the national interest); or
+
+  - **(da)** the powers under clause 3 of Schedule 7 (relating to the appointment of public service chief executives); or
 
   - **(e)** the powers under clause 8 of Schedule 7 (relating to the removal of a chief executive from office).
 
@@ -31,3 +33,8 @@
 - **(8)** A delegation or subdelegation may be made to a specified person or persons of a specified class, or to the holder or holders of a specified office or specified classes of offices.
 
 - **(9)** A delegation or subdelegation does not affect or prevent the performance of a function or the exercise of a power by the Commissioner or affect the Commissioner’s responsibility for the actions of a person acting under the delegation or subdelegation.
+
+## History
+
+- Schedule 3 clause 6(3)﻿(d): replaced, on 3 June 2026, by section 43(8) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 6(3)﻿(da): inserted, on 3 June 2026, by section 43(8) of the Public Service Amendment Act 2026 (2026 No 23).

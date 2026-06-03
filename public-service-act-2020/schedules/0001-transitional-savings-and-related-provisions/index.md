@@ -27,3 +27,9 @@
 
 - [Clause 16: Legislative instruments saved](0016-legislative-instruments-saved.md)
 - [Clause 17: Retrospective application of amended orders](0017-retrospective-application-of-amended-orders.md)
+
+### Part 2: Provisions relating to Public Service Amendment Act 2026
+
+> Schedule 1 Part 2: inserted, on 3 June 2026, by section 42(a) of the Public Service Amendment Act 2026 (2026 No 23).
+
+- [Clause 18: Transition to single Deputy Commissioner](0018-transition-to-single-deputy-commissioner.md)

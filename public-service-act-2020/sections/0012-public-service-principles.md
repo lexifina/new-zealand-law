@@ -32,22 +32,25 @@
 
     - **(v)** the legislation administered by agencies.
 
-- **(2)** Public service chief executives are responsible for—
+- **(2)** Public service chief executives, boards of interdepartmental ventures, and interdepartmental executive boards are responsible for—
 
-  - **(a)** upholding the public service principles when carrying out their responsibilities and functions; and
+  - **(a)** upholding the public service principles when carrying out their responsibilities and performing their functions; and
 
-  - **(b)** ensuring that the agencies they lead or carry out some functions within also do so.
+  - **(b)** ensuring that any agencies they lead or perform some functions within also uphold the public service principles when carrying out their responsibilities and performing their functions.
 
-- **(3)** Interdepartmental executive boards are responsible for upholding the public service principles when carrying out their responsibilities and functions.
+- **(3)**
 
-- **(4)** The boards of interdepartmental ventures are responsible for—
+- **(4)**
 
-  - **(a)** upholding the public service principles when carrying out their responsibilities and functions; and
-
-  - **(b)** ensuring that the interdepartmental ventures they lead also do so.
-
-- **(5)** A chief executive, an interdepartmental executive board, and a board of an interdepartmental venture are responsible only to the Commissioner for carrying out the responsibility to uphold the public service principles under subsections (2) to (4).
+- **(5)** A chief executive, an interdepartmental executive board, and a board of an interdepartmental venture are responsible only to the Commissioner for carrying out the responsibility to uphold the public service principles under subsection (2).
 
 - **(6)** Boards of Crown agents are responsible for ensuring that the entities they govern uphold the public service principles when carrying out their functions.
 
 - **(7)** The responsibility of a board of a Crown agent under subsection (6) is a collective duty of the board under the Crown Entities Act 2004 that is owed only to the responsible Minister in accordance with section 58 of that Act.
+
+## History
+
+- Section 12(2): replaced, on 3 June 2026, by section 12(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(3): repealed, on 3 June 2026, by section 12(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(4): repealed, on 3 June 2026, by section 12(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(5): amended, on 3 June 2026, by section 12(3) of the Public Service Amendment Act 2026 (2026 No 23).

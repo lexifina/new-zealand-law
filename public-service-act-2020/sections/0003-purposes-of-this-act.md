@@ -10,4 +10,9 @@ The purposes of this Act are—
 
 - **(d)** to extend some provisions of this Act that apply to the public service to other State services and other areas of government:
 
-- **(e)** to affirm that the fundamental characteristic of the public service is acting with a spirit of service to the community.
+- **(e)** to affirm that the public service acts with a spirit of service to the community.
+
+## History
+
+- Section 3(e): amended, on 3 June 2026, by section 4(a) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 3(e): amended, on 3 June 2026, by section 4(b) of the Public Service Amendment Act 2026 (2026 No 23).

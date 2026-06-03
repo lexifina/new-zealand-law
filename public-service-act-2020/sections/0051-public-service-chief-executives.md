@@ -12,6 +12,8 @@
 
   - **(a)** if a functional chief executive role is established or disestablished or if the designation of the role is changed, insert, repeal, or amend an item in Schedule 5:
 
+  - **(aa)** if the date on which the functional chief executive role is to be disestablished is changed, amend the date on which the role is to be disestablished and the item in Schedule 5 relating to that role is consequentially repealed:
+
   - **(b)** if the host department, or the name of the host department, of a functional chief executive is changed, amend an item in Schedule 5.
 
 - **(4)** An order relating to the establishment of a functional chief executive role must—
@@ -22,7 +24,7 @@
 
   - **(c)** set out the particular functions of the role to be carried out within the host department; and
 
-  - **(d)** when establishing a functional chief executive role for the first time, delete the words immediately below the table in Schedule 5.
+  - **(d)** specify the date on which the functional chief executive role is to be disestablished and the item in Schedule 5 relating to that role is consequentially repealed.
 
 - **(5)** If a functional chief executive role is established, the Commissioner must appoint a person to that role.
 
@@ -32,4 +34,6 @@
 
 ## History
 
+- Section 51(3)﻿(aa): inserted, on 3 June 2026, by section 26(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 51(4)﻿(d): replaced, on 3 June 2026, by section 26(2) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 51(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

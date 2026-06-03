@@ -14,4 +14,8 @@
 
 - **(5)** A host department must provide corporate services to a departmental agency, except to the extent that any variation is agreed between the chief executives of both agencies.
 
-- **(6)** *See* section 52(2) and (3), which relates to the responsibilities of the 2 chief executives for the functions, duties, and powers of their respective agencies.
+- **(6)** *See* section 11A(2) and (3), which relates to the responsibilities of the 2 chief executives for the functions, duties, and powers of their respective agencies.
+
+## History
+
+- Section 24(6): amended, on 3 June 2026, by section 16 of the Public Service Amendment Act 2026 (2026 No 23).

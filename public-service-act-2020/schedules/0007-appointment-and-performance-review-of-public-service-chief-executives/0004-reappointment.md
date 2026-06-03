@@ -1,9 +1,7 @@
 # Clause 4: Reappointment
 
-- **(1)** The Commissioner may—
+*[repealed]*
 
-  - **(a)** recommend to the Minister that an existing chief executive be reappointed for further terms:
+## History
 
-  - **(b)** make the recommendation without first notifying the impending vacancy or examining other applicants or establishing a panel.
-
-- **(2)** Clause 3(11) to (14) applies to the recommendation (with any necessary modifications) as if it were a recommendation under clause 3(10).
+- Schedule 7 clause 4: repealed, on 3 June 2026, by section 46(6) of the Public Service Amendment Act 2026 (2026 No 23).

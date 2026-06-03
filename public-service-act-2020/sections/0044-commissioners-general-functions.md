@@ -6,7 +6,7 @@ The Commissioner’s general functions are to—
 
 - **(b)** promote integrity, accountability, and transparency throughout agencies in the State services, including by setting standards and issuing guidance; and
 
-- **(c)** work with public service leaders to develop a highly capable workforce that reflects the diversity of the society it serves and to ensure fair and equitable employment, including by promoting the good employer requirements in this Act; and
+- **(c)** work with public service leaders to develop a highly capable workforce and to promote the good employer requirements in this Act; and
 
 - **(d)** act as the employer of public service chief executives, including by—
 
@@ -23,3 +23,7 @@ The Commissioner’s general functions are to—
   - **(iii)** the governance and allocation of functions, and the transfer of functions to and between agencies; and
 
 - **(f)** carry out any other administrative and management functions in relation to the public service that the Prime Minister from time to time directs (not being functions conferred by this Act or another enactment on a chief executive appointed by the Commissioner).
+
+## History
+
+- Section 44(c): amended, on 3 June 2026, by section 21 of the Public Service Amendment Act 2026 (2026 No 23).

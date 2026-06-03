@@ -1,6 +1,6 @@
 # Clause 3: Appointment
 
-- **(1)** Subject to clauses 4, 5, and 11, a chief executive can be appointed by the Commissioner only in accordance with this clause.
+- **(1)** Subject to clause 11, a chief executive can be appointed by the Commissioner only in accordance with this clause.
 
 - **(2)** If there is a vacancy or an impending vacancy for a chief executive position, the Commissioner must—
 
@@ -12,9 +12,9 @@
 
 - **(4)** For each vacancy, a panel must be established with the following members:
 
-  - **(a)** the Commissioner or a Deputy Commissioner as chairperson; and
+  - **(a)** the Commissioner or Deputy Commissioner as chairperson; and
 
-  - **(b)** a Deputy Commissioner or an employee of the Commission; and
+  - **(b)** the Commissioner or Deputy Commissioner (whoever is not also the chairperson), or a public service chief executive, or an employee of the Commission; and
 
   - **(c)** 1 or more persons appointed by the Commissioner after consultation with the appropriate Minister.
 
@@ -28,7 +28,7 @@
 
   - **(c)** deliberate on which applicant is to be recommended for appointment.
 
-- **(7)** The panel must undertake those functions having regard to the requirements in this Act relating to merit-based appointments and diversity and inclusiveness.
+- **(7)** The panel must undertake those functions having regard to the requirements in this Act relating to merit-based appointments.
 
 - **(8)** After the deliberations of the panel, the chairperson must decide which applicant is to be recommended to the Minister for appointment.
 
@@ -54,4 +54,16 @@
 
   - **(b)** the Governor-General is not required to comply with subclauses (1) to (14) when doing so; and
 
-  - **(c)** the chairperson must appoint the person and publish notice of the appointment in the *Gazette* without delay.
+  - **(c)** the chairperson must appoint the person and publish in the *Gazette* without delay—
+
+    - **(i)** notice of the Governor-General’s direction under paragraph (a) to appoint the person; and
+
+    - **(ii)** notice of the appointment.
+
+## History
+
+- Schedule 7 clause 3(1): amended, on 3 June 2026, by section 46(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(4)﻿(a): amended, on 3 June 2026, by section 46(2) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(4)﻿(b): replaced, on 3 June 2026, by section 46(3) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(7): amended, on 3 June 2026, by section 46(4) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(15)﻿(c): replaced, on 3 June 2026, by section 46(5) of the Public Service Amendment Act 2026 (2026 No 23).

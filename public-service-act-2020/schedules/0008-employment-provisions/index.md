@@ -16,14 +16,14 @@
 
 *Application of collective agreements to employees following reorganisations*
 
-- [Clause 7: Application of collective agreements to employees following reorganisations](0007-application-of-collective-agreements-to-employees-following-reorganisa.md)
+- [Clause 7: Application of collective agreements to employees following reorganisations](0007-application-of-collective-agreements-to-employees-following-reorganisa.md) *(repealed)*
 
 *Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities*
 
-- [Clause 8: Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities](0008-application-of-employee-and-reorganisation-provisions-to-transfers-of.md)
-- [Clause 9: Restriction of redundancy payments](0009-restriction-of-redundancy-payments.md)
-- [Clause 10: Application of reorganisation provisions to collective agreements](0010-application-of-reorganisation-provisions-to-collective-agreements.md)
-- [Clause 11: Application of collective agreements to employees following reorganisations](0011-application-of-collective-agreements-to-employees-following-reorganisa.md)
+- [Clause 8: Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities](0008-application-of-employee-and-reorganisation-provisions-to-transfers-of.md) *(repealed)*
+- [Clause 9: Restriction of redundancy payments](0009-restriction-of-redundancy-payments.md) *(repealed)*
+- [Clause 10: Application of reorganisation provisions to collective agreements](0010-application-of-reorganisation-provisions-to-collective-agreements.md) *(repealed)*
+- [Clause 11: Application of collective agreements to employees following reorganisations](0011-application-of-collective-agreements-to-employees-following-reorganisa.md) *(repealed)*
 
 *Superannuation schemes for employees of State services agencies*
 
