@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service Amendment Act 2026 (2026 No 23): section 66
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): sections 14, 25

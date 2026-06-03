@@ -96,7 +96,7 @@ The Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, and
 
 The Privacy Commissioner and the Deputy Privacy Commissioner
 
-The Public Service Commissioner and Deputy Public Service Commissioners appointed under the Public Service Act 2020
+The Public Service Commissioner and Deputy Public Service Commissioner appointed under the Public Service Act 2020
 
 The Registrar of the Court Martial
 
@@ -105,6 +105,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 3 June 2026, by section 66 of the Public Service Amendment Act 2026 (2026 No 23).
 
 > Schedule 4: amended, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
