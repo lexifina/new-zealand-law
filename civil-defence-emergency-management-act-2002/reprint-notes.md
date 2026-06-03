@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service Amendment Act 2026 (2026 No 23): section 51
+
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): sections 4, 111(2)
 
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): section 117
