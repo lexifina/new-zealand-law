@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service Amendment Act 2026 (2026 No 23): section 64
+
 Privacy Amendment Act 2025 (2025 No 53): section 11
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 101
