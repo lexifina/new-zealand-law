@@ -24,6 +24,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** section 114 of the Overseas Investment Act 2005:
 
+- **(aa)** clause 5B of Schedule 3 of the Public Service Act 2020:
+
 - **(b)** section 2AA of the Passports Act 1992:
 
 - **(c)** section 3A of the Telecommunications (Interception Capability and Security) Act 2013:
@@ -158,6 +160,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** section 29AB of the Passports Act 1992:
 
+  - **(iia)** clause 5B of Schedule 3 of the Public Service Act 2020:
+
   - **(iii)** section 101 of the Telecommunications (Interception Capability and Security) Act 2013:
 
   - **(iv)** section 34 of the Terrorism Suppression Act 2002; and
@@ -186,4 +190,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *classified security information* paragraph (aa): inserted, on 3 June 2026, by section 68(1) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 4 *security information* or *SI* paragraph (a)﻿(iia): inserted, on 3 June 2026, by section 68(2) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 4 *security information* or *SI* paragraph (a)﻿(iv): amended, on 10 May 2023, by section 13 of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).

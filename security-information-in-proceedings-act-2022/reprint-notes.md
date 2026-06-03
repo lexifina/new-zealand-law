@@ -21,4 +21,6 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service Amendment Act 2026 (2026 No 23): sections 68, 69
+
 Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): section 13
