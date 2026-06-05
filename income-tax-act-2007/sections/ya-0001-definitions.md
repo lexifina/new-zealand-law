@@ -1186,7 +1186,9 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(i)** the operation of aircraft or ships by a non-resident, except when they load or ship cargo or embark or transport passengers in New Zealand for delivery or disembarkation in New Zealand:
 
-  - **(ii)** the provision of software as a service, platform as a service, or infrastructure as a service, except to the extent to which the service involves personnel located in New Zealand other than personnel who satisfy the conditions in section RD 8(1)﻿(b)﻿(v) (Schedular payments)
+  - **(ii)** the provision of software as a service, platform as a service, or infrastructure as a service, except to the extent to which the service involves personnel located in New Zealand other than personnel who satisfy the conditions in section RD 8(1)﻿(b)﻿(v) (Schedular payments):
+
+  - **(iii)** providing the use of, or right to use, in New Zealand, an aircraft or parts of an aircraft under a dry lease
 
 **contract of employment** is defined in section DC 3B(3) (Payments to working owners) for the purposes of that section and the definition of **working owner**
 
@@ -1844,6 +1846,8 @@ GST) the sum of the following amounts, as applicable:
 **double tax agreement** is defined in section BH 1 (Double tax agreements)
 
 **DRCD deferral date** is defined in section RA 6(6) (Withholding and payment obligations for passive income) for the purposes of that section and sections CD 1, OB 9, OB 30, RA 15, RF 3, and RF 11BB (which relate to dividends, imputation credit accounts, and withholding and payment obligations)
+
+**dry lease** means an agreement providing for the use of an aircraft or aircraft parts under which the lessee is responsible for providing crew, maintenance, and insurance
 
 **dwelling**—
 
@@ -8208,6 +8212,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *continuity provisions* paragraph (h): repealed, on 1 April 2017, by section 288(16) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *continuity provisions* paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 132(13) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *contract activity or service*: replaced, on 1 April 2026, by section 131(8) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 *contract activity or service* paragraph (b)﻿(iii): inserted (with effect on 1 April 2026), on 5 June 2026, by section 22(2) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section YA 1 *contract of employment*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *contract payment* paragraph (c): amended, on 1 April 2017, by section 98(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *contractor labour*: inserted (with effect on 1 April 2019), on 30 March 2021, by section 135(14) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -8346,6 +8351,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dividend treated as interest* paragraph (d): replaced, on 1 April 2017, by section 288(27) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *donee organisation*: inserted, on 6 January 2010, by section 557(45) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *DRCD deferral date*: inserted (with effect on 30 August 2022), on 31 March 2023, by section 114(12) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 *dry lease*: inserted (with effect on 1 April 2026), on 5 June 2026, by section 22(4) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section YA 1 *dwelling*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(11) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *dwelling* paragraph (a): replaced (with effect on 1 October 2015), on 30 March 2021, by section 135(22) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *dwelling* paragraph (ab): inserted (with effect on 1 October 2015), on 30 March 2021, by section 135(22) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

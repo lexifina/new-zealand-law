@@ -778,6 +778,7 @@
 *Income from certain activities*
 
 - [Section CW 56: Non-resident aircraft operators](sections/cw-0056-non-resident-aircraft-operators.md)
+- [Section CW 56B: Non-residents providing use of aircraft in New Zealand](sections/cw-0056b-non-residents-providing-use-of-aircraft-in-new-zealand.md)
 - [Section CW 57: Non-resident company involved in exploration and development activities](sections/cw-0057-non-resident-company-involved-in-exploration-and-development-activitie.md)
 - [Section CW 58: Disposal of companies’ own shares](sections/cw-0058-disposal-of-companies-own-shares.md)
 - [Section CW 59: New Zealand companies operating in Niue](sections/cw-0059-new-zealand-companies-operating-in-niue.md)
