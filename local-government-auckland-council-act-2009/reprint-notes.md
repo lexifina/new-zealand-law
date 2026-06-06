@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 155
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
