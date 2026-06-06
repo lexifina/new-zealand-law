@@ -14,13 +14,9 @@
 
   - **(a)** electronically in a manner specified by the Registrar-General (*see also* section 128 of the Births, Deaths, Marriages, and Relationships Registration Act 2021); or
 
-  - **(b)** by the person giving notice appearing personally before the Registrar and making a statutory declaration.
+  - **(b)** by the person giving notice appearing personally before the Registrar in a manner specified by the Registrar-General (*see also* section 128A of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
-- **(3)** However, if the 2 parties to an intended marriage are ordinarily resident outside New Zealand, the requirements of subsection (1) and (2A)﻿(b) are satisfied if—
-
-  - **(a)** one of the parties gives notice to the Registrar in a manner specified by the Registrar-General; and
-
-  - **(b)** the Registrar is satisfied that one of the parties has made a statutory declaration as to the matters in subsection (2)﻿(a) to (c).
+- **(3)** However, if the 2 parties to an intended marriage are ordinarily resident outside New Zealand, the requirements of subsections (1) and (2A)﻿(b) are satisfied if one of the parties gives notice to the Registrar in a manner specified by the Registrar-General (*see also* section 128A of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 ## History
 
@@ -28,4 +24,5 @@
 - Section 23(2): replaced, on 16 December 2017, by section 21(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 23(2A): inserted, on 16 December 2017, by section 21(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 23(2A)﻿(a): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Section 23(3): replaced, on 16 December 2017, by section 21(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 23(2A)﻿(b): amended, on 6 June 2026, by section 163(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 23(3): replaced, on 6 June 2026, by section 163(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

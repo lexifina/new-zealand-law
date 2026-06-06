@@ -25,7 +25,8 @@
 - [Section 10: Marriage celebrants from approved organisations](sections/0010-marriage-celebrants-from-approved-organisations.md)
 - [Section 11: Other persons may be marriage celebrants](sections/0011-other-persons-may-be-marriage-celebrants.md)
 - [Section 12: Renewal of list](sections/0012-renewal-of-list.md)
-- [Section 13: Removal of names from list](sections/0013-removal-of-names-from-list.md)
+- [Section 13: Ceasing to be marriage celebrant](sections/0013-ceasing-to-be-marriage-celebrant.md)
+- [Section 13A: Registrar-General may cancel entitlement to act as marriage celebrant](sections/0013a-registrar-general-may-cancel-entitlement-to-act-as-marriage-celebrant.md)
 - [Section 14: Evidence of list or correction to list](sections/0014-evidence-of-list-or-correction-to-list.md)
 - [Section 14A: This Part not to limit sections 32 and 32A](sections/0014a-this-part-not-to-limit-sections-32-and-32a.md)
 

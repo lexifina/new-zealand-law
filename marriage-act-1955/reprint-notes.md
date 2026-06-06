@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): sections 162–164
+
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25):
 Part 2 subpart 7
 

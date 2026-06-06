@@ -21,4 +21,4 @@
 ## History
 
 - Section 24: replaced, on 1 September 1995, by section 93 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
-- Section 24(1A): inserted, on 7 May 1999, by section 2 of the Marriage Amendment Act 1999 (1999 No 38).
+- Section 24(1A): inserted, on 7 May 1999, by section 2 of the Marriage Amendment Act 1999 (1999 No 38).

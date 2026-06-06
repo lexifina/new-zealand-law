@@ -6,4 +6,4 @@ provided that no Registrar shall be required to solemnise a marriage at a time o
 
 ## History
 
-- Section 28 proviso: inserted, on 1 January 1977, by section 7(2) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 28 proviso: inserted, on 1 January 1977, by section 7(2) of the Marriage Amendment Act 1976 (1976 No 8).

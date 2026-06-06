@@ -4,7 +4,7 @@
 
 - **(2)** An application must—
 
-  - **(a)** be made in the prescribed form; and
+  - **(a)**
 
   - **(b)** contain the prescribed information; and
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 41: replaced, on 25 February 2012, by section 4 of the Marriage Amendment Act 2012 (2012 No 13).
+- Section 41(2)﻿(a): repealed, on 6 June 2026, by section 164 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
