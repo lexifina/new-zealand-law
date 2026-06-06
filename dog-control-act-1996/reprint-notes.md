@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 26 subpart 1
+
 Dog Control (Schedule 5) Order 2024
 
 Civil Aviation Act 2023 (2023 No 10): section 486

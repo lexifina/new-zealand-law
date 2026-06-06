@@ -95,7 +95,7 @@
 - [Section 36: Application for registration](sections/0036-application-for-registration.md)
 - [Section 36A: Microchip transponder must be implanted in certain dogs](sections/0036a-microchip-transponder-must-be-implanted-in-certain-dogs.md)
 - [Section 37: Territorial authority to set fees](sections/0037-territorial-authority-to-set-fees.md)
-- [Section 38: Registration fee for certain dogs registered on or after 2 August](sections/0038-registration-fee-for-certain-dogs-registered-on-or-after-2-august.md)
+- [Section 38: Registration fee for certain dogs registered on or after 2 August](sections/0038-registration-fee-for-certain-dogs-registered-on-or-after-2-august.md)
 - [Section 39: Refund and reduction of fees](sections/0039-refund-and-reduction-of-fees.md)
 - [Section 40: Proof of class of dog](sections/0040-proof-of-class-of-dog.md)
 - [Section 41: Penalty for false statement relating to application for registration](sections/0041-penalty-for-false-statement-relating-to-application-for-registration.md)

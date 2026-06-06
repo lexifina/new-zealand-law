@@ -24,10 +24,14 @@
 
 - **(5)** Where any 2 or more territorial authorities have formed a joint standing or joint special committee in accordance with section 7, the resolution of that committee under subsection (1) may fix different fees in respect of dogs kept in the different districts, having regard to the costs of registration and dog control in the districts concerned.
 
-- **(6)** The territorial authority shall, at least once during the month preceding the start of every registration year, publicly notify in a newspaper circulating in its district the dog control fees fixed for the registration year.
+- **(6)** The territorial authority shall, at least once during the month preceding the start of every registration year, publicly notify the dog control fees fixed for the registration year.
 
 - **(7)** Failure by the territorial authority to give the public notice required by subsection (6), or the occurrence of any error or misdescription in such public notice, shall not affect the liability of any person to comply with this Act or to pay any fee that is prescribed by the territorial authority under subsection (1).
 
 - **(8)** No increase in the dog control fees for any year shall come into effect other than at the commencement of that year.
 
 - **(9)** This section shall come into force on the day on which this Act receives the Royal assent.
+
+## History
+
+- Section 37(6): amended, on 6 June 2026, by section 205 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

@@ -24,9 +24,9 @@
 
 - **(3)** The territorial authority must—
 
-  - **(a)** give public notice, as defined in section 5(1) of the Local Government Act 2002, of the report; and
+  - **(a)** give public notice of the report; and
 
-  - **(b)** make the report publicly available, as described in section 5(3) of that Act.
+  - **(b)** make the report publicly available, as described in section 5(3) of the Local Government Act 2002.
 
 - **(4)**
 
@@ -34,4 +34,6 @@
 
 - Section 10A: inserted, on 1 December 2003, by section 6 of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 10A(3): replaced, on 21 March 2019, by section 5 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 10A(3)﻿(a): amended, on 6 June 2026, by section 204(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 10A(3)﻿(b): amended, on 6 June 2026, by section 204(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 10A(4): repealed, on 21 March 2019, by section 5 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).

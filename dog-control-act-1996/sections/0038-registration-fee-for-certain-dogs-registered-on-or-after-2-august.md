@@ -1,4 +1,4 @@
-# Section 38: Registration fee for certain dogs registered on or after 2 August
+# Section 38: Registration fee for certain dogs registered on or after 2 August
 
 - **(1)** A territorial authority must reduce the registration fee for a dog, but only if, in a registration year,—
 
