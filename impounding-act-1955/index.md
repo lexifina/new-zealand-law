@@ -121,7 +121,7 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/schedule-0001.md) *(repealed)*
-- [Schedule 2](schedules/schedule-0002.md) *(repealed)*
-- [Schedule 3](schedules/schedule-0003.md) *(repealed)*
+- [Schedule 1](schedules/0001.md) *(repealed)*
+- [Schedule 2](schedules/0002.md) *(repealed)*
+- [Schedule 3](schedules/0003.md) *(repealed)*
 - [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)

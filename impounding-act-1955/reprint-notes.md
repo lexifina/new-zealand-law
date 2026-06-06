@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 26 subpart 3
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 District Court Act 2016 (2016 No 49): section 261

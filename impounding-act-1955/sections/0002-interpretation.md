@@ -30,8 +30,6 @@
 
   **poundkeeper** means the person for the time being in the authorized charge of any pound
 
-  **public notice** and **publicly notify** mean the insertion of a notice in 1 or more newspapers having general circulation in the district affected by the matter of the notice
-
   **ranger** means any person appointed by the local authority to keep roads clear of straying or wandering stock
 
   **road**—
@@ -61,6 +59,7 @@
 - Section 2(1) *fence* and *fenced land*: replaced, on 1 April 1981, by section 2(2) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *ordinary general fund*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *public notice* and *publicly notify*: repealed, on 6 June 2026, by section 210 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2(1) *road*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *stock*: replaced, on 1 April 1981, by section 2(5) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 2(3): replaced, on 25 November 1968, by section 2(2) of the Impounding Amendment Act 1968 (1968 No 32).

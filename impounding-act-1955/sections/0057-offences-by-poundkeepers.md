@@ -19,7 +19,7 @@
 ## History
 
 - Section 57(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 57(1): amended, on 1 April 1981, by section 9(d) of the Impounding Amendment Act 1980 (1980 No 59).
+- Section 57(1): amended, on 1 April 1981, by section 9(d) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 57(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57(2): amended, on 1 April 1981, by section 9(e) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 57(2)﻿(a): amended, on 23 October 1963, by section 2 of the Impounding Amendment Act 1963 (1963 No 91).
