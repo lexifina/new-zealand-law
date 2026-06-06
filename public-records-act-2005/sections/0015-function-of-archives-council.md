@@ -10,6 +10,8 @@
 
     - **(iii)** authorisations to dispose of public records under section 20(3):
 
+    - **(iiia)** the destruction of public archives that pose a risk to the physical health and safety of any person under section 20A:
+
     - **(iv)** the approval of repositories under section 26:
 
     - **(v)** appropriate criteria for the independent audit of the recordkeeping practices of the Chief Archivist conducted under section 34:
@@ -24,4 +26,5 @@
 
 ## History
 
+- Section 15(1)﻿(a)﻿(iiia): inserted, on 6 June 2026, by section 177 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 15(1)﻿(a)﻿(v): amended, on 1 February 2011, by section 9 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

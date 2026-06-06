@@ -49,6 +49,10 @@
 
 #### Subpart 2: Control of public records
 
+> Heading: inserted, on 6 June 2026, by section 180 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: inserted, on 6 June 2026, by section 182 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
 
 *Registers*
 
@@ -57,6 +61,11 @@
 *Disposal*
 
 - [Section 20: Authority to dispose of public records](sections/0020-authority-to-dispose-of-public-records.md)
+- [Section 20A: Authority to destroy public archives](sections/0020a-authority-to-destroy-public-archives.md)
+
+*Sale*
+
+- [Section 20B: Sale of public records](sections/0020b-sale-of-public-records.md)
 
 *Transfer*
 
@@ -75,6 +84,10 @@
 *Approved repositories*
 
 - [Section 26: Approval of repositories](sections/0026-approval-of-repositories.md)
+
+*Amendment of public archive*
+
+- [Section 26A: Authority to amend public archive](sections/0026a-authority-to-amend-public-archive.md)
 
 #### Subpart 3: Standards, inspection, reporting, and audit
 

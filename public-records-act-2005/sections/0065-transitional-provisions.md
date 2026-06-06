@@ -18,7 +18,7 @@
 
     - **(iii)** until the authorised disposals are completed:
 
-  - **(e)** an approval given or deposit made under section 19(1) of the Archives Act 1957, as if the approval were given and the deposit made under section 26 of this Act:
+  - **(e)** an approval given or deposit made under section 19(1) of the Archives Act 1957, as if the approval were given and the deposit were made under section 26 of this Act, but so that all records subject to the approval or deposit are treated as public records, not public archives, for the purposes of this Act:
 
   - **(f)** a deposit made by the Registrar of Deeds under section 19(2) of the Archives Act 1957, as if consent were given under section 26 of this Act:
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 65(2)﻿(b): amended, on 7 July 2010, by section 5 of the Public Records Amendment Act 2010 (2010 No 79).
+- Section 65(2)﻿(e): replaced, on 6 June 2026, by section 183 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

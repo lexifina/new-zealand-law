@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 20
+
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57):
 Part 4
 

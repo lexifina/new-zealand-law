@@ -6,7 +6,9 @@
 
     - **(i)** public records; or
 
-    - **(ii)** protected records; and
+    - **(ii)** protected records; or
+
+    - **(iii)** public archives that pose a risk to the physical health and safety of any person by destruction under section 20A; and
 
   - **(b)** the power to delegate.
 
@@ -27,3 +29,5 @@
 ## History
 
 - Section 13(1): amended, on 1 February 2011, by section 8 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 13(1)﻿(a)﻿(ii): replaced, on 6 June 2026, by section 176 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 13(1)﻿(a)﻿(iii): inserted, on 6 June 2026, by section 176 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

@@ -30,6 +30,8 @@
 
     - **(iii)** to facilitate public access to, and promote the use of, public archives; and
 
+    - **(iv)** to authorise the destruction of public archives that pose a risk to the physical health and safety of any person under section 20A; and
+
   - **(d)** in relation to local authority records,—
 
     - **(i)** to protect certain local authority records for the purposes of this Act and to control the disposal of those records; and
@@ -51,3 +53,7 @@
 - **(2)** In addition, the Chief Archivist may provide services relating to public records or local authority records (including, without limitation, storage services, or training services on the management of public records or local authority records) for a fee as agreed by the Chief Archivist and the relevant administrative head of the public office or local authority.
 
 - **(3)** For the purposes of performing any of the Chief Archivist’s functions referred to in subsection (1), the Chief Archivist must ensure that processes are in place for consulting with Māori.
+
+## History
+
+- Section 11(1)﻿(c)﻿(iv): inserted, on 6 June 2026, by section 174 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

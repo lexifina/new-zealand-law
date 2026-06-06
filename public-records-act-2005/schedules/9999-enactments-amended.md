@@ -112,6 +112,6 @@
 
 *Amendment(s) incorporated in the regulations*.
 
-### New Zealand Public Health and Disability (Archives) Regulations 2001 (SR 2001/248)
+### New Zealand Public Health and Disability (Archives) Regulations 2001 (SR 2001/248)
 
 *Amendment(s) incorporated in the regulations*.
