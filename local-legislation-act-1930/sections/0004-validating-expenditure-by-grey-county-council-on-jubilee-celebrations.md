@@ -1,6 +1,6 @@
 # Section 4: Validating expenditure by Grey County Council on jubilee celebrations of Grey district
 
-The expenditure by the Grey County Council during the financial year ended the thirty-first day of March, nineteen hundred and twenty-nine, of the sum of seventy-six dollars and twenty cents, in respect of the celebration of the jubilee of the district of Grey, is hereby validated, and declared to have been lawfully incurred.
+The expenditure by the Grey County Council during the financial year ended 31 March 1929, of the sum of $76.20, in respect of the celebration of the jubilee of the district of Grey, is hereby validated, and declared to have been lawfully incurred.
 
 ## History
 

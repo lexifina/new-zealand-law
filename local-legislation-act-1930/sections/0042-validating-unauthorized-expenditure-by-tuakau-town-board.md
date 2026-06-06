@@ -1,6 +1,6 @@
 # Section 42: Validating unauthorized expenditure by Tuakau Town Board
 
-The expenditure by the Tuakau Town Board during the financial year ended the thirty-first day of March, nineteen hundred and thirty, of the sum of twenty-two dollars and ten cents towards the erection of a Maori hostel at Tuakau is hereby validated and declared to have been lawfully incurred.
+The expenditure by the Tuakau Town Board during the financial year ended 31 March 1930, of the sum of $22.10 towards the erection of a Maori hostel at Tuakau is hereby validated and declared to have been lawfully incurred.
 
 ## History
 

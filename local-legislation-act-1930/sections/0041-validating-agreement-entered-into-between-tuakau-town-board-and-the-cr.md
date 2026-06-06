@@ -1,9 +1,9 @@
 # Section 41: Validating agreement entered into between Tuakau Town Board and the Crown relative to erection of bridge at Tuakau
 
-Whereas on the fifteenth day of March, nineteen hundred and twenty-eight, the Tuakau Town Board entered into an agreement with the Minister of Railways for the construction of a certain traffic-bridge over the Government railway at Tuakau and the approaches to such bridge, whereby the said Town Board agreed to pay to the said Minister the sum of three hundred and forty dollars by ten annual payments of thirty-four dollars each, together with interest upon outstanding amounts computed at the rate of six per centum per annum:
-And whereas the said Town Board has already made one payment in pursuance of the said agreement:
+Whereas on 15 March 1928, the Tuakau Town Board entered into an agreement with the Minister of Railways for the construction of a certain traffic-bridge over the Government railway at Tuakau and the approaches to such bridge, whereby the said Town Board agreed to pay to the said Minister the sum of $340 by 10 annual payments of $34 each, together with interest upon outstanding amounts computed at the rate of 6 per centum per annum:
+And whereas the said Town Board has already made 1 payment in pursuance of the said agreement:
 And whereas doubts have arisen as to the legality of any payment made or to be made under the said agreement, and it is desirable that the payment of all moneys payable by the said Town Board under the said agreement should be validated:
-Be it therefore enacted as follows:—
+Be it therefore enacted as follows:
 
 - **(1)** The entering into and making of the said agreement shall be deemed to be and at all material times to have been within the powers of the said Board.
 

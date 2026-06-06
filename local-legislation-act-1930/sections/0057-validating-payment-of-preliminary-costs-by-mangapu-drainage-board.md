@@ -1,6 +1,6 @@
 # Section 57: Validating payment of preliminary costs by Mangapu Drainage Board
 
-The payment by the Mangapu Drainage Board of the sum of three hundred and twenty dollars and twenty-two and a half cents for legal expenses incurred in connection with the constitution of the Mangapu Drainage District and the formation of the said Mangapu Drainage Board is hereby validated and declared to have been lawfully made.
+The payment by the Mangapu Drainage Board of the sum of $320.22 and a half cents for legal expenses incurred in connection with the constitution of the Mangapu Drainage District and the formation of the said Mangapu Drainage Board is hereby validated and declared to have been lawfully made.
 
 ## History
 
