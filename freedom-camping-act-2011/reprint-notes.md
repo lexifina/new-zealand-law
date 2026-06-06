@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 208
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24):

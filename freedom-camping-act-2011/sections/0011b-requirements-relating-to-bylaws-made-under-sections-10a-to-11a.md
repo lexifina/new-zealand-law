@@ -30,10 +30,9 @@
 
   - **(b)** in the case of a bylaw made under section 11, an area where freedom camping is restricted or prohibited:
 
-  - **(c)** in the case of a bylaw made under section 11A, an area where camping in a motor vehicle that is not self-contained is permitted
-
-  **publicly notified**, in relation to a resolution, means a resolution given in accordance with the requirements of the definition of public notice in section 5(1) of the Local Government Act 2002.
+  - **(c)** in the case of a bylaw made under section 11A, an area where camping in a motor vehicle that is not self-contained is permitted.
 
 ## History
 
 - Section 11B: inserted, on 7 June 2023, by section 12 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 11B *publicly notified*: repealed, on 6 June 2026, by section 208 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
