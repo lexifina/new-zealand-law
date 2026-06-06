@@ -1,11 +1,7 @@
 # Section 217: Incomplete promotions
 
-- **(1)** This section applies if a licensed promoter is unable or unwilling to complete the promotion of a class 3 gambling activity.
+*[repealed]*
 
-- **(2)** If subsection (1) applies, the society on whose behalf the promotion was undertaken may ask the Secretary to—
+## History
 
-  - **(a)** authorise the society to wind up the promotion; or
-
-  - **(b)** authorise the society to proceed on its own behalf with the promotion; or
-
-  - **(c)** authorise the society to appoint another licensed promoter to take over and complete the promotion.
+- Section 217: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

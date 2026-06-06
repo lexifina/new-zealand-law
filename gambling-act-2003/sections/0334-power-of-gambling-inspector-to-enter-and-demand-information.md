@@ -4,7 +4,7 @@
 
   - **(a)** to which a venue licence applies, or at which a gambling inspector has reasonable grounds to believe that gambling has been, or is being, conducted; or
 
-  - **(b)** where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the conduct of gambling by the holder, or former holder, of the licence.
+  - **(b)** where the holder, or the former holder, of an operator’s licence has a registered office or keeps records that relate to the conduct of gambling by the holder, or former holder, of the licence.
 
 - **(2)** A gambling inspector must not enter a place under subsection (1) at any time that the place is not open to the public unless—
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Section 334(1)﻿(b): amended, on 6 June 2026, by section 120 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 334(1)﻿(b): amended, on 3 March 2015, by section 114(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 334(3)﻿(a): amended, on 3 March 2015, by section 114(2) of the Gambling Amendment Act 2015 (2015 No 3).

@@ -1,7 +1,7 @@
 # Section 197: Secretary may appoint administrator
 
-The Secretary may appoint an administrator—
+*[repealed]*
 
-- **(a)** to administer bonds paid by approved sureties to the Secretary; and
+## History
 
-- **(b)** to consider, negotiate, and pay compensation claims against a licensed promoter lodged under section 198.
+- Section 197: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

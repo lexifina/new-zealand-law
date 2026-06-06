@@ -1,3 +1,7 @@
 # Section 296: Transitional provision
 
-Despite sections 277, 278, 376, and 377, any application for assistance made under section 116Q of the Gaming and Lotteries Act 1977 before the commencement of this section may be determined by a distribution committee or by the Minister as if this Act had not been passed.
+*[repealed]*
+
+## History
+
+- Section 296: repealed, on 6 June 2026, by section 116 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

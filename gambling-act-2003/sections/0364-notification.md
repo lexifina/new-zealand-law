@@ -10,7 +10,7 @@
 
   - **(d)** sent or transmitted by any other means (including electronic means) acceptable to the person for whom it is intended.
 
-- **(2)** For a notice referred to in any of sections 44(1), 46(2), 59(1), 61(2), 75(1), 77(2), 140(2), 142(2), 143(2), 145(2), 150(2), 162(2), 166(6), 171(2), 207(1), 209(2), 333(1), or 337(1),—
+- **(2)** For a notice referred to in any of sections 44(1), 46(2), 59(1), 61(2), 75(1), 77(2), 140(2), 142(2), 143(2), 145(2), 150(2), 162(2), 166(6), 171(2), 333(1), or 337(1),—
 
   - **(a)** the date of the notice must be the date on which it is given, posted, or transmitted; and
 
@@ -27,3 +27,7 @@
   - **(d)** the issuing of an infringement notice under section 357; or
 
   - **(e)** notification of a public meeting under clause 2(4) of Schedule 3.
+
+## History
+
+- Section 364(2): amended, on 6 June 2026, by section 122 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

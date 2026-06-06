@@ -24,13 +24,7 @@
 
   - **(g)** consider and decide appeals against decisions of the Secretary to specify, vary, or revoke, or to refuse to specify, vary, or revoke, the minimum operating standards included in a casino licence:
 
-  - **(h)** consider and decide appeals on—
-
-    - **(i)** unsuccessful applications for a licensed promoter’s licence; and
-
-    - **(ii)** a decision by the Secretary to cancel, suspend, or refuse to renew a licensed promoter’s licence; and
-
-    - **(iii)** a decision by the Secretary to amend or revoke a condition of, or add a new condition to, a licensed promoter’s licence:
+  - **(h)**
 
   - **(i)** consider and decide appeals on—
 
@@ -61,3 +55,7 @@
   - **(q)** exercise any other functions that are given to the Gambling Commission by this Act or by another enactment.
 
 - **(2)** The Gambling Commission must make decisions independently of the Minister and the Secretary.
+
+## History
+
+- Section 224(1)﻿(h): repealed, on 6 June 2026, by section 114 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

@@ -8,7 +8,7 @@
 
   - **(b)** details of the authorised purposes to or for which net proceeds from the class 3 gambling will be applied or distributed; and
 
-  - **(c)** a copy of an agreement that satisfies regulations made under section 219(a) if the class 3 gambling is conducted by a licensed promoter; and
+  - **(c)**
 
   - **(d)** any other relevant document requested by the Secretary.
 
@@ -31,3 +31,7 @@
   - **(h)** any other information requested by the Secretary.
 
 - **(4)** The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
+
+## History
+
+- Section 35(2)﻿(c): repealed, on 6 June 2026, by section 105 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

@@ -1,3 +1,7 @@
 # Section 190: Existing licensed promoter licences
 
-Despite section 375, an existing licensed promoter’s licence held on the commencement of this section continues on its current terms as if it were a licence granted under section 201.
+*[repealed]*
+
+## History
+
+- Section 190: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

@@ -2,7 +2,11 @@
 
 - **(1)** The holder of a class 4 operator’s licence must connect the following gambling equipment to an electronic monitoring system specified by the Secretary in a notice to the holder:
 
-  - **(a)** all gaming machines under the holder’s control; and
+  - **(a)** all gaming machines—
+
+    - **(i)** under the holder’s control; and
+
+    - **(ii)** in a class 4 venue; and
 
   - **(b)** any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice.
 
@@ -27,6 +31,7 @@
 ## History
 
 - Section 86(1): replaced, on 3 March 2015, by section 50(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(1)﻿(a): replaced, on 6 June 2026, by section 108 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 86(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(3)﻿(a): replaced, on 3 March 2015, by section 50(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 86(4): repealed, on 3 March 2015, by section 50(3) of the Gambling Amendment Act 2015 (2015 No 3).

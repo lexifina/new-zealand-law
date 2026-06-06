@@ -1,9 +1,7 @@
 # Section 214: Surrender of licensed promoter’s licence
 
-- **(1)** A licensed promoter may surrender a licensed promoter’s licence to the Secretary at any time.
+*[repealed]*
 
-- **(2)** The surrender of a licence by a licensed promoter does not affect—
+## History
 
-  - **(a)** the obligations of the licensed promoter under this Act or the licence:
-
-  - **(b)** the obligations of an approved surety under this Act.
+- Section 214: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

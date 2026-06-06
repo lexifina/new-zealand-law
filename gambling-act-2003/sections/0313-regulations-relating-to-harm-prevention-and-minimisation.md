@@ -40,6 +40,8 @@
 
     - **(iii)** the disabling of a bank note acceptor device associated with a gaming machine at a venue:
 
+  - **(ia)** prescribing the use of pre-commitment, player tracking, or other harm-minimisation devices, technology, or systems in or associated with gambling equipment:
+
   - **(j)** providing for any other matters related to harm prevention or minimisation that are contemplated by, or necessary for giving full effect to, this Act and its due administration.
 
 - **(2)** Regulations made under subsection (1) may apply—
@@ -64,5 +66,6 @@
 - Section 313(1)﻿(g): replaced, on 3 March 2015, by section 104(6) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(1)﻿(ha): inserted, on 3 March 2015, by section 104(7) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(1)﻿(i)﻿(iia): inserted, on 3 March 2015, by section 104(8) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)﻿(ia): amended, on 6 June 2026, by section 118 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 313(2)﻿(d): replaced, on 3 March 2015, by section 104(9) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

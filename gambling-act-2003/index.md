@@ -68,7 +68,7 @@
 
 - [Section 30: Meaning of class 4 gambling](sections/0030-meaning-of-class-4-gambling.md)
 - [Section 31: Requirements for class 4 gambling](sections/0031-requirements-for-class-4-gambling.md)
-- [Section 32: Existing gaming machine licences and site approvals](sections/0032-existing-gaming-machine-licences-and-site-approvals.md)
+- [Section 32: Existing gaming machine licences and site approvals](sections/0032-existing-gaming-machine-licences-and-site-approvals.md) *(repealed)*
 - [Section 33: Status of TAB NZ and racing clubs](sections/0033-status-of-tab-nz-and-racing-clubs.md)
 - [Section 34: Meaning of casino gambling](sections/0034-meaning-of-casino-gambling.md)
 
@@ -330,63 +330,77 @@
 
 #### Subpart 6: Licensed promoters of class 3 gambling
 
-> Heading: amended, on 3 March 2015, by section 85 of the Gambling Amendment Act 2015 (2015 No 3).
+> Subpart 6: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- [Section 188: Society may engage licensed promoter](sections/0188-society-may-engage-licensed-promoter.md)
-- [Section 189: Licensed promoter may only promote licensed class 3 gambling activity](sections/0189-licensed-promoter-may-only-promote-licensed-class-3-gambling-activity.md)
-- [Section 190: Existing licensed promoter licences](sections/0190-existing-licensed-promoter-licences.md)
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: repealed, on 6 June 2026, by section 113 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+- [Section 188: Society may engage licensed promoter](sections/0188-society-may-engage-licensed-promoter.md) *(repealed)*
+- [Section 189: Licensed promoter may only promote licensed class 3 gambling activity](sections/0189-licensed-promoter-may-only-promote-licensed-class-3-gambling-activity.md) *(repealed)*
+- [Section 190: Existing licensed promoter licences](sections/0190-existing-licensed-promoter-licences.md) *(repealed)*
 
 *Applications for licensed promoter’s licence*
 
-- [Section 191: Eligibility for licensed promoter’s licence](sections/0191-eligibility-for-licensed-promoters-licence.md)
-- [Section 192: Application for licensed promoter’s licence](sections/0192-application-for-licensed-promoters-licence.md)
-- [Section 193: Notice of licence application](sections/0193-notice-of-licence-application.md)
-- [Section 194: Objections](sections/0194-objections.md)
+- [Section 191: Eligibility for licensed promoter’s licence](sections/0191-eligibility-for-licensed-promoters-licence.md) *(repealed)*
+- [Section 192: Application for licensed promoter’s licence](sections/0192-application-for-licensed-promoters-licence.md) *(repealed)*
+- [Section 193: Notice of licence application](sections/0193-notice-of-licence-application.md) *(repealed)*
+- [Section 194: Objections](sections/0194-objections.md) *(repealed)*
 
 *Bond*
 
-- [Section 195: Applicant must provide bond given by approved surety](sections/0195-applicant-must-provide-bond-given-by-approved-surety.md)
-- [Section 196: When bond must be paid to Secretary](sections/0196-when-bond-must-be-paid-to-secretary.md)
-- [Section 197: Secretary may appoint administrator](sections/0197-secretary-may-appoint-administrator.md)
-- [Section 198: Compensation claims](sections/0198-compensation-claims.md)
-- [Section 199: Consideration and payment of claims](sections/0199-consideration-and-payment-of-claims.md)
+- [Section 195: Applicant must provide bond given by approved surety](sections/0195-applicant-must-provide-bond-given-by-approved-surety.md) *(repealed)*
+- [Section 196: When bond must be paid to Secretary](sections/0196-when-bond-must-be-paid-to-secretary.md) *(repealed)*
+- [Section 197: Secretary may appoint administrator](sections/0197-secretary-may-appoint-administrator.md) *(repealed)*
+- [Section 198: Compensation claims](sections/0198-compensation-claims.md) *(repealed)*
+- [Section 199: Consideration and payment of claims](sections/0199-consideration-and-payment-of-claims.md) *(repealed)*
 
 *Grant of licensed promoter’s licence*
 
-- [Section 200: Secretary must investigate applicant for licensed promoter’s licence](sections/0200-secretary-must-investigate-applicant-for-licensed-promoters-licence.md)
-- [Section 201: Grounds for granting licensed promoter’s licence](sections/0201-grounds-for-granting-licensed-promoters-licence.md)
-- [Section 202: Secretary must notify Police if licence granted](sections/0202-secretary-must-notify-police-if-licence-granted.md)
-- [Section 203: Content and conditions of licensed promoter’s licence](sections/0203-content-and-conditions-of-licensed-promoters-licence.md)
-- [Section 203A: Significant changes in relation to licensed promoter’s licence must be notified](sections/0203a-significant-changes-in-relation-to-licensed-promoters-licence-must-be.md)
-- [Section 204: Secretary must keep register of licensed promoters](sections/0204-secretary-must-keep-register-of-licensed-promoters.md)
+- [Section 200: Secretary must investigate applicant for licensed promoter’s licence](sections/0200-secretary-must-investigate-applicant-for-licensed-promoters-licence.md) *(repealed)*
+- [Section 201: Grounds for granting licensed promoter’s licence](sections/0201-grounds-for-granting-licensed-promoters-licence.md) *(repealed)*
+- [Section 202: Secretary must notify Police if licence granted](sections/0202-secretary-must-notify-police-if-licence-granted.md) *(repealed)*
+- [Section 203: Content and conditions of licensed promoter’s licence](sections/0203-content-and-conditions-of-licensed-promoters-licence.md) *(repealed)*
+- [Section 203A: Significant changes in relation to licensed promoter’s licence must be notified](sections/0203a-significant-changes-in-relation-to-licensed-promoters-licence-must-be.md) *(repealed)*
+- [Section 204: Secretary must keep register of licensed promoters](sections/0204-secretary-must-keep-register-of-licensed-promoters.md) *(repealed)*
 
 *Renewal or amendment of licensed promoter’s licence*
 
-- [Section 205: Renewal of licensed promoter’s licence](sections/0205-renewal-of-licensed-promoters-licence.md)
-- [Section 205A: Amending licensed promoter’s licence](sections/0205a-amending-licensed-promoters-licence.md)
+- [Section 205: Renewal of licensed promoter’s licence](sections/0205-renewal-of-licensed-promoters-licence.md) *(repealed)*
+- [Section 205A: Amending licensed promoter’s licence](sections/0205a-amending-licensed-promoters-licence.md) *(repealed)*
 
 *Suspension, cancellation, or refusal to renew licensed promoter’s licence*
 
-- [Section 206: Suspension or cancellation of licensed promoter’s licence](sections/0206-suspension-or-cancellation-of-licensed-promoters-licence.md)
-- [Section 207: Procedure for suspending, cancelling, or refusing to renew licensed promoter’s licence](sections/0207-procedure-for-suspending-cancelling-or-refusing-to-renew-licensed-prom.md)
-- [Section 208: Consequences of suspension, cancellation, or refusal to renew licensed promoter’s licence](sections/0208-consequences-of-suspension-cancellation-or-refusal-to-renew-licensed-p.md)
-- [Section 209: Appeal to Gambling Commission regarding licensed promoter’s licence](sections/0209-appeal-to-gambling-commission-regarding-licensed-promoters-licence.md)
-- [Section 210: Consequences of appeal regarding licensed promoter’s licence](sections/0210-consequences-of-appeal-regarding-licensed-promoters-licence.md)
+- [Section 206: Suspension or cancellation of licensed promoter’s licence](sections/0206-suspension-or-cancellation-of-licensed-promoters-licence.md) *(repealed)*
+- [Section 207: Procedure for suspending, cancelling, or refusing to renew licensed promoter’s licence](sections/0207-procedure-for-suspending-cancelling-or-refusing-to-renew-licensed-prom.md) *(repealed)*
+- [Section 208: Consequences of suspension, cancellation, or refusal to renew licensed promoter’s licence](sections/0208-consequences-of-suspension-cancellation-or-refusal-to-renew-licensed-p.md) *(repealed)*
+- [Section 209: Appeal to Gambling Commission regarding licensed promoter’s licence](sections/0209-appeal-to-gambling-commission-regarding-licensed-promoters-licence.md) *(repealed)*
+- [Section 210: Consequences of appeal regarding licensed promoter’s licence](sections/0210-consequences-of-appeal-regarding-licensed-promoters-licence.md) *(repealed)*
 
 *Trust account*
 
-- [Section 211: Licensed promoter must have trust account](sections/0211-licensed-promoter-must-have-trust-account.md)
-- [Section 212: Trust account must be audited](sections/0212-trust-account-must-be-audited.md)
-- [Section 213: Licensed promoter must render account to society](sections/0213-licensed-promoter-must-render-account-to-society.md)
+- [Section 211: Licensed promoter must have trust account](sections/0211-licensed-promoter-must-have-trust-account.md) *(repealed)*
+- [Section 212: Trust account must be audited](sections/0212-trust-account-must-be-audited.md) *(repealed)*
+- [Section 213: Licensed promoter must render account to society](sections/0213-licensed-promoter-must-render-account-to-society.md) *(repealed)*
 
 *Other matters*
 
-- [Section 214: Surrender of licensed promoter’s licence](sections/0214-surrender-of-licensed-promoters-licence.md)
-- [Section 215: Temporary licence](sections/0215-temporary-licence.md)
-- [Section 216: Revocation of temporary licence](sections/0216-revocation-of-temporary-licence.md)
-- [Section 217: Incomplete promotions](sections/0217-incomplete-promotions.md)
-- [Section 218: Licensed promoter’s licence not transferable](sections/0218-licensed-promoters-licence-not-transferable.md)
-- [Section 219: Regulations relating to licensed promoters](sections/0219-regulations-relating-to-licensed-promoters.md)
+- [Section 214: Surrender of licensed promoter’s licence](sections/0214-surrender-of-licensed-promoters-licence.md) *(repealed)*
+- [Section 215: Temporary licence](sections/0215-temporary-licence.md) *(repealed)*
+- [Section 216: Revocation of temporary licence](sections/0216-revocation-of-temporary-licence.md) *(repealed)*
+- [Section 217: Incomplete promotions](sections/0217-incomplete-promotions.md) *(repealed)*
+- [Section 218: Licensed promoter’s licence not transferable](sections/0218-licensed-promoters-licence-not-transferable.md) *(repealed)*
+- [Section 219: Regulations relating to licensed promoters](sections/0219-regulations-relating-to-licensed-promoters.md) *(repealed)*
 
 ### Part 3: Institutions
 
@@ -413,6 +427,8 @@
 - [Section 235A: No review of Secretary's decisions concerning class 3 or class 4 gambling until right of appeal exercised](sections/0235a-no-review-of-secretary-s-decisions-concerning-class-3-or-class-4-gambl.md)
 
 #### Subpart 2: New Zealand Lotteries Commission
+
+> Heading: repealed, on 6 June 2026, by section 115 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 
 *New Zealand Lotteries Commission*
@@ -464,9 +480,11 @@
 
 *Transitional provision*
 
-- [Section 271: Members of Lotteries Commission continue in office](sections/0271-members-of-lotteries-commission-continue-in-office.md)
+- [Section 271: Members of Lotteries Commission continue in office](sections/0271-members-of-lotteries-commission-continue-in-office.md) *(repealed)*
 
 #### Subpart 3: New Zealand Lottery Grants Board
+
+> Heading: repealed, on 6 June 2026, by section 116 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 
 *New Zealand Lottery Grants Board*
@@ -510,7 +528,7 @@
 
 *Transitional provision*
 
-- [Section 296: Transitional provision](sections/0296-transitional-provision.md)
+- [Section 296: Transitional provision](sections/0296-transitional-provision.md) *(repealed)*
 
 #### Subpart 4: Casino Control Authority
 
@@ -578,6 +596,8 @@
 
 #### Subpart 6: Gambling inspectors
 
+> Heading: repealed, on 6 June 2026, by section 121 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
 - [Section 330: Secretary may appoint gambling inspectors](sections/0330-secretary-may-appoint-gambling-inspectors.md)
 - [Section 331: Authority to act as gambling inspector](sections/0331-authority-to-act-as-gambling-inspector.md)
 - [Section 332: Functions of gambling inspector](sections/0332-functions-of-gambling-inspector.md)
@@ -607,7 +627,7 @@
 
 *Transitional provision*
 
-- [Section 350: Transitional provision relating to gambling inspectors](sections/0350-transitional-provision-relating-to-gambling-inspectors.md)
+- [Section 350: Transitional provision relating to gambling inspectors](sections/0350-transitional-provision-relating-to-gambling-inspectors.md) *(repealed)*
 
 #### Subpart 7: Offences relating to gambling in casinos
 
@@ -650,7 +670,7 @@
 - [Section 374: Amendments to other enactments](sections/0374-amendments-to-other-enactments.md)
 - [Section 375: Repeals and revocations](sections/0375-repeals-and-revocations.md)
 - [Section 376: Savings](sections/0376-savings.md)
-- [Section 377: Decisions during transitional period](sections/0377-decisions-during-transitional-period.md)
+- [Section 377: Decisions during transitional period](sections/0377-decisions-during-transitional-period.md) *(repealed)*
 
 ### Schedules
 

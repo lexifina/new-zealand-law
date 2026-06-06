@@ -10,7 +10,7 @@
 
 - **(3)** Subsection (1)﻿(b) does not affect the ability of a territorial authority to take similar action in respect of any other population group.
 
-- **(4)** A territorial authority must, as soon as practicable after adopting, amending, or replacing a policy, provide a copy of the policy to the Secretary.
+- **(4)** After adopting, amending, or replacing a policy, a territorial authority must, as soon as practicable, publish it on an Internet site maintained by or on behalf of that territorial authority.
 
 - **(5)** A territorial authority must complete a review of a policy within 3 years after the policy is adopted and then within 3 years after that review and each subsequent review is completed.
 
@@ -23,5 +23,6 @@
 ## History
 
 - Section 102(1)﻿(a): amended, on 3 March 2015, by section 58 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 102(4): replaced, on 6 June 2026, by section 112 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 102(5A): inserted, on 14 September 2013, by section 11 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 - Section 102(5B): inserted, on 14 September 2013, by section 11 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).

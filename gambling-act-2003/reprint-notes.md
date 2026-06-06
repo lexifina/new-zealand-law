@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 8
+
 Online Casino Gambling Act 2026 (2026 No 14): section 88
 
 Racing Industry Amendment Act 2025 (2025 No 32): sections 21, 22

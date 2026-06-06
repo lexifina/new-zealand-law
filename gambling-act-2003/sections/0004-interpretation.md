@@ -12,12 +12,6 @@
 
   **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-  **approved surety**—
-
-  - **(a)** means a person or entity declared by the Secretary, by notice in the *Gazette*, to be an approved surety for the purpose of section 195; and
-
-  - **(b)** includes a registered bank
-
   **associated person** means a person who is approved as an associated person for a particular casino by the Secretary or the Gambling Commission, as the case may be
 
   **authorised chip** means a chip that satisfies any applicable minimum operating standards specified by the Secretary under section 141
@@ -157,8 +151,6 @@
   **existing casino premises licence** means a casino premises licence granted under section 31 of the Casino Control Act 1990
 
   **existing gaming machine licence** means a licence authorising a society to conduct gambling by way of gaming machines granted under section 8 of the Gaming and Lotteries Act 1977
-
-  **existing licensed promoter’s licence** means a licensed promoter’s licence granted under section 47 of the Gaming and Lotteries Act 1977
 
   **gambling**—
 
@@ -314,21 +306,9 @@
 
       - **(B)** a trustee of a community trust holding office under section 369 of that Act or elected in accordance with sections 370 to 373 of that Act or appointed under section 374 of that Act; and
 
-    - **(v)** a person who services gambling equipment at a class 4 venue; and
+    - **(v)** a person who services gambling equipment at a class 4 venue
 
-  - **(c)** in relation to a licensed promoter’s licence, a person who—
-
-    - **(i)** is a director of, or holds office in, a company that is an applicant for, or holder of, a licensed promoter’s licence:
-
-    - **(ii)** is the chief executive (or performs that function) of a company that is the applicant for, or holder of, a licensed promoter’s licence:
-
-    - **(iii)** exercises significant influence in relation to a natural person who is the applicant for, or holder of, a licensed promoter’s licence
-
-  **licensed promoter** means a person who is granted a licence under section 201 to promote a class 3 gambling activity on behalf of a society
-
-  **licensed promoter’s agreement** means the agreement between a society and a licensed promoter referred to in section 188(3)
-
-  **licensed promoter’s licence** means a licence granted under section 201
+  - **(c)**
 
   **local authority** has the same meaning as in the Local Government Act 2002
 
@@ -614,12 +594,14 @@
 - Section 4(1) *allocation*: repealed, on 3 March 2015, by section 5(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *apply*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) *approved surety*: repealed, on 6 June 2026, by section 103(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 4(1) *authorised purpose* paragraph (a)﻿(iii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *bookmaking* paragraph (b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *class 4 venue*: amended, on 3 March 2015, by section 5(3) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *corporate society* paragraph (a): amended, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 4(1) *distribute*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *EFTPOS device*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *existing licensed promoter’s licence*: repealed, on 6 June 2026, by section 103(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 4(1) *gambling assets*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *gaming machine* paragraph (a): replaced, on 3 March 2015, by section 5(4) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *gaming machine* paragraph (d)﻿(iiia): inserted, on 3 March 2015, by section 5(5) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -637,6 +619,10 @@
 - Section 4(1) *key person* paragraph (b)﻿(iva): replaced, on 21 October 2015, by section 4(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *key person* paragraph (b)﻿(ivb): inserted, on 21 October 2015, by section 4(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *key person* paragraph (b)﻿(v): amended, on 3 March 2015, by section 5(9) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *key person* paragraph (c): repealed, on 6 June 2026, by section 103(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 4(1) *licensed promoter*: repealed, on 6 June 2026, by section 103(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 4(1) *licensed promoter’s agreement*: repealed, on 6 June 2026, by section 103(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 4(1) *licensed promoter’s licence*: repealed, on 6 June 2026, by section 103(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 4(1) *management services provider*: inserted, on 21 October 2015, by section 4(3) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *net proceeds*: replaced, on 21 October 2015, by section 4(4) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *New Zealand lottery* paragraph (a): amended, on 3 March 2015, by section 5(11) of the Gambling Amendment Act 2015 (2015 No 3).

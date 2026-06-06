@@ -18,7 +18,7 @@
 
 - **(7)**
 
-- **(8)** The number of gaming machines notified to the Secretary under section 89(1), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
+- **(8)** The number of gaming machines notified to the Secretary under section 89(1) must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
 
   - **(a)** a new class 4 venue licence is obtained that allows the change; or
 
@@ -34,4 +34,5 @@
 - Section 93(5): repealed, on 3 March 2015, by section 53(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 93(6): repealed, on 3 March 2015, by section 53(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 93(7): repealed, on 3 March 2015, by section 53(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(8): amended, on 6 June 2026, by section 110 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 93(8): amended, on 3 March 2015, by section 53(3) of the Gambling Amendment Act 2015 (2015 No 3).

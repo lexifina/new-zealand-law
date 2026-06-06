@@ -16,7 +16,7 @@
 
   - **(g)** prescribing requirements relating to the electronic monitoring of gaming machines:
 
-  - **(ga)** prescribing the use of pre-commitment, player tracking, or other harm-minimisation devices, technology, or systems in or associated with gaming machines:
+  - **(ga)**
 
   - **(h)** providing for any other matters that are contemplated by, or necessary for giving full effect to, this Act and its due administration.
 
@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 314(1)﻿(ga): inserted, on 14 September 2013, by section 13 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 314(1)﻿(ga): repealed, on 6 June 2026, by section 119 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 314(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

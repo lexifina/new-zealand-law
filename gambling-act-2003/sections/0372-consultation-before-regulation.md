@@ -1,6 +1,6 @@
 # Section 372: Consultation before regulation
 
-- **(1)** This section applies to regulations proposed to be made under sections 17, 21, 86, 114, 116, 172, 219, 301, 313 to 316, 327, 360, 367, 368, 370, 370A, and 371.
+- **(1)** This section applies to regulations proposed to be made under sections 17, 21, 86, 114, 116, 172, 301, 313 to 316, 327, 360, 367, 368, 370, 370A, and 371.
 
 - **(2)** Before making regulations under those sections, the Minister must consult, or be satisfied that the Secretary has consulted, in accordance with subsections (3) and (4).
 
@@ -18,5 +18,6 @@
 
 ## History
 
+- Section 372(1): amended, on 6 June 2026, by section 123 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 372(1): amended, on 3 March 2015, by section 124(a) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 372(1): amended, on 3 March 2015, by section 124(b) of the Gambling Amendment Act 2015 (2015 No 3).

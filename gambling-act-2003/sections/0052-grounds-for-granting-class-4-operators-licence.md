@@ -32,7 +32,7 @@
 
     - **(i)** been convicted of a relevant offence:
 
-    - **(ii)** held, or been a key person in relation to a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
+    - **(ii)** held, or been a key person in relation to a class 3 or class 4 operator’s licence, a class 4 venue licence, or a casino licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
 
     - **(iii)** been placed in receivership, gone into liquidation, or been adjudged bankrupt:
 
@@ -73,6 +73,7 @@
 - Section 52(1)﻿(g): amended, on 3 March 2015, by section 28(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(1)﻿(j): amended, on 3 March 2015, by section 28(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)﻿(a): amended, on 3 March 2015, by section 28(3) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(a)﻿(ii): amended, on 6 June 2026, by section 106 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 52(4)﻿(a)﻿(iii): amended, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)﻿(a)﻿(iv): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)﻿(a)﻿(v): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).

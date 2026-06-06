@@ -19,8 +19,6 @@
 | s 176 | Failure to provide training for employees | $2,500 |
 | s 179 | Obligation to provide information on disposal of gaming machine | $2,500 |
 | s 180 | Prohibition on certain gaming machines in casino venue | $5,000 |
-| s 203(6) | Licensed promoter may only be employed by society as licensed promoter | $500 |
-| s 213 | Requirement of licensed promoter to render an account to a society | $1,000 |
 | s 251(2) | Person other than broadcaster who publishes or broadcasts announced result of New Zealand lottery | $100 |
 | s 267(2) | Protection of name of Lotteries Commission | $2,500 |
 | s 268(1) | Protection of product names of Lotteries Commission | $2,500 |
@@ -29,6 +27,8 @@
 | s 303(1) | Restriction on casino gambling by person under 20 years | $500 |
 | s 308(5) | Requirement to display notice of policy for identifying problem gamblers | $2,500 |
 | s 312(1) | Breach of an exclusion order issued under section 309 or section 310 | $500 |
+
+> Schedule 6: amended, on 6 June 2026, by section 126(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 6: amended, on 3 March 2015, by section 127(1) of the Gambling Amendment Act 2015 (2015 No 3).
 
