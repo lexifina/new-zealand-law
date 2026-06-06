@@ -71,17 +71,17 @@
 
 ## History
 
-- Section 6(1A): inserted, on 5 November 1982, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
-- Section 6(2): substituted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 6(1A): inserted, on 5 November 1982, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+- Section 6(2): substituted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 6(2)﻿(a): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(2)﻿(b): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(2)﻿(c): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(2)﻿(c): amended, on 8 November 1974, by section 3(1) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(2)﻿(d): added, on 8 November 1974, by section 3(1) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(2)﻿(d): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 6(2A): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 6(2A): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 6(2A): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 6(2B): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 6(2B): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 6(2B): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(3)﻿(a): substituted, on 13 December 1979, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97).
 - Section 6(3)﻿(e): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -90,7 +90,7 @@
 - Section 6(3)﻿(eb): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 6(3)﻿(f): amended, on 1 July 2001, by section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 6(4): amended, on 1 July 2001, by section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 6(6)﻿(gg): repealed (without coming into force), on 23 July 1990, by section 50(5) of the Education Amendment Act 1990 (1990 No 60).
+- Section 6(6)﻿(gg): repealed (without coming into force), on 23 July 1990, by section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 6(6)﻿(h): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 6(6)﻿(i): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 6(6)﻿(j): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

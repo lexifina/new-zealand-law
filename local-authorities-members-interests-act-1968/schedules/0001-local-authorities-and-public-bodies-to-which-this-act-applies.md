@@ -65,9 +65,9 @@
 
 > Schedule 1 Part 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
-> Schedule 1 Part 1: amended, on 25 October 2001, by section 17 of the Education Standards Act 2001 (2001 No 88).
+> Schedule 1 Part 1: amended, on 25 October 2001, by section 17 of the Education Standards Act 2001 (2001 No 88).
 
-> Schedule 1 Part 1: amended, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
+> Schedule 1 Part 1: amended, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 1: amended, on 1 July 1994, by section 34(3) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
@@ -75,7 +75,7 @@
 
 > Schedule 1 Part 1: amended, on 1 April 1990, pursuant to section 230(2) of the Sale of Liquor Act 1989 (1989 No 63).
 
-> Schedule 1 Part 1: amended, on 18 May 1989, by section 24(2) of the School Trustees Act 1989 (1989 No 3).
+> Schedule 1 Part 1: amended, on 18 May 1989, by section 24(2) of the School Trustees Act 1989 (1989 No 3).
 
 > Schedule 1 Part 1: amended, on 1 July 1988, by section 28 of the Access Training Scheme Act 1988 (1988 No 108).
 
@@ -83,19 +83,19 @@
 
 > Schedule 1 Part 1: amended, on 1 March 1983, by section 89(1) of the Dog Control and Hydatids Act 1982 (1982 No 42).
 
-> Schedule 1 Part 1: amended, on 16 November 1982, by section 49(2) of the Vocational Training Council Act 1982 (1982 No 54).
+> Schedule 1 Part 1: amended, on 16 November 1982, by section 49(2) of the Vocational Training Council Act 1982 (1982 No 54).
 
-> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(c) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(c) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
 > Schedule 1 Part 1: amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 
 > Schedule 1 Part 1: amended, on 1 April 1979, pursuant to section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
 
-> Schedule 1 Part 1: amended, on 1 June 1978, pursuant to section 178(2) of the Town and Country Planning Act 1977 (1977 No 121).
+> Schedule 1 Part 1: amended, on 1 June 1978, pursuant to section 178(2) of the Town and Country Planning Act 1977 (1977 No 121).
 
 > Schedule 1 Part 1: amended, on 1 April 1978, pursuant to section 8(1) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
@@ -111,9 +111,9 @@
 
 > Schedule 1 Part 1: amended, on 1 April 1973, by section 100(1) of the Fire Services Act 1972 (1972 No 119).
 
-> Schedule 1 Part 1: amended on 10 May 1971, by clause 2(2) of the Local Authorities (Members' Interests) Order 1971 (SR 1971/111).
+> Schedule 1 Part 1: amended on 10 May 1971, by clause 2(2) of the Local Authorities (Members' Interests) Order 1971 (SR 1971/111).
 
-> Schedule 1 Part 1: amended, on 17 July 1970, by section 14(5) of the Hospitals Amendment Act 1970 (1970 No 12).
+> Schedule 1 Part 1: amended, on 17 July 1970, by section 14(5) of the Hospitals Amendment Act 1970 (1970 No 12).
 
 > Schedule 1 Part 1: amended, on 23 October 1969, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
@@ -235,15 +235,15 @@
 
 > Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
-> Schedule 1 Part 2: amended, on 17 May 2005, by section 20 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+> Schedule 1 Part 2: amended, on 17 May 2005, by section 20 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-> Schedule 1 Part 2: amended, on 25 January 2005, by section 180(2) of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Part 2: amended, on 25 January 2005, by section 180(2) of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 Part 2: amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+> Schedule 1 Part 2: amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 
-> Schedule 1 Part 2: amended, on 6 May 2003, by section 36 of the Masterton Trust Lands Act 2003 (2003 No 1 (L)).
+> Schedule 1 Part 2: amended, on 6 May 2003, by section 36 of the Masterton Trust Lands Act 2003 (2003 No 1 (L)).
 
-> Schedule 1 Part 2: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
+> Schedule 1 Part 2: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
 > Schedule 1 Part 2: amended, on 1 October 2002, by section 5(3) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
 
@@ -251,17 +251,17 @@
 
 > Schedule 1 Part 2: amended, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 
-> Schedule 1 Part 2: amended, on 8 October 1998, by section 20(2) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
+> Schedule 1 Part 2: amended, on 8 October 1998, by section 20(2) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
 
-> Schedule 1 Part 2: amended, on 17 July 1997, by clause 2 of the Local Authorities (Members' Interests) Order 1997 (SR 1997/112).
+> Schedule 1 Part 2: amended, on 17 July 1997, by clause 2 of the Local Authorities (Members' Interests) Order 1997 (SR 1997/112).
 
-> Schedule 1 Part 2: amended, on 2 September 1996, by section 32(2) of the Auckland War Memorial Museum Act 1996 (1996 No 4 (L)).
+> Schedule 1 Part 2: amended, on 2 September 1996, by section 32(2) of the Auckland War Memorial Museum Act 1996 (1996 No 4 (L)).
 
 > Schedule 1 Part 2: amended, on 1 July 1996, by section 11(2) of the Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
 
-> Schedule 1 Part 2: amended, on 18 June 1996, pursuant to section 29(a) of the Otago Museum Trust Board Act 1996 (1996 No 1 (L)).
+> Schedule 1 Part 2: amended, on 18 June 1996, pursuant to section 29(a) of the Otago Museum Trust Board Act 1996 (1996 No 1 (L)).
 
-> Schedule 1 Part 2: amended, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
+> Schedule 1 Part 2: amended, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 2: amended, on 1 October 1993, by section 95(2) of the Energy Companies Act 1992 (1992 No 56).
 
@@ -273,11 +273,11 @@
 
 > Schedule 1 Part 2: amended, on 1 October 1990, by section 53(2) of the Health Research Council Act 1990 (1990 No 68).
 
-> Schedule 1 Part 2: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
+> Schedule 1 Part 2: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 
 > Schedule 1 Part 2: amended, on 1 April 1990, pursuant to section 230(2) of the Sale of Liquor Act 1989 (1989 No 63).
 
-> Schedule 1 Part 2: amended, on 19 March 1990, by section 4(d) of the New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990 (1990 No 10).
+> Schedule 1 Part 2: amended, on 19 March 1990, by section 4(d) of the New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990 (1990 No 10).
 
 > Schedule 1 Part 2: amended, on 1 January 1990, pursuant to section 49(6) of the Education Amendment Act 1989 (1989 No 156).
 
@@ -293,11 +293,11 @@
 
 > Schedule 1 Part 2: amended, on 1 October 1987, by section 5(2) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
-> Schedule 1 Part 2: amended, on 16 July 1987, by section 64(3) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
+> Schedule 1 Part 2: amended, on 16 July 1987, by section 64(3) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
 > Schedule 1 Part 2: amended, on 1 April 1987, by section 40(1)﻿(d) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 
-> Schedule 1 Part 2: amended, on 17 December 1985, by section 19(4) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
+> Schedule 1 Part 2: amended, on 17 December 1985, by section 19(4) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 
 > Schedule 1 Part 2: amended, on 1 April 1984, by section 18(k) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
 
@@ -327,7 +327,7 @@
 
 > Schedule 1 Part 2: amended, on 23 November 1973, by section 22(3) of the Local Legislation Act 1973 (1973 No 109).
 
-> Schedule 1 Part 2: amended, on 30 July 1973, by section 12 of the Overseas Investment Act 1973 (1973 No 14).
+> Schedule 1 Part 2: amended, on 30 July 1973, by section 12 of the Overseas Investment Act 1973 (1973 No 14).
 
 > Schedule 1 Part 2: amended, on 1 April 1973, by section 31 of the National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11).
 

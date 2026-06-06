@@ -1,6 +1,6 @@
 # Section 3: Disqualifying contracts between local authorities and their members
 
-- **(1)** Except as provided in subsection (3), no person shall be capable of being elected as or appointed to be or of being a member of a local authority or of any committee of a local authority, if the total of all payments made or to be made by or on behalf of the local authority in respect of all contracts made by it in which that person is concerned or interested exceeds $25,000 in any financial year.
+- **(1)** Except as provided in subsection (3), no person shall be capable of being elected as or appointed to be or of being a member of a local authority or of any committee of a local authority, if the total of all payments made or to be made by or on behalf of the local authority in respect of all contracts made by it in which that person is concerned or interested exceeds $100,000 (excluding goods and services tax) in any financial year.
 
 - **(2)** For the purposes of subsection (1), a member of a local authority or of a committee thereof shall be deemed to be concerned or interested in a contract made by a local authority with an incorporated company, if—
 
@@ -93,8 +93,9 @@
 
 ## History
 
-- Section 3(1): substituted, on 5 November 1982, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
-- Section 3(2): substituted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 3(1): substituted, on 5 November 1982, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+- Section 3(1): amended, on 6 June 2026, by section 151 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 3(2): substituted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(2)﻿(a): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2)﻿(b): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2)﻿(c): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -107,21 +108,21 @@
 - Section 3(2) proviso paragraph (iii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
-- Section 3(2A): inserted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 3(2A): inserted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(2A): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2A) proviso: amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2A) proviso paragraph (a): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2A) proviso paragraph (b): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(3)﻿(a): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 3(3)﻿(aa): inserted, on 5 November 1982, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+- Section 3(3)﻿(aa): inserted, on 5 November 1982, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)﻿(aa): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 3(3)﻿(ab): inserted (as paragraph (aa)), on 26 October 1971, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 3(3)﻿(ab): inserted (as paragraph (aa)), on 26 October 1971, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(3)﻿(ab): paragraph number substituted, on 5 November 1982, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)﻿(ab): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 3(3)﻿(d)﻿(iv): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 3(3)﻿(d)﻿(vi): amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 3(3)﻿(d)﻿(vii): replaced, at 9.59 pm on 29 November 2016, by section 42 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 3(3)﻿(e): repealed, on 5 November 1982, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+- Section 3(3)﻿(e): repealed, on 5 November 1982, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)﻿(h): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 3(3)﻿(i): amended, on 1 April 1979, pursuant to section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
 - Section 3(3)﻿(j): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
