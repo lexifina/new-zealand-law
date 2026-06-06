@@ -164,6 +164,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Broadcasting Standards Authority |  |  |  |  |  |  |  |
 | Children’s Commissioner |  |  |  |  |  |  |  |
+| Classification Office |  |  |  |  |  |  |  |
 | Climate Change Commission |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |  |  |
@@ -178,7 +179,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Integrity Sport and Recreation Commission |  |  |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |  |  |
 | Mental Health and Wellbeing Commission |  |  |  |  |  |  |  |
-| Office of Film and Literature Classification |  |  |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |  |  |
 | Transport Accident Investigation Commission |  |  |  |  |  |  |  |
@@ -190,6 +190,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 Children and Young People’s Commission: repealed, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 > Schedule 1 Part 3 Children’s Commissioner: inserted, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+> Schedule 1 Part 3 Classification Office: inserted, on 6 June 2026, by section 85 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
@@ -218,6 +220,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 New Zealand Productivity Commission: repealed, on 29 February 2024, by section 12 of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 
 > Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
+
+> Schedule 1 Part 3 Office of Film and Literature Classification: repealed, on 6 June 2026, by section 85 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 

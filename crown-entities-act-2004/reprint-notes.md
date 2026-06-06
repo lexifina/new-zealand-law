@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 85
+
 Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026
 
 Statutes Amendment Act 2025 (2025 No 74):
