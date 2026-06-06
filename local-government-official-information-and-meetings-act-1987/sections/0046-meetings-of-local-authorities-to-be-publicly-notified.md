@@ -4,11 +4,7 @@
 
 - **(2)** Where any meeting of a local authority is to be held on or after the 21st day of any month, the local authority may, instead of causing that meeting to be publicly notified in accordance with subsection (1), cause that meeting to be publicly notified not more than 10 nor less than 5 working days before the day on which the meeting is to be held.
 
-- **(3)** If an extraordinary or emergency meeting of a local authority is called and cannot be publicly notified in the manner required or permitted by subsections (1) and (2), the local authority must cause that meeting and the general nature of business to be transacted at that meeting—
-
-  - **(a)** to be publicly notified as soon as practicable before the meeting is to be held; or
-
-  - **(b)** if it is not practicable to publish a notice in newspapers before the meeting, to be notified as soon as practicable on the local authority’s Internet site and in any other manner that is reasonable in the circumstances.
+- **(3)** If an extraordinary or emergency meeting of a local authority is called and cannot be publicly notified in the manner required or permitted by subsections (1) and (2), the local authority must give public notice of the meeting and the general nature of business to be transacted at that meeting as soon as practicable before the meeting is held.
 
 - **(4)**
 
@@ -37,7 +33,7 @@
 ## History
 
 - Section 46: substituted, on 1 October 1991, by section 4(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
-- Section 46(3): replaced, on 21 March 2019, by section 30 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 46(3): replaced, on 6 June 2026, by section 159 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 46(4): repealed, on 21 March 2019, by section 30 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 46(7): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 46(8)﻿(a): substituted, on 13 March 1996, by section 11 of the National Parks Amendment Act 1996 (1996 No 4).

@@ -14,6 +14,8 @@
 
 - **(3)** Subject to subsections (6) to (10), the associated reports shall be available for inspection under subsection (1) at the public offices of the local authority.
 
+- **(3A)** For the purposes of subsections (2) and (3), an agenda or associated report may be made available for inspection at the specified locations if access is provided at those locations to an Internet site where the agenda or report is available.
+
 - **(4)** Any member of the public may take notes from any agenda or report inspected by that member of the public under subsection (1).
 
 - **(5)** Every member of the public who inspects an agenda or report made available under subsection (1) and who requests a copy of any part of any such agenda or report and tenders the prescribed amount (if any) shall be given such a copy as soon as practicable.
@@ -49,6 +51,7 @@
 ## History
 
 - Section 46A: inserted, on 1 October 1991, by section 5(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
+- Section 46A(3A): inserted, on 6 June 2026, by section 160 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 46A(6): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 46A(7): amended, on 7 July 2004, by section 3 of the Local Government Official Information and Meetings Amendment Act 2004 (2004 No 65).
 - Section 46A(7A): inserted, on 2 September 1996, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1996 (1996 No 132).

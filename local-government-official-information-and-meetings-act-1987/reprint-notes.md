@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 17
+
 Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): sections 36–38
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): section 43

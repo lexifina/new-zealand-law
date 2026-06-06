@@ -78,16 +78,6 @@
 
   **presiding member** means the Chairman or presiding member of a local authority; and includes the Mayor of a borough; and also includes any person acting as the Chairman or presiding member of a local authority or of any committee or subcommittee of a local authority
 
-  **publicly notified** means made known by means of a notice that—
-
-  - **(a)** is made publicly available, until any opportunity for review or appeal in relation to the matter notified has lapsed, on the local authority’s Internet site; and
-
-  - **(b)** is published in at least—
-
-    - **(i)** 1 daily newspaper circulating in the region or district of the local authority; or
-
-    - **(ii)** 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
-
   **regional council** has the meaning given in section 5(1) of the Local Government Act 2002
 
   **regulations** means regulations made under section 55
@@ -130,7 +120,7 @@
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
-- Section 2(1) *publicly notified*: replaced, on 21 March 2019, by section 29(2) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) *publicly notified*: repealed, on 6 June 2026, by section 157 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2(1) *regional council*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) *regulations*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) *territorial authority*: inserted, on 1 July 2025, by section 4 of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
