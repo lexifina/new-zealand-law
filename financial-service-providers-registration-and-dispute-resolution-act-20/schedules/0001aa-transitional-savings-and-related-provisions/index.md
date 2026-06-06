@@ -19,6 +19,12 @@
 
 - [Clause 4: Creditors registered as financial service providers before commencement](0004-creditors-registered-as-financial-service-providers-before-commencemen.md)
 
+### Part 3: Provision relating to Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026
+
+> Schedule 1AA Part 3: inserted, on 6 June 2026, by section 13(a) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+- [Clause 5: Changes to remove rules about independent reviews do not need to be notified or considered](0005-changes-to-remove-rules-about-independent-reviews-do-not-need-to-be-no.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 26 November 2019, by section 95 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

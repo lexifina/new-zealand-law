@@ -8,6 +8,8 @@
 
   - **(c)** whether the applicant has adequate funding to enable it to operate the scheme according to the scheme’s purpose and in accordance with the rules about the scheme:
 
+  - **(ca)** whether the requirements prescribed under section 79(1)﻿(caa) (if any) are complied with:
+
   - **(d)** whether the applicant’s directors and senior managers are competent to manage a dispute resolution scheme:
 
   - **(da)** whether the scheme will accept all types of financial service providers as members and, if not, whether there are other approved dispute resolution schemes that cover all types of financial service providers:
@@ -48,4 +50,5 @@
 
 ## History
 
+- Section 52(1)﻿(ca): inserted, on 6 June 2026, by section 4 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 52(1)﻿(da): inserted, on 1 July 2014, by section 32 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

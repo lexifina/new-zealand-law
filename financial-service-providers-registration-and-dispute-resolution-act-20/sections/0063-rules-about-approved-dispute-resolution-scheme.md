@@ -56,7 +56,7 @@
 
   - **(p)** that the scheme may cease investigating and resolving a complaint if the complainant takes alternative court action against the member:
 
-  - **(q)** that an independent review of the scheme must occur at least once every 5 years after the date of the scheme’s approval and must be supplied to the Minister within 3 months of completion:
+  - **(q)**
 
   - **(r)** that the person responsible for the scheme and the scheme’s members must inform the people referred to in paragraph (c) about the scheme:
 
@@ -75,6 +75,7 @@
 - Section 63(1)﻿(ba): inserted, on 1 July 2014, by section 36(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(1)﻿(g): replaced, on 1 July 2014, by section 36(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(1)﻿(k): repealed, on 1 July 2014, by section 36(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(q): repealed, on 6 June 2026, by section 6 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 63(1)﻿(s): inserted, on 1 July 2014, by section 36(6) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(2): inserted, on 1 July 2014, by section 36(7) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(3): inserted, on 1 July 2014, by section 36(7) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

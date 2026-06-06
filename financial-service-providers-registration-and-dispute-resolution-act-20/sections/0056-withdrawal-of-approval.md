@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may withdraw the approval of an approved dispute resolution scheme after a notice period in accordance with sections 57 and 58 for any or all of the following reasons:
 
-  - **(a)** there has been a breach of a prescribed requirement:
+  - **(a)** there has been a breach of a prescribed requirement (for example, a requirement under section 79(1)﻿(caa)):
 
   - **(b)** there has been a failure to comply with the rules about the scheme:
 
@@ -18,11 +18,11 @@
 
     - **(ii)** any further information requested by the Minister under section 69:
 
-    - **(iii)** an independent review as required by the rule described in section 63(1)﻿(q):
+    - **(iii)**
 
   - **(f)** the person responsible for the scheme has not notified the Minister in accordance with section 65 before changing the rules about the scheme:
 
-  - **(g)** the person responsible for the scheme has not complied with section 67:
+  - **(g)** the person responsible for the scheme has not complied with section 67, 67D(1), 67F, or 70:
 
   - **(h)** the scheme no longer satisfies the principles in section 52(2).
 
@@ -44,6 +44,8 @@
 
 ## History
 
+- Section 56(1)﻿(a): amended, on 6 June 2026, by section 5(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 56(1)﻿(ba): inserted, on 1 July 2014, by section 33(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 56(1)﻿(e)﻿(iii): amended, on 1 July 2014, by section 33(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 56(1)﻿(e)﻿(iii): repealed, on 6 June 2026, by section 5(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+- Section 56(1)﻿(g): amended, on 6 June 2026, by section 5(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 56(3A): inserted, on 1 July 2014, by section 33(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

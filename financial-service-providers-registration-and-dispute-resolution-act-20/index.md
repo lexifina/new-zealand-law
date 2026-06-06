@@ -162,6 +162,8 @@
 
 #### Subpart 2: Approval of dispute resolution schemes
 
+> Heading: inserted, on 6 June 2026, by section 7 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
 - [Section 50: Meaning of approved dispute resolution scheme](sections/0050-meaning-of-approved-dispute-resolution-scheme.md)
 
 *Approval of dispute resolution schemes*
@@ -194,11 +196,19 @@
 - [Section 67: Duty to co-operate and communicate information in certain circumstances](sections/0067-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md)
 - [Section 67A: Duty to communicate information about mobile traders](sections/0067a-duty-to-communicate-information-about-mobile-traders.md)
 
+*Independent review*
+
+- [Section 67B: Independent reviews of schemes](sections/0067b-independent-reviews-of-schemes.md)
+- [Section 67C: Minister must consult person responsible for scheme](sections/0067c-minister-must-consult-person-responsible-for-scheme.md)
+- [Section 67D: Reasonable assistance and payment of fees and expenses](sections/0067d-reasonable-assistance-and-payment-of-fees-and-expenses.md)
+- [Section 67E: Report on review](sections/0067e-report-on-review.md)
+- [Section 67F: Person responsible for scheme must respond to report](sections/0067f-person-responsible-for-scheme-must-respond-to-report.md)
+
 *Annual reports and information requests by Minister*
 
 - [Section 68: Annual report](sections/0068-annual-report.md)
 - [Section 69: Person responsible for approved dispute resolution scheme must supply further information on Minister’s request](sections/0069-person-responsible-for-approved-dispute-resolution-scheme-must-supply.md)
-- [Section 70: Annual report and information requested by Minister to be publicly available](sections/0070-annual-report-and-information-requested-by-minister-to-be-publicly-ava.md)
+- [Section 70: Annual report to be publicly available](sections/0070-annual-report-to-be-publicly-available.md)
 
 #### Subpart 3: Reserve scheme
 
@@ -243,6 +253,7 @@
 *Regulations under this Part*
 
 - [Section 79: Regulations under this Part](sections/0079-regulations-under-this-part.md)
+- [Section 79AAA: Validity of appointments and acts not affected by failure to comply with regulations](sections/0079aaa-validity-of-appointments-and-acts-not-affected-by-failure-to-comply-wi.md)
 - [Section 79AA: Appointment of interim dispute resolution scheme](sections/0079aa-appointment-of-interim-dispute-resolution-scheme.md)
 
 *Pecuniary and compensatory orders for contravening wholesale certification requirement*

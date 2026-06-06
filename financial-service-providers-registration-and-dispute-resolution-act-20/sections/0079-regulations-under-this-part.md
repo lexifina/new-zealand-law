@@ -10,6 +10,14 @@
 
   - **(c)** prescribing processes for applications for the approval of dispute resolution schemes:
 
+  - **(caa)** prescribing requirements for the membership of the board or other governing body of the person responsible for an approved dispute resolution scheme, for its chairperson, and for any deputy or acting chairperson, including prescribing any of the following:
+
+    - **(i)** requirements for the knowledge, skills, and experience of members (*see* subsection (1BA)):
+
+    - **(ii)** grounds for disqualifying a person from being a member (*see* subsection (1BA)):
+
+    - **(iii)** requirements to ensure that the board or other governing body is reasonably independent of any financial service provider or group of financial service providers (for example, limits on the number or proportion of members of the board or governing body who may represent, or promote the interests or views of, any industry participants):
+
   - **(ca)** prescribing matters for the purposes of section 63(1)﻿(g)﻿(ii) and (s):
 
   - **(cb)** prescribing provisions to be implied into rules about approved dispute resolution schemes:
@@ -18,11 +26,7 @@
 
   - **(da)** prescribing matters for the purposes of section 67(1)﻿(f), including the circumstances in which information must be provided under that paragraph, the information that must be provided, and to whom and the manner in which it must be provided:
 
-  - **(e)** prescribing the information that must be included in every annual report supplied in accordance with section 68, which must include—
-
-    - **(i)** information about any independent review that occurred within the previous 12 months; and
-
-    - **(ii)** information about a scheme’s operation (including complaints received):
+  - **(e)**
 
   - **(f)** prescribing fees payable in respect of any matter under this Part or the manner in which fees may be calculated:
 
@@ -48,7 +52,9 @@
 
   - **(b)** has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the establishment of an interim dispute resolution scheme.
 
-- **(1C)** The Minister must not recommend the making of regulations under subsection (1)﻿(ca) or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
+- **(1BA)** The matters referred to in subsection (1)﻿(caa)﻿(i) and (ii) may be specified for 1 or more members or for the board or other governing body as a group.
+
+- **(1C)** The Minister must not recommend the making of regulations under subsection (1)﻿(caa), (ca), or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
 
 - **(1D)** However, a failure to consult with the persons referred to in subsection (1B)﻿(b) or (1C) does not affect the validity of the regulations.
 
@@ -76,12 +82,16 @@
 - Section 79(1)﻿(a): replaced, on 1 July 2010, by section 35(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1)﻿(a): amended, on 7 June 2014, by section 43(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)﻿(aa): inserted, on 7 June 2014, by section 43(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)﻿(caa): inserted, on 6 June 2026, by section 11(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1)﻿(ca): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)﻿(cb): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)﻿(da): inserted, on 9 April 2019, by section 94 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 79(1)﻿(e): repealed, on 6 June 2026, by section 11(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1A): inserted, on 1 July 2010, by section 35(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1B): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1BA): inserted, on 6 June 2026, by section 11(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1C): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1C): amended, on 6 June 2026, by section 11(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1D): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
