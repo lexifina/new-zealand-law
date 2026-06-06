@@ -64,7 +64,7 @@
 
 *Drainage and River Boards*
 
-- [Section 40: Special provision with respect to union of Hungahunga, Waitoa, Elstow, and Tahuna Drainage Districts](sections/0040-special-provision-with-respect-to-union-of-hungahunga-waitoa-elstow-an.md)
+- [Section 40: Special provision with respect to union of Hungahunga, Waitoa, Elstow, and Tahuna Drainage Districts](sections/0040-special-provision-with-respect-to-union-of-hungahunga-waitoa-elstow-an.md) *(repealed)*
 - [Section 41: Extending provisions of section 67 of the Local Legislation Act 1927](sections/0041-extending-provisions-of-section-67-of-the-local-legislation-act-1927.md)
 - [Section 42: Purchase of drag-line excavator by instalments by Taieri River Trust](sections/0042-purchase-of-drag-line-excavator-by-instalments-by-taieri-river-trust.md)
 

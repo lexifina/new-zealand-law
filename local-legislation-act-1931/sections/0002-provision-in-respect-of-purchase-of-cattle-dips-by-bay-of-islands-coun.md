@@ -1,6 +1,6 @@
 # Section 2: Provision in respect of purchase of cattle dips by Bay of Islands County Council
 
-Whereas in pursuance of the power conferred on it by section 77 of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1925, the Bay of Islands County Council (hereinafter called the *Council*) has purchased certain cattle dips and the land on which such dips were constructed as described in subsection (5):
+Whereas in pursuance of the power conferred on it by section 77 of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1925, the Bay of Islands County Council (hereinafter called the *Council*) has purchased certain cattle dips and the land on which such dips were constructed as described in subsection (5):
 
 And whereas the Council has made certain payments in or towards repayment of certain subscriptions made by sundry persons towards the cost of establishing such cattle dips and desires to make further such repayments:
 
@@ -18,8 +18,8 @@ Be it therefore enacted as follows:
 
 - **(5)** The pieces of land to which this section relates are the following:
 
-  - **(a)** all that parcel of land containing 1 rood thirty-seven and one-fifth perches, more or less, being all of the land on Deposited Plan 20922, and being portion of OLC No 1, situate in Block II of the Omapere Survey District, and being the whole of the land comprised in certificate of title, Volume 616, folio 92, Auckland Registry:
+  - **(a)** all that parcel of land containing 1 rood thirty-seven and one-fifth perches, more or less, being all of the land on Deposited Plan 20922, and being portion of OLC No 1, situate in Block II of the Omapere Survey District, and being the whole of the land comprised in certificate of title, Volume 616, folio 92, Auckland Registry:
 
-  - **(b)** all that parcel of land containing 1 rood, more or less, being Lot 2 on Deposited Plan 21295, and all the land comprised in Deposited Plan 21269 and being portion of OLC No 55, Omapere Survey District, and being the whole of the land comprised in certificate of title, Volume 608, folio 58, Auckland Registry:
+  - **(b)** all that parcel of land containing 1 rood, more or less, being Lot 2 on Deposited Plan 21295, and all the land comprised in Deposited Plan 21269 and being portion of OLC No 55, Omapere Survey District, and being the whole of the land comprised in certificate of title, Volume 608, folio 58, Auckland Registry:
 
-  - **(c)** all that parcel of land containing 2 roods 29 perches, more or less, situate in the Kaikohe Town District, being part of the block called Kohewhata No 64, and being the whole of the land comprised in certificate of title, Volume 601, folio 243, Auckland Registry.
+  - **(c)** all that parcel of land containing 2 roods 29 perches, more or less, situate in the Kaikohe Town District, being part of the block called Kohewhata No 64, and being the whole of the land comprised in certificate of title, Volume 601, folio 243, Auckland Registry.

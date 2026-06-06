@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 29: expired, on 11 November 1936, by section 29(2).
+- Section 29: expired, on 11 November 1936, by section 29(2).

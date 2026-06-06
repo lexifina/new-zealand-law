@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 23: repealed, on 31 March 1934, by section 23(4).
+- Section 23: repealed, on 31 March 1934, by section 23(4).

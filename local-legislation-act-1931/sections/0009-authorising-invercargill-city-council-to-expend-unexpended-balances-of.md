@@ -1,6 +1,6 @@
 # Section 9: Authorising Invercargill City Council to expend unexpended balances of certain loans
 
-Whereas, as authorised by a poll of ratepayers, the Invercargill City Council (then Borough Council) raised a special loan of 52,000 pounds known as Special Loan No 3, 1911, of £52,000, of which loan there is now an unexpended balance of 680 pounds:
+Whereas, as authorised by a poll of ratepayers, the Invercargill City Council (then Borough Council) raised a special loan of 52,000 pounds known as Special Loan No 3, 1911, of £52,000, of which loan there is now an unexpended balance of 680 pounds:
 
 And whereas as authorised by a poll of ratepayers the Invercargill City Council (then Borough Council) raised a special loan of 29,760 pounds known as the Public Works Loan, 1919, of £29,760, of which loan there is now an unexpended balance of 4,147 pounds:
 

@@ -4,7 +4,7 @@ Whereas the Petone and Lower Hutt Gas-lighting Board (hereinafter referred to as
 
 And whereas there are now outstanding and owing by the said Board debentures for a special loan of 14,000 pounds raised by the Corporation of the Borough of Lower Hutt, of which a sum of 9,500 pounds is now unpaid, and the said Board proposes to raise a special loan under the said Act for the purpose of paying off such unpaid balance of the said special loan:
 
-And whereas by Order in Council dated 13 April 1931 and published in the *Gazette* on 16 April 1931, the precedent consent of the Governor-General in Council was given to the raising by the said Board of a special loan of 7,250 pounds on the terms and conditions set out in the said Order in Council:
+And whereas by Order in Council dated 13 April 1931 and published in the *Gazette* on 16 April 1931, the precedent consent of the Governor-General in Council was given to the raising by the said Board of a special loan of 7,250 pounds on the terms and conditions set out in the said Order in Council:
 
 And whereas doubts have arisen as to the power of the said Board to raise such special loan:
 
