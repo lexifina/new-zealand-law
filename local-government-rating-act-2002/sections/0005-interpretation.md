@@ -80,12 +80,6 @@ In this Act, unless the context otherwise requires,—
 
 **postponement policy** means a policy under section 110 of the Local Government Act 2002
 
-**public notice** means—
-
-- **(a)** a notice published in a newspaper circulating generally in the district; or
-
-- **(b)** if there is no newspaper in general circulation in a district, a notice exhibited on placards that are affixed in public places in the district to which the subject matter of the notice relates
-
 **Public Trust** has the same meaning as in the Public Trust Act 2001
 
 **rate**—
@@ -156,6 +150,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *person actually using land*: repealed, on 1 July 2021, pursuant to section 45(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 *person actually using land* or *person actually using a rating unit*: inserted, on 1 July 2021, by section 6(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 *postponement policy*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5 *public notice*: repealed, on 6 June 2026, by section 218 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 5 *rate* paragraph (b): amended, on 28 June 2006, by section 4(2) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 *rate* paragraph (c): added, on 28 June 2006, by section 4(2) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 *rates assessment*: amended, on 1 July 2021, by section 6(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
