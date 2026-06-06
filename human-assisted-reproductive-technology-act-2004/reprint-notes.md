@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 10
+
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104

@@ -2,6 +2,12 @@
 
 In this Act, unless the context otherwise requires,—
 
+**address** means—
+
+- **(a)** the full street address of the place where a person usually lives; or
+
+- **(b)** the person’s electronic address
+
 **advisory committee** means the committee established under section 32
 
 **approval**, in relation to the ethics committee, means an approval given by the ethics committee under section 19
@@ -108,6 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *address*: inserted, on 6 June 2026, by section 132 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 5 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5 *Registrar-General*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5 *still-born child*: amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
