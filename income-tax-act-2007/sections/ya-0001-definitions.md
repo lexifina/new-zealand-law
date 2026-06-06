@@ -6253,6 +6253,8 @@ PAYE, RWT, and certain other items)
 
 **removal or restoration operations**
 
+**removed company** is defined in section EW 29(9C) (When calculation of base price adjustment required) for the purposes of that section
+
 **rent** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section
 
 **repairs**, in sections CC 2 (Non-compliance with covenant for repair) and DB 21 (Amounts paid for non-compliance with covenant for repair), includes painting and general maintenance
@@ -9279,6 +9281,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *relative* paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 receives the Royal assent), by section 154(35) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *relative* paragraph (c): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *removal or restoration operations*: repealed, on 1 April 2018, by section 243(63) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *removed company*: inserted, on 6 June 2026, by section 22(7) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section YA 1 *replacement cost*: inserted, on 1 April 2025, by section 134(50) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 *replacement employee share scheme*: inserted, on 29 September 2018, by section 243(64) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *replacement ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(181) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
