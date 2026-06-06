@@ -4,6 +4,18 @@
 
 - **(2)** An electoral officer, deputy electoral officer, or other electoral official must not exercise any powers or carry out any duties under this Act or any regulations made under this Act unless he or she has made a declaration containing the prescribed details and the declaration is current.
 
+- **(2A)** A declaration made under subsection (2) must be witnessed as follows:
+
+  - **(a)** in the case of a declaration by an electoral officer or a deputy electoral officer, by a person authorised under section 9 or 11 of the Oaths and Declarations Act 1957 to take declarations:
+
+  - **(b)** in the case of a declaration by an electoral official, by any of the following:
+
+    - **(i)** an electoral officer:
+
+    - **(ii)** a deputy electoral officer:
+
+    - **(iii)** a person authorised under section 9 or 11 of the Oaths and Declarations Act 1957 to take declarations.
+
 - **(3)** For the purposes of subsection (2), a declaration is current until,—
 
   - **(a)** in the case of a declaration made on or after 1 February in the year in which a triennial general election is to be held, the close of 31 January in the third year after the year in which the declaration is made:
@@ -23,5 +35,6 @@
 ## History
 
 - Section 14(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 14(2A): inserted, on 6 June 2026, by section 153 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 14(4)﻿(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(5): amended, on 25 December 2002, by section 5 of the Local Electoral Amendment Act 2002 (2002 No 85).
