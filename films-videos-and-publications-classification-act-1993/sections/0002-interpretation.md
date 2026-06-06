@@ -12,8 +12,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** where there is no such person, the owner of the publication
 
-**Board of Review** or **Board** means the Film and Literature Board of Review established by section 91
-
 **book**—
 
 - **(a)** means any book, magazine, or periodical, whether in manuscript or final form; but
@@ -24,11 +22,11 @@ In this Act, unless the context otherwise requires,—
 
 **cassette**, in relation to a video recording, means any case in which the video recording is kept and from which the video recording need not be removed in order for the video recording to be viewed
 
-**Chief Censor** means the Chief Censor of Film and Literature appointed under section 80(1)
+**Chief Censor** means the Chief Censor appointed under section 80(1)
 
 **classification** means the classification given to a publication under section 23 or section 55 or section 56
 
-**Classification Office** means the Office of Film and Literature Classification established under section 76
+**Classification Office** means the Classification Office established under section 76
 
 **classification officer** means a person appointed as a classification officer pursuant to section 80(2)
 
@@ -52,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **complaints officer** means a person designated under clause 3 of Schedule 1 as a complaints officer
 
-**Deputy Chief Censor** means the Deputy Chief Censor of Film and Literature appointed under section 80(1)
+**Deputy Chief Censor** means the Deputy Chief Censor appointed under section 80(1)
 
 **description** means the description of the contents of a film assigned to it under this Act
 
@@ -106,7 +104,7 @@ and **public exhibition** has a corresponding meaning
 
 **label** means a label issued in respect of a film or other publication under this Act
 
-**labelling body** means the body for the time being approved by the Minister under section 72
+**labelling body** means the body for the time being appointed by the Minister under section 72
 
 **Minister** means the Minister of Internal Affairs
 
@@ -115,6 +113,8 @@ and **public exhibition** has a corresponding meaning
 **objectionable** has the meaning given to it in section 3
 
 **online content host** has the meaning given in section 119A as qualified by section 119B
+
+**overseas authority** means an overseas agency, body, or person
 
 **package** includes anything in which goods may be cased, covered, enclosed, contained, or packed
 
@@ -157,6 +157,8 @@ whether self-contained or not
 **register** means the register of classification decisions established and maintained under section 39
 
 **restricted publication** means a publication that is classified under section 23(2)﻿(c)
+
+**Review Board** or **Board** means the Classification Review Board established by section 91
 
 **search warrant** means a warrant issued under section 109 or section 109A or section 109B
 
@@ -215,19 +217,26 @@ and **public supply** has a corresponding meaning
 ## History
 
 - Section 2 *approved self-rating system*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 *Board of Review* or *Board*: repealed, on 6 June 2026, by section 48(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 2 *Chief Censor*: amended, on 6 June 2026, by section 48(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 2 *Classification Office*: amended, on 6 June 2026, by section 48(3) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 *commercial video on-demand content*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 *Deputy Chief Censor*: amended, on 6 June 2026, by section 48(4) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 *film*: replaced, on 1 August 2021, by section 4(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *film poster*: replaced, on 1 August 2021, by section 4(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *Inspector*: replaced, on 1 February 2022, by section 4(1) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 *label*: amended, on 21 May 2005, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 *labelling body*: amended, on 6 June 2026, by section 48(5) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 *newspaper*: substituted, on 27 April 1995, by section 3 of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 *online content host*: inserted, on 1 February 2022, by section 4(4) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+- Section 2 *overseas authority*: inserted, on 6 June 2026, by section 48(6) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 *printed matter*: substituted, on 27 April 1995, by section 4(1) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 *publication* paragraph (c): substituted, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *publication* paragraph (d): added, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *publication* paragraph (d): amended, on 1 February 2022, by section 4(2) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 *publication* paragraph (e): inserted, on 1 February 2022, by section 4(3) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 *register*: amended, on 1 October 2012, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 2 *Review Board* or *Board*: inserted, on 6 June 2026, by section 48(6) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 *search warrant*: amended, on 22 February 2005, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *specified CVoD provider*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *video on-demand content*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).

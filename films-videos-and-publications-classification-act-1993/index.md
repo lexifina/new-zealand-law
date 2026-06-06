@@ -192,18 +192,22 @@
 
 ### Part 6: Bodies
 
+> Heading: replaced, on 6 June 2026, by section 56 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Heading: replaced, on 6 June 2026, by section 60 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
 
 *Labelling body*
 
 - [Section 71: Functions of labelling body](sections/0071-functions-of-labelling-body.md)
-- [Section 72: Approval of labelling body](sections/0072-approval-of-labelling-body.md)
-- [Section 73: Application for approval as labelling body](sections/0073-application-for-approval-as-labelling-body.md)
+- [Section 72: Appointment of labelling body](sections/0072-appointment-of-labelling-body.md)
+- [Section 73: Application for approval as labelling body](sections/0073-application-for-approval-as-labelling-body.md) *(repealed)*
 - [Section 74: Community representatives](sections/0074-community-representatives.md)
-- [Section 75: Revocation of approval](sections/0075-revocation-of-approval.md)
+- [Section 75: Revocation of appointment of labelling body](sections/0075-revocation-of-appointment-of-labelling-body.md)
 
-*Office of Film and Literature Classification*
+*Classification Office*
 
-- [Section 76: Office of Film and Literature Classification](sections/0076-office-of-film-and-literature-classification.md)
+- [Section 76: Classification Office](sections/0076-classification-office.md)
 - [Section 77: Functions of Classification Office](sections/0077-functions-of-classification-office.md)
 - [Section 78: Powers of Classification Office](sections/0078-powers-of-classification-office.md) *(repealed)*
 - [Section 79: Membership of Classification Office](sections/0079-membership-of-classification-office.md)
@@ -214,14 +218,15 @@
 - [Section 84: Holding of other offices](sections/0084-holding-of-other-offices.md)
 - [Section 85: Administration of Classification Office](sections/0085-administration-of-classification-office.md)
 - [Section 86: Exercise of powers by Deputy Chief Censor](sections/0086-exercise-of-powers-by-deputy-chief-censor.md)
-- [Section 87: Chief Censor may delegate powers](sections/0087-chief-censor-may-delegate-powers.md)
+- [Section 87: Chief Censor may delegate powers and functions](sections/0087-chief-censor-may-delegate-powers-and-functions.md)
+- [Section 87A: Deputy Chief Censor may subdelegate powers and functions](sections/0087a-deputy-chief-censor-may-subdelegate-powers-and-functions.md)
 - [Section 88: Information Unit](sections/0088-information-unit.md)
 - [Section 89: Annual report](sections/0089-annual-report.md) *(repealed)*
 - [Section 90: Further provisions relating to Classification Office](sections/0090-further-provisions-relating-to-classification-office.md)
 
-*Film and Literature Board of Review*
+*Classification Review Board*
 
-- [Section 91: Film and Literature Board of Review](sections/0091-film-and-literature-board-of-review.md)
+- [Section 91: Classification Review Board](sections/0091-classification-review-board.md)
 - [Section 92: Function](sections/0092-function.md)
 - [Section 93: Membership](sections/0093-membership.md)
 - [Section 94: Term of office](sections/0094-term-of-office.md)
@@ -282,6 +287,8 @@
 
 > Heading: inserted, on 1 February 2022, by section 14 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 
+> Heading: inserted, on 6 June 2026, by section 65 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
 
 *Offences relating to labelling*
 
@@ -334,6 +341,12 @@
 - [Section 145A: Extraterritorial jurisdiction for certain offences as required by Optional Protocol](sections/0145a-extraterritorial-jurisdiction-for-certain-offences-as-required-by-opti.md)
 - [Section 145B: Attorney-General's consent required where jurisdiction claimed under section 145A](sections/0145b-attorney-general-s-consent-required-where-jurisdiction-claimed-under-s.md)
 - [Section 145C: Offences deemed to be included in extradition treaties](sections/0145c-offences-deemed-to-be-included-in-extradition-treaties.md)
+
+*Disclosure of information by Department of Internal Affairs*
+
+- [Section 145D: Disclosure of information to overseas authority for enforcement purposes](sections/0145d-disclosure-of-information-to-overseas-authority-for-enforcement-purpos.md)
+- [Section 145E: Publication of agreement entered into under section 145D](sections/0145e-publication-of-agreement-entered-into-under-section-145d.md)
+- [Section 145F: Relationship between section 145D and other legislation, instruments, etc](sections/0145f-relationship-between-section-145d-and-other-legislation-instruments-et.md)
 
 ### Part 9: Miscellaneous provisions
 

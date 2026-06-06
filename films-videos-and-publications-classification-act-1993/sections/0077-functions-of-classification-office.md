@@ -34,4 +34,4 @@
 - Section 77(1)﻿(ab): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 77(1)﻿(ac): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 77(1)﻿(ad): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 77(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 77(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

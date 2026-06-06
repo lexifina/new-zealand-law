@@ -31,4 +31,4 @@
 
 ## History
 
-- Section 12(1A): inserted, on 22 February 2005, by section 8 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 12(1A): inserted, on 22 February 2005, by section 8 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 145B: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145B: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

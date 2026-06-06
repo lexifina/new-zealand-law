@@ -4,4 +4,4 @@ Clauses 3 and 4 of Schedule 5 of the Crown Entities Act 2004 do not apply.
 
 ## History
 
-- Section 83: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 83: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

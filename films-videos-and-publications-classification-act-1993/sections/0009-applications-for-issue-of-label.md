@@ -18,7 +18,7 @@
 
   - **(a)** a copy of the film in respect of which the application is made; and
 
-  - **(b)** the fee set by the labelling body for such an application.
+  - **(b)** the fee prescribed in regulations made under section 149 (if any).
 
 - **(4)** The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection (3)﻿(a).
 
@@ -26,3 +26,4 @@
 
 - Section 9(1)﻿(c): inserted, on 1 August 2021, by section 12(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 9(2): replaced, on 1 August 2021, by section 12(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 9(3)﻿(b): replaced, on 6 June 2026, by section 49 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

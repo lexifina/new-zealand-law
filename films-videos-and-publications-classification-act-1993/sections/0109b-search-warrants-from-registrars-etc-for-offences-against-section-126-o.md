@@ -22,6 +22,6 @@ A person who is authorised to act as an issuing officer under section 108 of the
 
 ## History
 
-- Section 109B: inserted, on 22 February 2005, by section 23(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 109B: inserted, on 22 February 2005, by section 23(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 109B: amended, on 8 September 2018, by section 53 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 109B: amended, on 1 October 2012, by section 242(3) of the Search and Surveillance Act 2012 (2012 No 24).

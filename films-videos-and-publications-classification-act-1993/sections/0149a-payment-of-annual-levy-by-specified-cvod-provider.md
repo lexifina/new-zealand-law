@@ -6,11 +6,11 @@
 
 - **(3)** A provider must pay the levy for each financial year beginning on 1 July (or part of the year) during which the provider is listed in Schedule 4.
 
-- **(4)** In respect of a financial year beginning on 1 July, a provider must pay the levy on or before the later of the following:
+- **(4)** In respect of a financial year beginning on 1 July, a provider must pay the levy on or before the later of the following:
 
   - **(a)** the 28th day after an invoice is sent; or
 
-  - **(b)** 31 July of that financial year.
+  - **(b)** 31 July of that financial year.
 
 ## History
 

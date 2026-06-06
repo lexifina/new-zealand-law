@@ -1,6 +1,6 @@
 # Section 145C: Offences deemed to be included in extradition treaties
 
-- **(1)** For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, every relevant offence that involves child pornography is deemed to be an offence described in any extradition treaty—
+- **(1)** For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, every relevant offence that involves child sexual abuse material is deemed to be an offence described in any extradition treaty—
 
   - **(a)** concluded before the commencement of section 34 of the Films, Videos, and Publications Classification Amendment Act 2005; and
 
@@ -12,7 +12,7 @@
 
 - **(4)** A certificate given and signed by the Minister of Foreign Affairs and Trade that a foreign country is a party to the Optional Protocol is, in the absence of proof to the contrary, sufficient evidence of that fact.
 
-- **(5)** For the purposes of this section, **child pornography**, **Optional Protocol**, and **relevant offence** have the meanings given to them by section 145A(1), and **foreign country** includes a territory—
+- **(5)** For the purposes of this section, **child sexual abuse material**, **Optional Protocol**, and **relevant offence** have the meanings given to them by section 145A(1), and **foreign country** includes a territory—
 
   - **(a)** for whose international relations the Government of a foreign country is responsible; and
 
@@ -20,4 +20,6 @@
 
 ## History
 
-- Section 145C: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145C: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145C(1): amended, on 6 June 2026, by section 64(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 145C(5): amended, on 6 June 2026, by section 64(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

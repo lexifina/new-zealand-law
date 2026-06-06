@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 1(3): the rest of the Act brought into force, on 1 October 1994, by the Films, Videos, and Publications Classification Act Commencement Order 1994 (SR 1994/188).
+- Section 1(3): the rest of the Act brought into force, on 1 October 1994, by the Films, Videos, and Publications Classification Act Commencement Order 1994 (SR 1994/188).
 - Section 1(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

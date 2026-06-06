@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): sections 48–67
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Coroners Amendment Act 2023 (2023 No 8): section 36

@@ -90,21 +90,21 @@
 
 - Section 149(1)﻿(ab): inserted, on 1 February 2022, by section 15 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 149(1)﻿(f)﻿(iii): inserted, on 10 August 2020, by section 22(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(1)﻿(ha): inserted, on 22 February 2005, by section 35 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 149(1)﻿(ha): inserted, on 22 February 2005, by section 35 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 149(1)﻿(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(a) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(1)﻿(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(b) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(1)﻿(i)﻿(iii): amended, on 1 October 2012, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(1)﻿(i)﻿(iv): inserted, on 10 August 2020, by section 22(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(1)﻿(i)﻿(v): inserted, on 10 August 2020, by section 22(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 149(1)﻿(ja): inserted, on 24 March 1999, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(1)﻿(ja): inserted, on 24 March 1999, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
 - Section 149(1)﻿(ka): inserted, on 10 August 2020, by section 22(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(1)﻿(kb): inserted, on 10 August 2020, by section 22(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(1)﻿(l): replaced, on 1 October 2012, by section 23(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(1)﻿(m): repealed, on 1 October 2012, by section 23(4) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(1)﻿(na): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
-- Section 149(1)﻿(nb): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
-- Section 149(1)﻿(nc): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
-- Section 149(1)﻿(nd): inserted, on 24 March 1999, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(1)﻿(na): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
+- Section 149(1)﻿(nb): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
+- Section 149(1)﻿(nc): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
+- Section 149(1)﻿(nd): inserted, on 24 March 1999, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
 - Section 149(1)﻿(o): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 149(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 149(3): inserted, on 28 October 2021, by regulation 11 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

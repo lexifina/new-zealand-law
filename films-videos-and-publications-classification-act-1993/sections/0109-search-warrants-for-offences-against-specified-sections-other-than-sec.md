@@ -10,5 +10,5 @@ An issuing officer (within the meaning of section 3 of the Search and Surveillan
 
 ## History
 
-- Section 109: substituted, on 22 February 2005, by section 23(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 109: substituted, on 22 February 2005, by section 23(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 109: amended, on 1 October 2012, by section 242(1) of the Search and Surveillance Act 2012 (2012 No 24).

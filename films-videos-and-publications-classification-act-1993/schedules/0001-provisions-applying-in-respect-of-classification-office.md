@@ -4,7 +4,7 @@
 
 ## 1: Employment of experts
 
-> Schedule 1 clause 1: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 1: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 2: Staff
 
@@ -16,11 +16,11 @@
 
 - **(4)**
 
-> Schedule 1 clause 2(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 2(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 clause 2(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 2(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 clause 2(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 2(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 3: Complaints officers
 
@@ -28,7 +28,7 @@ For the purposes of section 16, the Chief Censor shall, from time to time, desig
 
 ## 4: Salaries and allowances
 
-> Schedule 1 clause 4: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 4: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 5: Superannuation or retiring allowances
 
@@ -40,49 +40,49 @@ For the purposes of section 16, the Chief Censor shall, from time to time, desig
 
 - **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who holds office as the Chief Censor or the Deputy Chief Censor or, as the case may be, is in the service of the Classification Office as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Classification Office.
 
-> Schedule 1 clause 5(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 5(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 clause 5(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 6: Application of certain Acts
 
-> Schedule 1 clause 6: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 6: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 7: Personnel policy
 
-> Schedule 1 clause 7: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 7: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 8: Equal employment opportunities programme
 
-> Schedule 1 clause 8: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 8: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 9: Services for Classification Office
 
-> Schedule 1 clause 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 10: Funds of Classification Office
 
-> Schedule 1 clause 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 11: Bank accounts
 
-> Schedule 1 clause 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 12: Investment of money
 
-> Schedule 1 clause 12: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 12: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 13: Classification Office not to borrow without consent of Minister of Finance
 
-> Schedule 1 clause 13: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 13: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 14: Auditor-General to be auditor of Classification Office
 
-> Schedule 1 clause 14: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 14: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 15: Seal
 
-> Schedule 1 clause 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 16: Exemption from income tax
 

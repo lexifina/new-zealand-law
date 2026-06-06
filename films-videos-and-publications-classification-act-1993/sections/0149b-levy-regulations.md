@@ -12,7 +12,7 @@
 
   - **(e)** imposing the addition of penalties, not exceeding 10% of the unpaid amount, to a levy that is not paid in full by the due date.
 
-- **(2)** Regulations in force on 31 May apply to the next financial year beginning on 1 July.
+- **(2)** Regulations in force on 31 May apply to the next financial year beginning on 1 July.
 
 - **(3)** A levy imposed by regulations made under this section must be reasonable, having regard to—
 

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 52(4): amended, on 20 September 2007, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2007 (2007 No 58).
+- Section 52(4): amended, on 20 September 2007, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2007 (2007 No 58).

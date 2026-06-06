@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 124A: inserted, on 22 February 2005, by section 28 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 124A: inserted, on 22 February 2005, by section 28 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

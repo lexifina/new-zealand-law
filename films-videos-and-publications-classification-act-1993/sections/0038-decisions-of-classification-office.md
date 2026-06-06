@@ -21,6 +21,6 @@
 ## History
 
 - Section 38(2)﻿(ab): inserted, on 1 February 2022, by section 10 of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
-- Section 38(2)﻿(d): substituted, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 38(2)﻿(d): substituted, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 38(2)﻿(d): amended, on 1 August 2021, by section 16 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 38(2)﻿(e): added, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 38(2)﻿(e): added, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
