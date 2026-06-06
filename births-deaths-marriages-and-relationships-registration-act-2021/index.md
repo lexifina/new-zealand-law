@@ -202,6 +202,7 @@
 *General provisions*
 
 - [Section 78: Request for certificate](sections/0078-request-for-certificate.md)
+- [Section 78A: Subject of information may request certificate with registered information omitted](sections/0078a-subject-of-information-may-request-certificate-with-registered-informa.md)
 - [Section 79: Certificates as evidence](sections/0079-certificates-as-evidence.md)
 
 *Birth certificates*
@@ -232,6 +233,7 @@
 
 - [Section 89: Registrar-General may make certain limited information available to search online](sections/0089-registrar-general-may-make-certain-limited-information-available-to-se.md)
 - [Section 90: Registrar-General may make historical information available online](sections/0090-registrar-general-may-make-historical-information-available-online.md)
+- [Section 90A: Registrar-General may supply historical information in bulk](sections/0090a-registrar-general-may-supply-historical-information-in-bulk.md)
 
 *Named person searches*
 
@@ -321,6 +323,7 @@
 
 - [Section 127: Registrar-General’s powers of inquiry in relation to information recorded in registry](sections/0127-registrar-generals-powers-of-inquiry-in-relation-to-information-record.md)
 - [Section 128: Registrar-General’s powers of inquiry in relation to information provided or verified electronically](sections/0128-registrar-generals-powers-of-inquiry-in-relation-to-information-provid.md)
+- [Section 128A: Registrar-General’s other powers of inquiry in relation to information provided for notices of marriage](sections/0128a-registrar-generals-other-powers-of-inquiry-in-relation-to-information.md)
 - [Section 129: Registrar-General’s powers of inquiry in relation to statutory declarations](sections/0129-registrar-generals-powers-of-inquiry-in-relation-to-statutory-declarat.md)
 - [Section 130: Registrar-General must decline to register certain information](sections/0130-registrar-general-must-decline-to-register-certain-information.md)
 

@@ -30,8 +30,12 @@
 
 - **(4)** The Registrar-General may impose any conditions on the holding, use, publication, and disposal of information provided under this section that the Registrar-General considers appropriate to prevent or minimise any effect on individual privacy.
 
-- **(5)** Before exercising any powers under this section for the purposes of subsection (2)﻿(b)﻿(ii), the Registrar-General must—
+- **(5)** Before exercising any powers under this section for the purposes of subsection (2)﻿(c), the Registrar-General must—
 
   - **(a)** consult, and invite comments from, the Privacy Commissioner; and
 
   - **(b)** take those comments into account.
+
+## History
+
+- Section 120(5): amended, on 6 June 2026, by section 16 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

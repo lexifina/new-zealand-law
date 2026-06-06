@@ -12,7 +12,7 @@
 
 - **(2)** The guardian of an eligible child—
 
-  - **(a)** must declare in the statement provided under subsection (1)﻿(a) that, if the application is approved, the guardian intends to adopt the proposed name for the eligible child and to abandon the child’s registered name; and
+  - **(a)** must declare in the statement provided under subsection (1)﻿(a) that, on the date on which the guardian is notified that the eligible child’s application has been approved, the guardian intends to adopt the proposed name for the eligible child and to abandon the child’s registered name; and
 
   - **(b)** may declare, if applicable, that the eligible child has already used the proposed name instead of the eligible child’s registered name.
 
@@ -29,3 +29,7 @@
 - **(4)** The Registrar-General may require the guardian to provide any means of identification that the Registrar-General reasonably requires to confirm the identity of the guardian or the eligible child (or both).
 
 - **(5)** The Registrar-General must, at the request of the guardian of the eligible child, return or destroy the certificate or evidence provided under subsection (3) or (4).
+
+## History
+
+- Section 70(2)﻿(a): amended, on 6 June 2026, by section 6 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

@@ -27,3 +27,9 @@
 - **(5)** Despite subsection (4), any information relating to a name change after the most recent registration, correction, or deletion of information relating to the person’s sex (other than a name change described in subsection (4)﻿(b)) must appear on a birth certificate issued after the name change in accordance with section 80(1).
 
 - **(6)** Section 27 applies instead of subsections (3) to (5) if the person’s registered sex at the time the birth certificate is issued is a nominated sex registered under section 26.
+
+- **(7)** This section is subject to section 78A (which provides for registered information to be omitted from a birth certificate).
+
+## History
+
+- Section 81(7): inserted, on 6 June 2026, by section 9 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

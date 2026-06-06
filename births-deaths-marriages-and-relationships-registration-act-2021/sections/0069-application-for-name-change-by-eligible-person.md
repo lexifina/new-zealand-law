@@ -16,7 +16,7 @@
 
 - **(2)** The eligible person—
 
-  - **(a)** must declare in the statement provided under subsection (1)﻿(a) that, if the application is approved, the eligible person intends to adopt the proposed name and to abandon the eligible person’s registered name; and
+  - **(a)** must declare in the statement provided under subsection (1)﻿(a) that, on the date on which the eligible person is notified that their application has been approved, the eligible person intends to adopt the proposed name and to abandon the eligible person’s registered name; and
 
   - **(b)** may declare, if applicable, that the eligible person has already used the proposed name instead of the eligible person’s registered name.
 
@@ -29,3 +29,7 @@
 - **(4)** The Registrar-General may require the eligible person to provide any means of identification that the Registrar-General reasonably requires to confirm the identity of the eligible person.
 
 - **(5)** The Registrar-General must, at the request of the eligible person, return or destroy the certificate or evidence provided under subsection (3) or (4).
+
+## History
+
+- Section 69(2)﻿(a): amended, on 6 June 2026, by section 5 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

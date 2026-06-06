@@ -18,6 +18,12 @@
 
   - **(a)** section 27 (which relates to the contents of a person’s birth certificate after registration of the person’s nominated sex):
 
+  - **(aa)** section 78A (which provides for registered information to be omitted from a birth certificate):
+
   - **(b)** section 81 (which relates to the contents of a person’s birth certificate issued after a correction of information in the person’s birth record):
 
   - **(c)** section 83 (which relates to the contents of an adopted person’s birth certificate).
+
+## History
+
+- Section 80(3)﻿(aa): inserted, on 6 June 2026, by section 8 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
