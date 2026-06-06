@@ -16,7 +16,7 @@ The Chief of Air Force
 
 The Chief of Army
 
-The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature
+The Chief Censor and the Deputy Chief Censor
 
 The Chief Community Magistrate and the Community Magistrates
 
@@ -105,6 +105,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 6 June 2026, by section 89 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 4: amended, on 3 June 2026, by section 66 of the Public Service Amendment Act 2026 (2026 No 23).
 

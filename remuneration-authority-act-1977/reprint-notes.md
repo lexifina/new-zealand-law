@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 89
+
 Public Service Amendment Act 2026 (2026 No 23): section 66
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
