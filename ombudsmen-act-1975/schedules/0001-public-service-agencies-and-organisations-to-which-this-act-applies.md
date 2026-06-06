@@ -394,6 +394,8 @@ Children’s Commissioner
 
 Civil Aviation Authority of New Zealand
 
+Classification Office
+
 Climate Change Commission
 
 Code administrator appointed under subpart 7 of Part 5 of the Education and Training Act 2020
@@ -569,8 +571,6 @@ New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Ent
 New Zealand Transport Agency
 
 New Zealand Walking Access Commission
-
-Office of Film and Literature Classification
 
 Pacific Islands Polynesian Education Foundation Board
 
@@ -759,6 +759,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 
 > Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+
+> Schedule 1 Part 2 Classification Office: inserted, on 6 June 2026, by section 87 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
@@ -1146,7 +1148,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
-> Schedule 1 Part 2 Office of Film and Literature Classification: inserted, on 1 October 1994, by section 150(1) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+> Schedule 1 Part 2 Office of Film and Literature Classification: repealed, on 6 June 2026, by section 87 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 1 Part 2 Parent Advocacy Council: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 

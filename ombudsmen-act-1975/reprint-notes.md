@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 87
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
 
 Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): section 16
