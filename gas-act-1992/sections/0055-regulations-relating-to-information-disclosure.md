@@ -48,6 +48,8 @@
 
 - **(2)** The regulations may not require the disclosure of the names of the parties to, or the terms and conditions of, contracts made before 1 August 1990 but, if the contract is modified after that date, the regulations may require the disclosure of information as to the modification, the term or condition that has been modified (including its context), and the names (or characteristics) of the parties.
 
+- **(2A)** Nothing in section 43F, 43G, or 56AA limits this section.
+
 - **(3)** Notwithstanding section 1(3) of this Act, and without limiting sections 43 and 44 of the Legislation Act 2019, no regulations made under this section may be expressed to come into force before 1 April 1993.
 
 - **(4)** References in this section to pipeline owners, gas wholesalers, gas retailers, and gas distributors include any person that is or was such a person for any part of a financial year.
@@ -71,6 +73,7 @@
 - Section 55(1)﻿(ha): inserted, on 28 September 1993, by section 3(3) of the Gas Amendment Act 1993 (1993 No 144).
 - Section 55(1)﻿(ha): amended, on 15 November 2000, by section 3 of the Gas Amendment Act 2000 (2000 No 69).
 - Section 55(2): substituted, on 27 September 2001, by section 5(3) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 55(2A): inserted, on 6 June 2026, by section 6 of the Gas (Market Transparency) Amendment Act 2026 (2026 No 28).
 - Section 55(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 55(4): added, on 27 September 2001, by section 5(4) of the Gas Amendment Act 2001 (2001 No 67).
 - Section 55(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

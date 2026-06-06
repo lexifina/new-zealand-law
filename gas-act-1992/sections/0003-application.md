@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), and except as expressly provided elsewhere in this Act, or in any other Act, this Act shall apply to every gas distributor, every gas retailer, and every consumer.
 
-- **(2)** Nothing in this Act (other than sections 54(1)﻿(n)﻿(ii) and 55) applies to—
+- **(2)** Nothing in this Act (other than sections 54(1)﻿(n)﻿(ii), 55, 56AA, and 56AAB) applies to—
 
   - **(a)** any gas in circumstances in which any of the following enactments, or any regulations made under any of those enactments, apply:
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 3(2): amended, on 6 June 2026, by section 4 of the Gas (Market Transparency) Amendment Act 2026 (2026 No 28).
 - Section 3(2): amended, on 27 September 2001, by section 3 of the Gas Amendment Act 2001 (2001 No 67).
 - Section 3(2)﻿(a)﻿(i): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 3(2)﻿(a)﻿(iii): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

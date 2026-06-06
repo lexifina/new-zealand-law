@@ -56,7 +56,7 @@
 
   - **(f)** information to help other industry participants or consumers (other than domestic consumers) to make informed decisions in connection with the gas industry.
 
-- **(4)** Nothing in subsection (2)﻿(a) to (e) or section 43G limits subsection (2)﻿(f).
+- **(4)** Nothing in subsection (2)﻿(a) to (e) or section 43G, 55, or 56AA limits subsection (2)﻿(f).
 
 - **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -72,4 +72,5 @@
 - Section 43F(2)﻿(f): inserted, on 13 July 2021, by section 9(3) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 43F(3): inserted, on 13 July 2021, by section 9(4) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 43F(4): inserted, on 13 July 2021, by section 9(4) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(4): amended, on 6 June 2026, by section 6 of the Gas (Market Transparency) Amendment Act 2026 (2026 No 28).
 - Section 43F(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

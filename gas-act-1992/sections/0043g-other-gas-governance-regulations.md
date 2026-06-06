@@ -48,6 +48,8 @@
 
   - **(l)** providing for processes for settling particular issues within the gas industry that may result in recommendations for gas governance regulations or rules, and requiring compliance by industry participants, the industry body, and the Commission with those processes, including compliance with requirements to produce documents as part of those processes.
 
+- **(2A)** Nothing in section 43F, 55, or 56AA limits this section.
+
 - **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
@@ -57,4 +59,5 @@
 - Section 43G(2)﻿(c): substituted, on 20 September 2007, by section 4 of the Gas Amendment Act 2007 (2007 No 60).
 - Section 43G(2)﻿(i): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 43G(2)﻿(k): amended, on 12 December 2012, by section 9(2) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43G(2A): inserted, on 6 June 2026, by section 6 of the Gas (Market Transparency) Amendment Act 2026 (2026 No 28).
 - Section 43G(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

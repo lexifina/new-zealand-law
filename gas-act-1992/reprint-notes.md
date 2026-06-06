@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Gas (Market Transparency) Amendment Act 2026
+
 Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10):
 Part 3
 

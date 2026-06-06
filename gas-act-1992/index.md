@@ -247,6 +247,8 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: inserted, on 6 June 2026, by section 5 of the Gas (Market Transparency) Amendment Act 2026 (2026 No 28).
+
 > Heading: replaced, on 30 March 2025, by section 14 of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 
@@ -276,6 +278,11 @@
 - [Section 55: Regulations relating to information disclosure](sections/0055-regulations-relating-to-information-disclosure.md)
 - [Section 56: Information to be supplied to Secretary](sections/0056-information-to-be-supplied-to-secretary.md)
 - [Section 56A: Reasonable charge may be imposed for providing copies of statements](sections/0056a-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md)
+
+*Regulations—Disclosure of market information to industry body or Secretary*
+
+- [Section 56AA: Regulations relating to disclosure of market information to industry body or Secretary](sections/0056aa-regulations-relating-to-disclosure-of-market-information-to-industry-b.md)
+- [Section 56AAB: Industry body or Secretary may publish information](sections/0056aab-industry-body-or-secretary-may-publish-information.md)
 
 *Gas safety instruments*
 
