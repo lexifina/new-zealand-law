@@ -25,7 +25,7 @@
 - [Section 13A: Travelling allowances](sections/0013a-travelling-allowances.md)
 - [Section 13B: Annual allowances and remuneration of Chairman, Deputy Chairman, and members](sections/0013b-annual-allowances-and-remuneration-of-chairman-deputy-chairman-and-mem.md)
 - [Section 14: Board within drainage district to have powers of territorial authority](sections/0014-board-within-drainage-district-to-have-powers-of-territorial-authority.md) *(repealed)*
-- [Section 15: United districts](sections/0015-united-districts.md)
+- [Section 15: United districts](sections/0015-united-districts.md) *(repealed)*
 
 *Powers of the Board*
 
@@ -100,7 +100,7 @@
 
 ### Part 2: Irrigation works
 
-> Part 2: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Part 2: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 - [Section 58: Interpretation](sections/0058-interpretation.md) *(repealed)*
 - [Section 59: Application of Part 1 for construction of water races](sections/0059-application-of-part-1-for-construction-of-water-races.md) *(repealed)*
@@ -113,7 +113,7 @@
 - [Section 63: Power to compel local authority to order removal of weeds and obstructions](sections/0063-power-to-compel-local-authority-to-order-removal-of-weeds-and-obstruct.md)
 - [Section 63A: Advances to owners by local authorities](sections/0063a-advances-to-owners-by-local-authorities.md)
 - [Section 64: Governor-General may direct drains or drainage works to be under control of local authority](sections/0064-governor-general-may-direct-drains-or-drainage-works-to-be-under-contr.md)
-- [Section 65: Governor-General may fix amount to be paid by local authority towards cost of works](sections/0065-governor-general-may-fix-amount-to-be-paid-by-local-authority-towards.md)
+- [Section 65: Governor-General may fix amount to be paid by local authority towards cost of works](sections/0065-governor-general-may-fix-amount-to-be-paid-by-local-authority-towards.md) *(repealed)*
 - [Section 66: County Council to keep certain water-courses clear](sections/0066-county-council-to-keep-certain-water-courses-clear.md) *(repealed)*
 
 ### Part 4: Powers of private owners

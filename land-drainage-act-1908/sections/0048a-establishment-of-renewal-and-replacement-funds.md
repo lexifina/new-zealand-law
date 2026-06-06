@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 48A: inserted, on 10 May 1956, by section 7 of the Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 48A: inserted, on 10 May 1956, by section 7 of the Land Drainage Amendment Act 1956 (1956 No 7).
 - Section 48A(3)﻿(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

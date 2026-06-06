@@ -16,4 +16,4 @@
 
 - Section 21(2): amended, on 22 October 1952, by section 3(2) of the Land Drainage Amendment Act 1952 (1952 No 47).
 - Section 21(3): amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 21(4): inserted, on 23 November 1967, by section 3 of the Land Drainage Amendment Act 1967 (1967 No 87).
+- Section 21(4): inserted, on 23 November 1967, by section 3 of the Land Drainage Amendment Act 1967 (1967 No 87).

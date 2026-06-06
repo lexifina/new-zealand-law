@@ -4,4 +4,4 @@ Before interfering with any road or footpath the Board shall give 1 month's noti
 
 ## History
 
-- Section 20: amended, on 1 April 1988, by section 2 of the Land Drainage Amendment Act 1988 (1988 No 69).
+- Section 20: amended, on 1 April 1988, by section 2 of the Land Drainage Amendment Act 1988 (1988 No 69).
