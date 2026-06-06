@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 26 subpart 4
+
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172
 
 Water Services Acts Repeal Act 2024 (2024 No 2): section 12(1)
@@ -56,7 +59,7 @@ Local Government Act 1974 Amendment Act 2015
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 85
 
-Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
 Local Government Act 1974 Amendment Act 2012
 

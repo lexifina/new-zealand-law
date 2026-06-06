@@ -138,7 +138,9 @@ Where it appears to the council that owing to climatic conditions the continued 
 
 ## 14
 
-Where a road is closed under clause 13, an appropriate notice shall be posted at every entry to the road affected, and shall also be published in a newspaper circulating in the district.
+Where a road is closed under clause 13, an appropriate notice shall be posted at every entry to the road affected, and shall also be publicly notified.
+
+> Schedule 10 clause 14: amended, on 6 June 2026, by section 215 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 ## 15
 

@@ -126,14 +126,7 @@
 
   **property** includes all real estate, and all personal estate, chattels, and effects, and all money and rates, whether in possession or reversion or recoverable by action or other legal proceeding, and the benefit of any contract or engagement, and every matter or thing the subject of property
 
-  **public notice** means—
-
-  - **(a)** a notice published in a newspaper circulating generally in the district to which the subject matter of the notice relates; or
-
-  - **(b)** where there is no newspaper circulating generally in any district, a notice published on placards affixed to public places in the district to which the subject matter of the notice relates;—
-
-  and **published** and **publicly notified** have corresponding meanings.
-  A public notice setting forth the object, purport, or general effect of a document shall in any case be sufficient notice of that document
+  **public notice** has the meaning given to it by section 13 of the Legislation Act 2019
 
   **public office** or **office** means, in relation to any local authority, its principal or only public office
 
@@ -286,7 +279,7 @@
 - Section 2(1) *principal local authority*: inserted, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *principal officer*: repealed, on 19 January 1981, by section 2(1) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 2(1) *property*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *public notice*: replaced, on 1 July 1992, by section 2(5) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *public notice*: replaced, on 6 June 2026, by section 213 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2(1) *public office* or *office*: replaced, on 1 November 1989, by section 2(11) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *public work*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) *public work*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).

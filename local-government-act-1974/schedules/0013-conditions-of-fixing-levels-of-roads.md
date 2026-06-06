@@ -4,7 +4,9 @@
 
 ## 1
 
-The council shall publish in the district a notice of its intention to fix the level, describing therein the road by name and situation, and the proposed level thereof, by reference to plans to be open for inspection at a place named in the notice.
+The council shall give public notice of its intention to fix the level, describing therein the road by name and situation, and the proposed level thereof, by reference to plans to be open for inspection at a place named in the notice.
+
+> Schedule 13 clause 1: amended, on 6 June 2026, by section 216 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 ## 2
 
