@@ -178,6 +178,7 @@
 
 - [Section 80: Purpose of this Part](sections/0080-purpose-of-this-part.md)
 - [Section 81: Interpretation in this Part](sections/0081-interpretation-in-this-part.md)
+- [Section 81A: Meaning of dwelling](sections/0081a-meaning-of-dwelling.md)
 - [Section 82: Meaning of amount insured](sections/0082-meaning-of-amount-insured.md) *(repealed)*
 - [Section 83: Declared value](sections/0083-declared-value.md) *(repealed)*
 

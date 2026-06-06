@@ -131,3 +131,9 @@
 - [Clause 49: Charitable status](0049-charitable-status.md)
 - [Clause 50: Association](0050-association.md)
 - [Clause 51: Goods and services tax](0051-goods-and-services-tax.md)
+
+### Part 2: Provision relating to Regulatory Systems (Internal Affairs) Amendment Act 2026
+
+> Schedule 1 Part 2: inserted, on 6 June 2026, by section 94(a) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+- [Clause 52: Transitional levy arrangement continues to apply to certain contracts entered into before 1 July 2026](0052-transitional-levy-arrangement-continues-to-apply-to-certain-contracts.md)

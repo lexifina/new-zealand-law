@@ -14,7 +14,7 @@
 
     - **(i)** residential property:
 
-    - **(ii)** personal property:
+    - **(ii)** household property:
 
     - **(iii)** any other property or class of property:
 
@@ -22,7 +22,7 @@
 
     - **(i)** residential property:
 
-    - **(ii)** personal property:
+    - **(ii)** household property:
 
     - **(iii)** any other property or class of property:
 
@@ -30,7 +30,7 @@
 
     - **(i)** residential property:
 
-    - **(ii)** personal property:
+    - **(ii)** household property:
 
     - **(iii)** property that is exempt from the levy:
 
@@ -81,5 +81,8 @@
 - Section 141(1): amended, on 6 April 2023, by section 13(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 141(1): amended, on 8 May 2019, by section 5(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(2): replaced, on 6 April 2023, by section 13(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 141(3)﻿(a)﻿(ii): amended, on 6 June 2026, by section 93 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 141(3)﻿(b)﻿(ii): amended, on 6 June 2026, by section 93 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 141(3)﻿(c)﻿(ii): amended, on 6 June 2026, by section 93 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 141(4A): inserted, on 8 May 2019, by section 5(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

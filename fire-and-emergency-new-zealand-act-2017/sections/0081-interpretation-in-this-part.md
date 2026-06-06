@@ -28,6 +28,18 @@
 
   - **(b)** does not include a contract of reinsurance within the meaning of section 6(1) of that Act
 
+  **dwelling** has the meaning given in section 81A
+
+  **household property**—
+
+  - **(a)** means personal property that—
+
+    - **(i)** is located in or on residential property; or
+
+    - **(ii)** is usually located in or on residential property but is temporarily removed from the residential property; but
+
+  - **(b)** does not include property used solely or principally for commercial purposes
+
   **insurance intermediary** has the same meaning as in section 2(1) of the Insurance Intermediaries Act 1994
 
   **insurer** means a person that carries on insurance business in New Zealand and that is liable as the insurer under a contract of insurance in respect of property
@@ -80,21 +92,11 @@
 
   **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  **personal property**—
-
-  - **(a)** means property that is located in or on a household unit; and
-
-  - **(b)** includes property that is usually located in or on a household unit but is temporarily removed from the household unit for any reason; but
-
-  - **(c)** does not include any property used solely or principally for commercial purposes
-
   **policyholder**, in relation to a contract of insurance,—
 
   - **(a)** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010; and
 
   - **(b)** includes any person who is entitled to any indemnity or benefit under the contract of insurance
-
-  **property** means any real or personal property in New Zealand
 
   **relevant court**, in relation to a dispute under subpart 5, means—
 
@@ -104,29 +106,23 @@
 
   **reinsurance** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-  **residential land** means, in relation to a building or group of buildings that only consists of 1 or more household units, the following property situated within the landholding on which the household unit or units are situated:
+  **residential property** means real property that is composed of—
 
-  - **(a)** the land on which any household unit is situated:
+  - **(a)** 1 or more dwellings; and
 
-  - **(b)** all land within 8 metres in a horizontal line of any household unit:
+  - **(b)** any other real property or class of real property that is used solely or principally for residential purposes, including the following real properties or classes of real property if used solely or principally for residential purposes:
 
-  - **(c)** that part of the land holding that—
+    - **(i)** land:
 
-    - **(i)** is within 60 metres, in a horizontal line, of any household unit; and
+    - **(ii)** a building or part of a building or other immovable structure such as a garage or garden shed:
 
-    - **(ii)** constitutes the main access way or part of the main access way to any household unit from the boundary of the land holding or is land supporting that access way or part:
+    - **(iii)** a bridge, a culvert, or a retaining wall and its support system:
 
-  - **(d)** all bridges and culverts situated within any area specified in paragraphs (a) to (c):
-
-  - **(e)** all retaining walls and their support systems within 60 metres, in a horizontal line, of any household unit that are necessary for the support or protection of any household unit or of any property referred to in any of paragraphs (a) to (c)
-
-  **residential property** means—
-
-  - **(a)** a household unit:
-
-  - **(b)** any residential land
+    - **(iv)** service infrastructure.
 
   **respondent** means a person to whom FENZ provides a notice of levy shortfall
+
+  **service infrastructure** means a structure or other fixture used to provide water supply, drainage, sewerage, gas, electricity, heating, or telecommunications
 
   **specialised accommodation** means a building that is specified, in regulations made under section 141, as specialised accommodation for the purposes of this Part
 
@@ -203,7 +199,14 @@
 - Section 81(1) *contract of marine insurance*: repealed, on 6 April 2023, by section 6(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) *contract of motor vehicle insurance*: inserted, on 6 April 2023, by section 6(3) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) *declared value*: repealed, on 6 April 2023, by section 6(4) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *dwelling*: inserted, on 6 June 2026, by section 91(3) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) *household property*: inserted, on 6 June 2026, by section 91(3) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 81(1) *levy position* paragraph (c): amended, on 6 April 2023, by section 6(5) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *personal property*: repealed, on 6 June 2026, by section 91(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) *property*: repealed, on 6 June 2026, by section 91(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 81(1) *qualified person*: repealed, on 6 April 2023, by section 6(6) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) *residential land*: repealed, on 6 June 2026, by section 91(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) *residential property*: replaced, on 6 June 2026, by section 91(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) *service infrastructure*: inserted, on 6 June 2026, by section 91(3) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 81(1) *sum insured*: inserted, on 6 April 2023, by section 6(3) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
