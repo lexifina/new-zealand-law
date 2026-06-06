@@ -12,6 +12,6 @@ Be it therefore enacted as follows:
 
 - **(2)** The land to which this section relates is more particularly described as follows:
 
-  All that area in the Auckland Land District, containing by admeasurement 66 acres 3 roods and 28 perches, more or less, being part of Section 3, Block VII, Thames Survey District, as shown on plan No 26269, deposited in the office of the District Land Registrar at Auckland, and being part of the land comprised in certificate of title, Volume 179, folio 217 (Auckland Registry).
+  All that area in the Auckland Land District, containing by admeasurement 66 acres 3 roods and 28 perches, more or less, being part of Section 3, Block VII, Thames Survey District, as shown on plan No 26269, deposited in the office of the District Land Registrar at Auckland, and being part of the land comprised in certificate of title, Volume 179, folio 217 (Auckland Registry).
 
 - **(3)** The District Land Registrar at Auckland is hereby directed and empowered to register the said lease.

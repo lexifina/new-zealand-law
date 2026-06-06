@@ -1,3 +1,7 @@
 # Section 33: Transfer of drainage works and waterworks in Rotorua Borough from the Crown to the Corporation of the Borough of Rotorua
 
-In the event of an agreement to the satisfaction of the Minister of Finance being arrived at between the Department of Tourist and Health Resorts and the Rotorua Borough Council in respect of the matters relating to drainage works or waterworks referred to in paragraph (a) or in paragraph (b) of subsection (1) of section 10 of the Rotorua Borough Act 1922, it shall not be necessary to appoint a Commission in terms of that section.
+*[repealed]*
+
+## History
+
+- Section 33: repealed, on 6 June 2026, by section 202 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

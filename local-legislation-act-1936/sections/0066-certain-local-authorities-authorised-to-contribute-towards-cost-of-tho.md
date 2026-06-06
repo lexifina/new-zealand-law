@@ -1,6 +1,6 @@
 # Section 66: Certain local authorities authorised to contribute towards cost of Thorndon Overbridge
 
-Whereas the Minister of Public Works proposes to erect a ramp or overbridge over the Government Railway in Wellington, connecting Waterloo Quay Extension with the Hutt Road, in the position shown on a plan deposited in the office of the Minister of Public Works at Wellington as PWD No 93605, and to construct the said work (including approaches and street works in connection therewith) in accordance with the said plan and with specifications prepared in conformity therewith:
+Whereas the Minister of Public Works proposes to erect a ramp or overbridge over the Government Railway in Wellington, connecting Waterloo Quay Extension with the Hutt Road, in the position shown on a plan deposited in the office of the Minister of Public Works at Wellington as PWD No 93605, and to construct the said work (including approaches and street works in connection therewith) in accordance with the said plan and with specifications prepared in conformity therewith:
 
 And whereas the local authorities hereinafter mentioned have agreed to contribute towards the cost of the said works the respective amounts hereinafter specified:
 

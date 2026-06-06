@@ -42,7 +42,7 @@
 - [Section 30: Authorising Blenheim Borough Council to raise a special loan for completion of sewerage scheme](sections/0030-authorising-blenheim-borough-council-to-raise-a-special-loan-for-compl.md)
 - [Section 31: Validating expenditure by Timaru Borough Council in connection with the supply of milk to school children](sections/0031-validating-expenditure-by-timaru-borough-council-in-connection-with-th.md)
 - [Section 32: Validating sale of reserve by Timaru Borough Council](sections/0032-validating-sale-of-reserve-by-timaru-borough-council.md)
-- [Section 33: Transfer of drainage works and waterworks in Rotorua Borough from the Crown to the Corporation of the Borough of Rotorua](sections/0033-transfer-of-drainage-works-and-waterworks-in-rotorua-borough-from-the.md)
+- [Section 33: Transfer of drainage works and waterworks in Rotorua Borough from the Crown to the Corporation of the Borough of Rotorua](sections/0033-transfer-of-drainage-works-and-waterworks-in-rotorua-borough-from-the.md) *(repealed)*
 - [Section 34: Authorising Rotorua Borough Council to raise a special loan of £1,000 for extension of aerodrome](sections/0034-authorising-rotorua-borough-council-to-raise-a-special-loan-of-1-000-f.md)
 - [Section 35: Acquisition of land by New Plymouth Borough Council for aerodrome purposes](sections/0035-acquisition-of-land-by-new-plymouth-borough-council-for-aerodrome-purp.md)
 - [Section 36: Validating expenditure incurred by Palmerston North City Council on certain purposes](sections/0036-validating-expenditure-incurred-by-palmerston-north-city-council-on-ce.md)
