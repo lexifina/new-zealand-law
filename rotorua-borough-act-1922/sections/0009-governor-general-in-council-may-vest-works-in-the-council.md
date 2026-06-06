@@ -1,3 +1,7 @@
 # Section 9: Governor-General in Council may vest works in the Council
 
-The Governor-General may at any time, by Order in Council, vest in the Corporation of the borough, on such terms and subject to such conditions as he thinks fit, all or any of the works referred to in the last preceding section, and every such Order in Council shall have effect according to its tenor.
+*[repealed]*
+
+## History
+
+- Section 9: repealed, on 6 June 2026, by section 199 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

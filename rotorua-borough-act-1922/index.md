@@ -12,8 +12,8 @@
 - [Section 6: Special provisions as to bath fees](sections/0006-special-provisions-as-to-bath-fees.md) *(repealed)*
 - [Section 7: Tourist Department to retain control till first elected Councillors come into office](sections/0007-tourist-department-to-retain-control-till-first-elected-councillors-co.md) *(repealed)*
 - [Section 8: Drainage-works, etc, not to vest in the Council](sections/0008-drainage-works-etc-not-to-vest-in-the-council.md)
-- [Section 9: Governor-General in Council may vest works in the Council](sections/0009-governor-general-in-council-may-vest-works-in-the-council.md)
-- [Section 10: Provisions as to payment by Council to Crown in respect of vesting of works](sections/0010-provisions-as-to-payment-by-council-to-crown-in-respect-of-vesting-of.md)
+- [Section 9: Governor-General in Council may vest works in the Council](sections/0009-governor-general-in-council-may-vest-works-in-the-council.md) *(repealed)*
+- [Section 10: Provisions as to payment by Council to Crown in respect of vesting of works](sections/0010-provisions-as-to-payment-by-council-to-crown-in-respect-of-vesting-of.md) *(repealed)*
 - [Section 11: Certain lands in borough to cease to form part of Maori district](sections/0011-certain-lands-in-borough-to-cease-to-form-part-of-maori-district.md) *(repealed)*
 - [Section 12: Maori land within borough may be exempted from rates](sections/0012-maori-land-within-borough-may-be-exempted-from-rates.md) *(repealed)*
 - [Section 13: Provision as to Rotorua Fire District](sections/0013-provision-as-to-rotorua-fire-district.md) *(repealed)*

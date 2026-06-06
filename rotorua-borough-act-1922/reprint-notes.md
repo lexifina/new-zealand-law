@@ -12,4 +12,6 @@ This consolidation is not an official version of the legislation under section 7
 
 ### 3: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): sections 199, 200
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
