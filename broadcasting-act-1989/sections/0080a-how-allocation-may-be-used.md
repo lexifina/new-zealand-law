@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 80A: replaced, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+- Section 80A: replaced, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).

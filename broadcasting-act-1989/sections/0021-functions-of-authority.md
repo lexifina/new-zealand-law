@@ -66,7 +66,7 @@
 
 - Section 21(1)﻿(b): replaced, on 20 December 2007, by section 7 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 21(1)﻿(ba): inserted, on 20 December 2007, by section 7 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 21(1)﻿(e)﻿(v): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 21(1)﻿(e)﻿(v): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 21(1)﻿(e)﻿(vii): inserted, on 1 July 2000, by section 4(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 21(2): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 21(3): inserted, on 1 July 1993, by section 5 of the Broadcasting Amendment Act 1993 (1993 No 69).
