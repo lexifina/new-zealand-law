@@ -26,10 +26,11 @@
 
   - **(b)** section 41 of the Local Government (Rating) Act 2002 applies.
 
-- **(5)** In this section, **public notice** has the same meaning as in section 5 of the Local Government (Rating) Act 2002.
+- **(5)**
 
 ## History
 
 - Section 51(1)﻿(b): amended, on 1 July 2021, by section 56(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 51(4): amended, on 1 July 2021, by section 56(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 51(4)﻿(a): amended, on 1 July 2021, by section 56(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(5): repealed, on 6 June 2026, by section 220 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

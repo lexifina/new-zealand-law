@@ -2,25 +2,25 @@
 
 *Made under s 161*
 
-### Companies Act 1993 (1993 No 105)
+### Companies Act 1993 (1993 No 105)
 
 After section 297(3), insert:
 
 - **(4)** This section does not apply to transactions to which the limit in section 142(2) of the Infrastructure Funding and Financing Act 2020 applies under a levy order made under that Act.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 After section 5(7C), insert:
 
 - **(7F)** For the purposes of this Act, when a person is liable to pay a levy set under section 40 of the Infrastructure Funding and Financing Act 2020 by a responsible SPV, as defined in section 7 of that Act, the levy is treated as being consideration for a supply of goods and services to the person by the responsible SPV.
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 In section 5(1), definition of **public organisation**, after paragraph (f), insert:
 
 - **(g)** a responsible SPV (as defined in section 7 of the Infrastructure Funding and Financing Act 2020)
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 In section 5(1), insert in their appropriate alphabetical order:
 
@@ -94,7 +94,7 @@ After section 201A(1)﻿(d), insert:
 
 - **(e)** if the asset is eligible infrastructure that has been, or is intended to be, transferred by a responsible SPV to a responsible infrastructure authority under section 90 of the Infrastructure Funding and Financing Act 2020, the proportion of the capital cost to be funded by a levy under that Act and from other sources.
 
-### Local Government (Auckland Council) Act 2009 (2009 No 32)
+### Local Government (Auckland Council) Act 2009 (2009 No 32)
 
 After section 57(2), insert:
 
@@ -106,7 +106,7 @@ After section 57(2), insert:
 
   - **(c)** contributing funding to the construction of eligible infrastructure that has been, or is intended to be, transferred to that organisation under that section.
 
-### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 After section 44A(2)﻿(c), insert:
 
@@ -118,7 +118,7 @@ After section 44A(2)﻿(c), insert:
 
   - **(iii)** amounts of any unpaid levy:
 
-### Local Government (Rating) Act 2002 (2002 No 6)
+### Local Government (Rating) Act 2002 (2002 No 6)
 
 After section 75, insert:
 
@@ -202,13 +202,13 @@ After section 83, insert:
 
 - **(3)** If the proceeds of the sale or lease are not sufficient to meet the rates, levy, interest, costs, and expenses, the responsible levy authority may write off the deficiency.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, Part 2, insert in its appropriate alphabetical order:
 
 SPVs (special purpose vehicles) within the meaning of section 7(1) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
 
-### Property Law Act 2007 (2007 No 91)
+### Property Law Act 2007 (2007 No 91)
 
 In section 185(2)﻿(b), after rates, insert , a levy under the Infrastructure Funding and Financing Act 2020,.
 
@@ -216,7 +216,7 @@ After section 346(2), insert:
 
 - **(3)** However, this subpart does not apply to dispositions to which the limit in section 142(3) of the Infrastructure Funding and Financing Act 2020 applies under a levy order made under that Act.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 In section 2, replace the definition of **local work** with:
 
@@ -272,7 +272,7 @@ After section 27, insert:
 
 - **(4)** If the local authority or the SPV that owns the acquired land no longer requires any of that land for eligible infrastructure, the authority or SPV must dispose of the land in accordance with sections 40 to 42A.
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 Replace the heading to section 166 with *Definitions*.
 
@@ -348,7 +348,7 @@ After section 186(7), insert:
 
   - **(b)** the land is protected Māori land.
 
-### Utilities Access Act 2010 (2010 No 98)
+### Utilities Access Act 2010 (2010 No 98)
 
 In section 4, definition of **utility operator**, replace paragraph (d) with:
 

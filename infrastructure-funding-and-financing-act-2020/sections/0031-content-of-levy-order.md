@@ -8,7 +8,7 @@
 
   - **(c)** specify the eligible costs that are to be met by the levy; and
 
-  - **(d)** specify the levy period and its earliest commencement date (which must be 1 July of the first levy year); and
+  - **(d)** specify the levy period and its earliest commencement date (which must be 1 July of the first levy year); and
 
   - **(e)** describe the levy; and
 
@@ -40,7 +40,7 @@
 
     - **(ii)** referring to a future event; and
 
-  - **(c)** the order must specify 30 June of the final levy year as the end of the levy period.
+  - **(c)** the order must specify 30 June of the final levy year as the end of the levy period.
 
 - **(4)** For the purposes of subsection (1)﻿(e),—
 
