@@ -19,12 +19,10 @@
 | Independent Police Conduct Authority Act 1988 |  | s 23 |
 | Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 |  | s 101 |
 | Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 |  | s 26 |
-| Land Drainage Act 1908 |  | ss 15, 65 |
 | Land Drainage Amendment Act 1913 |  | s 6 |
 | Land Drainage Amendment Act 1922 |  | s 2 |
 | Land Valuation Proceedings Act 1948 |  | s 19 |
 | Lawyers and Conveyancers Act 2006 |  | s 47(d) |
-| Legal Services Act 2011 |  | s 7 |
 | Maori Reserved Land Act 1955 |  | s 74 |
 | Maritime Transport Act 1994 |  | ss 58, 235, 246E, 246F, and cl 10 of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | ss 95, 104 |
@@ -33,16 +31,10 @@
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | s 118 |
 | Private Security Personnel and Private Investigators Act 2010 |  | s 93 |
 | Remuneration Authority Act 1977 |  | s 25 |
-| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 |  | s 38 |
-| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 |  | ss 110, 129 |
-| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 |  | ss 91, 108 |
 | Resource Management Act 1991 |  | s 41 |
-| River Boards Amendment Act 1913 |  | s 4 |
-| Rotorua Borough Act 1922 |  | s 10 |
 | Sale and Supply of Alcohol Act 2012 |  | s 201 |
 | Sale of Liquor Act 1989 |  | s 110 |
 | Secondhand Dealers and Pawnbrokers Act 2004 |  | s 27 |
-| Shipping Act 1987 |  | s 5 |
 | Social Security Act 2018 |  | Schedule 8, clause 12 |
 | Soil Conservation and Rivers Control Act 1941 |  | s 33A |
 | Soil Conservation and Rivers Control Amendment Act 1946 |  | s 9 |
@@ -53,6 +45,22 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 6 June 2026, by section 137(a) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(b) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(c) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(d) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(e) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(f) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(g) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1: amended, on 6 June 2026, by section 137(h) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 > Schedule 1: editorial change made by the PCO, on 30 July 2025, under sections 86(1) and 87(o) of the Legislation Act 2019 (2019 No 58).
 
