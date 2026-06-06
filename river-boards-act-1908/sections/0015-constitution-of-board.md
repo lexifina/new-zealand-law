@@ -6,4 +6,4 @@
 
 ## History
 
-- In subsection (1) the figure 4 was substituted, as from 4 December 1913, for the figure 3 by section 5 River Boards Amendment Act 1913 (1913 No 35).
+- In subsection (1) the figure 4 was substituted, as from 4 December 1913, for the figure 3 by section 5 River Boards Amendment Act 1913 (1913 No 35).

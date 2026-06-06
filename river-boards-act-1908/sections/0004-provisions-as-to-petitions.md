@@ -18,5 +18,5 @@ The following provisions shall apply to all petitions under this Act:
 
 ## History
 
-- The expression $100 was substituted, as from 10 July 1967, for the expression fifty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- The expression $100 was substituted, as from 10 July 1967, for the expression fifty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
 - Section 4(d): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -4,4 +4,4 @@ If on the return of such summons it appears to the District Court Judge, on affi
 
 ## History
 
-- The words District Court Judge were substituted, as from 1 April 1980, for the words Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
+- The words District Court Judge were substituted, as from 1 April 1980, for the words Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).

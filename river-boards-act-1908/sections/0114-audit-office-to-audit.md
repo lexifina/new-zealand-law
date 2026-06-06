@@ -8,9 +8,10 @@
 
 - **(4)** The Chairman shall endorse upon the statement, and the report on it, the fact that it has been considered by the Board and the date of the meeting at which it was so considered.
 
-- **(5)** As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Secretary shall forthwith give public notice in one or more newspapers circulating in the district that the statement and report are available as aforesaid.
+- **(5)** As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Secretary shall forthwith give public notice that the statement and report are available as aforesaid.
 
 ## History
 
-- Section 114 was substituted, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
-- The original subsection (3) was inserted, as from 2 November 1910, by section 4 River Boards Amendment Act 1910 (1910 No 23).
+- Section 114 was substituted, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
+- The original subsection (3) was inserted, as from 2 November 1910, by section 4 River Boards Amendment Act 1910 (1910 No 23).
+- Section 114(5): amended, on 6 June 2026, by section 223 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

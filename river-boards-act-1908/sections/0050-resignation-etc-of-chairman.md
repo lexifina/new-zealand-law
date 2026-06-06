@@ -4,4 +4,4 @@ The Chairman may resign his office by writing under his hand delivered to the Bo
 
 ## History
 
-- The word Secretary was substituted, as from 22 October 1952, for the word Clerk by section 2(3) River Boards Amendment Act 1952 (1952 No 48).
+- The word Secretary was substituted, as from 22 October 1952, for the word Clerk by section 2(3) River Boards Amendment Act 1952 (1952 No 48).

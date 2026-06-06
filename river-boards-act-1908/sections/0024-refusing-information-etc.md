@@ -4,4 +4,4 @@ If any Board about to be dissolved, or the Chairman or any member or officer of 
 
 ## History
 
-- The expression $100 was substituted, as from 10 July 1967, for the expression fifty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- The expression $100 was substituted, as from 10 July 1967, for the expression fifty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).

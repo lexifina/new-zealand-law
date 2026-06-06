@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 113A was inserted, as from 10 May 1956, by section 5 River Boards Amendment Act 1956 (1956 No 8).
-- Subsection (3) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trust Office. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 113A was inserted, as from 10 May 1956, by section 5 River Boards Amendment Act 1956 (1956 No 8).
+- Subsection (3) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trust Office. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).

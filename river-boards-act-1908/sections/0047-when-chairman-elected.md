@@ -4,4 +4,4 @@ At the first meeting of the Board of a new district, and at the first meeting of
 
 ## History
 
-- Section 47 was substituted, as from 27 August 1953, by section 102 Local Elections and Polls Act 1953 (1953 No 16).
+- Section 47 was substituted, as from 27 August 1953, by section 102 Local Elections and Polls Act 1953 (1953 No 16).

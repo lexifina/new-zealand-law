@@ -14,8 +14,8 @@ Every Proclamation issued under the last preceding section shall take effect on 
 
 ## History
 
-- Paragraphs (b) and (c) were amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or District Council.
-- Paragraph (b) was further amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by substituting the words Local Government Act 1974 for the words Counties Act 1956.
-- The original paragraph (b)﻿(ii) was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by substituting the words general revenues of the county or district for the words County Fund.
-- Paragraph (b)﻿(ii) was substituted, as from 18 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97).
-- Paragraph (b)﻿(ii) was amended, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words the Local Government (Rating) Act 2002 for the words sections 47 to 51 of the Rating Powers Act 1988 *See* section 137(2) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Paragraphs (b) and (c) were amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or District Council.
+- Paragraph (b) was further amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by substituting the words Local Government Act 1974 for the words Counties Act 1956.
+- The original paragraph (b)﻿(ii) was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by substituting the words general revenues of the county or district for the words County Fund.
+- Paragraph (b)﻿(ii) was substituted, as from 18 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97).
+- Paragraph (b)﻿(ii) was amended, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words the Local Government (Rating) Act 2002 for the words sections 47 to 51 of the Rating Powers Act 1988 *See* section 137(2) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.

@@ -20,7 +20,7 @@ Provided that any such power shall be exercised subject to the Resource Manageme
 
 ## History
 
-- The proviso to paragraph (d) was inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
+- The proviso to paragraph (d) was inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
 - Section 76(d) proviso: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- The proviso to paragraph (f) was inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
+- The proviso to paragraph (f) was inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
 - Section 76(f) proviso: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).

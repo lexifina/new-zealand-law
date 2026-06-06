@@ -6,5 +6,5 @@
 
 ## History
 
-- The expression $10 was substituted, as from 10 July 1967, for the expression five pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
-- In subsection (2) the words or other instrument (not being a promissory note or bill) were inserted, as from 8 November 1974, by section 3 River Boards Amendment Act 1974 (1974 No 119).
+- The expression $10 was substituted, as from 10 July 1967, for the expression five pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- In subsection (2) the words or other instrument (not being a promissory note or bill) were inserted, as from 8 November 1974, by section 3 River Boards Amendment Act 1974 (1974 No 119).

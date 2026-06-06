@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 30A to 30C were inserted, as from 17 June 1986, by section 12 Local Government Amendment Act 1986 (1986 No 21).
+- Sections 30A to 30C were inserted, as from 17 June 1986, by section 12 Local Government Amendment Act 1986 (1986 No 21).

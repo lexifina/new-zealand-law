@@ -4,4 +4,4 @@ All minutes of meetings, and books of account and transactions of the Board, sha
 
 ## History
 
-- The expression $10 was substituted, as from 10 July 1967, for the expression five pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- The expression $10 was substituted, as from 10 July 1967, for the expression five pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).

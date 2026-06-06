@@ -4,4 +4,4 @@ The Governor-General, if he thinks fit, may revoke any Proclamation in whole, or
 
 ## History
 
-- Section 120 was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or District Council.
+- Section 120 was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or District Council.

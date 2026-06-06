@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 8 November 1974, by section 2(a) and (b) of the River Boards Amendment Act 1974 (1974 No 119) by substituting the words 1.5 kilometres and said distance for the words one mile and aforesaid mile.
-- The expression $10 was substituted, as from 10 July 1967, for the expression five pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- Subsection (2) was amended, as from 8 November 1974, by section 2(a) and (b) of the River Boards Amendment Act 1974 (1974 No 119) by substituting the words 1.5 kilometres and said distance for the words one mile and aforesaid mile.
+- The expression $10 was substituted, as from 10 July 1967, for the expression five pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
+- Subsection (1) was substituted, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).

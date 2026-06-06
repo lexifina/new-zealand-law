@@ -4,4 +4,4 @@ Any Board affiliated to the New Zealand Drainage and River Boards' Association m
 
 ## History
 
-- Sections 66B and 66C were inserted, as from 13 January 1981, by section 3(1) River Boards Amendment Act 1980 (1980 No 140).
+- Sections 66B and 66C were inserted, as from 13 January 1981, by section 3(1) River Boards Amendment Act 1980 (1980 No 140).

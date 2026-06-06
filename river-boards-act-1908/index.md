@@ -40,7 +40,7 @@
 *Number of members of the Board—elections*
 
 - [Section 15: Constitution of Board](sections/0015-constitution-of-board.md)
-- [Section 16: Boards prior to 10 November 1884](sections/0016-boards-prior-to-10-november-1884.md)
+- [Section 16: Boards prior to 10 November 1884](sections/0016-boards-prior-to-10-november-1884.md)
 - [Section 17: By whom members elected](sections/0017-by-whom-members-elected.md)
 - [Section 18: Provision where a local authority forms or elects Board](sections/0018-provision-where-a-local-authority-forms-or-elects-board.md)
 - [Section 19: Governor-General in Council may declare what bodies shall return members in certain cases](sections/0019-governor-general-in-council-may-declare-what-bodies-shall-return-membe.md)
@@ -110,7 +110,7 @@
 
 ### Part : Powers and duties of boards
 
-> Sections 95 to 105 and the above heading were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+> Sections 95 to 105 and the above heading were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
 
 
 *Contracts*

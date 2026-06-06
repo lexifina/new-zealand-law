@@ -4,4 +4,4 @@ Every ratepayer, except as provided in section 112 of the Local Elections and Po
 
 ## History
 
-- Section 28 was amended, as from 21 October 1982, by section 33 Local Elections and Polls Amendment Act 1982 (1982 No 33) by inserting the words as provided in section 112 of the Local Elections and Polls Act 1976 or.
+- Section 28 was amended, as from 21 October 1982, by section 33 Local Elections and Polls Amendment Act 1982 (1982 No 33) by inserting the words as provided in section 112 of the Local Elections and Polls Act 1976 or.

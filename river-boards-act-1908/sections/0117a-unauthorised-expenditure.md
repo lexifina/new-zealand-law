@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 117A was inserted, as from 1 April 1978, by section 152 of the Public Finance Act 1977 (1977 No 65).
+- Section 117A was inserted, as from 1 April 1978, by section 152 of the Public Finance Act 1977 (1977 No 65).

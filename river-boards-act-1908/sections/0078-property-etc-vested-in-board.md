@@ -10,4 +10,4 @@ shall be and the same are hereby vested in and shall be deemed to be the propert
 
 ## History
 
-- Section 78 was amended, as from 29 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97) by substituting the words all rates levied for the purposes of this Act, and other money raised by virtue of this Act for the words all rates and other money raised or levied by virtue of this Act.
+- Section 78 was amended, as from 29 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97) by substituting the words all rates levied for the purposes of this Act, and other money raised by virtue of this Act for the words all rates and other money raised or levied by virtue of this Act.

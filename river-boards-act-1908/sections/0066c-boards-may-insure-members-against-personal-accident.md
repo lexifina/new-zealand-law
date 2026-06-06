@@ -4,4 +4,4 @@ Any Board may from time to time enter into contracts of insurance, insuring memb
 
 ## History
 
-- Sections 66B and 66C were inserted, as from 13 January 1981, by section 3(1) River Boards Amendment Act 1980 (1980 No 140).
+- Sections 66B and 66C were inserted, as from 13 January 1981, by section 3(1) River Boards Amendment Act 1980 (1980 No 140).

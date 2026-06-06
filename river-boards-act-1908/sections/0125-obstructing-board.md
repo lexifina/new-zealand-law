@@ -4,4 +4,4 @@ Every person who wilfully obstructs the Board or any officer thereof in the perf
 
 ## History
 
-- The expression $20 was substituted, as from 10 July 1967, for the expression ten pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- The expression $20 was substituted, as from 10 July 1967, for the expression ten pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 4 December 1913, by section 6(3) River Boards Amendment Act 1913 (1913 No 35).
-- The word Secretary was substituted, as from 22 October 1952, for the word Clerk by section 2(3) River Boards Amendment Act 1952 (1952 No 48).
+- Subsection (2) was repealed, as from 4 December 1913, by section 6(3) River Boards Amendment Act 1913 (1913 No 35).
+- The word Secretary was substituted, as from 22 October 1952, for the word Clerk by section 2(3) River Boards Amendment Act 1952 (1952 No 48).

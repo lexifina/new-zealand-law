@@ -14,4 +14,4 @@ The power given by this Act to do anything by special order shall be exercised b
 
 ## History
 
-- Section 60 was substituted, as from 2 October 1958, by section 2 River Boards Amendment Act 1958 (1958 No 91).
+- Section 60 was substituted, as from 2 October 1958, by section 2 River Boards Amendment Act 1958 (1958 No 91).

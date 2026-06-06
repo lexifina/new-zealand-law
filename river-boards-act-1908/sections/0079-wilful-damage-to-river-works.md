@@ -10,5 +10,5 @@ commits an offence, and is liable on conviction before a District Court Judge to
 
 ## History
 
-- Section 79 was substituted, as from 10 May 1956, by section 4 River Boards Amendment Act 1956 (1956 No 8).
+- Section 79 was substituted, as from 10 May 1956, by section 4 River Boards Amendment Act 1956 (1956 No 8).
 - Section 79: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

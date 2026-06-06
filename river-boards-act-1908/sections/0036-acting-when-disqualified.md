@@ -4,5 +4,5 @@ Any person who acts as a member of the Board without being duly qualified, or af
 
 ## History
 
-- Section 36 was amended, as from 1 January 1955, by section 54(4) Criminal Justice Act 1954 (1954 No 50) by inserting the words or while on leave of absence pursuant to subsection (2) or subsection (3) of section 29 of this Act,.
-- The expression $100 was substituted, as from 10 July 1967, for the expression fifty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
+- Section 36 was amended, as from 1 January 1955, by section 54(4) Criminal Justice Act 1954 (1954 No 50) by inserting the words or while on leave of absence pursuant to subsection (2) or subsection (3) of section 29 of this Act,.
+- The expression $100 was substituted, as from 10 July 1967, for the expression fifty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
