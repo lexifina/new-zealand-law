@@ -10,7 +10,7 @@
 
   **investigation** means any of the following:
 
-  - **(a)** the proceedings of a Royal Commission or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908:
+  - **(a)**
 
   - **(aa)** an inquiry to which section 6 of the Inquiries Act 2013 applies:
 
@@ -62,5 +62,6 @@
 
 ## History
 
+- Section 53(1) *investigation* paragraph (a): repealed, on 6 June 2026, by section 129 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 53(1) *investigation* paragraph (aa): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
 - Section 53(1) *investigation* paragraph (b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
