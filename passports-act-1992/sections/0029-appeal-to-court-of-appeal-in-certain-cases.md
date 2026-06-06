@@ -19,5 +19,5 @@
 ## History
 
 - Section 29(1A): replaced, on 1 April 2017, by section 306(1) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 29(3): amended, on 21 April 2005, by section 23(2) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 29(3): amended, on 21 April 2005, by section 23(2) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 29(3A): replaced, on 1 April 2017, by section 306(2) of the Intelligence and Security Act 2017 (2017 No 10).

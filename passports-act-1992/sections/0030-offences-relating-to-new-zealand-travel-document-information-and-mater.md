@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 30: substituted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 30: substituted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
 - Section 30 heading: amended, on 30 November 2015, by section 29(1) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 30(1)﻿(a): amended, on 30 November 2015, by section 29(2) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 30(1)﻿(b): amended, on 30 November 2015, by section 29(2) of the Passports Amendment Act 2015 (2015 No 89).

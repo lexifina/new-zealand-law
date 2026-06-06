@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 36: substituted, on 21 April 2005, by section 29(1) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 36: substituted, on 21 April 2005, by section 29(1) of the Passports Amendment Act 2005 (2005 No 44).

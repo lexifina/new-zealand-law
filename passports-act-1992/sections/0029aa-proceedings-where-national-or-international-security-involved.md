@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 29AA: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 29AA: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 29AA heading: replaced, on 1 April 2017, by section 308(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 29AA(1): replaced, on 1 April 2017, by section 308(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 29AA(1)﻿(c)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 28(1): substituted, on 21 April 2005, by section 22(1) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 28(1): substituted, on 21 April 2005, by section 22(1) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 28(1)﻿(a): amended, on 30 November 2015, by section 28 of the Passports Amendment Act 2015 (2015 No 89).
-- Section 28(5): amended, on 21 April 2005, by section 22(2) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 28(5A): inserted, on 21 April 2005, by section 22(3) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 28(5): amended, on 21 April 2005, by section 22(2) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 28(5A): inserted, on 21 April 2005, by section 22(3) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 28(5A): amended, on 1 April 2017, by section 305 of the Intelligence and Security Act 2017 (2017 No 10).

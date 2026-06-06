@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 30A: inserted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 30A: inserted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
 - Section 30A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 32A: inserted, on 18 June 2002, by section 11 of the Passports Amendment Act 2002 (2002 No 24).
-- Section 32A(2): substituted, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
-- Section 32A(3): added, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
-- Section 32A(4): added, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 32A: inserted, on 18 June 2002, by section 11 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 32A(2): substituted, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 32A(3): added, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 32A(4): added, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).

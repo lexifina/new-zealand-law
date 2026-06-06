@@ -14,18 +14,35 @@
 
 - **(1AA)** The Minister may, under section 27GA, recall a New Zealand passport, and cancel it or retain possession of it.
 
-- **(1A)** The Minister may cancel a New Zealand passport if the holder of the passport states, in a declaration that is made in a manner approved by the Secretary, that the passport has been lost or stolen.
+- **(1A)** A holder of a New Zealand passport may apply to the Minister to cancel that passport.
 
-- **(2)** Subject to sections 3 and 4, where the Minister retains or cancels a passport under subsection (1) or (1A), the Minister shall, on the application of the holder of that passport, issue, as soon as practicable, another New Zealand passport to replace that passport.
+- **(1B)** An application under subsection (1A)—
+
+  - **(a)** must be made in a declaration in a manner approved by the Secretary; and
+
+  - **(b)** must—
+
+    - **(i)** state that the passport has been lost, stolen, damaged, or defaced; or
+
+    - **(ii)** state that the information contained in the passport has been stolen or otherwise compromised; or
+
+    - **(iii)** otherwise request that the passport be cancelled.
+
+- **(1C)** If a holder of a New Zealand passport makes a declaration under subsection (1B), the Minister may cancel that passport.
+
+- **(2)** Subject to sections 3 and 4, where the Minister retains or cancels a passport under subsection (1) or (1C), the Minister shall, on the application of the holder of that passport, issue, as soon as practicable, another New Zealand passport to replace that passport.
 
 - **(3)** This section is subject to section 27I.
 
 ## History
 
 - Section 9(1)﻿(b): amended, on 30 November 2015, by section 12(1) of the Passports Amendment Act 2015 (2015 No 89).
-- Section 9(1)﻿(d): amended, on 21 April 2005, by section 12 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 9(1)﻿(d): amended, on 21 April 2005, by section 12 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 9(1)﻿(e): amended, on 30 November 2015, by section 12(2) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 9(1AA): inserted, on 1 April 2017, by section 288(1) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 9(1A): inserted, on 30 November 2015, by section 12(3) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 9(1A): replaced, on 6 June 2026, by section 171(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 9(1B): inserted, on 6 June 2026, by section 171(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 9(1C): inserted, on 6 June 2026, by section 171(1) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 9(2): amended, on 6 June 2026, by section 171(2) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 9(2): amended, on 1 April 2017, by section 288(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 9(3): inserted, on 30 November 2015, by section 12(4) of the Passports Amendment Act 2015 (2015 No 89).

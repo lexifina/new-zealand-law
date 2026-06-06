@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 8(1)﻿(c): repealed, on 22 October 2003, by section 4(1) of the Passports Amendment Act 2003 (2003 No 92).
+- Section 8(1)﻿(c): repealed, on 22 October 2003, by section 4(1) of the Passports Amendment Act 2003 (2003 No 92).
 - Section 8(2): inserted, on 30 November 2015, by section 10 of the Passports Amendment Act 2015 (2015 No 89).

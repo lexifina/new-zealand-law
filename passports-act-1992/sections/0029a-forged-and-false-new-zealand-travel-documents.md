@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 29A: inserted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
-- Section 29A(2) *forges* and *forged*: amended, on 21 April 2005, by section 25 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 29A: inserted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 29A(2) *forges* and *forged*: amended, on 21 April 2005, by section 25 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 29A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 34(1): amended, on 15 December 1994, by section 2 of the Passports Amendment Act 1994 (1994 No 156).
+- Section 34(1): amended, on 15 December 1994, by section 2 of the Passports Amendment Act 1994 (1994 No 156).

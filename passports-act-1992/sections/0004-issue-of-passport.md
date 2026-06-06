@@ -29,15 +29,15 @@
 ## History
 
 - Section 4(1): amended, on 1 April 2017, by section 285 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 4(1): amended, on 21 April 2005, by section 6(1) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 4(3)﻿(b)﻿(ii): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 4(3)﻿(b)﻿(ii): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 4(3)﻿(b)﻿(ii): amended, on 22 October 2003, by section 3(1) of the Passports Amendment Act 2003 (2003 No 92).
-- Section 4(3)﻿(b)﻿(iii): substituted, on 22 October 2003, by section 3(2) of the Passports Amendment Act 2003 (2003 No 92).
-- Section 4(3)﻿(b)﻿(iv): added, on 22 October 2003, by section 3(2) of the Passports Amendment Act 2003 (2003 No 92).
-- Section 4(3)﻿(b)﻿(v): added, on 22 October 2003, by section 3(2) of the Passports Amendment Act 2003 (2003 No 92).
-- Section 4(3)﻿(d): added, on 18 June 2002, by section 4(2) of the Passports Amendment Act 2002 (2002 No 24).
-- Section 4(3)﻿(d): amended, on 21 April 2005, by section 6(2)﻿(a) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 4(3)﻿(d): amended, on 21 April 2005, by section 6(2)﻿(b) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 4(4): added, on 18 June 2002, by section 4(3) of the Passports Amendment Act 2002 (2002 No 24).
-- Section 4(4): amended, on 21 April 2005, by section 6(3) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 4(1): amended, on 21 April 2005, by section 6(1) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 4(3)﻿(b)﻿(ii): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 4(3)﻿(b)﻿(ii): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(3)﻿(b)﻿(ii): amended, on 22 October 2003, by section 3(1) of the Passports Amendment Act 2003 (2003 No 92).
+- Section 4(3)﻿(b)﻿(iii): substituted, on 22 October 2003, by section 3(2) of the Passports Amendment Act 2003 (2003 No 92).
+- Section 4(3)﻿(b)﻿(iv): added, on 22 October 2003, by section 3(2) of the Passports Amendment Act 2003 (2003 No 92).
+- Section 4(3)﻿(b)﻿(v): added, on 22 October 2003, by section 3(2) of the Passports Amendment Act 2003 (2003 No 92).
+- Section 4(3)﻿(d): added, on 18 June 2002, by section 4(2) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 4(3)﻿(d): amended, on 21 April 2005, by section 6(2)﻿(a) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 4(3)﻿(d): amended, on 21 April 2005, by section 6(2)﻿(b) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 4(4): added, on 18 June 2002, by section 4(3) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 4(4): amended, on 21 April 2005, by section 6(3) of the Passports Amendment Act 2005 (2005 No 44).

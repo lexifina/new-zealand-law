@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 27G: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27G: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 27G(1): amended, on 1 April 2017, by section 302 of the Intelligence and Security Act 2017 (2017 No 10).

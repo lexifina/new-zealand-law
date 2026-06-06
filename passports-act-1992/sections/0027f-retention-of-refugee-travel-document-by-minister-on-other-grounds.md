@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 27F: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27F: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).

@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 33(1): amended, on 21 April 2005, by section 28(a) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 33(2): amended, on 21 April 2005, by section 28(b) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 33(3): amended, on 21 April 2005, by section 28(c) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 33(1): amended, on 21 April 2005, by section 28(a) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 33(2): amended, on 21 April 2005, by section 28(b) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 33(3): amended, on 21 April 2005, by section 28(c) of the Passports Amendment Act 2005 (2005 No 44).

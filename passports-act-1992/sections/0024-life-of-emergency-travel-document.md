@@ -8,4 +8,4 @@ An emergency travel document is valid for—
 
 ## History
 
-- Section 24: substituted, on 21 April 2005, by section 18 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 24: substituted, on 21 April 2005, by section 18 of the Passports Amendment Act 2005 (2005 No 44).

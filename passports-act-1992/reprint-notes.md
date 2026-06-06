@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 19
+
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): sections 38–45
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
@@ -39,9 +42,9 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Sentencing Amendment Act 2007 (2007 No 27): section 58
+Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Passports Amendment Act 2005
 
@@ -49,7 +52,7 @@ Passports Amendment Act 2003
 
 Passports Amendment Act 2002
 
-Sentencing Act 2002 (2002 No 9): section 186
+Sentencing Act 2002 (2002 No 9): section 186
 
 Passports Amendment Act 1994
 

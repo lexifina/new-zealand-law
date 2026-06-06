@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 27D: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27D: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 27D(1)﻿(b): amended, on 30 November 2015, by section 24(1) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 27D(1AA): inserted, on 1 April 2017, by section 300 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 27D(1A): inserted, on 30 November 2015, by section 24(2) of the Passports Amendment Act 2015 (2015 No 89).

@@ -17,6 +17,6 @@
 ## History
 
 - Section 5(1): replaced, on 30 November 2015, by section 8(1) of the Passports Amendment Act 2015 (2015 No 89).
-- Section 5(1A): inserted, on 21 April 2005, by section 8 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 5(1A): inserted, on 21 April 2005, by section 8 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 5(1A)﻿(a): amended, on 30 November 2015, by section 8(2) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 5(2): amended, on 30 November 2015, by section 8(3) of the Passports Amendment Act 2015 (2015 No 89).

@@ -27,7 +27,7 @@
 ## History
 
 - Section 20(1)﻿(b): amended, on 30 November 2015, by section 19(1) of the Passports Amendment Act 2015 (2015 No 89).
-- Section 20(1)﻿(g): added, on 18 June 2002, by section 7 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 20(1)﻿(g): added, on 18 June 2002, by section 7 of the Passports Amendment Act 2002 (2002 No 24).
 - Section 20(1AA): inserted, on 1 April 2017, by section 291 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 20(1A): inserted, on 30 November 2015, by section 19(2) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 20(2): amended, on 30 November 2015, by section 19(3) of the Passports Amendment Act 2015 (2015 No 89).

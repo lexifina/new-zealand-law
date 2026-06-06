@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 27A: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27A: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 27A(1): amended, on 1 April 2017, by section 298 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 27A(2)﻿(d)﻿(iv): added, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 27A(2)﻿(d)﻿(iv): added, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

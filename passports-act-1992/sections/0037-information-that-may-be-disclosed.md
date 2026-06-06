@@ -48,8 +48,8 @@
 
 ## History
 
-- Section 37(1): amended, on 21 April 2005, by section 30(1) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 37(1): amended, on 21 April 2005, by section 30(1) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 37(1)﻿(j): amended, on 30 November 2015, by section 33 of the Passports Amendment Act 2015 (2015 No 89).
-- Section 37(1)﻿(p): added, on 21 April 2005, by section 30(2) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 37(2): substituted, on 21 April 2005, by section 30(3) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 37(3): amended, on 21 April 2005, by section 30(4) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 37(1)﻿(p): added, on 21 April 2005, by section 30(2) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 37(2): substituted, on 21 April 2005, by section 30(3) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 37(3): amended, on 21 April 2005, by section 30(4) of the Passports Amendment Act 2005 (2005 No 44).

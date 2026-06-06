@@ -7,4 +7,4 @@
 ## History
 
 - Section 11(1): amended, on 1 April 2017, by section 289 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 11(1): amended, on 18 June 2002, by section 6 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 11(1): amended, on 18 June 2002, by section 6 of the Passports Amendment Act 2002 (2002 No 24).

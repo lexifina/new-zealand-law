@@ -13,7 +13,7 @@
 
 > Part 1 heading: amended, on 30 November 2015, by section 6 of the Passports Amendment Act 2015 (2015 No 89).
 
-> Part 1 heading: amended, on 21 April 2005, by section 5 of the Passports Amendment Act 2005 (2005 No 44).
+> Part 1 heading: amended, on 21 April 2005, by section 5 of the Passports Amendment Act 2005 (2005 No 44).
 
 > Heading: amended, on 30 November 2015, by section 7 of the Passports Amendment Act 2015 (2015 No 89).
 
