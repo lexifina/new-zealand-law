@@ -90,7 +90,7 @@
 
   - **(g)** any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under section 154 of the Immigration Act 2009 (or any appeal to the Removal Review Authority under Part 2 of the Immigration Act 1987):
 
-  - **(h)** proceedings before a Commission of Inquiry under the Commissions of Inquiry Act 1908 (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
+  - **(h)** proceedings of an inquiry under the Inquiries Act 2013.
 
 - **(6)**
 
@@ -106,4 +106,5 @@
 - Section 7(1)﻿(pa): inserted, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 - Section 7(3B): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+- Section 7(5)﻿(h): replaced, on 6 June 2026, by section 149 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 7(6): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 149
+
 Legal Services (Distribution of Special Fund) Amendment Act 2025
 
 Gangs Act 2024 (2024 No 36): section 35
