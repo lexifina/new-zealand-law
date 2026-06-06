@@ -36,7 +36,7 @@
 
   - **(b)** a person born aboard an unregistered ship or aircraft of the Government of a country shall be deemed to have been born in that country:
 
-  - **(c)** a person shall be deemed to be of full capacity if he is not of unsound mind.
+  - **(c)** a person shall be deemed to be of full capacity if the person is not of unsound mind.
 
 ## History
 
@@ -50,3 +50,4 @@
 - Section 2(1) *ordinarily resident*: repealed, on 21 April 2005, by section 3 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 2(1) *protected state*: editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *protectorate*: editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3)﻿(c): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

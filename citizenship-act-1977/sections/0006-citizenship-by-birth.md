@@ -10,11 +10,11 @@
 
     - **(ii)** entitled in terms of the Immigration Act 2009 to be in New Zealand indefinitely, or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
 
-- **(2)** A person shall not be a New Zealand citizen by virtue of this section if, at the time of his birth,—
+- **(2)** A person shall not be a New Zealand citizen by virtue of this section if, at the time of the person’s birth,—
 
-  - **(a)** his father or mother was a person upon whom any immunity from jurisdiction was conferred by or under the Diplomatic Privileges and Immunities Act 1968 or the Consular Privileges and Immunities Act 1971 or in any other way, and neither of his parents was a New Zealand citizen; or
+  - **(a)** the person’s father or mother was a person upon whom any immunity from jurisdiction was conferred by or under the Diplomatic Privileges and Immunities Act 1968 or the Consular Privileges and Immunities Act 1971 or in any other way, and neither the father nor the mother was a New Zealand citizen; or
 
-  - **(b)** his father and mother were enemy aliens and the birth occurred in a place then under occupation by the enemy.
+  - **(b)** the person’s father and mother were enemy aliens and the birth occurred in a place then under occupation by the enemy.
 
 - **(3)** Despite subsections (1) and (2),—
 
@@ -50,7 +50,7 @@
 
   - **(c)** at the time of the person's birth the person would have been a New Zealand citizen by birth under subsection (1), had the person been born on that date in Tokelau.
 
-- **(6)** A person who is a New Zealand citizen by birth does not lose his or her New Zealand citizenship by reason of the person being adopted by a parent or parents who are neither—
+- **(6)** A person who is a New Zealand citizen by birth does not lose their New Zealand citizenship by reason of the person being adopted by a parent or parents who are neither—
 
   - **(a)** New Zealand citizens; nor
 
@@ -60,6 +60,9 @@
 
 - Section 6(1): replaced, on 21 April 2005, by section 5(1) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(1)﻿(b)﻿(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 6(2): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 6(2)﻿(a): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 6(2)﻿(b): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 6(3): replaced, on 21 April 2005, by section 5(2) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(4): replaced, on 18 November 1992, by section 4(1) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 6(4)﻿(b)﻿(i): amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
@@ -67,4 +70,5 @@
 - Section 6(4)﻿(b)﻿(iii): replaced, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Sections 6(5): inserted, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Sections 6(6): inserted, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(6): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 6(6)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

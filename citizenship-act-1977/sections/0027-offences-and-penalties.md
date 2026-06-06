@@ -4,7 +4,7 @@
 
   - **(a)** for the purpose of procuring anything to be done or not to be done under this Act,—
 
-    - **(i)** makes any statement that he or she knows to be false in a material particular; or
+    - **(i)** makes any statement that the person knows to be false in a material particular; or
 
     - **(ii)** recklessly makes any statement that is false in a material particular; or
 
@@ -32,4 +32,5 @@
 
 - Section 27: replaced, on 21 April 2005, by section 14 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 27(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27(1)﻿(a)﻿(i): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 27(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

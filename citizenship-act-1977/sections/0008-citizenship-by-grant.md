@@ -8,7 +8,7 @@
 
   - **(c)** applies for citizenship in the prescribed manner; and
 
-  - **(d)** satisfies the Minister that he or she meets each of the requirements specified in subsection (2).
+  - **(d)** satisfies the Minister that the person meets each of the requirements specified in subsection (2).
 
 - **(2)** The requirements referred to in subsection (1)﻿(d) are as follows:
 
@@ -56,13 +56,13 @@
 
   - **(a)** the applicant was in Crown service under the New Zealand Government; or
 
-  - **(b)** the applicant was outside New Zealand because the applicant was accompanying his or her spouse or civil union or de facto partner who was a New Zealand citizen in Crown service under the New Zealand Government.
+  - **(b)** the applicant was outside New Zealand because the applicant was accompanying the applicant’s spouse or civil union or de facto partner who was a New Zealand citizen in Crown service under the New Zealand Government.
 
 - **(6)** For the purposes of subsection (4)﻿(b), the Minister may treat the applicant as having been present in the Cook Islands, Niue, or Tokelau for any period within the period of 5 years immediately preceding the date of the application for citizenship during which—
 
   - **(a)** the applicant served in the public service of the Government of the Cook Islands, Niue, or Tokelau; or
 
-  - **(b)** the applicant was outside New Zealand because the applicant was accompanying his or her spouse or civil union or de facto partner who was a New Zealand citizen serving in the public service of the Cook Islands, Niue, or Tokelau.
+  - **(b)** the applicant was outside New Zealand because the applicant was accompanying the applicant’s spouse or civil union or de facto partner who was a New Zealand citizen serving in the public service of the Cook Islands, Niue, or Tokelau.
 
 - **(7)** If the Minister is satisfied in a particular case that there are exceptional circumstances particular to the applicant that would justify such a course, the Minister may accept the presence by the applicant for a lesser number of days as being sufficient compliance with—
 
@@ -84,15 +84,19 @@
 
   - **(a)** the intention referred to in subsection (2)﻿(f)﻿(i) must be a continuing intention throughout the period from the date of application for citizenship until the date that the applicant becomes a citizen under section 12:
 
-  - **(b)** the Minister may treat an applicant as intending to continue to reside in New Zealand if the applicant intends to accompany his or her New Zealand citizen spouse or civil union or de facto partner on Crown service for the New Zealand Government or public service for the Government of the Cook Islands, Niue, or Tokelau.
+  - **(b)** the Minister may treat an applicant as intending to continue to reside in New Zealand if the applicant intends to accompany the applicant’s New Zealand citizen spouse or civil union or de facto partner on Crown service for the New Zealand Government or public service for the Government of the Cook Islands, Niue, or Tokelau.
 
 ## History
 
 - Section 8: replaced, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 8(1)﻿(d): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 8(2)﻿(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - 
 - Section 8(2)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - 
 - Section 8(3)﻿(a): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 8(3)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(5)﻿(b): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 8(6)﻿(b): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 8(7)﻿(a)﻿(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(9)﻿(b): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

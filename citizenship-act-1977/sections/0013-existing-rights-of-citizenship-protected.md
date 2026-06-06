@@ -6,18 +6,22 @@
 
 - **(3)** Without limiting subsection (1) or subsection (2), but subject to subsection (4), every person born outside New Zealand on or after 1 January 1949 but before 1 January 1978 shall be a New Zealand citizen by descent if—
 
-  - **(a)** in any case, his father was a New Zealand citizen at the time of that person's birth; or
+  - **(a)** in any case, the person’s father was a New Zealand citizen at the time of that person's birth; or
 
-  - **(b)** in the case of a person born on or after 1 January 1970 (being the date of the commencement of the Status of Children Act 1969), his mother was a New Zealand citizen at the time of his birth.
+  - **(b)** in the case of a person born on or after 1 January 1970 (being the date of the commencement of the Status of Children Act 1969), the person’s mother was a New Zealand citizen at the time of the person’s birth.
 
 - **(4)** A person shall not be a New Zealand citizen by virtue of subsection (3) if that person's relevant parent was a New Zealand citizen by descent only, unless—
 
-  - **(a)** that person or his relevant parent was born in a protectorate, protected State, mandated territory, or trust territory, or any place in a foreign country where by treaty, capitulation, grant, usage, sufferance, or other lawful means Her Majesty then had jurisdiction over British subjects; or
+  - **(a)** the person or the person’s relevant parent was born in a protectorate, protected State, mandated territory, or trust territory, or any place in a foreign country where by treaty, capitulation, grant, usage, sufferance, or other lawful means Her Majesty then had jurisdiction over British subjects; or
 
-  - **(b)** in the case of a person born in a place other than a place mentioned in paragraph (a), his birth or citizenship by descent is registered, in accordance with regulations made under this Act, before that person has attained the age of 16 years; or
+  - **(b)** in the case of a person born in a place other than a place mentioned in paragraph (a), the person’s birth or citizenship by descent is registered, in accordance with regulations made under this Act, before that person has attained the age of 16 years; or
 
   - **(c)** the relevant parent of that person was, at the time of the person's birth, in Crown service under the New Zealand Government.
 
 ## History
 
+- Section 13(3)﻿(a): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 13(3)﻿(b): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 13(4)﻿(a): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 13(4)﻿(b): amended, on 6 June 2026, by section 34 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 13(4)﻿(b): amended, on 18 November 1992, by section 9 of the Citizenship Amendment Act 1992 (1992 No 104).
