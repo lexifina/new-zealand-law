@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** a Crown entity as defined in section 10(1) of the Crown Entities Act 2004
 
-**participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under section 67, to be a participating agency for the purposes of this Act
+**participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under section 67 or by the chief executive under section 52A, to be a participating agency for the purposes of this Act
 
 **personal information** has the meaning given to it by section 7(1) of the Privacy Act 2020
 
@@ -144,6 +144,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 *electronic identity photograph*: inserted, on 16 December 2017, by section 28(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 *identity-related information* paragraph (a)﻿(i): amended, on 15 June 2023, by section 147 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7 *organisation* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7 *participating agency*: amended, on 6 June 2026, by section 37 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 7 *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *record of usage history*: amended, on 16 December 2017, by section 28(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).

@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26):
+Part 5
+
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): section 147
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

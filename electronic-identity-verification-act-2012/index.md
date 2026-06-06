@@ -12,6 +12,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Principles](sections/0004-principles.md)
 - [Section 5: Overview](sections/0005-overview.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 - [Section 7: Interpretation](sections/0007-interpretation.md)
 
@@ -103,6 +104,7 @@
 - [Section 50: Chief executive may delegate functions, duties, and powers](sections/0050-chief-executive-may-delegate-functions-duties-and-powers.md)
 - [Section 51: Chief executive may enter into agreement with third party for performance of functions and duties, or exercise of powers, under this Act](sections/0051-chief-executive-may-enter-into-agreement-with-third-party-for-performa.md)
 - [Section 52: Application of Ombudsmen Act 1975 and Official Information Act 1982 to certain delegates of chief executive and to certain third parties](sections/0052-application-of-ombudsmen-act-1975-and-official-information-act-1982-to.md)
+- [Section 52A: Participating agencies](sections/0052a-participating-agencies.md)
 
 *Reconsideration of decisions*
 
@@ -119,6 +121,8 @@
 - [Section 57: Privacy Commissioner may require periodic reports on operation of Service or of confirmation agreement](sections/0057-privacy-commissioner-may-require-periodic-reports-on-operation-of-serv.md)
 
 ### Part 3: Miscellaneous provisions
+
+> Heading: repealed, on 6 June 2026, by section 42 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 
 *Relationship with other Acts*
@@ -148,7 +152,7 @@
 *Regulations*
 
 - [Section 67: Regulations relating to participating agencies](sections/0067-regulations-relating-to-participating-agencies.md)
-- [Section 68: When Minister may recommend certain regulations relating to participating agencies](sections/0068-when-minister-may-recommend-certain-regulations-relating-to-participat.md)
+- [Section 68: When Minister may recommend certain regulations relating to participating agencies](sections/0068-when-minister-may-recommend-certain-regulations-relating-to-participat.md) *(repealed)*
 - [Section 69: Regulations relating to agencies for purposes of Schedule 1](sections/0069-regulations-relating-to-agencies-for-purposes-of-schedule-1.md)
 - [Section 70: Regulations relating to time periods](sections/0070-regulations-relating-to-time-periods.md)
 - [Section 71: Regulations relating to fees](sections/0071-regulations-relating-to-fees.md)
@@ -156,9 +160,9 @@
 
 *Transitional provisions*
 
-- [Section 73: Pre-commencement electronic identity credential](sections/0073-pre-commencement-electronic-identity-credential.md)
-- [Section 74: Existing application for pre-commencement electronic identity credential](sections/0074-existing-application-for-pre-commencement-electronic-identity-credenti.md)
-- [Section 75: Pre-commencement third-party agreement](sections/0075-pre-commencement-third-party-agreement.md)
+- [Section 73: Pre-commencement electronic identity credential](sections/0073-pre-commencement-electronic-identity-credential.md) *(repealed)*
+- [Section 74: Existing application for pre-commencement electronic identity credential](sections/0074-existing-application-for-pre-commencement-electronic-identity-credenti.md) *(repealed)*
+- [Section 75: Pre-commencement third-party agreement](sections/0075-pre-commencement-third-party-agreement.md) *(repealed)*
 
 *Consequential amendments*
 
@@ -166,5 +170,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Identity information checks](schedules/0001-identity-information-checks/index.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)
