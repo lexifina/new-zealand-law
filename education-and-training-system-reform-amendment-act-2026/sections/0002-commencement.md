@@ -44,12 +44,6 @@
 
     - **(ii)** section 77, but only for the purpose of giving effect to the item in Part 2 of Schedule 2 relating to the revocation of the definitions of licensed hostel and owner in the Education (Hostels) Regulations 2005.
 
-> | *Provisions commenced by Order in Council* |  |  |  |  |
-> | --- | --- | --- | --- | --- |
-> | *Provisions* |  | *Commencement date* |  | *Order in Council* |
-> | Sections 6 to 10; sections 62 to 65; section 67(1), but only for the purpose of giving effect to subparts 4 and 5 of Part 10 of Schedule 1 of the Education and Training Act 2020; section 70; section 77, but only for the purpose of giving effect to the item in Part 2 of Schedule 2 relating to the Education (Hostels) Regulations 2005, other than the item referred to in section 2(2)﻿(d)﻿(ii). |  | 1 September 2026 |  | Clause 2 of the Education and Training (System Reform) Amendment Act 2026 Commencement Order 2026 |
-> | *This note is not part of the Act.* |  |  |  |  |
-
 - **(3)** If the provisions referred to in subsection (2)﻿(a) or (b) have not come into force by 1 November 2026, they come into force then.
 
 - **(4)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
