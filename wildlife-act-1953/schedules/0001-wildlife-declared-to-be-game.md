@@ -14,7 +14,7 @@
 |  | Grey partridge (*Perdix perdix*): except on Chatham Islands |
 |  | Red-legged partridge *(Alectoris rufa rufa),* except—aon Chatham Islands; andbwithin the areas (commonly known as upland game preserves) specified in Part 2 of Schedule 3 |
 | Pheasant: |  |
-|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant, except—aon Chatham Islands; and bwithin the areas (commonly known as upland game preserves) specified in Part 2 of Schedule 3 |
+|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant, except—aon Chatham Islands; andbwithin the areas (commonly known as upland game preserves) specified in Part 2 of Schedule 3 |
 | Pukeko (*Porphyrio melanotus*): except on Chatham Islands |  |
 | Quail: |  |
 |  | Bobwhite quail (*Colinus virginianus*): except on Chatham Islands |

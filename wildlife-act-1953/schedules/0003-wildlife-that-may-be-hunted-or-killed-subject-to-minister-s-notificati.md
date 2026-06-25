@@ -20,7 +20,7 @@
 |  | Grey partridge (*Perdix perdix*): on Chatham Islands only |
 |  | Red-legged partridge *(Alectoris rufa rufa)*—aon Chatham Islands; andbwithin the areas (commonly known as upland game preserves) specified in Part 2 of this schedule |
 | Pheasant: |  |
-|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant—aon Chatham Islands; and bwithin the areas (commonly known as upland game preserves) specified in Part 2 of this schedule |
+|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant—aon Chatham Islands; andbwithin the areas (commonly known as upland game preserves) specified in Part 2 of this schedule |
 | Pukeko (*Porphyrio melanotus*): on Chatham Islands only |  |
 | Quail— |  |
 |  | Bobwhite quail (*Colinus virginianus*): on Chatham Islands only |
@@ -60,6 +60,8 @@
 ### Hawke’s Bay Fish and Game Region
 
 - **(e)** Whanawhana (Hawke’s Bay): 758 ha, more or less, being Lots 2 and 3 DP 24970:
+
+- **(ea)** Te Konini (Hawke’s Bay): 286 ha, more or less, being Lot 1 DP 1246, Lots 1 and 2 DP 1265, Lots 2 and 3 DP 12520, and Lot 1 DP 24648 Hawke’s Bay Land District:
 
 - **(f)** Tuna Nui Station (Hawke’s Bay): 927 ha, more or less, being Lot 1 DP 11019, Lots 5 and 8 DP 24213, Pt Lot 1 DP 7979, Lot 2 DP 350254, Lots 1 and 2 DP 460372, Lots 2–4 DP 24212, Lot 2 DP 307838, and Lot 1 DP 365103:
 
@@ -107,6 +109,8 @@
 > Schedule 3 Part 2 paragraph (aaa) heading: inserted, on 3 May 2025, by clause 5(1) of the Wildlife Order 2025 (SL 2025/22).
 
 > Schedule 3 Part 2 paragraph (aaa): inserted, on 3 May 2025, by clause 5(1) of the Wildlife Order 2025 (SL 2025/22).
+
+> Schedule 3 Part 2 paragraph (ea): inserted, on 25 June 2026, by clause 4 of the Wildlife Order 2026 (SL 2026/148).
 
 > Schedule 3 Part 2 paragraph (ha): inserted, on 6 May 2022, by clause 5(1) of the Wildlife Order 2022 (SL 2022/122).
 
