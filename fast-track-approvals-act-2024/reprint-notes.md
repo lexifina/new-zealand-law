@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Fast-track Approvals (Buller Plateaux Continuation and Other Projects) Order 2026
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
 
 Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026
