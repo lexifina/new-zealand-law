@@ -59,11 +59,7 @@ Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matt
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
-
 Education and Training Act 2020 (2020 No 38): section 668
-
-Land Transport (Rail) Legislation Act 2020 (2020 No 33): section 16
 
 Racing Industry Act 2020 (2020 No 28): section 129
 
@@ -119,8 +115,6 @@ Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):
 Part 4
 
-Road User Charges Act 2012 (2012 No 1): section 94
-
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 234–244
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 4–24, 189
@@ -139,8 +133,6 @@ Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 
 Tariff Amendment Act 2009 (2009 No 62): section 9(6)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 704–712
-
-Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)﻿(a)
 

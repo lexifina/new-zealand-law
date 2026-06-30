@@ -266,7 +266,7 @@
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)
 - [Section 88: Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body](sections/0088-valuation-non-profit-body-making-certain-supplies-deregistering-or-acq.md)
 - [Section 89: COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](sections/0089-covid-19-related-payments-made-before-commencement-of-goods-and-servic.md) *(repealed)*
-- [Section 90: Transitional regulation-making power: legislative charges](sections/0090-transitional-regulation-making-power-legislative-charges.md)
+- [Section 90: Transitional regulation-making power: legislative charges](sections/0090-transitional-regulation-making-power-legislative-charges.md) *(repealed)*
 - [Section 91: Certain private goods removed from tax base before 1 April 2025](sections/0091-certain-private-goods-removed-from-tax-base-before-1-april-2025.md)
 - [Section 92: Unincorporated bodies electing to become flow-through joint ventures](sections/0092-unincorporated-bodies-electing-to-become-flow-through-joint-ventures.md)
 - [Section 93: Joint ventures applying flow-through treatment before 1 April 2026](sections/0093-joint-ventures-applying-flow-through-treatment-before-1-april-2026.md)

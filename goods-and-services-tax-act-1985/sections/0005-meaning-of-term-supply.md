@@ -38,28 +38,17 @@
 
 - **(6)** For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the Public Finance Act 1989, any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
-- **(6AA)** For the purposes of this Act, a levy that is paid under the Climate Change Response Act 2002 is treated as if it were consideration for a supply of services in furtherance of a taxable activity carried on by—
+- **(6AA)**
 
-  - **(a)** the New Zealand Transport Agency, if the levy is paid under section 228 of that Act; or
+- **(6AAB)**
 
-  - **(b)** the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011, if the levy is recovered under section 230 of that Act.
+- **(6A)**
 
-- **(6AAB)** For the purposes of this Act, a fee or charge paid to a person pursuant to regulations made under section 167(1)﻿(j) of the Land Transport Act 1998 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity carried on by the person.
+- **(6AB)**
 
-- **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 243(1)﻿(b)﻿(i) of the Land Transport Act 1998 and any licence fees paid pursuant to section 244(2) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+- **(6AC)**
 
-- **(6AB)** For the purposes of this Act, a levy that is paid to Fire and Emergency New Zealand under subpart 2 of Part 3 of the Fire and Emergency New Zealand Act 2017 and is not a shortfall penalty (within the meaning of that Act) or interest payable under that Act is treated as being consideration for a supply of services to the levy payer or policyholder in the course or furtherance of a taxable activity carried on by Fire and Emergency New Zealand.
-
-- **(6AC)** For the purposes of this Act, a levy that is paid under the Waste Minimisation Act 2008 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity.
-  For the purposes of this subsection, the payment of the levy includes, and is for, the following transactions:
-
-  - **(a)** a payment made by a waste disposal facility user to a waste disposal facility operator; and
-
-  - **(b)** a payment made by a waste disposal facility operator to the Secretary for the Ministry for the Environment; and
-
-  - **(c)** a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in section 30 of the Waste Minimisation Act 2008.
-
-- **(6B)** For the purposes of this Act, any amount of road user charges paid pursuant to the Road User Charges Act 2012 is deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+- **(6B)**
 
 - **(6BB)**
 
@@ -141,7 +130,7 @@
 
 - **(7E)**
 
-- **(7F)** For the purposes of this Act, when a person is liable to pay a levy set under section 40 of the Infrastructure Funding and Financing Act 2020 by a responsible SPV, as defined in section 7 of that Act, the levy is treated as being consideration for a supply of goods and services to the person by the responsible SPV.
+- **(7F)**
 
 - **(8A)** For the purposes of this Act, a levy or other amount paid to a unit title body corporate by a member of the body corporate, other than as reimbursement for a payment by the body corporate of an amount that would, if not charged to the body corporate, be payable by the member for an exempt supply to the member, is treated as being consideration received for services supplied by the body corporate to the member.
 
@@ -417,14 +406,12 @@
 - Section 5(5)﻿(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(5)﻿(b)﻿(i): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6AA): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 5(6AAB): inserted, on 1 July 2020, by section 16(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 5(6AB): amended (with effect on 1 July 2017), on 30 March 2022, by section 8(1) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 5(6AB): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 5(6B): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 5(6AA): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6AAB): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6A): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6AB): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6AC): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6B): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6BB): repealed, on 1 July 2025, by section 14 of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 5(6C): substituted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -455,7 +442,7 @@
 - Section 5(7C)﻿(c): inserted, on 27 August 2025, by section 29(6) (and see section 29(7) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7D): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
-- Section 5(7F): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 5(7F): repealed, on 30 June 2026, by section 124(1) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(8A): inserted (with effect on 1 October 1986), on 24 February 2016, by section 274(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(8A): amended, on 30 March 2022, by section 8(3) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(8AB): inserted (with effect on 26 February 2015), on 24 February 2016, by section 274(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
