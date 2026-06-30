@@ -14,7 +14,7 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
 
   - **(ii)** having carried out or caused to be carried out any sanitary plumbing, gasfitting, or drainlaying work; or
 
-- **(c)** to have failed to have complied with a term or condition of the person’s registration or licence; or
+- **(c)** to have failed to have complied with a term or condition of the person’s registration, licence, or endorsement; or
 
 - **(d)** to have done sanitary plumbing, gasfitting, or drainlaying work that, under the terms of any restriction or limitation that applies to the work that the person may do, the person is not authorised to do; or
 
@@ -26,6 +26,8 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
 
 - **(f)** to have failed to provide any return required under any enactment relating to sanitary plumbing, gasfitting, or drainlaying work or to have provided a false or misleading return; or
 
+- **(fa)** to have failed to have complied with section 87AF (relating to certificates of compliance); or
+
 - **(fa)** to have failed to provide, without good reason, in respect of the prescribed sanitary plumbing or drainlaying that they have carried out or supervised, a record of work in the prescribed form (if any) on the completion of that work to the owner of the dwelling, in accordance with section 27A; or
 
 - **(g)** to have employed, directed, or permitted any unauthorised person to do any sanitary plumbing, gasfitting, or drainlaying work; or
@@ -36,4 +38,6 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
 
 ## History
 
+- Section 89(c): amended, on 30 June 2026, by section 32(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 89(fa): inserted, on 25 October 2025, by section 44 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 89(fa): inserted, on 30 June 2026, by section 32(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).

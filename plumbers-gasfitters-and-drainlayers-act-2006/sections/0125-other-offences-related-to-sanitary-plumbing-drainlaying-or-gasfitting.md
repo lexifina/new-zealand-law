@@ -20,7 +20,7 @@
 
   - **(d)** intentionally hinders or obstructs any authorised person in the exercise of any powers conferred by or under section 69 or 93 or any regulations in relation to any gasfitting.
 
-- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under Part 1 or any certificate of registration or licence issued under Part 2, fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued or endorsement granted under Part 1 or any certificate of registration or licence issued under Part 2, fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
 
 - **(4)** A charging document must not be filed under subsection (1)﻿(b) or (2)﻿(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
 
@@ -29,5 +29,6 @@
 - Section 125 heading: replaced, on 6 December 2023, by section 49 of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 125(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 125(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 125(3): amended, on 30 June 2026, by section 37 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 125(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 125(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

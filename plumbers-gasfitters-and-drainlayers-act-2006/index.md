@@ -71,6 +71,12 @@
 
 #### Subpart 1: Plumber, gasfitter, and drainlayer registration and licensing
 
+> Heading: inserted, on 30 June 2026, by section 17 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+> Heading: inserted, on 30 June 2026, by section 17 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+> Heading: inserted, on 30 June 2026, by section 18 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
 
 *Classes of registration*
 
@@ -108,6 +114,20 @@
 - [Section 50: Applications for renewal of practising licence](sections/0050-applications-for-renewal-of-practising-licence.md)
 - [Section 51: Renewal of practising licence](sections/0051-renewal-of-practising-licence.md)
 
+*Obtaining endorsement for self-certification*
+
+- [Section 51A: Requirements for self-certification endorsement](sections/0051a-requirements-for-self-certification-endorsement.md)
+- [Section 51B: Applications for self-certification endorsement](sections/0051b-applications-for-self-certification-endorsement.md)
+- [Section 51C: Board to consider application](sections/0051c-board-to-consider-application.md)
+- [Section 51D: Board may endorse practising licence or decline application](sections/0051d-board-may-endorse-practising-licence-or-decline-application.md)
+- [Section 51E: Endorsement subject to terms and conditions](sections/0051e-endorsement-subject-to-terms-and-conditions.md)
+
+*Duration and renewal of self-certification endorsement*
+
+- [Section 51F: Duration of self-certification endorsement](sections/0051f-duration-of-self-certification-endorsement.md)
+- [Section 51G: Applications for renewal of self-certification endorsement](sections/0051g-applications-for-renewal-of-self-certification-endorsement.md)
+- [Section 51H: Renewal of self-certification endorsement](sections/0051h-renewal-of-self-certification-endorsement.md)
+
 *Exemptions from registration and licensing requirements and conditions*
 
 - [Section 52: Board may grant exemptions from registration and licence requirements and conditions](sections/0052-board-may-grant-exemptions-from-registration-and-licence-requirements.md)
@@ -119,11 +139,15 @@
 - [Section 55: Competence programmes](sections/0055-competence-programmes.md)
 - [Section 56: Unsatisfactory results of competence programme](sections/0056-unsatisfactory-results-of-competence-programme.md)
 
+*Audit of self-certification endorsed plumbers and drainlayers*
+
+- [Section 56A: Board may audit self-certification endorsed plumbers and drainlayers](sections/0056a-board-may-audit-self-certification-endorsed-plumbers-and-drainlayers.md)
+
 *Cancellation and suspension*
 
 - [Section 57: Cancellation and suspension generally](sections/0057-cancellation-and-suspension-generally.md)
 - [Section 58: Effect of suspension](sections/0058-effect-of-suspension.md)
-- [Section 59: Board may cancel registration or licence if obtained wrongfully](sections/0059-board-may-cancel-registration-or-licence-if-obtained-wrongfully.md)
+- [Section 59: Board may cancel registration, licence, or endorsement if obtained wrongfully](sections/0059-board-may-cancel-registration-licence-or-endorsement-if-obtained-wrong.md)
 - [Section 60: Cancellation or suspension of overseas qualification, certificate, registration, or licence](sections/0060-cancellation-or-suspension-of-overseas-qualification-certificate-regis.md)
 
 *Miscellaneous provision*
@@ -152,7 +176,7 @@
 - [Section 76: Duty to notify change of address](sections/0076-duty-to-notify-change-of-address.md)
 - [Section 77: Duty to notify change of name](sections/0077-duty-to-notify-change-of-name.md)
 - [Section 78: Revision of register](sections/0078-revision-of-register.md)
-- [Section 79: Restoration of registration or licence](sections/0079-restoration-of-registration-or-licence.md)
+- [Section 79: Restoration of registration, licence, or endorsement](sections/0079-restoration-of-registration-licence-or-endorsement.md)
 - [Section 80: Board may direct Registrar to record cancellation, suspension, or order](sections/0080-board-may-direct-registrar-to-record-cancellation-suspension-or-order.md)
 - [Section 81: Alterations to register](sections/0081-alterations-to-register.md)
 - [Section 82: Register to be public](sections/0082-register-to-be-public.md)
@@ -164,14 +188,38 @@
 
 ### Part 2AA: Self-certification of self-certifiable plumbing and drainlaying
 
-> Part 2AA heading: inserted, on 3 June 2026, pursuant to section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+> Part 2AA: inserted, on 30 June 2026, by section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
-> Heading: inserted, on 3 June 2026, pursuant to section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+> Heading: inserted, on 30 June 2026, by section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
+> Heading: inserted, on 30 June 2026, by section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+> Heading: inserted, on 30 June 2026, by section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+> Heading: inserted, on 30 June 2026, by section 19 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+- [Section 87AA: Purpose of this Part](sections/0087aa-purpose-of-this-part.md)
+- [Section 87AB: Interpretation of this Part](sections/0087ab-interpretation-of-this-part.md)
+- [Section 87AC: Self-certification endorsement required](sections/0087ac-self-certification-endorsement-required.md)
+
+*Issuing of certificate of compliance*
+
+- [Section 87AD: Issuing of certificate of compliance](sections/0087ad-issuing-of-certificate-of-compliance.md)
+- [Section 87AE: Content of certificate of compliance](sections/0087ae-content-of-certificate-of-compliance.md)
+- [Section 87AF: Provision of certificate of compliance](sections/0087af-provision-of-certificate-of-compliance.md)
+
+*Public register of information relating to certificates of compliance*
+
+- [Section 87AG: Board to establish public register](sections/0087ag-board-to-establish-public-register.md)
+- [Section 87AH: Application of certain sections about register of plumbers, gasfitters, and drainlayers](sections/0087ah-application-of-certain-sections-about-register-of-plumbers-gasfitters.md)
 
 *Implementation and monitoring*
 
 - [Section 87AI: Chief executive to implement and monitor endorsements](sections/0087ai-chief-executive-to-implement-and-monitor-endorsements.md)
+
+*Audit of certificate of compliance*
+
+- [Section 87AJ: Board may audit certificates of compliance](sections/0087aj-board-may-audit-certificates-of-compliance.md)
 
 ### Part 2A: Self-contained motor vehicles
 
@@ -340,7 +388,7 @@
 #### Subpart 2: Offences
 
 - [Section 121: False declarations and representations](sections/0121-false-declarations-and-representations.md)
-- [Section 122: Unlicensed or unregistered person must not claim to be licensed or registered](sections/0122-unlicensed-or-unregistered-person-must-not-claim-to-be-licensed-or-reg.md)
+- [Section 122: Unlicensed, unregistered, or unendorsed person must not claim to be licensed, registered, or endorsed](sections/0122-unlicensed-unregistered-or-unendorsed-person-must-not-claim-to-be-lice.md)
 - [Section 123: Offences to engage in work in breach of sections 8 to 10 and to employ person to do work in breach of those sections](sections/0123-offences-to-engage-in-work-in-breach-of-sections-8-to-10-and-to-employ.md)
 - [Section 124: Offence to fail to comply with condition of employer licence](sections/0124-offence-to-fail-to-comply-with-condition-of-employer-licence.md)
 - [Section 125: Other offences related to sanitary plumbing, drainlaying, or gasfitting](sections/0125-other-offences-related-to-sanitary-plumbing-drainlaying-or-gasfitting.md)

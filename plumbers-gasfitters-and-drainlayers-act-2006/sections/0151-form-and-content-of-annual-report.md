@@ -16,13 +16,23 @@
 
     - **(vi)** the number of persons who were registered or issued with a licence under Part 2 during the period:
 
-    - **(vii)** the number of persons whose registration or licence was cancelled or suspended under this Act during the period:
+    - **(via)** the number of persons who hold an endorsement as at the end of the period:
+
+    - **(vib)** the number of persons who applied for endorsement under Part 2 during the period:
+
+    - **(vic)** the number of persons who were granted an endorsement under Part 2 during that period:
+
+    - **(vii)** the number of persons whose registration, licence, or endorsement was cancelled or suspended under this Act during the period:
+
+    - **(viia)** the number of certificates of compliance lodged with the Board under section 87AF during that period:
+
+    - **(viib)** the number of and outcome of audits conducted under sections 56A and 87AJ during that period:
 
     - **(viii)** the number and type of complaints made under Part 3 during the period:
 
     - **(ix)** the number of persons against whom the Board made an order under Part 3 during the period:
 
-    - **(x)** the amount of the fees payable in relation to registration or the issue of licences under this Act during the period:
+    - **(x)** the amount of the fees payable in relation to registration, the issuing of licences, or the granting of endorsements under this Act during the period:
 
     - **(xi)** the number of persons who applied for entry for any examination prescribed by the Board and the number of persons sitting the examination who achieved a passing grade during the period:
 
@@ -41,3 +51,13 @@
   - **(d)** the Auditor-General’s report under section 159.
 
 - **(2)** An annual report must be in writing, dated, and signed on behalf of the Board by 2 members.
+
+## History
+
+- Section 151(1)﻿(a)﻿(via): inserted, on 30 June 2026, by section 43(a) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)﻿(a)﻿(vib): inserted, on 30 June 2026, by section 43(a) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)﻿(a)﻿(vic): inserted, on 30 June 2026, by section 43(a) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)﻿(a)﻿(vii): amended, on 30 June 2026, by section 43(b) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)﻿(a)﻿(viia): inserted, on 30 June 2026, by section 43(c) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)﻿(a)﻿(viib): inserted, on 30 June 2026, by section 43(c) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)﻿(a)﻿(x): amended, on 30 June 2026, by section 43(d) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).

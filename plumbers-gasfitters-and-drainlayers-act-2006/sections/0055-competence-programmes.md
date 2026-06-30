@@ -2,19 +2,19 @@
 
 - **(1)** For the purpose of examining or improving the competence of persons who do, or assist in doing, sanitary plumbing, gasfitting, or drainlaying work, the Board may set or recognise competence programmes in respect of persons who—
 
-  - **(a)** apply for practising licences or provisional licences; or
+  - **(a)** apply for practising licences, provisional licences, or endorsements; or
 
-  - **(b)** hold practising licences or provisional licences; or
+  - **(b)** hold practising licences, provisional licences, or endorsements; or
 
-  - **(c)** apply for renewals of practising licences or provisional licences.
+  - **(c)** apply for renewals of practising licences, provisional licences, or endorsements.
 
 - **(2)** Any competence programme may be made to apply generally in respect of all of those persons, or in respect of a specified person, or in respect of any specified class of those persons.
 
 - **(3)** However, a registered person may be required by the Board to complete a competence programme only if 1 or more of the following applies:
 
-  - **(a)** the registration of the person or the practising licence held by the person is subject to a condition imposed by a notice published under section 30 that requires the person to complete a competence programme; or
+  - **(a)** the registration of the person or the practising licence or endorsement held by the person is subject to a condition imposed by a notice published under section 30 that requires the person to complete a competence programme; or
 
-  - **(b)** the person is required to complete a competence programme in accordance with an applicable minimum standard for registration; or
+  - **(b)** the person is required to complete a competence programme in accordance with an applicable minimum standard for registration or endorsement; or
 
   - **(c)** the person is required to complete a competence programme in accordance with a requirement imposed by a notice published under section 30(1)﻿(e); or
 
@@ -44,4 +44,9 @@
 
 ## History
 
+- Section 55(1)﻿(a): amended, on 30 June 2026, by section 22(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(1)﻿(b): amended, on 30 June 2026, by section 22(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(1)﻿(c): amended, on 30 June 2026, by section 22(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(3)﻿(a): amended, on 30 June 2026, by section 22(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(3)﻿(b): amended, on 30 June 2026, by section 22(3) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 55(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

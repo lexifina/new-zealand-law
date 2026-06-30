@@ -12,8 +12,12 @@
 
   - **(a)** that the registered person undertake a competence programme:
 
-  - **(b)** that 1 or more conditions be placed on the registered person’s practising licence.
+  - **(b)** that 1 or more conditions be placed on the registered person’s practising licence or endorsement.
 
 - **(4)** The Registrar must ensure that, within 5 working days of the making of an order under subsection (3), a copy of the order is given to the person concerned.
 
 - **(5)** An order made under subsection (3) takes effect from the day on which a copy of the order is given to the person concerned or from any date that is specified in the order, whichever is the later.
+
+## History
+
+- Section 54(3)﻿(b): amended, on 30 June 2026, by section 21 of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).

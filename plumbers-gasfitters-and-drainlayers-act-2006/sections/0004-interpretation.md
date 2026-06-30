@@ -48,6 +48,8 @@ In this Act, unless the context otherwise requires,—
 
 **employer licence** means an employer licence issued under section 62
 
+**endorsement** means an endorsement that a person is a self-certification endorsed plumber or drainlayer under section 51D
+
 **fittings**, when that word is used in connection with gas, has the same meaning as in section 2(1) of the Gas Act 1992
 
 **fixing** includes installing, connecting, repairing, and altering; and **unfixing** includes removing and disconnecting
@@ -116,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 **provisional licence** means a provisional licence issued under section 38
 
-**register** means the register kept under subpart 3 of Part 2 or, as the context requires, the register kept under subpart 3 of Part 2A
+**register** means the register kept under subpart 3 of Part 2 or, as the context requires, the register kept under Part 2AA or subpart 3 of Part 2A
 
 **registered person** means a person who, for the time being,—
 
@@ -141,6 +143,12 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes a bath, a shower, a sink, a basin, a toilet pan, a bidet, a urinal, and a laundry tub
 
 **sanitary plumbing** has the meaning set out in section 6
+
+**self-certifiable drainlaying** has the meaning given in regulations made under section 172
+
+**self-certifiable plumbing** has the meaning given in regulations made under section 172
+
+**self-certification endorsed plumber or drainlayer** means a person endorsed as a self-certification endorsed plumber or drainlayer under section 51D
 
 **self-containment certification authority** means a person appointed as a self-containment certification authority under section 87C
 
@@ -172,12 +180,17 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *endorsement*: inserted, on 30 June 2026, by section 15(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 4 *Minister*: replaced, on 6 December 2023, by section 45(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *motor vehicle*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *non-consented small stand-alone dwelling*: inserted, on 25 October 2025, by section 40 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 *owner*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *prescribed sanitary plumbing or drainlaying*: inserted, on 25 October 2025, by section 40 of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 *register*: replaced, on 6 December 2023, by section 45(3) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 *register*: amended, on 30 June 2026, by section 15(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 4 *self-certifiable drainlaying*: inserted, on 30 June 2026, by section 15(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 4 *self-certifiable plumbing*: inserted, on 30 June 2026, by section 15(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 4 *self-certification endorsed plumber or drainlayer*: inserted, on 30 June 2026, by section 15(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 4 *self-containment certification authority*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 *serious harm* paragraph (d): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4 *vehicle*: inserted, on 6 December 2023, by section 45(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

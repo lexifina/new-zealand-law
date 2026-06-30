@@ -18,19 +18,23 @@ The functions of the Board are—
 
 - **(f)** to recognise appropriate overseas qualifications, certificates, registration, or licences for the purposes of registering persons and issuing licences under Part 2:
 
-- **(g)** to consider applications for registration and licences under Part 2, and to register persons and issue licences in proper cases:
+- **(g)** to consider applications for registration, licences, and endorsements under Part 2, and to register persons, issue licences, and grant endorsements in proper cases:
 
 - **(h)** to establish criteria for granting, and to grant, exemptions from registration and licensing requirements to persons and classes of persons:
 
 - **(i)** to authorise persons to do certain things in accordance with Part 1 and to issue limited certificates in proper cases under that Part:
 
-- **(j)** to renew licences for subsequent terms in proper cases:
+- **(j)** to renew licences and endorsements for subsequent terms in proper cases:
 
 - **(k)** to promote, monitor, and review—
 
-  - **(i)** the ongoing competency and safe work practices of registered persons, provisional licence holders, and employer licence holders; and
+  - **(i)** the ongoing competency and safe work practices of registered persons, provisional licence holders, employer licence holders, and persons holding endorsements; and
 
   - **(ii)** the ongoing competency and performance of certification authorities:
+
+- **(ka)** to audit self-certification endorsed plumbers and drainlayers under section 56A:
+
+- **(kb)** to audit certificates of compliance issued under Part 2AA:
 
 - **(l)** to make arrangements for the examination of persons practising or intending to practise the sanitary plumbing or gasfitting or drainlaying trades:
 
@@ -62,8 +66,14 @@ The functions of the Board are—
 
 - Section 137(d): amended, on 3 June 2026, by section 39(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 137(da): inserted, on 3 June 2026, by section 39(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
-- Section 137(db): inserted, on 3 June 2026, by section 39(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2023 No 24).
+- Section 137(db): inserted, on 3 June 2026, by section 39(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(g): amended, on 30 June 2026, by section 39(3)﻿(a) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(g): amended, on 30 June 2026, by section 39(3)﻿(b) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(j): amended, on 30 June 2026, by section 39(4) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 137(k): replaced, on 6 December 2023, by section 51(1) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 137(k)﻿(i): amended, on 30 June 2026, by section 39(5) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(ka): inserted, on 30 June 2026, by section 39(6) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(kb): inserted, on 30 June 2026, by section 39(6) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 137(na): inserted, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 137(o): replaced, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 137(oa): inserted, on 6 December 2023, by section 51(2) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).

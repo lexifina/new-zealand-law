@@ -18,15 +18,19 @@
 
     - **(v)** the expiry date of each practising licence held by the person; and
 
+    - **(va)** whether the person holds an endorsement; and
+
+    - **(vb)** the expiry date of any endorsement; and
+
     - **(vi)** a statement of the limitations subject to which the person is registered or a practising licence has been issued (if any); and
 
-    - **(vii)** any conditions placed on the registration or practising licence of the person; and
+    - **(vii)** any conditions placed on the registration, practising licence, or endorsement of the person; and
 
     - **(viii)** any action taken under section 42 of the former Act (as in force immediately before the commencement of this section) or section 106 on a disciplinary matter in respect of the person in the last 3 years; and
 
     - **(ix)** any current suspension, the ground under this Act for the suspension, its period, and any conditions for its termination; and
 
-  - **(d)** information about any cancellation of the registration of the person or of any licence held by the person under this Act or the former Act, including the ground for the cancellation.
+  - **(d)** information about any cancellation of the registration of the person or of any licence held by the person under this Act or the former Act, or endorsement held by the person under this Act, including the ground for the cancellation.
 
 - **(2)** The register must contain all of the following information, to the extent that the information is relevant, for each provisional licence holder and each employer licence holder:
 
@@ -69,3 +73,10 @@
 - **(4)** The register may contain any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 
 - **(5)** For the purposes of this section, **disciplinary matter** means an inquiry into, or complaint about, the conduct of a person, or a decision on that inquiry or complaint.
+
+## History
+
+- Section 74(1)﻿(c)﻿(va): inserted, on 30 June 2026, by section 28(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 74(1)﻿(c)﻿(vb): inserted, on 30 June 2026, by section 28(1) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 74(1)﻿(c)﻿(vii): amended, on 30 June 2026, by section 28(2) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 74(1)﻿(d): amended, on 30 June 2026, by section 28(3) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
