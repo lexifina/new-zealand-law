@@ -1,5 +1,7 @@
 # Section 115: Information to be provided relating to consumption charges
 
-- **(1)** An offshore betting operator who is required to pay consumption charges must provide the prescribed information to the designated authority for the purpose of enabling the authority to monitor the amounts due as consumption charges.
+*[repealed]*
 
-- **(2)** The information must be provided in the prescribed manner.
+## History
+
+- Section 115: repealed, on 30 June 2026, by section 17 of the Racing Industry Amendment Act 2025 (2025 No 32).

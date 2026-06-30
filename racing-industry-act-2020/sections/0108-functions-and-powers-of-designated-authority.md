@@ -6,12 +6,11 @@
 
   - **(b)** applying the money received from those penalties in accordance with this subpart.
 
-- **(2)** The function of the designated authority in relation to the scheme for consumption charges is to implement the scheme, including by—
+- **(2)**
 
-  - **(a)** collecting the charges; and
+- **(2)** The designated authority has the powers specified in, or prescribed under, this subpart.
 
-  - **(b)** issuing penalty notices in respect of a failure to pay the charges or to comply with the other requirements of the scheme; and
+## History
 
-  - **(c)** applying the money received from those charges and penalties in accordance with this subpart.
-
-- **(3)** The designated authority has the powers specified in, or prescribed under, this subpart.
+- Section 108(2): repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 108(2) subsection number: replaced, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).

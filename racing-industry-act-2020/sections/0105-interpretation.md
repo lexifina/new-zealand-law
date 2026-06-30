@@ -10,8 +10,6 @@ In this subpart, unless the context otherwise requires,—
 
 **betting operations** means racing betting or sports betting conducted by an offshore betting operator
 
-**consumption charges** means charges payable by an offshore betting operator under section 113
-
 **designated authority** means the Department or, if the Department has delegated its functions or powers to another entity under section 109, then, in relation to those functions or powers, that delegate
 
 **New Zealand racing and sporting information** means information relating to any New Zealand racing event or New Zealand sporting event on which betting may occur
@@ -20,7 +18,7 @@ In this subpart, unless the context otherwise requires,—
 
 **New Zealand sporting event** means an event declared to be a New Zealand sporting event under section 106
 
-**offshore betting charges** or **charges** means betting information use charges or consumption charges
+**offshore betting charges** or **charges** means betting information use charges
 
 **offshore betting operator** means a person that is located outside New Zealand and that—
 
@@ -32,6 +30,10 @@ In this subpart, unless the context otherwise requires,—
 
 **relevant nominee** means a person nominated by the relevant racing code, relevant New Zealand national sporting organisation, or Sport and Recreation New Zealand (as the case may be) for the purposes of a betting information use agreement
 
-**scheme for betting information use charges** means the scheme described in section 103(2)﻿(a)
+**scheme for betting information use charges** means the scheme described in section 103(2)﻿(a).
 
-**scheme for consumption charges** means the scheme described in section 103(2)﻿(b).
+## History
+
+- Section 105 *consumption charges*: repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 105 *offshore betting charges* or *charges*: amended, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 105 *scheme for consumption charges*: repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).

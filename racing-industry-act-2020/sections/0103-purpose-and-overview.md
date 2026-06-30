@@ -9,16 +9,16 @@
 
     - **(i)** obtain permission from the relevant racing code, the relevant New Zealand national sporting organisation, or Sport and Recreation New Zealand (or a relevant nominee) before using New Zealand racing and sporting information for taking bets on racing events and sporting events taking place in New Zealand; and
 
-    - **(ii)** enter into an agreement that sets out the terms and conditions on which that permission is granted, including the offshore betting operator’s agreement to pay charges for using the information in the operator’s betting operations:
+    - **(ii)** enter into an agreement that sets out the terms and conditions on which that permission is granted, including the offshore betting operator’s agreement to pay betting information use charges for using the information in the operator’s betting operations; and
 
-  - **(b)** establishes a scheme for consumption charges that requires offshore betting operators to pay charges to the designated authority in respect of bets that they take on racing events and sporting events from persons resident in New Zealand, whether those events are held in or outside New Zealand:
-
-  - **(c)** provides for the designated authority (or its delegate) to—
+  - **(b)** provides for the designated authority (or its delegate) to—
 
     - **(i)** enforce the scheme for betting information use charges; and
 
-    - **(ii)** administer the scheme for consumption charges, including by collecting the charges; and
-
-    - **(iii)** apply the money received by the designated authority to purposes relating to racing and sports in New Zealand.
+    - **(ii)** apply the money received by the designated authority to purposes relating to racing and sports in New Zealand.
 
 - **(3)** Subsection (2) is only a guide to the general scheme and effect of this subpart.
+
+## History
+
+- Section 103(2): replaced, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).

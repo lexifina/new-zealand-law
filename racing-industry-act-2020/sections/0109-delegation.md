@@ -1,6 +1,6 @@
 # Section 109: Delegation
 
-- **(1)** The chief executive of the Department may delegate in writing any 1 or more of the Department’s functions or powers as the designated authority under this subpart to—
+- **(1)** The chief executive of the Department may, in writing, delegate any 1 or more of the Department’s functions or powers as the designated authority under this subpart to—
 
   - **(a)** TAB NZ:
 
@@ -22,7 +22,7 @@
 
   - **(a)** the power to delegate under this section:
 
-  - **(b)** the power to review a decision to issue a penalty notice under section 112(4)﻿(b) or 116(4)﻿(b).
+  - **(b)** the power to review a decision to issue a penalty notice under section 112(4)﻿(b).
 
 - **(4)** A person or entity to whom any functions or powers have been delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred on the person or entity directly by this Act and not by delegation.
 
@@ -35,3 +35,8 @@
   - **(b)** is revocable at any time, by notice in writing:
 
   - **(c)** does not prevent the Department from performing the function or exercising the power.
+
+## History
+
+- Section 109(1): amended, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 109(3)﻿(b): amended, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).

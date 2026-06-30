@@ -6,21 +6,19 @@
 
   - **(a)** prescribing information that an offshore betting operator must provide under section 111(b), (c), (d), or (e), the manner in which that information is to be provided (including how the information must be presented, calculated, or prepared), and when the information must be provided:
 
-### Consumption charges
+  - **(b)**
 
-  - **(b)** prescribing, for the purposes of section 114(1)﻿(a), the percentage of an offshore betting operator’s gross betting revenue to be used as the basis on which consumption charges may be set:
-
-  - **(c)** prescribing the financial or other relevant information that an offshore betting operator must provide to the designated authority under section 115, the manner in which that information is to be provided (including how the information must be presented, calculated, or prepared), and when the information must be provided:
+  - **(c)**
 
 ### Penalties
 
   - **(d)** adjusting either or both of the multiplier figures set out in section 112(2)﻿(a) and (6):
 
-  - **(e)** specifying penalty amounts or the method by which penalty amounts must be calculated for the purposes of section 116(3):
+  - **(e)**
 
 ### Penalty notices
 
-  - **(f)** prescribing the form of penalty notices for the purposes of section 112(5) and 116(5) and the manner in which penalty notices must be issued:
+  - **(f)** prescribing the form of penalty notices for the purposes of section 112(5) and the manner in which penalty notices must be issued:
 
 ### Application of money from offshore betting charges
 
@@ -44,4 +42,9 @@
 
 ## History
 
+- Section 123(1)﻿(b) heading: repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)﻿(b): repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)﻿(c): repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)﻿(e): repealed, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)﻿(f): amended, on 30 June 2026, by section 19 of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 123(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -245,6 +245,8 @@
 
 #### Subpart 1: Offshore betting charges
 
+> Heading: repealed, on 30 June 2026, by section 17 of the Racing Industry Amendment Act 2025 (2025 No 32).
+
 
 *Preliminary*
 
@@ -255,7 +257,7 @@
 
 *Designated authority*
 
-- [Section 107: Designated authority for each scheme](sections/0107-designated-authority-for-each-scheme.md)
+- [Section 107: Designated authority](sections/0107-designated-authority.md)
 - [Section 108: Functions and powers of designated authority](sections/0108-functions-and-powers-of-designated-authority.md)
 - [Section 109: Delegation](sections/0109-delegation.md)
 
@@ -267,15 +269,15 @@
 
 *Consumption charges*
 
-- [Section 113: Requirement to pay consumption charges](sections/0113-requirement-to-pay-consumption-charges.md)
-- [Section 114: Minister must set rates of consumption charges](sections/0114-minister-must-set-rates-of-consumption-charges.md)
-- [Section 115: Information to be provided relating to consumption charges](sections/0115-information-to-be-provided-relating-to-consumption-charges.md)
-- [Section 116: Penalties relating to consumption charges](sections/0116-penalties-relating-to-consumption-charges.md)
-- [Section 117: Certain offshore betting operators not liable for consumption charges](sections/0117-certain-offshore-betting-operators-not-liable-for-consumption-charges.md)
+- [Section 113: Requirement to pay consumption charges](sections/0113-requirement-to-pay-consumption-charges.md) *(repealed)*
+- [Section 114: Minister must set rates of consumption charges](sections/0114-minister-must-set-rates-of-consumption-charges.md) *(repealed)*
+- [Section 115: Information to be provided relating to consumption charges](sections/0115-information-to-be-provided-relating-to-consumption-charges.md) *(repealed)*
+- [Section 116: Penalties relating to consumption charges](sections/0116-penalties-relating-to-consumption-charges.md) *(repealed)*
+- [Section 117: Certain offshore betting operators not liable for consumption charges](sections/0117-certain-offshore-betting-operators-not-liable-for-consumption-charges.md) *(repealed)*
 
 *General provisions*
 
-- [Section 118: Application of money received from consumption charges and penalties](sections/0118-application-of-money-received-from-consumption-charges-and-penalties.md)
+- [Section 118: Application of money received from penalties](sections/0118-application-of-money-received-from-penalties.md)
 - [Section 119: Maximum amount of penalties](sections/0119-maximum-amount-of-penalties.md)
 - [Section 120: Recovery of outstanding charges and penalties](sections/0120-recovery-of-outstanding-charges-and-penalties.md)
 - [Section 121: Obligation to pay penalty not suspended by review or legal proceedings](sections/0121-obligation-to-pay-penalty-not-suspended-by-review-or-legal-proceedings.md)
