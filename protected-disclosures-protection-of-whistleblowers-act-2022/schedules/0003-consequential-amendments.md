@@ -2,7 +2,7 @@
 
 *Made under s 40*
 
-### Employment Relations Act 2000 (2000 No 24)
+### Employment Relations Act 2000 (2000 No 24)
 
 In section 67B(3), replace (j) with (k).
 
@@ -24,7 +24,7 @@ In section 111, replace and *adverse conduct for prohibited health and safety re
 
 In section 111, replace and 110A with 110A, and 110B.
 
-### Human Rights Act 1993 (1993 No 82)
+### Human Rights Act 1993 (1993 No 82)
 
 Replace section 66 with:
 
@@ -51,13 +51,13 @@ Replace section 66 with:
 - **(3)** Any breach of section 22(1) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 is unlawful under this Act.
   The rest of this Act applies to that breach (so that, for example, section 68 of this Act applies to treat employee actions or omissions as done or omitted by their employer).
 
-### Intelligence and Security Act 2017 (2017 No 10)
+### Intelligence and Security Act 2017 (2017 No 10)
 
 After section 171(4), insert:
 
 - **(5)** The ability to complain under this section is in addition to the ability to make a protected disclosure under the Protected Disclosures (Protection of Whistleblowers) Act 2022.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In section 15(1) and (2), replace Protected Disclosures Act 2000 with Protected Disclosures (Protection of Whistleblowers) Act 2022.
 

@@ -18,7 +18,7 @@
 
   - **(b)** apply sections 13, 17, and 29 in a way that is consistent with this section (in relation to intelligence and security information).
 
-- **(5)** The Inspector-General of Intelligence and Security may disclose intelligence and security information disclosed or referred under this Act only in accordance with subpart 1 of Part 6 of the Intelligence and Security Act 2017.
+- **(5)** The Inspector-General of Intelligence and Security may disclose intelligence and security information disclosed or referred under this Act only in accordance with subpart 1 of Part 6 of the Intelligence and Security Act 2017.
 
 - **(6)** This section overrides section 17(5).
 

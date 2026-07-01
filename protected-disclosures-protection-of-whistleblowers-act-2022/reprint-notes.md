@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026
+
 Integrity Sport and Recreation Act 2023 (2023 No 48): section 59
 
 Inspector-General of Defence Act 2023 (2023 No 42): section 56
