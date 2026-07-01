@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
 ### Part 1: Parliamentary Commissioner for the Environment
@@ -42,17 +43,22 @@
 - [Section 26: Audit](sections/0026-audit.md)
 - [Section 27: Amending Official Information Act 1982](sections/0027-amending-official-information-act-1982.md) *(repealed)*
 
-### Part 2: Ministry for the Environment
+### Part 2: Secretary for the Environment
 
-- [Section 28: Ministry for the Environment](sections/0028-ministry-for-the-environment.md)
-- [Section 29: Secretary for the Environment](sections/0029-secretary-for-the-environment.md)
-- [Section 30: Other officers and employees of Ministry](sections/0030-other-officers-and-employees-of-ministry.md)
-- [Section 31: Functions of Ministry](sections/0031-functions-of-ministry.md)
+> Part 2 heading: replaced, on 1 July 2026, by section 7 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+- [Section 28: Ministry for the Environment](sections/0028-ministry-for-the-environment.md) *(repealed)*
+- [Section 29: Secretary for the Environment responsible to Minister](sections/0029-secretary-for-the-environment-responsible-to-minister.md)
+- [Section 30: Other officers and employees of Ministry](sections/0030-other-officers-and-employees-of-ministry.md) *(repealed)*
+- [Section 31: Functions of Secretary for the Environment](sections/0031-functions-of-secretary-for-the-environment.md)
 - [Section 32: Matters to which regard to be given](sections/0032-matters-to-which-regard-to-be-given.md)
 - [Section 33: Committees](sections/0033-committees.md)
+- [Section 34: Reporting](sections/0034-reporting.md)
 - [Section 34: Annual report](sections/0034-annual-report.md) *(repealed)*
 - [Section 35: Ombudsmen Act 1975 amended](sections/0035-ombudsmen-act-1975-amended.md)
 
 ### Schedules
 
-- [Schedule: Acts under which consents may be granted](schedules/schedule-acts-under-which-consents-may-be-granted.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Acts under which consents may be granted](schedules/0002-acts-under-which-consents-may-be-granted.md)
+- [Schedule 3: Other Acts that may confer functions on Secretary](schedules/0003-other-acts-that-may-confer-functions-on-secretary.md)

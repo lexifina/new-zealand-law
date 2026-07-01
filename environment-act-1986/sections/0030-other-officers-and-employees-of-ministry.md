@@ -1,7 +1,7 @@
 # Section 30: Other officers and employees of Ministry
 
-There shall from time to time be appointed, under the Public Service Act 2020, such other officers and employees of the Ministry as may be necessary for the efficient carrying out of the functions of the Ministry.
+*[repealed]*
 
 ## History
 
-- Section 30: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 30: repealed, on 1 July 2026, by section 10 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).

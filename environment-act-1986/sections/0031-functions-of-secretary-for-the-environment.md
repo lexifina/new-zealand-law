@@ -1,6 +1,6 @@
-# Section 31: Functions of Ministry
+# Section 31: Functions of Secretary for the Environment
 
-The Ministry shall have the following functions:
+The Secretary has the following functions:
 
 - **(a)** to advise the Minister on all aspects of environmental administration, including—
 
@@ -14,7 +14,7 @@ The Ministry shall have the following functions:
 
 - **(c)** to provide the Government, its agencies, and other public authorities with advice on—
 
-  - **(i)** the application, operation, and effectiveness of the Acts specified in the Schedule in relation to the achievement of the objectives of this Act:
+  - **(i)** the application, operation, and effectiveness of the Acts specified in Schedule 2 in relation to the achievement of the objectives of this Act:
 
   - **(ii)** procedures for the assessment and monitoring of environmental impacts:
 
@@ -30,9 +30,13 @@ The Ministry shall have the following functions:
 
 - **(f)** generally to provide advice on matters relating to the environment:
 
-- **(g)** to carry out any other functions that may be conferred on the Ministry by any enactment.
+- **(g)** to carry out any other functions that may be conferred on the Secretary by an Act listed in Schedule 3.
 
 ## History
 
+- Section 31 heading: replaced, on 1 July 2026, by section 11(1) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+- Section 31: amended, on 1 July 2026, by section 11(2) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 31(c)﻿(i): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 31(c)﻿(i): amended, on 1 July 2026, by section 11(3) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 31(g): added, on 1 August 2003, by section 53 of the Climate Change Response Act 2002 (2002 No 40).
+- Section 31(g): amended, on 1 July 2026, by section 11(4) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
