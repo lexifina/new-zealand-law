@@ -24,8 +24,6 @@ Ministry for Cities, Environment, Regions, and Transport
 
 Ministry for Culture and Heritage
 
-Ministry for the Environment
-
 Ministry for Pacific Peoples
 
 Ministry for Primary Industries
@@ -46,15 +44,11 @@ Ministry of Foreign Affairs and Trade
 
 Ministry of Health
 
-Ministry of Housing and Urban Development
-
 Ministry of Justice
 
 Ministry of Māori Development
 
 Ministry of Social Development
-
-Ministry of Transport
 
 New Zealand Customs Service
 
@@ -154,7 +148,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
-> Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
+> Schedule 1 Part 1 Ministry for the Environment: repealed, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 > Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 
@@ -204,7 +198,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Housing: repealed, on 1 November 2004, by clause 3(1) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
 
-> Schedule 1 Part 1 Ministry of Housing and Urban Development: inserted, on 1 August 2018, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018 (LI 2018/106).
+> Schedule 1 Part 1 Ministry of Housing and Urban Development: repealed, on 1 July 2026, by clause 4(2) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 
 > Schedule 1 Part 1 Ministry of Justice: inserted, on 1 October 1995, by section 5(2) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -223,6 +217,8 @@ Treasury
 > Schedule 1 Part 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
 > Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+
+> Schedule 1 Part 1 Ministry of Transport: repealed, on 1 July 2026, by clause 4(3) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 
 > Schedule 1 Part 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 
@@ -320,13 +316,15 @@ Treasury
 
 | *Interdepartmental executive board* |  | *Servicing department* |  |
 | --- | --- | --- | --- |
-| Climate Change Chief Executives Board |  | Ministry for the Environment |  |
+| Climate Change Chief Executives Board |  | Ministry for Cities, Environment, Regions, and Transport |  |
 | Digital Executive Board |  | Department of Internal Affairs |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Ministry of Justice |  |
 
 > Schedule 1 Part 1B Border Executive Board: repealed, on 1 January 2026, by clause 4 of the Ombudsmen (Border Executive Board) Order 2025 (SL 2025/269).
 
 > Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by clause 4 of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
+
+> Schedule 1 Part 1B Climate Change Chief Executives Board: amended, on 1 July 2026, by clause 4(4) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 
 > Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by clause 4 of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 

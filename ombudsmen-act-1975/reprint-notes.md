@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 87
 
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
 
 Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): section 16
@@ -147,8 +149,6 @@ Trusts Act 2019 (2019 No 38): section 161
 Education Amendment Act 2018 (2018 No 40): section 24
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12
-
-Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018
 
 Families Commission Act Repeal Act 2018 (2018 No 10): section 11
 
