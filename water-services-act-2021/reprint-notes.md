@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 40
 

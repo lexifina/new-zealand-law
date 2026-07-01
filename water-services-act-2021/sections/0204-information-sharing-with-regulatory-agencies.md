@@ -48,7 +48,7 @@
 
   - **(g)** a medical officer of health:
 
-  - **(h)** the Ministry for the Environment, including any statutory officer who carries out work for that business or undertaking:
+  - **(h)** the agency that, with the authority of the Prime Minister, is responsible for administering the Environment Act 1986, including any statutory officer who carries out work for that agency:
 
   - **(i)** the Ministry of Health:
 
@@ -70,5 +70,6 @@
 - Section 204(1)﻿(b): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(1)﻿(b)﻿(ii): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(2): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(5) *regulatory agency* paragraph (h): replaced, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 204(5) *regulatory agency* paragraph (la): inserted, on 27 August 2025, by section 170 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(5) *regulatory agency* paragraph (m): amended, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
