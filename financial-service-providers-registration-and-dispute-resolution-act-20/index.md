@@ -42,7 +42,7 @@
 
 > Heading: inserted, on 15 March 2021, by section 81 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
-> Heading: inserted, on 1 June 2021, by section 64 of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+> Heading: repealed, on 1 July 2026, by section 74 of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 > Heading: repealed, on 1 July 2014, by section 20 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
@@ -87,7 +87,7 @@
 
 *Information-sharing provisions*
 
-- [Section 23: Information-sharing provisions between Registrar and Commission](sections/0023-information-sharing-provisions-between-registrar-and-commission.md)
+- [Section 23: Information-sharing provisions between Registrar and Commission](sections/0023-information-sharing-provisions-between-registrar-and-commission.md) *(repealed)*
 
 *Responsible financial service provider*
 
@@ -194,7 +194,7 @@
 - [Section 65: Duty to notify change to rules](sections/0065-duty-to-notify-change-to-rules.md)
 - [Section 66: Minister's consideration of change of rules](sections/0066-minister-s-consideration-of-change-of-rules.md)
 - [Section 67: Duty to co-operate and communicate information in certain circumstances](sections/0067-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md)
-- [Section 67A: Duty to communicate information about mobile traders](sections/0067a-duty-to-communicate-information-about-mobile-traders.md)
+- [Section 67A: Duty to communicate information about mobile traders](sections/0067a-duty-to-communicate-information-about-mobile-traders.md) *(repealed)*
 
 *Independent review*
 

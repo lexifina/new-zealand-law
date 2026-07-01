@@ -16,7 +16,7 @@
 
   - **(d)** if A has reasonable grounds to believe that a member that is a financial markets participant has contravened or is likely to contravene any financial markets legislation in a material respect, communicate that fact to the FMA; and
 
-  - **(e)** if A has reasonable grounds to believe that a member that is a creditor under a consumer credit contract has contravened or is likely to contravene the Credit Contracts and Consumer Finance Act 2003 in a material respect, communicate that fact to the Commerce Commission; and
+  - **(e)**
 
   - **(f)** otherwise provide information to a prescribed person in the prescribed manner if required to do so by regulations made under this Act.
 
@@ -34,3 +34,4 @@
 
 - Section 67: replaced, on 15 March 2021, by section 93 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 67(1)﻿(c)﻿(i): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 67(1)﻿(e): repealed, on 1 July 2026, by section 76 of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).

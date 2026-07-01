@@ -30,15 +30,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes a credit sale that is treated as a credit contract under section 16A (mobile trader credit sales) of that Act:
 
-- **(c)** includes a contract that is declared to be a consumer credit contract under Part 6 of that Act:
+- **(c)** includes an arrangement or a facility that is declared to be a consumer credit contract under Part 6 of that Act:
 
-- **(d)** does not include something that would otherwise be covered by paragraph (a), but that is not covered by paragraph (b) or (c), that—
+- **(d)** does not include any of the following (unless paragraph (b) or (c) applies):
 
-  - **(i)** is specified in section 15(1)﻿(a) or (b) of that Act; or
+  - **(i)** a contract specified in section 15(1)﻿(a), (b), or (ca) of that Act; or
 
-  - **(ii)** is a contract under which no interest charges, and no credit fees, as defined in section 5 of that Act, are payable; or
+  - **(ii)** a contract under which—
 
-  - **(iii)** is declared not to be a credit contract under Part 6 of that Act
+    - **(A)** no interest charge (as defined in section 5 of that Act) is payable; and
+
+    - **(B)** no credit fees (as defined in section 5 of that Act) are payable; and
+
+    - **(C)** no security interest (as defined in section 5 of that Act) is or may be taken; or
+
+  - **(iii)** an arrangement or a facility declared not to be a credit contract under Part 6 of that Act
 
 **creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003 except that it also includes a person who is treated as a creditor under that Act in respect of a credit contract
 
@@ -62,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 **engaged**, in relation to a person who gives financial advice, has the meaning given by section 431E of the Financial Markets Conduct Act 2013 (but *see* section 44A, which relates to when a person is engaged to give advice through an interposed person)
 
-**family trust** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
+**family trust** has the same meaning as in section 173M(5) of the Tax Administration Act 1994
 
 **FATF** means the Financial Action Task Force on Money Laundering established in Paris in 1989
 
@@ -163,10 +169,13 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *contract of insurance*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *conveyancing practitioner*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *credit contract*: replaced, on 1 October 2021, by section 60(1) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 4 *credit contract* paragraph (c): amended, on 1 July 2026, by section 72(1) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 4 *credit contract* paragraph (d): replaced, on 1 July 2026, by section 72(2) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 4 *creditor*: replaced, on 1 October 2021, by section 60(1) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 4 *director*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *disciplinary committee*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *engaged*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *family trust*: replaced, on 1 July 2026, by section 72(3) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 4 *financial advice provider*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *financial advice service*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *financial adviser service*: repealed, on 15 March 2021, by section 62(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

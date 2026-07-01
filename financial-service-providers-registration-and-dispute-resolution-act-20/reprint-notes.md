@@ -23,6 +23,9 @@ See also PCO editorial conventions for consolidations.
 
 Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026
 
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29):
+Part 3 subpart 2
+
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 11
 
