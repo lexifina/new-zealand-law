@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107

@@ -10,7 +10,7 @@
 
   - **(a)** the Department of Conservation:
 
-  - **(b)** the Ministry for the Environment:
+  - **(b)** the department, departmental agency, or interdepartmental venture (as named in Part 1, 2, or 4 of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for administering the Environment Act 1986:
 
   - **(c)** the Ministry of Agriculture and Forestry:
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 4(1) *management agency* paragraph (b): replaced, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 4(1) *management agency* paragraph (e): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(2): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
