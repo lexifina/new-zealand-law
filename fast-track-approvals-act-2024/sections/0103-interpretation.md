@@ -2,7 +2,7 @@
 
 In subpart 2 and sections 104 to 112, unless the context otherwise requires,—
 
-**administering agency** has the meaning given in section 4(1), and also includes the Ministry for the Environment, the Ministry for Culture and Heritage, the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
+**administering agency** has the meaning given in section 4(1), and also includes the chief executive of the department that, with the authority of the Prime Minister, is responsible for administering the Resource Management Act 1991, the Ministry for Culture and Heritage, the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
 
 **agency** means the EPA, the responsible agency, an administering agency, or a relevant local authority
 
@@ -42,4 +42,5 @@ In subpart 2 and sections 104 to 112, unless the context otherwise requires,—
 
 ## History
 
+- Section 103 *administering agency*: amended, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 103 *administering agency*: amended, on 17 December 2025, by section 46 of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
