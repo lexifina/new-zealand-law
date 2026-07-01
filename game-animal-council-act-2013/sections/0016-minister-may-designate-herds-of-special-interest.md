@@ -48,9 +48,15 @@
 
   - **(e)** the expected benefits to be gained by managing the animals for hunting purposes.
 
+- **(3A)** If a herd of special interest is designated in a national park, section 4(2)﻿(b) of the National Parks Act 1980 does not apply to that herd.
+
+- **(3B)** To avoid doubt, section 4(2)﻿(b) of the National Parks Act 1980 does not limit the Minister’s power to make a designation under subsection (1).
+
 - **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 16(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(3A): amended, on 1 July 2026, by section 4 of the Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36).
+- Section 16(3B): amended, on 1 July 2026, by section 4 of the Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36).
 - Section 16(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

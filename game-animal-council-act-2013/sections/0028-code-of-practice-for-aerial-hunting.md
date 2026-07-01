@@ -1,6 +1,6 @@
 # Section 28: Code of practice for aerial hunting
 
-- **(1)** The Council must, by 15 December 2014,—
+- **(1)** The Council must, by 15 December 2014,—
 
   - **(a)** develop an initial code of practice for aerially assisted trophy hunting that addresses the following:
 
