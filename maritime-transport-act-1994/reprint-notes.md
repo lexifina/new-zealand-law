@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
+
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21):
 Part 4
 

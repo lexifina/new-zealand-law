@@ -36,7 +36,7 @@
 
   - **(h)** the Ministry of Transport:
 
-  - **(i)** the Ministry for the Environment:
+  - **(i)** the department, departmental agency, or interdepartmental venture (as named in Part 1, 2, or 4 of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for administering the Environment Act 1986:
 
   - **(j)** the Department of Conservation:
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 282(3)﻿(g): substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 282(3)﻿(i): replaced, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
