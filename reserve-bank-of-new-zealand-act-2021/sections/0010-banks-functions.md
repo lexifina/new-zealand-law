@@ -38,13 +38,13 @@
 
     - **(i)** information to the public that is relevant to the Bank’s objectives; and
 
-    - **(ii)** other information in connection with the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, the AML Act, or any other legislation (including promoting public awareness and understanding of the Bank’s activities and operations):
+    - **(ii)** other information in connection with the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, or any other legislation (including promoting public awareness and understanding of the Bank’s activities and operations):
 
   - **(g)** to keep under review the law, policies, and practices that are relevant to its other functions under this section (including overseas law, policies, and practices):
 
   - **(h)** to perform any other functions that the Minister may direct the Bank to perform under section 11:
 
-  - **(i)** to perform and exercise the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, the AML Act, or any other legislation:
+  - **(i)** to perform and exercise the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, or any other legislation:
 
   - **(j)** any functions that are incidental and related to, or consequential on, its functions set out in this subsection.
 
@@ -58,3 +58,5 @@
 
 - Section 10(1)﻿(a)﻿(i): amended, on 20 December 2023, by section 6 of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
 - Section 10(1)﻿(ba): inserted, on 1 April 2025, by section 479(3) of the Deposit Takers Act 2023 (2023 No 35).
+- Section 10(1)﻿(f)﻿(ii): amended, on 1 July 2026, by section 38 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 10(1)﻿(i): amended, on 1 July 2026, by section 38 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

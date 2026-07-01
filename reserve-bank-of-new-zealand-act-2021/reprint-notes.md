@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17): section 38
+
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
 
 Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023

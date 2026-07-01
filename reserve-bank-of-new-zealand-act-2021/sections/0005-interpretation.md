@@ -2,8 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **AML Act** means the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
-
   **Bank** or **Reserve Bank** means the Reserve Bank of New Zealand continued under this Act
 
   **Bank group** has the meaning set out in section 215
@@ -38,7 +36,7 @@
 
   **designated FMI** has the same meaning as in section 5 of the Financial Market Infrastructures Act 2021
 
-  **direction** means a direction given by a Minister to the Bank under this Act, the prudential legislation, or the AML Act (for example, a direction on government policy or a direction to perform an additional function)
+  **direction** means a direction given by a Minister to the Bank under this Act or the prudential legislation (for example, a direction on government policy or a direction to perform an additional function)
 
   **economic objective** means an economic objective set out in section 9(1)﻿(a) (or in an Order in Council made under section 125)
 
@@ -78,7 +76,7 @@
 
   **law enforcement or regulatory agency** means any of the following:
 
-  - **(a)** any department that, with the authority of the Prime Minister, is responsible for the administration of any part of this Act, the prudential legislation, the Financial Markets Authority Act 2011, the Financial Markets Conduct Act 2013, or the Credit Contracts and Consumer Finance Act 2003:
+  - **(a)** any department that, with the authority of the Prime Minister, is responsible for the administration of any part of this Act, the prudential legislation, the Financial Markets Authority Act 2011, the Financial Markets Conduct Act 2013, the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, or the Credit Contracts and Consumer Finance Act 2003:
 
   - **(b)** the Inland Revenue Department:
 
@@ -156,4 +154,7 @@
 
 ## History
 
+- Section 5(1) *AML Act*: repealed, on 1 July 2026, by section 38 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *direction*: amended, on 1 July 2026, by section 38 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *law enforcement or regulatory agency* paragraph (a): amended, on 1 July 2026, by section 38 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *law enforcement or regulatory agency* paragraph (c): repealed, on 1 September 2022, by section 107(1) of the Data and Statistics Act 2022 (2022 No 39).
