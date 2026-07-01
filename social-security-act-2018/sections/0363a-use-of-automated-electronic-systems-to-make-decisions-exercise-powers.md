@@ -8,33 +8,27 @@
 
 - **(2)** In this subpart,—
 
+  **administrative programme** means a programme—
+
+  - **(a)** of social assistance; and
+
+  - **(b)** not in or under legislation; and
+
+  - **(c)** that the responsible department administers (alone or jointly with other departments)
+
   **specified person** means any of the following performing or exercising a duty, function, or power under a specified provision:
 
   - **(a)** the chief executive of the responsible department:
 
   - **(b)** a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
 
-  **specified provision** has the same meaning as in clause 11 of Schedule 3.
+  **specified provision** means either or both of the following:
 
-### What specified provision must be about
+  - **(a)** a specified provision as defined in clause 11 of Schedule 3:
 
-- **(3)** The specified provision must—
+  - **(b)** all, or a part, of an administrative programme.
 
-  - **(a)** be about how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
-
-    - **(i)** a benefit; or
-
-    - **(ii)** any other assistance under this Act; or
-
-  - **(b)** be about sanctions for breach of—
-
-    - **(i)** young person or young parent obligations; or
-
-    - **(ii)** obligations other than young person or young parent obligations; or
-
-  - **(c)** be about mandatory reviews by MSD of specified benefits (as defined in section 310A(1)); or
-
-  - **(d)** be about expiry and regrant of specified benefits (as defined in section 331(1)).
+- **(3)**
 
 ### Requirements for approval
 
@@ -54,7 +48,13 @@
 
 - **(6)** The standard, and any amendment, revocation, or replacement of the standard, must be—
 
-  - **(a)** approved by MSD, in consultation with the Privacy Commissioner appointed under the Privacy Act 2020; and
+  - **(a)** approved by MSD, in consultation with—
+
+    - **(i)** the Privacy Commissioner appointed under the Privacy Act 2020; and
+
+    - **(ii)** the Human Rights Commission continued by section 4 of the Human Rights Act 1993; and
+
+    - **(iii)** any other person, body, or organisation that MSD considers appropriate; and
 
   - **(b)** reviewed at least once every 3 years; and
 
@@ -66,6 +66,22 @@
 
     - **(ii)** is publicly available free of charge.
 
+- **(6A)** The standard must include provisions that address the following topics:
+
+  - **(a)** accuracy and reliability:
+
+  - **(b)** bias and discrimination:
+
+  - **(c)** legal and policy considerations:
+
+  - **(d)** fraud considerations:
+
+  - **(e)** transparency:
+
+  - **(f)** human oversight:
+
+  - **(g)** compliance and assurance.
+
 ### Effect of use of approved system
 
 - **(7)** A decision that is made, a power that is exercised, an obligation that is complied with, or a related action that is taken using an automated electronic system under this section must be treated for all purposes as if it were made, exercised, complied with, or taken (as the case may be) by a specified person authorised or required by the specified provision to make the decision, exercise the power, comply with the obligation, or take the related action.
@@ -73,5 +89,9 @@
 ## History
 
 - Section 363A: inserted, on 1 July 2023, by section 34 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Section 363A(3) heading: replaced, on 26 May 2025, by section 57(1) of the Social Security Amendment Act 2025 (2025 No 25).
-- Section 363A(3): replaced, on 2 March 2026, by section 5 of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 363A(2) *administrative programme*: inserted, on 1 July 2026, by section 36(1) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(2) *specified provision*: replaced, on 1 July 2026, by section 36(2) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(3) heading: repealed, on 1 July 2026, by section 36(3) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(3): repealed, on 1 July 2026, by section 36(3) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(6)﻿(a): replaced, on 1 July 2026, by section 36(4) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(6A): inserted, on 1 July 2026, by section 36(5) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

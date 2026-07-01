@@ -172,7 +172,7 @@
 - [Section 101: Approved special assistance programmes](sections/0101-approved-special-assistance-programmes.md)
 - [Section 102: Special assistance: status of, and access to, notices](sections/0102-special-assistance-status-of-and-access-to-notices.md) *(repealed)*
 
-#### Subpart 18: Extended payment of benefits for children aged 18 years or over who continue education
+#### Subpart 18: Extended payment of benefits for children aged 18 years or over who continue education
 
 - [Section 103: Provisions relating to children aged 18 years or over who continue education](sections/0103-provisions-relating-to-children-aged-18-years-or-over-who-continue-edu.md)
 
@@ -648,7 +648,9 @@
 - [Section 302: Immediate provisional grant, and later backdating of other benefit](sections/0302-immediate-provisional-grant-and-later-backdating-of-other-benefit.md)
 - [Section 303: After death of applicant](sections/0303-after-death-of-applicant.md)
 
-#### Subpart 3: Review of entitlement to, or rate of, benefit granted
+#### Subpart 3: Discretionary review of entitlement to, or rate of, benefit granted
+
+> Subpart 3 heading: amended, on 1 July 2026, by section 27 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 - [Section 304: Review of entitlement and rate payable](sections/0304-review-of-entitlement-and-rate-payable.md)
 - [Section 304A: Grounds for review of whether person’s information share child support payment is or was their weekly income](sections/0304a-grounds-for-review-of-whether-persons-information-share-child-support.md)
@@ -658,19 +660,64 @@
 - [Section 308: Another benefit more appropriate](sections/0308-another-benefit-more-appropriate.md)
 - [Section 309: Termination of winter energy payment](sections/0309-termination-of-winter-energy-payment.md)
 - [Section 310: Certain benefits granted, or granted at rate, not taking into account certain insurance payments](sections/0310-certain-benefits-granted-or-granted-at-rate-not-taking-into-account-ce.md)
+- [Section 310AA: Part 7 gives rights to seek review or appeal against decision](sections/0310aa-part-7-gives-rights-to-seek-review-or-appeal-against-decision.md)
 
-#### Subpart 3A: Mandatory reviews
+#### Subpart 3A: Mandatory review of entitlement to, or rate of, specified benefit granted
 
-> Subpart 3A: inserted, on 2 March 2026, by section 4 of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+> Subpart 3A: replaced, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
-- [Section 310A: Meaning of specified benefit](sections/0310a-meaning-of-specified-benefit.md)
-- [Section 310B: MSD must review eligibility for, and rate of, specified benefits](sections/0310b-msd-must-review-eligibility-for-and-rate-of-specified-benefits.md)
-- [Section 310C: Information for mandatory reviews of specified benefits](sections/0310c-information-for-mandatory-reviews-of-specified-benefits.md)
-- [Section 310D: MSD must notify or advise beneficiaries](sections/0310d-msd-must-notify-or-advise-beneficiaries.md)
-- [Section 310E: Exceptions to requirement to review specified benefits](sections/0310e-exceptions-to-requirement-to-review-specified-benefits.md)
-- [Section 310F: Exemption from mandatory review](sections/0310f-exemption-from-mandatory-review.md)
-- [Section 310G: When MSD must review specified benefit that was suspended or otherwise not payable at mandatory review deadline](sections/0310g-when-msd-must-review-specified-benefit-that-was-suspended-or-otherwise.md)
-- [Section 310H: Application of certain provisions in subpart 3 of this Part to this subpart](sections/0310h-application-of-certain-provisions-in-subpart-3-of-this-part-to-this-su.md)
+> Heading: inserted, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Heading: inserted, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Heading: inserted, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Heading: inserted, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Heading: inserted, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Heading: inserted, on 1 July 2026, by section 32 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+
+*MSD must undertake and complete review*
+
+- [Section 310A: MSD must review specified benefit](sections/0310a-msd-must-review-specified-benefit.md)
+- [Section 310B: Notice if specified benefit suspended or not payable](sections/0310b-notice-if-specified-benefit-suspended-or-not-payable.md)
+- [Section 310C: If specified benefit suspended or not payable](sections/0310c-if-specified-benefit-suspended-or-not-payable.md)
+- [Section 310D: Definitions for subpart](sections/0310d-definitions-for-subpart.md)
+
+*Purpose of review*
+
+- [Section 310E: Review of entitlement and rate payable](sections/0310e-review-of-entitlement-and-rate-payable.md)
+- [Section 310F: Review excludes whether a person’s information share child support payment is or was all or any of their weekly income](sections/0310f-review-excludes-whether-a-persons-information-share-child-support-paym.md)
+
+*Exceptions to, and exemption from, review*
+
+- [Section 310G: Exceptions to review](sections/0310g-exceptions-to-review.md)
+- [Section 310H: Exemption from review](sections/0310h-exemption-from-review.md)
+
+*Information for review*
+
+- [Section 310I: MSD must advise beneficiary of information required](sections/0310i-msd-must-advise-beneficiary-of-information-required.md)
+- [Section 310J: MSD must give notice to beneficiary](sections/0310j-msd-must-give-notice-to-beneficiary.md)
+- [Section 310K: Beneficiary’s duty to provide information for review](sections/0310k-beneficiarys-duty-to-provide-information-for-review.md)
+- [Section 310L: Consequences if beneficiary fails to comply with duty](sections/0310l-consequences-if-beneficiary-fails-to-comply-with-duty.md)
+- [Section 310M: Other specified provisions not limited](sections/0310m-other-specified-provisions-not-limited.md)
+
+*Effect of, and decision on, review*
+
+- [Section 310N: No relevant change in beneficiary’s circumstances](sections/0310n-no-relevant-change-in-beneficiarys-circumstances.md)
+- [Section 310O: Exception: 3-year rule benefit](sections/0310o-exception-3-year-rule-benefit.md)
+- [Section 310P: Exception: supplementary benefit rule](sections/0310p-exception-supplementary-benefit-rule.md)
+- [Section 310Q: No entitlement, or entitlement only at different rate](sections/0310q-no-entitlement-or-entitlement-only-at-different-rate.md)
+- [Section 310R: Benefit on another eligibility ground more appropriate](sections/0310r-benefit-on-another-eligibility-ground-more-appropriate.md)
+- [Section 310S: Another benefit more appropriate](sections/0310s-another-benefit-more-appropriate.md)
+- [Section 310T: Termination of winter energy payment](sections/0310t-termination-of-winter-energy-payment.md)
+- [Section 310U: Certain specified benefits granted, or granted at rate, not taking into account certain insurance payments](sections/0310u-certain-specified-benefits-granted-or-granted-at-rate-not-taking-into.md)
+
+*Review of, or appeal against, decision on review*
+
+- [Section 310V: Part 7 gives rights to seek review or appeal against decision](sections/0310v-part-7-gives-rights-to-seek-review-or-appeal-against-decision.md)
 
 #### Subpart 4: Commencement, stand downs, ending, and expiry and regrant
 
@@ -700,7 +747,7 @@
 *Ending of benefits*
 
 - [Section 325: General rule if person’s entitlement to benefit ceases](sections/0325-general-rule-if-persons-entitlement-to-benefit-ceases.md)
-- [Section 326: After death of beneficiary receiving specified benefit](sections/0326-after-death-of-beneficiary-receiving-specified-benefit.md)
+- [Section 326: After death of beneficiary](sections/0326-after-death-of-beneficiary.md)
 - [Section 327: Benefits payable to sole parent who stops caring for dependent child due to sudden and uncontrollable circumstances](sections/0327-benefits-payable-to-sole-parent-who-stops-caring-for-dependent-child-d.md)
 - [Section 328: Supported living payment payable to beneficiary who stops caring for another person](sections/0328-supported-living-payment-payable-to-beneficiary-who-stops-caring-for-a.md)
 - [Section 329: If child ceases to be entitled to orphan’s benefit or unsupported child’s benefit](sections/0329-if-child-ceases-to-be-entitled-to-orphans-benefit-or-unsupported-child.md)
@@ -946,7 +993,7 @@
 - [Section 436: Regulations: factors affecting benefits: absence from New Zealand](sections/0436-regulations-factors-affecting-benefits-absence-from-new-zealand.md)
 - [Section 437: Regulations: issue and use of entitlement cards](sections/0437-regulations-issue-and-use-of-entitlement-cards.md)
 - [Section 438: Regulations: application for benefit: making of, help with, lapse, and deemed receipt](sections/0438-regulations-application-for-benefit-making-of-help-with-lapse-and-deem.md)
-- [Section 438A: Regulations: requirement regarding specified benefits](sections/0438a-regulations-requirement-regarding-specified-benefits.md)
+- [Section 438A: Regulations: mandatory reviews of entitlement to, or rate of, specified benefit granted](sections/0438a-regulations-mandatory-reviews-of-entitlement-to-or-rate-of-specified-b.md)
 - [Section 439: Regulations: certain benefits granted, or granted at rate, not taking into account certain insurance payments](sections/0439-regulations-certain-benefits-granted-or-granted-at-rate-not-taking-int.md)
 - [Section 440: Regulations: exemptions from, and calculation of, stand down](sections/0440-regulations-exemptions-from-and-calculation-of-stand-down.md)
 - [Section 441: Regulations: expiry and regrant of specified benefits](sections/0441-regulations-expiry-and-regrant-of-specified-benefits.md)

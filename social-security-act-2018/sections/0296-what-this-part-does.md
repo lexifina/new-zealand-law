@@ -4,7 +4,9 @@ This Part contains provisions on the following matters:
 
 - **(a)** how to apply for a benefit, how MSD inquires into a claim for a benefit, and the granting of a benefit:
 
-- **(b)** reviews by MSD of a beneficiary’s past or current entitlement to a benefit or rate of benefit:
+- **(b)** discretionary reviews by MSD of a beneficiary’s past or current entitlement to a benefit or rate of benefit:
+
+- **(ba)** mandatory reviews by MSD of a beneficiary’s past or current entitlement to a specified benefit or rate of specified benefit:
 
 - **(c)** how a benefit commences (for example, after a stand-down period), ends, and may expire and be regranted:
 
@@ -20,4 +22,6 @@ This Part contains provisions on the following matters:
 
 ## History
 
+- Section 296(b): replaced, on 1 July 2026, by section 23 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 296(ba): inserted, on 1 July 2026, by section 23 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Section 296(da): inserted, on 1 July 2023, by section 31 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).

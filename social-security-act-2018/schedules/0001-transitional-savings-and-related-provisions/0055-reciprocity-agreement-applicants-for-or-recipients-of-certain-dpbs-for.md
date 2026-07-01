@@ -10,7 +10,7 @@
 
 - **(2)** A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished (by clause 2(1) of Schedule 32 of the Social Security Act 1964) and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
 
-  - **(a)** the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions; and
+  - **(a)** the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions (and compliance with those conditions can be assessed, without limitation, in a review under subpart 3 or 3A of Part 6); and
 
   - **(b)** the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
 
@@ -26,9 +26,9 @@
 
 - **(4)** Subclause (3) applies to a person even if the benefit in subclause (3)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of the Social Security Act 1964, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)﻿(a) or (b) would otherwise have become payable again.
 
-- **(5)** A person to whom subclause (3) applies is, subject to subclause (4) and to a review under subpart 3 of Part 6, entitled to the benefit in subclause (3)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
+- **(5)** A person to whom subclause (3) applies is, subject to subclause (4), entitled to the benefit in subclause (3)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
 
-  - **(a)** the person continues to meet the conditions of entitlement to that benefit in those provisions; and
+  - **(a)** the person continues to meet the conditions of entitlement to that benefit in those provisions (and compliance with those conditions can be assessed, without limitation, in a review under subpart 3 or 3A of Part 6); and
 
   - **(b)** the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
 
@@ -40,5 +40,8 @@
 
 ## History
 
+- Schedule 1 clause 55(2)﻿(a): amended, on 1 July 2026, by section 61(2) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 1 clause 55(5): amended, on 1 July 2026, by section 61(3) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 1 clause 55(5)﻿(a): amended, on 1 July 2026, by section 61(4) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 1 clause 55(6) heading: amended, on 22 February 2024, by section 6(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 1 clause 55(6): amended, on 22 February 2024, by section 6(2) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).

@@ -18,7 +18,7 @@
 
   - **(b)** must continue to be paid until the date that would be the expiry date for it if it had expired and were reapplied for and was regranted.
 
-- **(4)** This section overrides sections 325 and 332, but does not limit any review under section 304.
+- **(4)** This section overrides sections 325 and 332, but does not limit any review under section 304 or 310A.
 
 - **(5)** In this section, **prescribed circumstances** means any circumstances that are—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 334: replaced, on 1 July 2025, by section 51 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 334(4): amended: on 1 July 2026, by section 35 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

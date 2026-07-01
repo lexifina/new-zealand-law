@@ -26,6 +26,8 @@ In this Act, unless the context otherwise requires,—
 
 **additional resident** has the same meaning as in section 2(1) of the Public and Community Housing Management Act 1992
 
+**administrative programme** is defined in section 363A(2) for the purposes of subpart 5A of Part 6
+
 **advantage** is defined in section 290(3) for the purposes of section 290
 
 **agency** is defined in clause 8(3) of Schedule 3 for the purposes of clause 8 of Schedule 3
@@ -76,7 +78,11 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in section 90(2) for the purposes of subpart 15 of Part 2 (funeral grants)
 
-**automated electronic system** is defined in section 304A for the purposes of that section and section 310E(1)﻿(b)﻿(i)
+**automated electronic system**—
+
+- **(a)** is defined in section 304A for the purposes of that section; and
+
+- **(b)** is defined in section 310D for the purposes of subpart 3A of Part 6
 
 **bank account** is defined in section 111(2) for the purposes of section 111(1)
 
@@ -324,7 +330,11 @@ In this Act, unless the context otherwise requires,—
 
 **disability** is defined in section 84 for the purposes of subpart 14 of Part 2
 
-**disruption**, to an automated electronic system, is defined in section 304A for the purposes of that section and section 310E(1)﻿(b)﻿(i)
+**disruption**,—
+
+- **(a)** to an automated electronic system, is defined in section 304A for the purposes of that section; and
+
+- **(b)** to a system under the responsible department’s control, is defined in section 310D for the purposes of subpart 3A of Part 6
 
 **document** means any of the following:
 
@@ -516,6 +526,16 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** does not include a benefit, pension, or periodical allowance of the kind specified in paragraph (a) if the person would have been entitled to receive a similar benefit, pension, or periodical allowance paid by, or on behalf of, the Government of that country under a scheme or other arrangement in respect of persons who were not employees or in the service of that Government
 
+**Guaranteed Childcare Assistance Payment Programme** means—
+
+- **(a)** the Guaranteed Childcare Assistance Payment Programme—
+
+  - **(i)** approved and established under section 124(1)﻿(d) of the Social Security Act 1964 on 20 August 2012; and
+
+  - **(ii)** saved by clause 21 of Schedule 1 of this Act as if it were approved and established under section 101 of this Act; and
+
+- **(b)** any later special assistance programme approved and established under section 101 that, with or without modification, replaces, or that corresponds to, the programme specified in paragraph (a)
+
 **health condition** includes pregnancy after the 26th week
 
 **health or disability insurance payment**, in relation to a person, means a payment made, or the value of any credit or service provided, on the occurrence of a contingency, and that is a payment, credit, or service—
@@ -610,6 +630,8 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week
 
+**independent review benefit** is defined in section 310D for the purposes of subpart 3A of Part 6
+
 **information share child support payment**, for the purposes of this Act (for example, in clause 7A(5) of Schedule 3), and for a person, means a payment that is—
 
 - **(a)** money received by the person that is child support; and
@@ -638,6 +660,8 @@ In this Act, unless the context otherwise requires,—
 
 **living with a parent** is defined in clause 8 of, for the purposes of clause 1(a)﻿(i) of, Part 1 of Schedule 4 (rates of jobseeker support)
 
+**lump sum accident compensation payment** is defined in section 326(5) for the purposes of section 326
+
 **main benefit under this Act** or **main benefit**,—
 
 - **(a)** means a benefit under this Act that is—
@@ -659,8 +683,6 @@ In this Act, unless the context otherwise requires,—
 - **(b)** is defined in section 349 for the purposes of sections 349 to 352
 
 **maintenance debt** is defined in clause 49 of Schedule 1 for the purposes of that clause
-
-**mandatory review deadline** is defined in section 310E(2)
 
 **Maori** is defined in section 438(2)﻿(f)﻿(i) for the purposes of section 438(2)﻿(f)
 
@@ -868,11 +890,11 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
-**prescribed circumstances** is defined in—
+**prescribed circumstances**—
 
-- **(a)** section 310E(2) for the purposes of section 310E(1)﻿(b)﻿(ii):
+- **(a)** is defined in section 310G(4) for the purposes of section 310G; and
 
-- **(b)** section 334(5) for the purposes of section 334
+- **(b)** is defined in section 334(5) for the purposes of section 334
 
 **prescribed health practitioner**, for a provision, means a health practitioner—
 
@@ -946,7 +968,15 @@ In this Act, unless the context otherwise requires,—
 
 **rehabilitation professional**, in clause 1(2)﻿(b) of Schedule 9, has the meaning given to it by clause 1(3) of Schedule 9
 
+**relevant change** is defined in section 310N(2) for the purposes of sections 310N and 310O
+
+**relevant deadline** is defined in section 310L(5) for the purposes of section 310L(1), (3), (4), and (8)
+
 **relevant payment date** is defined in section 71 for the purposes of subpart 11 of Part 2 (winter energy payment), section 220, and Part 8 of Schedule 4
+
+**relevant period** is defined in section 310L(8) for the purposes of section 310L(7)
+
+**review start deadline**, for a review under section 310A of a specified benefit, is defined in section 310D for the purposes of subpart 3A of Part 6
 
 **report job search** means the non-financial sanction with that name imposed under sections 232(2)﻿(a) and 236E
 
@@ -1048,11 +1078,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(aa)** is defined in section 207(4) for the purposes of section 207; and
 
-- **(ab)** is defined in section 310A for the purposes of subpart 3A of Part 6; and
+- **(ab)** is defined in section 310D for the purposes of subpart 3A of Part 6; and
 
 - **(b)** is defined in section 331 for the purposes of sections 331 to 336
 
 **specified lump sum payment** is defined in section 69(5) for the purposes of section 69
+
+**specified main benefit** is defined in section 326(5) for the purposes of section 326
 
 **specified offence** is defined in section 291(5) for the purposes of section 291(4)﻿(b)
 
@@ -1137,6 +1169,8 @@ In this Act, unless the context otherwise requires,—
 **UCB beneficiary** has the same meaning as in section 2(1) of the Child Support Act 1991
 
 **union** has the same meaning as in section 5 of the Employment Relations Act 2000
+
+**universal review benefit** is defined in section 310D for the purposes of subpart 3A of Part 6
 
 **unresolved warrant notice** is defined in section 211 for the purposes of sections 209 and 212
 
@@ -1294,11 +1328,11 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *additional resident*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
+> Schedule 2 *administrative programme*: inserted, on 1 July 2026, by section 41(1) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
 > Schedule 2 *agency*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
-> Schedule 2 *automated electronic system*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-
-> Schedule 2 *automated electronic system*: amended, on 2 March 2026, by section 8(1) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+> Schedule 2 *automated electronic system*: replaced, on 1 July 2026, by section 41(2) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *average ordinary time weekly earnings*: repealed, on 22 February 2024, by section 7(1) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
@@ -1336,9 +1370,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *default amount of main benefit payable*: inserted, on 26 May 2025, by section 63(1) of the Social Security Amendment Act 2025 (2025 No 25).
 
-> Schedule 2 *disruption*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-
-> Schedule 2 *disruption*: amended, on 2 March 2026, by section 8(2) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+> Schedule 2 *disruption*: replaced, on 1 July 2026, by section 41(7) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *drug-testing obligation*: amended, on 20 October 2025, by section 63(3) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -1355,6 +1387,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *full-time student* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 *general provisions child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *Guaranteed Childcare Assistance Payment Programme*: inserted, on 1 July 2026, by section 41(8) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *hospital* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1386,6 +1420,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *income-tested benefit*: repealed, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
+> Schedule 2 *independent review benefit*: inserted, on 1 July 2026, by section 41(8) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
 > Schedule 2 *information-matching programme*: repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 
 > Schedule 2 *information share child support payment*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -1400,9 +1436,11 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *liable parent*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
+> Schedule 2 *lump sum accident compensation payment*: inserted, on 1 July 2026, by section 41(8) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
 > Schedule 2 *main benefit under this Act* or *main benefit*: replaced, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
-> Schedule 2 *mandatory review deadline*: inserted, on 2 March 2026, by section 8(3) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+> Schedule 2 *mandatory review deadline*: repealed, on 1 July 2026, by section 41(9) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *market rent*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
@@ -1422,13 +1460,21 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *premises*: repealed, on 2 March 2026, by section 13(3) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
-> Schedule 2 *prescribed circumstances*: replaced, on 2 March 2026, by section 8(4) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+> Schedule 2 *prescribed circumstances*: replaced, on 1 July 2026, by section 41(10) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *principal temporary caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 > Schedule 2 *receiving carer*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *registered community housing provider*: replaced, on 2 March 2026, by section 13(4) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+> Schedule 2 *relevant change*: inserted, on 1 July 2026, by section 41(11) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Schedule 2 *relevant deadline*: inserted, on 1 July 2026, by section 41(11) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Schedule 2 *relevant period*: inserted, on 1 July 2026, by section 41(11) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Schedule 2 *review start deadline*: inserted, on 1 July 2026, by section 41(11) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1452,6 +1498,10 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *specified benefit* paragraph (ab): inserted, on 2 March 2026, by section 8(5) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 
+> Schedule 2 *specified benefit* paragraph (ab): amended, on 1 July 2026, by section 41(12) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+> Schedule 2 *specified main benefit*: inserted, on 1 July 2026, by section 41(13) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
 > Schedule 2 *specified person*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 > Schedule 2 *specified provision* paragraph (b): replaced, on 1 July 2023, by section 37(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -1469,6 +1519,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *tenant*: replaced, on 2 March 2026, by section 13(7) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *UCB beneficiary*: inserted, on 1 July 2023, by section 37(1) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+> Schedule 2 *universal review benefit*: inserted, on 1 July 2026, by section 41(13) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 > Schedule 2 *upskilling*: inserted, on 20 October 2025, by section 63(6) of the Social Security Amendment Act 2025 (2025 No 25).
 

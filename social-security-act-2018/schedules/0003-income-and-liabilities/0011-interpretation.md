@@ -8,14 +8,24 @@ In clauses 12 to 14,—
 
 - **(b)** is specified, for the benefit concerned, in regulations made under section 418(1)﻿(o)
 
-**specified provision** means a provision that is all or a portion of legislation in or made under all or any of the following:
+**specified provision** means any provision that is all or a part of any legislation that the responsible department administers (alone or jointly with other departments) by doing either or both of the following:
 
-- **(a)** this Act (for example, a schedule of this Act):
+- **(a)** leading advice to the Minister on its policy and effect, and on any proposed amendments to it:
 
-- **(b)** the New Zealand Superannuation and Retirement Income Act 2001:
+- **(b)** exercising or performing powers, duties, or functions under it
 
-- **(c)** Part 6 of the Veterans’ Support Act 2014.
+> Example
+>
+> *Specified provision*
+>
+> A provision in, or made under, any of the following:
+>
+> this Act (for example, a schedule of this Act):
+>
+> the New Zealand Superannuation and Retirement Income Act 2001:
+>
+> Part 6 of the Veterans’ Support Act 2014
 
 ## History
 
-- Schedule 3 clause 11 *specified provision*: amended, on 1 July 2023, by section 42 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 11 *specified provision*: replaced, on 1 July 2026, by section 42(1) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Social Security (Modernisation) Amendment Act 2026 (2026 No 27):
+Part 1 subpart 1, Part 2 subpart 1
+
 Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026
 
 Social Security (Rates of Benefits and Allowances) Order 2026 (SL 2026/36): clauses 5, 7(1)

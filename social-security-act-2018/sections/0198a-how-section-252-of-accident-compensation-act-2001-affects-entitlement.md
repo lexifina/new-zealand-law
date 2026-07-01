@@ -22,7 +22,7 @@
 
 - **(3)** MSD must assess those matters—
 
-  - **(a)** in a review under section 304 or 310B if MSD is satisfied because of the review that this section applies; or
+  - **(a)** in a review under section 304 or 310A if MSD is satisfied because of the review that this section applies; or
 
   - **(b)** in any other case, in a review under section 304 that this paragraph requires MSD to carry out if MSD is satisfied that this section applies.
 
@@ -59,3 +59,4 @@
 ## History
 
 - Section 198A: inserted, on 11 March 2026, by section 5 of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198A(3)﻿(a): amended, on 1 July 2026, by section 21 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

@@ -20,9 +20,9 @@
 
   - **(f)** the person to whom the payment was made has died, and their benefit—
 
-    - **(i)** is specified in section 326(1)﻿(a) to (h); and
+    - **(i)** is specified in any of paragraphs (a) to (i) of the definition of specified main benefit in section 326(5); and
 
-    - **(ii)** will end, or has ended, under section 326(2) or (3):
+    - **(ii)** will end, or has ended, under section 326(2) or (4):
 
   - **(g)** any 1 or more additional grounds prescribed, for the purposes of this paragraph, by regulations made under section 418(1)﻿(ja).
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 304A: inserted, on 1 July 2023, by section 33 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304A(1)﻿(f): replaced, on 1 July 2026, by section 29 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

@@ -219,3 +219,14 @@
 - [Clause 112: Validation of certain pre-commencement decisions](0112-validation-of-certain-pre-commencement-decisions.md)
 - [Clause 113: Contrary decisions overridden](0113-contrary-decisions-overridden.md)
 - [Clause 114: Effect on proceedings](0114-effect-on-proceedings.md)
+
+### Part 14: Provisions relating to Social Security (Modernisation) Amendment Act 2026 amendments commencing on 1 July 2026
+
+> Schedule 1 Part 14: inserted, on 1 July 2026, by section 61(5)﻿(a) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+- [Clause 115: Definitions for this Part](0115-definitions-for-this-part.md)
+- [Clause 116: Application of new provisions: general](0116-application-of-new-provisions-general.md)
+- [Clause 117: Application of new provisions that are mandatory review provisions](0117-application-of-new-provisions-that-are-mandatory-review-provisions.md)
+- [Clause 118: Position before specified benefits affected by amendments](0118-position-before-specified-benefits-affected-by-amendments.md)
+- [Clause 119: Reviews not required under old provisions for certain beneficiaries](0119-reviews-not-required-under-old-provisions-for-certain-beneficiaries.md)
+- [Clause 120: Regulations for transitional and savings purposes](0120-regulations-for-transitional-and-savings-purposes.md)

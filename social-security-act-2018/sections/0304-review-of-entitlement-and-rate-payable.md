@@ -20,19 +20,9 @@
 
 - **(2)** This subpart applies, so far as applicable and with all necessary modifications, to special assistance granted under a programme approved under section 100 or 101.
 
-### Review of, or appeal against, decision on review under subpart
+- **(3)**
 
-- **(3)** Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of Part 7:
-
-  - **(a)** subpart 2 (reviews by benefits review committee):
-
-  - **(b)** subpart 3 (appeals to appeal authority):
-
-  - **(c)** subpart 4 (appeals to courts):
-
-  - **(d)** subpart 5 (appeals to medical board).
-
-- **(4)** Subsection (3) is by way of explanation only.
+- **(4)**
 
 ## History
 
@@ -42,4 +32,6 @@
 - Section 304(1B) heading: inserted, on 1 July 2023, by section 32(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 304(1B): inserted, on 1 July 2023, by section 32(3) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 304(2) heading: inserted, on 1 July 2023, by section 32(2) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Section 304(3) heading: inserted, on 1 July 2023, by section 32(4) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(3) heading: repealed, on 1 July 2026, by section 28 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 304(3): repealed, on 1 July 2026, by section 28 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 304(4): repealed, on 1 July 2026, by section 28 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

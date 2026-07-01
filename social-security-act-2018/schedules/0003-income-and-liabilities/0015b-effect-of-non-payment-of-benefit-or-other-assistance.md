@@ -30,7 +30,7 @@
 
 - **(4)** For the purposes of subclause (1), a person’s benefit or other assistance under this Act is not payable (subject to subclause (3)) if all or any of the following apply:
 
-  - **(a)** the benefit or other assistance under this Act is, in connection with a review under section 304 or otherwise, suspended, or otherwise not payable, in connection with decisions MSD has made, or is to make, about whether the person is, or remains, entitled to—
+  - **(a)** the benefit or other assistance under this Act is, in connection with a review under section 304 or 310A or otherwise, suspended, or otherwise not payable, in connection with decisions MSD has made, or is to make, about whether the person is, or remains, entitled to—
 
     - **(i)** the benefit or other assistance under this Act; or
 
@@ -61,3 +61,4 @@
 ## History
 
 - Schedule 3 clause 15B: inserted, on 1 July 2023, by section 46 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 15B(4)﻿(a): amended, on 1 July 2026, by section 42(3) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

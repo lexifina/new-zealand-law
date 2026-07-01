@@ -6,9 +6,9 @@
 
   - **(a)** the person has died, and their benefit—
 
-    - **(i)** is specified in any of paragraphs (a) to (h) of section 326(1); and
+    - **(i)** is specified in any of paragraphs (a) to (i) of the definition of **specified main benefit** in section 326(5); and
 
-    - **(ii)** will end, or has ended, under section 326(2) or (3); and
+    - **(ii)** will end, or has ended, under section 326(2) or (4); and
 
   - **(b)** the payment’s deemed receipt is after the person’s death.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Schedule 3 clause 15H: inserted, on 1 July 2023, by section 46 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 15H(1)﻿(a): replaced, on 1 July 2026, by section 42(4) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

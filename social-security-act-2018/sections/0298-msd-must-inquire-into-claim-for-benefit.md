@@ -22,8 +22,11 @@
 
   - **(a)** subsection (1); or
 
-  - **(b)** subpart 3 (review of entitlement to, or rate of, benefit granted).
+  - **(b)** subpart 3 (discretionary review of entitlement to, or rate of, benefit granted); or
+
+  - **(c)** subpart 3A (mandatory review of entitlement to, or rate of, specified benefit granted).
 
 ## History
 
 - Section 298(2)﻿(aaa): inserted, on 26 May 2025, by section 44 of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 298(4): replaced, on 1 July 2026, by section 24 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

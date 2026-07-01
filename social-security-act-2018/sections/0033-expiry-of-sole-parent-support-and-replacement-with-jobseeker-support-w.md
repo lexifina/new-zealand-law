@@ -24,4 +24,12 @@
 
   - **(f)** an exemption from work-test obligations or from obligations to prepare for employment (other than any exemption that, under regulations made under section 431, is not available to a person receiving jobseeker support).
 
-- **(5)** This section does not preclude a review under subpart 3 of Part 6 (review of entitlement to, or rate of, benefit granted) of whether P satisfies the conditions of entitlement to jobseeker support.
+- **(5)** This section does not preclude a review under the following of whether P satisfies the conditions of entitlement to jobseeker support:
+
+  - **(a)** subpart 3 of Part 6 (discretionary review of entitlement to, or rate of, benefit granted):
+
+  - **(b)** subpart 3A of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted).
+
+## History
+
+- Section 33(5): replaced, on 1 July 2026, by section 8 of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).

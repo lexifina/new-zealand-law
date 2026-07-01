@@ -20,7 +20,7 @@
 
 ### Exceptions
 
-- **(3)** Under the exception in clause 15H (terminal benefit), which applies when the person has died, and their benefit will end, or has ended, under section 326(2) or (3), the payment is not charged as the person’s weekly income.
+- **(3)** Under the exception in clause 15H (terminal benefit), which applies when the person has died, and their benefit will end, or has ended, under section 326(2) or (4), the payment is not charged as the person’s weekly income.
 
 - **(4)** Under the exception in clause 15I (transfer to new benefit paid in different instalments), MSD may charge the payment amount—
 
@@ -31,3 +31,4 @@
 ## History
 
 - Schedule 3 clause 15A: inserted, on 1 July 2023, by section 46 of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 15A(3): amended, on 1 July 2026, by section 42(2) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
