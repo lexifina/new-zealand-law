@@ -44,6 +44,6 @@
 
 - Section 71(4)﻿(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(5): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 71(7): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 71(7): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 71(9): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(9): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

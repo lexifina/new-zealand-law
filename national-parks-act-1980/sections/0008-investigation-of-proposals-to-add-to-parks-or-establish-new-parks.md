@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 8(3): amended, on 2 January 1990, pursuant to section 4(a) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+- Section 8(3): amended, on 2 January 1990, pursuant to section 4(a) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).

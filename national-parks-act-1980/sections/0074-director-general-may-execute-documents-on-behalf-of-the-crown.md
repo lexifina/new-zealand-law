@@ -4,4 +4,4 @@ All documents that require to be executed for the purpose of this Act by or on b
 
 ## History
 
-- Section 74: editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
+- Section 74: editorial change made by the PCO, on 6 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).

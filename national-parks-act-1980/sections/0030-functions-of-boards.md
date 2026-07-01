@@ -33,9 +33,9 @@
 ## History
 
 - Section 30(1)﻿(a): replaced, on 10 April 1990, by section 113(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(1)﻿(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987(1987 No 65).
+- Section 30(1)﻿(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987(1987 No 65).
 - Section 30(1)﻿(e): repealed, on 10 April 1990, by section 113(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(1)﻿(f): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 30(1)﻿(f): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 30(1A): inserted, on 2 February 2025, by section 127 of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Section 30(2): inserted, on 10 April 1990, by section 113(3) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 30(2)﻿(b): amended, on 21 March 2017, by section 123(2) of Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).

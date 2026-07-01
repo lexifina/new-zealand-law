@@ -31,5 +31,5 @@
 ## History
 
 - Section 62(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 62(7): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 62(7): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 62(8): inserted, on 25 November 1994, by section 6 of the National Parks Amendment Act 1994 (1994 No 112).

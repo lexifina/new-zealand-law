@@ -13,3 +13,9 @@
   - **(d)** their value as soil, water, and forest conservation areas shall be maintained:
 
   - **(e)** subject to the provisions of this Act and to the imposition of such conditions and restrictions as may be necessary for the preservation of the native plants and animals or for the welfare in general of the parks, the public shall have freedom of entry and access to the parks, so that they may receive in full measure the inspiration, enjoyment, recreation, and other benefits that may be derived from mountains, forests, sounds, seacoasts, lakes, rivers, and other natural features.
+
+- **(3)** *See* section 16(3A) of the Game Animal Council Act 2013, which provides that, if a herd of special interest is designated in a national park, subsection (2)﻿(b) does not apply to that herd.
+
+## History
+
+- Section 4(3): inserted, on 1 July 2026, by section 6 of the Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36).

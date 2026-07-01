@@ -35,11 +35,11 @@
 ## History
 
 - Section 47(1): amended, on 10 April 1990, by section 119(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 47(1)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 47(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 47(1)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 47(2): amended, on 10 April 1990, by section 119(2)﻿(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 47(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 47(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 47(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 47(2)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 47(2)﻿(c): amended, on 10 April 1990, by section 119(2)﻿(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 47(3): replaced, on 10 April 1990, by section 119(3) of the Conservation Law Reform Act 1990 (1990 No 31).

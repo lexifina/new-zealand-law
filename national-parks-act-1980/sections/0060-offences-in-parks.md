@@ -59,7 +59,7 @@
 - Section 60(1)﻿(d): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 60(1)﻿(j): replaced, on 1 July 1996, by section 10(1) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(1)﻿(l): inserted, on 1 July 1996, by section 10(2) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 60(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 60(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 60(2)﻿(c): amended, on 1 July 1996, by section 10(3)﻿(a) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(2)﻿(d): amended, on 1 July 1996, by section 10(3)﻿(b) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(7): repealed, on 25 October 2013, by section 11(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
