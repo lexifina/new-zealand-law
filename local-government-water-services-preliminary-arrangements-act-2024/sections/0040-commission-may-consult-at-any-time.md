@@ -1,5 +1,7 @@
 # Section 40: Commission may consult at any time
 
-- **(1)** For the purposes of this subpart, the Commission may consult any interested parties.
+*[repealed]*
 
-- **(2)** Subsection (1) applies whether or not an Order in Council has been made under section 39.
+## History
+
+- Section 40: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

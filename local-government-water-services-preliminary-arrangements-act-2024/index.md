@@ -77,47 +77,63 @@
 
 #### Subpart 3: Foundational information disclosure requirements
 
-- [Section 38: Purposes of this subpart](sections/0038-purposes-of-this-subpart.md)
-- [Section 39: Application of this subpart](sections/0039-application-of-this-subpart.md)
-- [Section 40: Commission may consult at any time](sections/0040-commission-may-consult-at-any-time.md)
-- [Section 41: Meaning of specified entity](sections/0041-meaning-of-specified-entity.md)
+> Subpart 3: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+> Heading: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+- [Section 38: Purposes of this subpart](sections/0038-purposes-of-this-subpart.md) *(repealed)*
+- [Section 39: Application of this subpart](sections/0039-application-of-this-subpart.md) *(repealed)*
+- [Section 40: Commission may consult at any time](sections/0040-commission-may-consult-at-any-time.md) *(repealed)*
+- [Section 41: Meaning of specified entity](sections/0041-meaning-of-specified-entity.md) *(repealed)*
 
 *Determinations*
 
-- [Section 42: Commission may make determination](sections/0042-commission-may-make-determination.md)
-- [Section 43: Effect of determination](sections/0043-effect-of-determination.md)
-- [Section 44: Contents of determination](sections/0044-contents-of-determination.md)
-- [Section 45: Determination may require specified entity to provide additional information](sections/0045-determination-may-require-specified-entity-to-provide-additional-infor.md)
-- [Section 46: Commission may exempt disclosure of commercially sensitive information](sections/0046-commission-may-exempt-disclosure-of-commercially-sensitive-information.md)
-- [Section 47: Charge for providing copies to public](sections/0047-charge-for-providing-copies-to-public.md)
-- [Section 48: Additional monitoring and investigation powers based on subpart 8 of Part 4 of Commerce Act 1986](sections/0048-additional-monitoring-and-investigation-powers-based-on-subpart-8-of-p.md)
+- [Section 42: Commission may make determination](sections/0042-commission-may-make-determination.md) *(repealed)*
+- [Section 43: Effect of determination](sections/0043-effect-of-determination.md) *(repealed)*
+- [Section 44: Contents of determination](sections/0044-contents-of-determination.md) *(repealed)*
+- [Section 45: Determination may require specified entity to provide additional information](sections/0045-determination-may-require-specified-entity-to-provide-additional-infor.md) *(repealed)*
+- [Section 46: Commission may exempt disclosure of commercially sensitive information](sections/0046-commission-may-exempt-disclosure-of-commercially-sensitive-information.md) *(repealed)*
+- [Section 47: Charge for providing copies to public](sections/0047-charge-for-providing-copies-to-public.md) *(repealed)*
+- [Section 48: Additional monitoring and investigation powers based on subpart 8 of Part 4 of Commerce Act 1986](sections/0048-additional-monitoring-and-investigation-powers-based-on-subpart-8-of-p.md) *(repealed)*
 
 *Levy*
 
-- [Section 49: Levy](sections/0049-levy.md)
+- [Section 49: Levy](sections/0049-levy.md) *(repealed)*
 
 *Sharing of information*
 
-- [Section 50: Sharing of information and documents between Commission and department](sections/0050-sharing-of-information-and-documents-between-commission-and-department.md)
+- [Section 50: Sharing of information and documents between Commission and department](sections/0050-sharing-of-information-and-documents-between-commission-and-department.md) *(repealed)*
 
 *Pecuniary penalty orders*
 
-- [Section 51: When High Court may make pecuniary penalty order](sections/0051-when-high-court-may-make-pecuniary-penalty-order.md)
-- [Section 52: Maximum amount of pecuniary penalty](sections/0052-maximum-amount-of-pecuniary-penalty.md)
+- [Section 51: When High Court may make pecuniary penalty order](sections/0051-when-high-court-may-make-pecuniary-penalty-order.md) *(repealed)*
+- [Section 52: Maximum amount of pecuniary penalty](sections/0052-maximum-amount-of-pecuniary-penalty.md) *(repealed)*
 
 *Orders about information disclosure*
 
-- [Section 53: Order requiring information disclosure requirement to be complied with](sections/0053-order-requiring-information-disclosure-requirement-to-be-complied-with.md)
+- [Section 53: Order requiring information disclosure requirement to be complied with](sections/0053-order-requiring-information-disclosure-requirement-to-be-complied-with.md) *(repealed)*
 
 *Offence*
 
-- [Section 54: Offence relating to requirement to disclose information](sections/0054-offence-relating-to-requirement-to-disclose-information.md)
+- [Section 54: Offence relating to requirement to disclose information](sections/0054-offence-relating-to-requirement-to-disclose-information.md) *(repealed)*
 
 *Miscellaneous provisions*
 
-- [Section 55: Application of Part 7 of Commerce Act 1986 (Miscellaneous provisions)](sections/0055-application-of-part-7-of-commerce-act-1986-miscellaneous-provisions.md)
-- [Section 56: Proceedings for pecuniary penalties](sections/0056-proceedings-for-pecuniary-penalties.md)
-- [Section 57: No pecuniary penalty and fine for same conduct](sections/0057-no-pecuniary-penalty-and-fine-for-same-conduct.md)
+- [Section 55: Application of Part 7 of Commerce Act 1986 (Miscellaneous provisions)](sections/0055-application-of-part-7-of-commerce-act-1986-miscellaneous-provisions.md) *(repealed)*
+- [Section 56: Proceedings for pecuniary penalties](sections/0056-proceedings-for-pecuniary-penalties.md) *(repealed)*
+- [Section 57: No pecuniary penalty and fine for same conduct](sections/0057-no-pecuniary-penalty-and-fine-for-same-conduct.md) *(repealed)*
 
 ### Part 3: Alternative requirements and additional powers
 

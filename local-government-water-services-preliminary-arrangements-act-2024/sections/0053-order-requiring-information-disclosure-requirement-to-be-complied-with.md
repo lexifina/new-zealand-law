@@ -1,5 +1,7 @@
 # Section 53: Order requiring information disclosure requirement to be complied with
 
-- **(1)** The High Court may, on application by the Commission, order a specified entity to comply with an obligation that applies to the entity to disclose information under this subpart.
+*[repealed]*
 
-- **(2)** An order under this section must specify the date by which, or period within which, the specified entity must comply with the requirement.
+## History
+
+- Section 53: repealed, on 1 July 2026, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
