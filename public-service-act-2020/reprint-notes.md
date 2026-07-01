@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Public Service Amendment Act 2026 (2026 No 23):
 Part 1
 
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
+
 Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026
 
 Statutes Amendment Act 2025 (2025 No 74):
