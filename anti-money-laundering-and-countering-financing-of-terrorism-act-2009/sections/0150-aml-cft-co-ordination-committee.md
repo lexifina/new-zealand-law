@@ -1,17 +1,7 @@
 # Section 150: AML/CFT co-ordination committee
 
-- **(1)** The chief executive must establish an AML/CFT co-ordination committee consisting of—
+*[repealed]*
 
-  - **(a)** a representative from the Ministry; and
+## History
 
-  - **(b)** a representative from the New Zealand Customs Service; and
-
-  - **(c)** every AML/CFT supervisor; and
-
-  - **(d)** a representative of the Commissioner; and
-
-  - **(e)** such other persons as are invited from time to time by the chief executive in accordance with subsection (2).
-
-- **(2)** Any person invited under subsection (1)﻿(e) must be employed in a government agency.
-
-- **(3)** The chair of the AML/CFT co-ordination committee is the chief executive.
+- Section 150: repealed, on 1 July 2026, by section 29 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

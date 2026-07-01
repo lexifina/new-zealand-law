@@ -20,14 +20,16 @@
 
     - **(ii)** has formed a suspicion (of the kind referred to in paragraph (b) of the definition of suspicious activity in section 39A) about the transaction:
 
-  - **(g)** any other information prescribed by regulations.
+  - **(g)** any other information prescribed by rules made under section 156B.
 
 - **(3)** A reporting entity must retain the records kept by that reporting entity, in accordance with this section, in relation to a transaction for—
 
   - **(a)** a period of at least 5 years after the completion of that transaction; or
 
-  - **(b)** any longer period that the AML/CFT supervisor for the reporting entity, or the Commissioner, specifies.
+  - **(b)** any longer period that the AML/CFT supervisor or the Commissioner specifies.
 
 ## History
 
 - Section 49(2)﻿(f)﻿(ii): amended, on 30 November 2022, by section 12 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 49(2)﻿(g): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 49(3)﻿(b): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

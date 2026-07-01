@@ -80,6 +80,7 @@
 
 - [Section 39A: Interpretation](sections/0039a-interpretation.md)
 - [Section 40: Reporting entities to report suspicious activities](sections/0040-reporting-entities-to-report-suspicious-activities.md)
+- [Section 40A: Certain persons in trade may report suspicious activities](sections/0040a-certain-persons-in-trade-may-report-suspicious-activities.md)
 - [Section 41: Nature of suspicious activity report](sections/0041-nature-of-suspicious-activity-report.md)
 - [Section 42: Privileged communication defined](sections/0042-privileged-communication-defined.md)
 - [Section 43: Auditors may report suspicious activities](sections/0043-auditors-may-report-suspicious-activities.md)
@@ -121,11 +122,11 @@
 
 #### Subpart 5: Codes of practice
 
-- [Section 62: Interpretation](sections/0062-interpretation.md)
-- [Section 63: AML/CFT supervisors to prepare codes of practice for relevant sectors](sections/0063-aml-cft-supervisors-to-prepare-codes-of-practice-for-relevant-sectors.md)
-- [Section 64: Procedure for approval and publication of codes of practice](sections/0064-procedure-for-approval-and-publication-of-codes-of-practice.md)
+- [Section 62: Interpretation](sections/0062-interpretation.md) *(repealed)*
+- [Section 63: AML/CFT supervisors to prepare codes of practice for relevant sectors](sections/0063-aml-cft-supervisors-to-prepare-codes-of-practice-for-relevant-sectors.md) *(repealed)*
+- [Section 64: Chief executive of AML/CFT supervisor may make codes of practice](sections/0064-chief-executive-of-aml-cft-supervisor-may-make-codes-of-practice.md)
 - [Section 65: Amendment and revocation of codes of practice](sections/0065-amendment-and-revocation-of-codes-of-practice.md)
-- [Section 66: Proof of codes of practice](sections/0066-proof-of-codes-of-practice.md)
+- [Section 66: Proof of codes of practice](sections/0066-proof-of-codes-of-practice.md) *(repealed)*
 - [Section 67: Legal effect of codes of practice](sections/0067-legal-effect-of-codes-of-practice.md)
 
 #### Subpart 5A: Cash transactions above applicable threshold value
@@ -162,10 +163,12 @@
 
 *Immunities*
 
-- [Section 76: Protection for AML/CFT supervisors](sections/0076-protection-for-aml-cft-supervisors.md)
+- [Section 76: Protection for AML/CFT supervisor](sections/0076-protection-for-aml-cft-supervisor.md)
 - [Section 77: Protection for reporting entities, officers, etc, acting in compliance with this Act](sections/0077-protection-for-reporting-entities-officers-etc-acting-in-compliance-wi.md)
 
 #### Subpart 2: Civil liability
+
+> Heading: inserted, on 1 July 2026, by section 19 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 - [Section 78: Meaning of civil liability act](sections/0078-meaning-of-civil-liability-act.md)
 - [Section 79: Possible responses to civil liability act](sections/0079-possible-responses-to-civil-liability-act.md)
@@ -173,6 +176,11 @@
 *Formal warnings*
 
 - [Section 80: Formal warnings](sections/0080-formal-warnings.md)
+
+*Censures*
+
+- [Section 80A: Censures](sections/0080a-censures.md)
+- [Section 80B: Appeals against censure](sections/0080b-appeals-against-censure.md)
 
 *Enforceable undertakings*
 
@@ -287,13 +295,20 @@
 
 #### Subpart 1: Institutional arrangements
 
+> Heading: amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
-*AML/CFT supervisors*
+> Heading: replaced, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
-- [Section 130: AML/CFT supervisors](sections/0130-aml-cft-supervisors.md)
+> Heading: inserted, on 1 July 2026, by section 28 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+
+*AML/CFT supervisor*
+
+- [Section 130: AML/CFT supervisors](sections/0130-aml-cft-supervisors.md) *(repealed)*
 - [Section 131: Functions](sections/0131-functions.md)
 - [Section 132: Powers](sections/0132-powers.md)
 - [Section 133: Matters relating to conduct of on-site inspections](sections/0133-matters-relating-to-conduct-of-on-site-inspections.md)
+- [Section 133A: Power to enter dwellinghouses](sections/0133a-power-to-enter-dwellinghouses.md)
 - [Section 134: Delegation of supervisory function and powers](sections/0134-delegation-of-supervisory-function-and-powers.md)
 - [Section 135: Authority to act as delegate](sections/0135-authority-to-act-as-delegate.md)
 - [Section 136: Effect of delegation](sections/0136-effect-of-delegation.md)
@@ -317,32 +332,73 @@
 - [Section 147: Availability of guidelines](sections/0147-availability-of-guidelines.md)
 - [Section 148: Review of guidelines](sections/0148-review-of-guidelines.md)
 
-*Co-ordination*
+*Role of Ministry*
 
 - [Section 149: Role of Ministry](sections/0149-role-of-ministry.md)
-- [Section 150: AML/CFT co-ordination committee](sections/0150-aml-cft-co-ordination-committee.md)
-- [Section 151: Role of AML/CFT co-ordination committee](sections/0151-role-of-aml-cft-co-ordination-committee.md)
-- [Section 152: Functions](sections/0152-functions.md)
+
+*National strategy and work programme*
+
+- [Section 149A: National strategy for AML/CFT must be adopted](sections/0149a-national-strategy-for-aml-cft-must-be-adopted.md)
+- [Section 149B: Publication of national strategy](sections/0149b-publication-of-national-strategy.md)
+- [Section 149C: Duty to review national strategy after Financial Action Task Force evaluation](sections/0149c-duty-to-review-national-strategy-after-financial-action-task-force-eva.md)
+- [Section 149D: Regulatory work programme must be issued](sections/0149d-regulatory-work-programme-must-be-issued.md)
+- [Section 149E: Ministry must report annually on work programme and levy](sections/0149e-ministry-must-report-annually-on-work-programme-and-levy.md)
+- [Section 149F: Ministry must review levy funding for work programme](sections/0149f-ministry-must-review-levy-funding-for-work-programme.md)
+- [Section 150: AML/CFT co-ordination committee](sections/0150-aml-cft-co-ordination-committee.md) *(repealed)*
+- [Section 151: Role of AML/CFT co-ordination committee](sections/0151-role-of-aml-cft-co-ordination-committee.md) *(repealed)*
+- [Section 152: Functions](sections/0152-functions.md) *(repealed)*
 
 #### Subpart 2: Miscellaneous provisions
 
+> Heading: amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
 > Heading: inserted, on 11 August 2017, by section 62 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
+> Heading: inserted, on 1 July 2026, by section 34 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+> Heading: inserted, on 1 July 2026, by section 34 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+> Heading: inserted, on 1 July 2026, by section 34 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
 > Heading: inserted, on 11 August 2017, by section 64 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+
+> Heading: inserted, on 1 July 2026, by section 35 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 > Heading: repealed, on 11 August 2017, by section 65 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 
-*Regulations*
+*Regulations and levies*
 
 - [Section 153: Regulations](sections/0153-regulations.md)
 - [Section 154: Regulations relating to application of Act](sections/0154-regulations-relating-to-application-of-act.md)
 - [Section 155: Regulations relating to countermeasures](sections/0155-regulations-relating-to-countermeasures.md)
+- [Section 155A: Levies payable by reporting entities](sections/0155a-levies-payable-by-reporting-entities.md)
+- [Section 155B: Miscellaneous provisions relating to levies](sections/0155b-miscellaneous-provisions-relating-to-levies.md)
+- [Section 155C: Matters to which Minister must have regard](sections/0155c-matters-to-which-minister-must-have-regard.md)
+- [Section 155D: Minister must consult on proposed levy regulations](sections/0155d-minister-must-consult-on-proposed-levy-regulations.md)
 - [Section 156: Consultation not required for consolidation of certain regulations and minor amendments](sections/0156-consultation-not-required-for-consolidation-of-certain-regulations-and.md)
 
 *Review provision*
 
 - [Section 156A: Review of operation of Act](sections/0156a-review-of-operation-of-act.md)
+
+*Rules*
+
+- [Section 156B: AML/CFT supervisor may make rules](sections/0156b-aml-cft-supervisor-may-make-rules.md)
+- [Section 156C: Commissioner may make rules](sections/0156c-commissioner-may-make-rules.md)
+
+*Notices*
+
+- [Section 156D: Chief executive may make notice prescribing amounts or thresholds](sections/0156d-chief-executive-may-make-notice-prescribing-amounts-or-thresholds.md)
+- [Section 156E: Chief executive may make exemption notice](sections/0156e-chief-executive-may-make-exemption-notice.md)
+- [Section 156F: AML/CFT supervisor may make notice relating to application of Act](sections/0156f-aml-cft-supervisor-may-make-notice-relating-to-application-of-act.md)
+- [Section 156G: Commissioner may make notice relating to application of Act](sections/0156g-commissioner-may-make-notice-relating-to-application-of-act.md)
+
+*Process for making rules and notices*
+
+- [Section 156H: Matters to which maker of rules or notice must have regard](sections/0156h-matters-to-which-maker-of-rules-or-notice-must-have-regard.md)
+- [Section 156I: Maker must consult on proposed rules or notice](sections/0156i-maker-must-consult-on-proposed-rules-or-notice.md)
+- [Section 156J: Maker of rules or notice must publish reason for making rules or notice](sections/0156j-maker-of-rules-or-notice-must-publish-reason-for-making-rules-or-notic.md)
 
 *Ministerial exemptions*
 
@@ -353,6 +409,10 @@
 *Resolution of disputes about privilege*
 
 - [Section 159A: Procedure for testing assertions that document privileged](sections/0159a-procedure-for-testing-assertions-that-document-privileged.md)
+
+*Forms*
+
+- [Section 159B: AML/CFT supervisor or Commissioner may approve forms](sections/0159b-aml-cft-supervisor-or-commissioner-may-approve-forms.md)
 
 *Transitional and savings provisions*
 

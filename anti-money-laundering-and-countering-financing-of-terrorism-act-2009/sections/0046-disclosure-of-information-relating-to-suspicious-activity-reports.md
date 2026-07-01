@@ -16,9 +16,9 @@
 
 - **(2)** A reporting entity must not disclose information to which this section relates to any person except—
 
-  - **(a)** a Police employee who is authorised by the Commissioner to receive the information; or
+  - **(a)** any Police employee who is authorised by the Commissioner to receive the information; or
 
-  - **(b)** the reporting entity’s AML/CFT supervisor; or
+  - **(b)** the AML/CFT supervisor; or
 
   - **(c)** an officer or employee of the reporting entity, for any purpose connected with the performance of that person's duties; or
 
@@ -28,9 +28,9 @@
 
 - **(3)** A Police employee may disclose information to which this section applies only for law enforcement purposes.
 
-- **(4)** An AML/CFT supervisor may disclose information to which this section applies only to the Police for law enforcement purposes.
+- **(4)** The AML/CFT supervisor may disclose information to which this section applies only to the Police for law enforcement purposes.
 
-- **(5)** A person to whom a function or power has been delegated under section 134 may disclose information to which this section applies only to the AML/CFT supervisor that made the delegation.
+- **(5)** A person to whom a function or power has been delegated under section 134 may disclose information to which this section applies only to the AML/CFT supervisor.
 
 - **(6)** A person (**person A**) referred to in subsection (2)﻿(c) to whom disclosure of any information to which that subsection applies has been made must not disclose that information except to another person of the kind referred to in that subsection for the purpose of—
 
@@ -45,3 +45,7 @@
 ## History
 
 - Section 46: replaced, on 11 August 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 46(2)﻿(a): amended, on 1 July 2026, by section 10(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 46(2)﻿(b): replaced, on 1 July 2026, by section 10(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 46(4): amended, on 1 July 2026, by section 10(3) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 46(5): amended, on 1 July 2026, by section 10(4) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

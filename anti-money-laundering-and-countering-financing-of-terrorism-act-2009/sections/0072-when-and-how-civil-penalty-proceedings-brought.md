@@ -6,4 +6,8 @@
 
   - **(a)** the standard of proof is the standard of proof that applies in civil proceedings; and
 
-  - **(b)** the relevant AML/CFT supervisor may, by order of the court, obtain discovery and administer interrogatories.
+  - **(b)** the AML/CFT supervisor may, by order of the court, obtain discovery and administer interrogatories.
+
+## History
+
+- Section 72(2)﻿(b): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

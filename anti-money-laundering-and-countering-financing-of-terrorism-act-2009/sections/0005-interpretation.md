@@ -14,21 +14,21 @@
 
   **AML/CFT programme** means a compliance programme established under section 56(1)
 
-  **AML/CFT requirements** means the requirements set out in Part 2
+  **AML/CFT requirements** means the requirements set out in Part 2 and regulations, rules, and notices made under this Act
 
-  **AML/CFT supervisor**, in relation to a reporting entity, means the person referred to in section 130(1) that is responsible for supervising the reporting entity under Parts 3 and 4
+  **AML/CFT supervisor** means the public service agency that, with the authority of the Prime Minister, is for the time being responsible for supervising reporting entities under this Act
 
   **applicable threshold value** means the threshold value that—
 
-  - **(a)** is prescribed in regulations; and
+  - **(a)** is prescribed in regulations made under section 153 or 154 or by notice under section 156D; and
 
-  - **(b)** applies to a particular person, class of persons, transaction, class of transactions, financial activity, or class of financial activities prescribed in regulations
+  - **(b)** applies to a particular person, class of persons, transaction, class of transactions, financial activity, or class of financial activities prescribed in regulations made under section 153 or 154 or by notice under section 156D
 
   **approved entity** means an entity—
 
-  - **(a)** that is prescribed by regulations as an approved entity; or
+  - **(a)** that is prescribed by notice made under section 156F as an approved entity; or
 
-  - **(b)** that comes within a class of entities prescribed by regulations as a class of approved entities
+  - **(b)** that comes within a class of entities prescribed by notice made under section 156F as a class of approved entities
 
   **bearer-negotiable instrument** means—
 
@@ -44,7 +44,7 @@
 
   - **(f)** a money order, postal order, or similar order; or
 
-  - **(g)** any other instrument prescribed by regulations
+  - **(g)** any other instrument prescribed by rules made under section 156B
 
   **beneficial owner**—
 
@@ -82,7 +82,7 @@
 
   **civil liability act** has the meaning set out in section 78
 
-  **code of practice** and **proposed code of practice** have the meanings set out in section 62
+  **code of practice** means a code of practice made under section 64
 
   **Commissioner** means the Commissioner of Police
 
@@ -106,9 +106,9 @@
 
     - **(iii)** a junket organiser as defined in section 4(1) of the Gambling Act 2003:
 
-    - **(iv)** a person or class of persons declared by regulations to be a customer for the purposes of this Act; but
+    - **(iv)** a person or class of persons declared by regulations made under section 154 or by notice under section 156F to be a customer for the purposes of this Act; but
 
-  - **(c)** excludes a person or class of persons that is declared by regulations not to be a customer for the purposes of this Act
+  - **(c)** excludes a person or class of persons that is declared by regulations made under section 154 or by notice under section 156F not to be a customer for the purposes of this Act
 
   **Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
@@ -116,7 +116,7 @@
 
   - **(a)** each member of the group has elected, in writing, to be a member of the group and the election is in force; and
 
-  - **(b)** each election was made in accordance with regulations (if any); and
+  - **(b)** each election was made in accordance with requirements (if any) prescribed by notice under section 156F; and
 
   - **(c)** no member of the group is a member of another designated business group; and
 
@@ -160,7 +160,7 @@
 
       - **(B)** those entities are each sub-agents of the same money transfer agent; or
 
-    - **(xiii)** an entity or a class of entities prescribed by regulations; and
+    - **(xiii)** an entity or a class of entities prescribed by notice under section 156F; and
 
   - **(e)** each member of the group satisfies any conditions in subsection (3) that apply to that member
 
@@ -198,9 +198,9 @@
 
       - **(E)** a transaction on behalf of a customer in relation to creating, operating, and managing a legal person (for example, a company) and any other legal arrangement; and
 
-  - **(b)** includes a person or class of persons declared by regulations to be a designated non-financial business or profession for the purposes of this Act; but
+  - **(b)** includes a person or class of persons declared by regulations made under section 154 or by notice under section 156F to be a designated non-financial business or profession for the purposes of this Act; but
 
-  - **(c)** excludes a person or class of persons declared by regulations not to be a designated non-financial business or profession for the purposes of this Act
+  - **(c)** excludes a person or class of persons declared by regulations made under section 154 or by notice under section 156F not to be a designated non-financial business or profession for the purposes of this Act
 
   **domestic physical cash transaction** means a transaction in New Zealand involving the use of physical currency
 
@@ -224,9 +224,9 @@
 
     - **(iii)** the provision, by a reporting entity, of facilities for safe custody, including (without limitation) a safety deposit box:
 
-    - **(iv)** an account or arrangement declared by regulations to be a facility for the purposes of this Act; but
+    - **(iv)** an account or arrangement declared by notice under section 156F to be a facility for the purposes of this Act; but
 
-  - **(c)** excludes an account or arrangement declared by regulations not to be a facility for the purposes of this Act
+  - **(c)** excludes an account or arrangement declared by notice under section 156F not to be a facility for the purposes of this Act
 
   **facility holder**, in relation to a facility,—
 
@@ -276,9 +276,9 @@
 
     - **(xiii)** money or currency changing; and
 
-  - **(b)** includes a person or class of persons declared by regulations to be a financial institution for the purposes of this Act; but
+  - **(b)** includes a person or class of persons declared by regulations made under section 154 or by notice under section 156F to be a financial institution for the purposes of this Act; but
 
-  - **(c)** excludes a person or class of persons declared by regulations not to be a financial institution for the purposes of this Act
+  - **(c)** excludes a person or class of persons declared by regulations made under section 154 or by notice under section 156F not to be a financial institution for the purposes of this Act
 
   **financing of terrorism** has the same meaning as in section 4(1) of the Terrorism Suppression Act 2002
 
@@ -420,7 +420,7 @@
 
   - **(c)** a charitable entity (within the meaning of section 4(1) of the Charities Act 2005):
 
-  - **(d)** any other prescribed arrangement (being an arrangement that involves a risk of money laundering or the financing of terrorism)
+  - **(d)** any other arrangement declared by regulations made under section 154 or by notice under section 156F (being an arrangement that involves a risk of money laundering or the financing of terrorism)
 
   **life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
@@ -440,6 +440,8 @@
 
   - **(b)** includes transactions that involve 1 or more intermediaries and a final payment to a third party
 
+  **national strategy** means the national strategy adopted in accordance with section 149A
+
   **non-bank deposit taker** has the meaning given to NBDT by section 5 of the Non-bank Deposit Takers Act 2013
 
   **occasional activity**—
@@ -450,21 +452,21 @@
 
     - **(ii)** that does not involve a business relationship between the reporting entity and the reporting entity’s customer; and
 
-  - **(b)** includes an activity or a class of activities declared by regulations to be an occasional activity for the purposes of this Act; but
+  - **(b)** includes an activity or a class of activities declared by regulations made under section 154 or by notice under section 156F to be an occasional activity for the purposes of this Act; but
 
-  - **(c)** excludes an activity or a class of activities declared by regulations not to be an occasional activity for the purposes of this Act
+  - **(c)** excludes an activity or a class of activities declared by regulations made under section 154 or by notice under section 156F not to be an occasional activity for the purposes of this Act
 
   **occasional transaction**—
 
   - **(a)** means a cash transaction that occurs outside of a business relationship and is equal to or above the applicable threshold value (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
 
-  - **(b)** includes a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of this Act; but
+  - **(b)** includes a transaction or class of transactions declared by regulations made under section 154 or by notice under section 156F to be an occasional transaction for the purposes of this Act; but
 
   - **(c)** excludes—
 
     - **(i)** cheque deposits made at a registered bank or non-bank deposit taker; and
 
-    - **(ii)** a transaction or class of transactions declared by regulations not to be an occasional transaction for the purposes of this Act
+    - **(ii)** a transaction or class of transactions declared by regulations made under section 154 or by notice under section 156F not to be an occasional transaction for the purposes of this Act
 
   **occasional transaction or activity** means—
 
@@ -480,9 +482,9 @@
 
   - **(a)** means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
 
-  - **(b)** includes a person declared by regulations to be an ordering institution for the purposes of this Act; but
+  - **(b)** includes a person declared by regulations made under section 154 or by notice under section 156F to be an ordering institution for the purposes of this Act; but
 
-  - **(c)** excludes a person or class of persons declared by regulations not to be an ordering institution for the purposes of this Act
+  - **(c)** excludes a person or class of persons declared by regulations made under section 154 or by notice under section 156F not to be an ordering institution for the purposes of this Act
 
   **physical currency** means the coin and printed money (whether of New Zealand or of a foreign country) that—
 
@@ -536,6 +538,8 @@
 
   **privileged communication** has the meaning set out in section 42
 
+  **public service agency** has the meaning given to it by section 5 of the Public Service Act 2020
+
   **real estate agency work** has the same meaning as in the definition of that term in section 4(1) of the Real Estate Agents Act 2008
 
   **real estate agent** has the same meaning as the definition of agent in section 4(1) of the Real Estate Agents Act 2008
@@ -568,11 +572,13 @@
 
   - **(b)** includes—
 
-    - **(i)** a person or class of persons declared by regulations to be a reporting entity for the purposes of this Act; and
+    - **(i)** a person or class of persons declared by regulations made under section 154 or by notice under section 156F to be a reporting entity for the purposes of this Act; and
 
     - **(ii)** any other person that is required by any enactment to comply with this Act as if it were a reporting entity; but
 
-  - **(c)** excludes a person or class of persons declared by regulations not to be a reporting entity for the purposes of this Act
+  - **(c)** excludes a person or class of persons declared by regulations made under section 154 or by notice under section 156F not to be a reporting entity for the purposes of this Act
+
+  **rules** means rules made under this Act
 
   **search warrant** means a warrant issued under section 117
 
@@ -614,7 +620,7 @@
 
     - **(i)** any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; and
 
-    - **(ii)** a transaction or class of transactions declared by regulations to be a transaction for the purposes of this Act; but
+    - **(ii)** a transaction or class of transactions declared by regulations made under section 154 or by notice under section 156F to be a transaction for the purposes of this Act; but
 
   - **(c)** excludes the following:
 
@@ -630,7 +636,7 @@
 
       - **(B)** the gambling is online casino gambling:
 
-    - **(iii)** a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
+    - **(iii)** a transaction or class of transactions declared by regulations made under section 154 or by notice under section 156F not to be a transaction for the purposes of this Act
 
   **trust and company service provider**—
 
@@ -646,7 +652,7 @@
 
   - **(a)** means a transaction carried out on behalf of a person (the **originator**) through a reporting entity by electronic means with a view to making an amount of money available to a beneficiary (who may also be the originator) at another reporting entity; and
 
-  - **(b)** includes a transfer or transaction, or class of transfers or transactions, declared by regulations to be a wire transfer for the purposes of this Act; but
+  - **(b)** includes a transfer or transaction, or class of transfers or transactions, declared by regulations made under section 154 or by notice under section 156F to be a wire transfer for the purposes of this Act; but
 
   - **(c)** excludes—
 
@@ -654,9 +660,11 @@
 
     - **(ii)** credit and debit card transactions if the credit or debit card number accompanies the transaction; and
 
-    - **(iii)** any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
+    - **(iii)** any other transfer or transaction or class of transfers or transactions declared by regulations made under section 154 or by notice under section 156F not to be a wire transfer for the purposes of this Act
 
-  **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+  **work programme** means the regulatory work programme adopted in accordance with section 149D
+
+  **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
 - **(2)** For the purposes of paragraph (d)﻿(xii) of the definition of **designated business group** in subsection (1),—
 
@@ -670,36 +678,55 @@
 
   **sub-agent** means a reporting entity that has a representation agreement with a money transfer agent.
 
-- **(3)** For the purposes of paragraph (e) of the definition of **designated business group** in subsection (1), a condition of membership is that the contact person of a designated business group must notify the relevant AML/CFT supervisor, in writing within 30 days, of any of the following:
+- **(3)** For the purposes of paragraph (e) of the definition of **designated business group** in subsection (1), a condition of membership is that the contact person of a designated business group must notify the AML/CFT supervisor, in writing within 30 days, of any of the following:
 
   - **(a)** the withdrawal of a member from the designated business group:
 
   - **(b)** the termination of the designated business group:
 
-  - **(c)** any other change in the details previously notified to any AML/CFT supervisor in respect of the designated business group.
+  - **(c)** any other change in the details previously notified to the AML/CFT supervisor in respect of the designated business group.
 
-- **(4)** For the purpose of applying the definitions of **designated non-financial business or profession** and **designated business group**, a reporting entity must take into account guidance (if any) on the application of those definitions issued by the relevant AML/CFT supervisor.
+- **(4)** For the purpose of applying the definitions of **designated non-financial business or profession** and **designated business group**, a reporting entity must take into account guidance (if any) on the application of those definitions issued by the AML/CFT supervisor.
 
 ## History
 
 - Section 5(1) *accounting practice*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *AML/CFT requirements*: amended, on 1 July 2026, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *AML/CFT supervisor*: replaced, on 1 July 2026, by section 5(3) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *applicable threshold value* paragraph (a): amended, on 1 July 2026, by section 5(4) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *applicable threshold value* paragraph (b): amended, on 1 July 2026, by section 5(4) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *approved entity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *approved entity* paragraph (a): amended, on 1 July 2026, by section 5(5) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *approved entity* paragraph (b): amended, on 1 July 2026, by section 5(5) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *bearer-negotiable instrument* paragraph (g): amended, on 1 July 2026, by section 5(6) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *beneficial owner*: replaced, on 19 May 2026, by section 4(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) *code of practice*: inserted, on 1 July 2026, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *code of practice* and *proposed code of practice*: repealed, on 1 July 2026, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *conveyancing practitioner*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *customer* paragraph (b)﻿(ii): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *customer* paragraph (b)﻿(iv): amended, on 1 July 2026, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *customer* paragraph (c): amended, on 1 July 2026, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *designated business group*: replaced, on 11 August 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *designated business group* paragraph (b): amended, on 1 July 2026, by section 5(9)﻿(a) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *designated business group* paragraph (d)﻿(iii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 5(1) *designated business group* paragraph (d)﻿(xiii): amended, on 1 July 2026, by section 5(9)﻿(b) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *designated non-financial business or profession*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *designated non-financial business or profession* paragraph (a)﻿(iv): amended, on 19 May 2026, by section 4(2)﻿(a) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *designated non-financial business or profession* paragraph (a)﻿(vi): amended, on 19 May 2026, by section 4(2)﻿(b) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *designated non-financial business or profession* paragraph (a)﻿(vi)﻿(A): amended, on 19 May 2026, by section 4(2)﻿(c) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) *designated non-financial business or profession* paragraph (b): amended, on 1 July 2026, by section 5(10) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *designated non-financial business or profession* paragraph (c): amended, on 1 July 2026, by section 5(10) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *existing customer*: replaced, on 11 August 2017, by section 5(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *facility* paragraph (b)﻿(iv): amended, on 1 July 2026, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *facility* paragraph (c): amended, on 1 July 2026, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *financial institution* paragraph (a)﻿(vii): amended, on 11 August 2017, by section 5(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) *financial institution* paragraph (b): amended, on 1 July 2026, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *financial institution* paragraph (c): amended, on 1 July 2026, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *government agency* paragraph (a): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *government agency* paragraph (c): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
@@ -714,20 +741,29 @@
 - Section 5(1) *law firm*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *lawyer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *legal arrangement*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *legal arrangement* paragraph (d): amended, on 1 July 2026, by section 5(13) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5(1) *money or value transfer service*: inserted, on 19 May 2026, by section 4(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) *national strategy*: inserted, on 1 July 2026, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *non-bank deposit taker*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *occasional activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *occasional activity* paragraph (b): amended, on 1 July 2026, by section 5(14) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *occasional activity* paragraph (c): amended, on 1 July 2026, by section 5(14) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *occasional transaction* paragraph (a): amended, on 11 August 2017, by section 5(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *occasional transaction* paragraph (b): amended, on 1 July 2026, by section 5(15) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *occasional transaction* paragraph (c)﻿(i): amended, on 27 November 2025, by section 9 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 5(1) *occasional transaction* paragraph (c)﻿(ii): amended, on 1 July 2026, by section 5(15) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *occasional transaction or activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *online casino gambling*: inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *online casino operator*: inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) *ordering institution* paragraph (b): amended, on 1 July 2026, by section 5(16) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *ordering institution* paragraph (c): amended, on 1 July 2026, by section 5(16) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *prescribed transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *prescribed transaction* paragraph (a): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *prescribed transaction* paragraph (b): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *prescribed transaction report*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *privileged communication*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *public service agency*: inserted, on 1 July 2026, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *real estate agency work*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *real estate agent*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *registered bank*: amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -735,18 +771,29 @@
 - Section 5(1) *reporting entity* paragraph (a): replaced, on 11 August 2017, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *reporting entity* paragraph (a)﻿(ia): inserted, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *reporting entity* paragraph (a)﻿(v): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(1) *reporting entity* paragraph (b)﻿(i): amended, on 1 July 2026, by section 5(17) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *reporting entity* paragraph (c): amended, on 1 July 2026, by section 5(17) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *rules*: inserted, on 1 July 2026, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *search warrant*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *security*: repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *suspicious activity report*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *suspicious transaction report*: repealed, on 11 August 2017, by section 5(9) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *transaction* paragraph (b)﻿(ii): amended, on 1 July 2026, by section 5(18) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *transaction* paragraph (c): replaced, on 11 August 2017, by section 5(10) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *transaction* paragraph (c)﻿(i): replaced, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) *transaction* paragraph (c)﻿(ii): replaced, on 1 May 2026, by section 88 of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) *transaction* paragraph (c)﻿(iii): amended, on 1 July 2026, by section 5(18) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *trust and company service provider*: replaced, on 19 May 2026, by section 4(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) *trustee*: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) *wire transfer*: replaced, on 11 August 2017, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *wire transfer* paragraph (b): amended, on 1 July 2026, by section 5(19) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *wire transfer* paragraph (c)﻿(iii): amended, on 1 July 2026, by section 5(19) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) *work programme*: inserted, on 1 July 2026, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(2): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(3): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(3): amended, on 1 July 2026, by section 5(20) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(3)﻿(c): amended, on 1 July 2026, by section 5(21) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(4): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(4): amended, on 1 July 2026, by section 5(22) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

@@ -10,7 +10,7 @@
 
     - **(ii)** section 23(1)﻿(a); and
 
-  - **(c)** verify any other information prescribed by regulations.
+  - **(c)** verify any other information prescribed by rules made under section 156B.
 
 - **(2)** Except as provided in subsection (3), a reporting entity must carry out verification of identity before establishing a business relationship or conducting an occasional transaction or activity.
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section 24(1)﻿(b): replaced, on 27 November 2025, by section 11 of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 24(1)﻿(c): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 24(2): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(3)﻿(b): amended, on 11 August 2017, by section 16 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(4): inserted, on 19 May 2026, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).

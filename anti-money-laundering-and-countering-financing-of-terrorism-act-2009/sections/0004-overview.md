@@ -17,7 +17,7 @@
 
   - **(d)** subpart 4 deals with reporting entities’ internal policies and procedures relating to the prevention of money laundering and the financing of terrorism, including provisions setting out requirements for reporting entities to have an AML/CFT programme for detecting and managing the risk of money laundering and the financing of terrorism, to carry out a risk assessment before conducting customer due diligence or establishing an AML/CFT programme, and to review, audit, and report on their risk assessment and AML/CFT programmes:
 
-  - **(e)** subpart 5 deals with codes of practice and includes provisions relating to the preparation of codes by AML/CFT supervisors, approval of codes of practice, and their legal effect:
+  - **(e)** subpart 5 deals with codes of practice and includes provisions relating to the preparation of codes by the AML/CFT supervisor, approval of codes of practice, and their legal effect:
 
   - **(f)** subpart 6 contains provisions relating to the reporting of certain movements of cash into and out of New Zealand.
 
@@ -25,13 +25,16 @@
 
 - **(5)** Part 4 deals with institutional arrangements and miscellaneous matters and has 2 subparts, as follows:
 
-  - **(a)** subpart 1 includes provisions that identify the AML/CFT supervisors and their functions, powers, and ability to delegate supervisory functions; the financial intelligence functions of the Commissioner of Police and a requirement on that person to issue guidelines relating to the reporting of suspicious activities and prescribed transactions; the roles and responsibilities of the Ministry, the AML/CFT co-ordination committee required to be established by the chief executive of the Ministry, and other agencies concerning monitoring, evaluating, and advising on the operation of the AML/CFT regulatory system:
+  - **(a)** subpart 1 includes provisions that set out the functions and powers of the AML/CFT supervisor and its ability to delegate supervisory functions; the financial intelligence functions of the Commissioner of Police and a requirement on that person to issue guidelines relating to the reporting of suspicious activities and prescribed transactions; the roles and responsibilities of the Ministry, the AML/CFT co-ordination committee required to be established by the chief executive of the Ministry, and other agencies concerning monitoring, evaluating, and advising on the operation of the AML/CFT regulatory system:
 
-  - **(b)** subpart 2 includes regulation-making powers and provisions relating to the Minister's power to grant exemptions from the requirements of the Act.
+  - **(b)** subpart 2 includes regulation-making powers, rule-making powers, and provisions relating to exemptions from the requirements of the Act.
 
 ## History
 
 - Section 4(3): amended, on 1 July 2017, by section 4(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 4(3)﻿(b): replaced, on 11 August 2017, by section 4(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 4(3)﻿(ba): inserted, on 1 July 2017, by section 4(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 4(3)﻿(e): amended, on 1 July 2026, by section 4(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 4(5)﻿(a): amended, on 1 July 2026, by section 4(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 4(5)﻿(a): amended, on 11 August 2017, by section 4(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 4(5)﻿(b): replaced, on 1 July 2026, by section 4(3) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

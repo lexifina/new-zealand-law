@@ -20,8 +20,9 @@
 
   - **(b)** regularly review any customer information obtained under sections 15, 17, 19, 21, 23, 25, 26, 27, 29, and 30, or, in relation to an existing customer, any customer information the reporting entity holds about the customer; and
 
-  - **(c)** anything prescribed by regulations.
+  - **(c)** anything prescribed by rules made under section 156B.
 
 ## History
 
 - Section 31(2)﻿(b): amended, on 11 August 2017, by section 20 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 31(4)﻿(c): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

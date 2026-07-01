@@ -46,7 +46,7 @@
 
   - **(l)** monitoring and managing compliance with, and the internal communication of and training in, those procedures, policies, and controls.
 
-- **(2)** In developing an AML/CFT programme, a reporting entity must have regard to any applicable guidance material produced by AML/CFT supervisors or the Commissioner relating to AML/CFT programmes.
+- **(2)** In developing an AML/CFT programme, a reporting entity must have regard to any applicable guidance material produced by the AML/CFT supervisor or the Commissioner relating to AML/CFT programmes.
 
 ## History
 
@@ -54,3 +54,4 @@
 - Section 57(1)﻿(d): amended, on 11 August 2017, by section 28(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 57(1)﻿(da): inserted, on 1 July 2017, by section 10 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 57(2): inserted, on 11 August 2017, by section 28(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 57(2): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

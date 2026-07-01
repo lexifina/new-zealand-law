@@ -8,4 +8,8 @@ A reporting entity must obtain the following identity information in relation to
 
 - **(c)** the person's relationship to the customer; and
 
-- **(d)** any information prescribed by regulations.
+- **(d)** any information prescribed by rules made under section 156B.
+
+## History
+
+- Section 19(1)﻿(d): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

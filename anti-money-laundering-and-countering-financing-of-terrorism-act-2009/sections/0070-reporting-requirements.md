@@ -2,11 +2,11 @@
 
 A report under this subpart must—
 
-- **(a)** be in writing in the appropriate prescribed form; and
+- **(a)** be in the approved form (if any); and
 
 - **(b)** contain the prescribed information; and
 
-- **(c)** be completed in accordance with regulations (if any); and
+- **(c)** be completed in accordance with rules made under section 156C (if any); and
 
 - **(d)** be provided to a Customs officer or any other prescribed person,—
 
@@ -26,5 +26,6 @@ A report under this subpart must—
 
 ## History
 
-- Section 70(a): amended, on 11 August 2017, by section 32(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 70(a): replaced, on 1 July 2026, by section 17(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 70(c): amended, on 1 July 2026, by section 17(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 70(d): replaced, on 19 May 2026, by section 20(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).

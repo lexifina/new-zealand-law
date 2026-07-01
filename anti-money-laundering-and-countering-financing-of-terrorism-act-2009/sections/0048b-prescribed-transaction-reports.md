@@ -2,7 +2,7 @@
 
 - **(1)** Except as provided in subsection (2), a report made under section 48A(1) must—
 
-  - **(a)** be in the form or forms (if any) prescribed by regulations made under section 153(c); and
+  - **(a)** be in the appropriate approved form (if any); and
 
   - **(b)** contain the following information:
 
@@ -16,7 +16,7 @@
 
     - **(v)** if applicable, the name of the facility through which the transaction was conducted, and any other facilities (whether or not provided by the reporting entity) directly involved in the transaction:
 
-    - **(vi)** any other information prescribed by regulations made under section 153(c); and
+    - **(vi)** any other information prescribed by rules made under section 156C; and
 
   - **(c)** be signed by a person authorised by the reporting entity to sign prescribed transaction reports (unless the report is provided by electronic means other than an electronic copy of the signed report); and
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 48B: inserted, on 1 July 2017, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 48B(1)﻿(a): replaced, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 48B(1)﻿(b)﻿(vi): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

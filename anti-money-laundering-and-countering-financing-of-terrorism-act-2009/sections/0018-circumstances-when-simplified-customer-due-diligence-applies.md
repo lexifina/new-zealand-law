@@ -6,7 +6,7 @@
 
   - **(b)** one of the persons specified in subsection (2) conducts an occasional transaction or activity through the reporting entity; or
 
-  - **(c)** a customer conducts a transaction or obtains a product or service specified in regulations through the reporting entity.
+  - **(c)** a customer conducts a transaction or obtains a product or service specified in rules made under section 156B through the reporting entity.
 
 - **(2)** The following are customers for the purposes of subsection (1):
 
@@ -54,7 +54,7 @@
 
     - **(ii)** that is located in a country that has sufficient AML/CFT systems in place:
 
-  - **(q)** any other entity or class of entities specified in regulations.
+  - **(q)** any other entity or class of entities specified in rules made under section 156B.
 
 - **(3)** A reporting entity may also conduct simplified customer due diligence on a person who purports to act on behalf of a customer when—
 
@@ -62,7 +62,7 @@
 
   - **(b)** the reporting entity has conducted one of the specified types of customer due diligence on the customer in accordance with this Act and regulations (if any).
 
-- **(3A)** Despite subsections (1) to (3), a real estate agent must conduct simplified customer due diligence at the times, and with any other modifications, specified in regulations.
+- **(3A)** Despite subsections (1) to (3), a real estate agent must conduct simplified customer due diligence at the times, and with any other modifications, specified in rules made under section 156B.
 
 - **(4)** For the avoidance of doubt, nothing in this subpart requires identification or verification of identity of a beneficial owner of a customer in respect of whom a reporting entity may conduct simplified customer due diligence.
 
@@ -70,10 +70,13 @@
 
 - Section 18(1)﻿(b): amended, on 19 May 2026, by section 7 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 18(1)﻿(b): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(1)﻿(c): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 18(1)﻿(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by section 12(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(2)﻿(b): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)﻿(g): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 18(2)﻿(m)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)﻿(n): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 18(2)﻿(q): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 18(3A): inserted, on 11 August 2017, by section 12(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(3A): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

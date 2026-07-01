@@ -28,7 +28,7 @@
 
   - **(b)** provide a copy of particular documents within a specified period (which must be a period that is reasonable in the circumstances).
 
-- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3 and sections 118, 119, and 130) apply.
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3 and sections 118 and 119) apply.
 
 ## History
 
@@ -37,3 +37,4 @@
 - Section 118(1)﻿(c): amended, on 30 June 2013, by section 201(7) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 118(1)﻿(e): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 118(3): replaced, on 30 June 2013, by section 201(8) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(3): amended, on 1 July 2026, by section 20 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

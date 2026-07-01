@@ -30,7 +30,7 @@
 
   - **(b)** both corporations are under common effective control; or
 
-  - **(c)** both corporations are declared to be affiliated in accordance with regulations (if any).
+  - **(c)** both corporations are declared to be affiliated in accordance with rules made under section 156B (if any).
 
 - **(4)** For the purposes of the definition of **shell bank** in subsection (2), a corporation has a physical presence in a country if, and only if,—
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 39(1): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 39(3)﻿(c): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

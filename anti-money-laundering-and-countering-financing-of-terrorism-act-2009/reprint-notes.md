@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026
+
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16):
 Part 1
 
@@ -40,8 +42,6 @@ Russia Sanctions Act 2022 (2022 No 6): section 33
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regulation 83
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
-
-Financial Market Infrastructures Act 2021 (2021 No 13): section 162
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
@@ -84,7 +84,5 @@ Search and Surveillance Act 2012 (2012 No 24): section 201
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011
-
-Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)

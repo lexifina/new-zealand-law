@@ -1,6 +1,6 @@
 # Section 134: Delegation of supervisory function and powers
 
-- **(1)** An AML/CFT supervisor may delegate the following function and powers to a person who, by reason of his or her training or experience, is suitably qualified to perform that function and exercise those powers:
+- **(1)** The AML/CFT supervisor may delegate the following function and powers to a person who, by reason of his or her training or experience, is suitably qualified to perform that function and exercise those powers:
 
   - **(a)** its function under section 131(d) of investigating the reporting entities it supervises:
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 134(1): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 134(1)﻿(b): amended, on 5 December 2013, by section 10 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).

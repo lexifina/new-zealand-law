@@ -2,23 +2,23 @@
 
 - **(1)** The Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for the following purposes:
 
-  - **(a)** exempting or providing for the exemption of any transaction, product, or service or class of transactions, products, or services from all or any of the provisions of this Act:
+  - **(a)**
 
   - **(ab)** exempting or providing for the exemption of any financial activity or class of financial activities described in the definition of financial institution in section 5 from all or any of the provisions of this Act:
 
-  - **(ac)** declaring an entity or a class of entities to be an approved entity or approved class of entities for the purposes of section 33(3A):
+  - **(ac)**
 
-  - **(b)** excluding certain relationships or banking services from the application of section 29 (which relates to correspondent banking relationships):
+  - **(b)**
 
-  - **(c)** exempting a reporting entity from its obligation to obtain some or all of the information set out in section 27(1) in relation to a specified transfer or transaction:
+  - **(c)**
 
-  - **(ca)** exempting a reporting entity or a class of reporting entity from the obligation to report under section 48A in relation to international wire transfers:
+  - **(ca)**
 
-  - **(d)** exempting certain movements of cash from the application of subpart 6 of Part 2:
+  - **(d)**
 
   - **(e)** prescribing threshold values for the purposes of sections 68 and 69 and the person or class of persons, transaction or class of transactions, financial activity or class of financial activities to which that threshold value applies:
 
-  - **(f)** declaring an account or arrangement to be, or not to be, a facility and the circumstances and conditions in which an account or arrangement is to be, or not to be, a facility for the purposes of this Act:
+  - **(f)**
 
   - **(g)** declaring a person or class of persons to be, or not to be, a reporting entity and the circumstances and conditions in which a person or class of persons is to be, or not to be, a reporting entity for the purposes of this Act:
 
@@ -32,9 +32,15 @@
 
   - **(j)** declaring a person or class of persons to be, or not to be, a customer and the circumstances and conditions in which a person or class of persons is to be, or not to be, a customer for the purposes of this Act:
 
-  - **(k)** declaring an entity or class of entities (whether domestic or overseas) to be eligible for inclusion in a designated business group:
+  - **(k)**
 
-  - **(l)** declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act.
+  - **(l)** declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act:
+
+  - **(m)** declaring a person or class of persons to be, or not to be, a designated non-financial business or profession for the purposes of this Act:
+
+  - **(n)** declaring an arrangement to be a legal arrangement for the purposes of this Act:
+
+  - **(o)** declaring a person to be, or not to be, an ordering institution for the purposes of this Act.
 
 - **(2)** The Minister must, before making any recommendation, have regard to—
 
@@ -68,12 +74,20 @@
 
 ## History
 
+- Section 154(1)﻿(a): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 154(1)﻿(ab): inserted, on 11 August 2017, by section 61(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(1)﻿(ac): inserted, on 11 August 2017, by section 61(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(1)﻿(ca): inserted, on 1 July 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 154(1)﻿(ac): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(b): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(c): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(ca): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(d): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(f): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 154(1)﻿(ga): inserted, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(1)﻿(ha): inserted, on 11 August 2017, by section 61(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(1)﻿(k): amended, on 12 December 2012, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 154(1)﻿(k): repealed, on 1 July 2026, by section 31(1) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(m): inserted, on 1 July 2026, by section 31(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(n): inserted, on 1 July 2026, by section 31(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)﻿(o): inserted, on 1 July 2026, by section 31(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 154(2)﻿(a): amended, on 11 August 2017, by section 61(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(3)﻿(c): repealed, on 11 August 2017, by section 61(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

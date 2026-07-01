@@ -6,7 +6,7 @@
 
   - **(b)** the person has not given a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart; and
 
-  - **(c)** the movement of that cash or those stored value instruments is not exempted under this Act or regulations (if any).
+  - **(c)** the movement of that cash or those stored value instruments is not exempted under this Act or by notice made under section 156G (if any).
 
 - **(2)** For the purposes of this Act, a person moves cash or stored value instruments into New Zealand if the person brings or sends the cash or stored value instruments into New Zealand.
 
@@ -35,6 +35,7 @@
 - Section 68(1)﻿(a): amended, on 19 May 2026, by section 18(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(1)﻿(a): amended, on 11 August 2017, by section 30 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 68(1)﻿(b): amended, on 19 May 2026, by section 18(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(1)﻿(c): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 68(1)﻿(c): amended, on 19 May 2026, by section 18(5) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(2): amended, on 19 May 2026, by section 18(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(3): amended, on 19 May 2026, by section 18(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).

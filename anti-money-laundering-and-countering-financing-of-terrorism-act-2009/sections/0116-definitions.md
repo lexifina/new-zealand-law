@@ -16,7 +16,7 @@ In this subpart, unless the context otherwise requires,—
 
 **dwellinghouse** means a building, or an apartment, a flat, or a unit within a building, that is used as a private residence
 
-**enforcement officer** means the relevant AML/CFT supervisor or the Commissioner (as the case may require) and includes a person appointed under section 141 by an AML/CFT supervisor
+**enforcement officer** means the AML/CFT supervisor or the Commissioner (as the case may require) and includes a person appointed under section 141 by the AML/CFT supervisor
 
 **evidential material** means any thing that there are reasonable grounds for believing is or may be evidence, or may provide or contain evidence, of—
 
@@ -45,3 +45,7 @@ In this subpart, unless the context otherwise requires,—
 - **(a)** any substance, article, document, container, or equipment; and
 
 - **(b)** anything in electronic or magnetic form.
+
+## History
+
+- Section 116 *enforcement officer*: amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

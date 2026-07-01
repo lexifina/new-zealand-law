@@ -1,7 +1,7 @@
 # Section 62: Interpretation
 
-In this Part, unless the context otherwise requires,—
+*[repealed]*
 
-**code of practice** means a code of practice approved by the responsible Minister under section 64, as amended from time to time
+## History
 
-**proposed code of practice** means a document prepared under section 63(1).
+- Section 62: repealed, on 1 July 2026, by section 12 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

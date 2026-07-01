@@ -20,7 +20,7 @@
 
     - **(ii)** is able to provide to the correspondent, on request, the documents, data, or information obtained when conducting the relevant customer due diligence and ongoing customer due diligence; and
 
-  - **(g)** meet any other requirements prescribed by regulations and that apply to correspondent banking relationships.
+  - **(g)** meet any other requirements prescribed by rules made under section 156B and that apply to correspondent banking relationships.
 
 - **(3)** For the purposes of this Act or regulations, a **correspondent banking relationship** means a relationship that involves the provision of banking services by a financial institution (the **correspondent**) to another financial institution (the **respondent**) if—
 
@@ -30,11 +30,14 @@
 
   - **(c)** the correspondent banking relationship relates, in whole or in part, to those permanent establishments; and
 
-  - **(d)** the relationship is not of a kind specified in regulations; and
+  - **(d)** the relationship is not of a kind specified in notice made under section 156F; and
 
-  - **(e)** the banking services are not of a kind specified in regulations.
+  - **(e)** the banking services are not of a kind specified in notice made under section 156F.
 
 ## History
 
 - Section 29(2)﻿(c): amended, on 19 May 2026, by section 11 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 29(2)﻿(g): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 29(3): amended, on 11 August 2017, by section 19 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 29(3)﻿(d): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 29(3)﻿(e): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

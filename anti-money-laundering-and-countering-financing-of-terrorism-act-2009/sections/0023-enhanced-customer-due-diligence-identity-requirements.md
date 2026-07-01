@@ -4,7 +4,7 @@
 
   - **(a)** information relating to the source of the funds or the wealth of the customer; and
 
-  - **(b)** the additional information referred to in subsection (2) and any additional information prescribed by regulations.
+  - **(b)** the additional information referred to in subsection (2) and any additional information prescribed by rules made under section 156B.
 
 - **(2)** For the purposes of subsection (1)﻿(b), a reporting entity must obtain,—
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 23(1)﻿(b): replaced, on 11 August 2017, by section 15(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 23(1)﻿(b): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 23(2): inserted, on 11 August 2017, by section 15(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -16,8 +16,9 @@
 
 - **(4)** The audit of a risk assessment under section 59 is limited to an audit of whether the reporting entity's risk assessment fulfils the requirements in section 58(3).
 
-- **(5)** A reporting entity must provide a copy of any audit to its AML/CFT supervisor on request.
+- **(5)** A reporting entity must provide a copy of any audit to the AML/CFT supervisor on request.
 
 ## History
 
 - Section 59B: inserted, on 11 August 2017, by section 29 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 59B(5): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).

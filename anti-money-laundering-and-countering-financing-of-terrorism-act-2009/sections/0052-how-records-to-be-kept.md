@@ -4,7 +4,7 @@
 
   - **(a)** be kept either in written form in the English language, or so as to enable the records to be readily accessible and readily convertible into written form in the English language; and
 
-  - **(b)** be kept in the manner prescribed by regulations (if any).
+  - **(b)** be kept in the manner prescribed by rules made under section 156B (if any).
 
 - **(2)** If required to produce records on notice under this Act or any other enactment, a reporting entity must produce those records,—
 
@@ -24,5 +24,6 @@
 
 ## History
 
+- Section 52(1)﻿(b): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 52(2): inserted, on 19 May 2026, by section 13 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 52(3): inserted, on 19 May 2026, by section 13 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).

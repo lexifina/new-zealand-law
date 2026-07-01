@@ -16,9 +16,9 @@
 
   - **(f)** the institutions it deals with; and
 
-  - **(g)** any applicable guidance material produced by AML/CFT supervisors or the Commissioner relating to risk assessments; and
+  - **(g)** any applicable guidance material produced by the AML/CFT supervisor or the Commissioner relating to risk assessments; and
 
-  - **(h)** any other factors that may be provided for in regulations.
+  - **(h)** any other factors that may be provided for in rules made under section 156B.
 
 - **(3)** The risk assessment must be in writing and—
 
@@ -28,8 +28,11 @@
 
   - **(ba)** incorporate all relevant risks that are identified by any risk assessments produced under sections 131 and 142; and
 
-  - **(c)** enable the reporting entity to determine the level of risk involved in relation to relevant obligations under this Act and regulations.
+  - **(c)** enable the reporting entity to determine the level of risk involved in relation to relevant obligations under this Act, regulations, and rules.
 
 ## History
 
+- Section 58(2)﻿(g): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 58(2)﻿(h): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 58(3)﻿(ba): inserted, on 19 May 2026, by section 15 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 58(3)﻿(c): amended, on 1 July 2026, by section 37 of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
