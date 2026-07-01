@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29):
+Part 2
+
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11):
 Part 9
 

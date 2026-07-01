@@ -20,13 +20,13 @@
 
   - **(b)** prescribing overseas markets and circumstances for the purposes of section 389(1)﻿(c):
 
-  - **(c)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of financial advice services for the purposes of section 389(2)﻿(b):
+  - **(c)** exempting (on terms and conditions, if any) services from the licensing requirement for the purposes of section 389(2)﻿(b), (3)﻿(b), (4)﻿(b), and (4A):
 
-  - **(ca)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of discretionary investment management services for the purposes of section 389(3)﻿(b):
+  - **(ca)**
 
   - **(cb)** prescribing terms and conditions of the exemption for Lloyd’s underwriters under section 389(4)﻿(a), including any term or condition that imposes requirements on Lloyd’s, Lloyd’s underwriters, or Lloyd’s managing agents (*see* section 449A):
 
-  - **(cc)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of the service of acting as a financial institution for the purposes of section 389(4)﻿(b):
+  - **(cc)**
 
 ### Conditions of licences
 
@@ -170,7 +170,7 @@
 
   - **(s)** prescribing the form or contents of any certificate or other document referred to in Part 6, and the manner in which it may be made or given.
 
-- **(2)** Subsection (1)﻿(b), (c), (ca), (cc), (me), (mf), (mg), (mh), (mi), (mn), (o), (ob), (oe), and (of) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
+- **(2)** Subsection (1)﻿(b), (c), (me), (mf), (mg), (mh), (mi), (mn), (o), (ob), (oe), and (of) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
 
 - **(3)** A provision prescribed for the purposes of subsection (1)﻿(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
 
@@ -199,10 +199,10 @@
 ## History
 
 - Section 546(1)﻿(a)﻿(i): amended, on 9 April 2019, by section 48(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 546(1)﻿(c): replaced, on 9 April 2019, by section 48(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 546(1)﻿(ca): inserted, on 9 April 2019, by section 48(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)﻿(c): replaced, on 1 July 2026, by section 65(1) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 546(1)﻿(ca): repealed, on 1 July 2026, by section 65(2) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 546(1)﻿(cb): inserted, on 30 June 2022, by section 21(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Section 546(1)﻿(cc): inserted, on 30 June 2022, by section 21(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)﻿(cc): repealed, on 1 July 2026, by section 65(2) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 546(1)﻿(d)﻿(iv): inserted, on 9 April 2019, by section 48(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(d)﻿(v): inserted, on 14 March 2021, by section 48 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 546(1)﻿(d)﻿(vi): inserted, on 30 June 2022, by section 21(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
@@ -242,7 +242,7 @@
 - Section 546(1)﻿(oj) heading: inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(1)﻿(oj): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(1)﻿(ok): inserted, on 30 June 2022, by section 21(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Section 546(2): amended, on 30 June 2022, by section 21(4) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(2): amended, on 1 July 2026, by section 65(3) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 546(2): amended, on 30 June 2022, by section 21(5) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(2): amended, on 9 April 2019, by section 48(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(4): inserted, on 30 June 2022, by section 21(6) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).

@@ -26,7 +26,13 @@
 
 - **(2)** Despite subsection (1)﻿(b), a person who holds a licence under Part 6 is not an FMC reporting entity if—
 
-  - **(a)** the licence only covers acting as an administrator of a financial benchmark or a financial advice service (or both); and
+  - **(a)** the licence only covers 1 or more of the following:
+
+    - **(i)** acting as a provider of a financial advice service:
+
+    - **(ii)** acting as a creditor under a consumer credit contract:
+
+    - **(iii)** acting as an administrator of a financial benchmark; and
 
   - **(b)** the person is not a person referred to in subsection (1)﻿(a) or (c) to (k).
 
@@ -35,4 +41,4 @@
 - Section 451: replaced, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 451(1)﻿(b): amended, on 14 March 2021, by section 45(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 451(2): inserted, on 14 March 2021, by section 45(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
-- Section 451(2)﻿(a): amended, on 15 March 2021, by section 33(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 451(2)﻿(a): replaced, on 1 July 2026, by section 63 of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).

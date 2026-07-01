@@ -20,7 +20,7 @@
 
   - **(c)** section 545(1)﻿(a), (g), (j), and (m) (regulations may provide for exemptions from certain requirements):
 
-  - **(d)** section 546(1)﻿(b), (c), (ca), and (cc) (regulations may prescribe exemptions relating to requirement to be licensed):
+  - **(d)** section 546(1)﻿(b) and (c) (regulations may prescribe exemptions relating to requirement to be licensed):
 
   - **(da)** section 546(1)﻿(me), (mf), (mg), (mh), and (mi) (regulations may prescribe matters in relation to exclusions from definitions of financial advice, regulated financial advice, and regulated client money or property service):
 
@@ -47,8 +47,7 @@
 - Section 550(1)﻿(d): amended, on 30 January 2021, by section 172(1) of the Trusts Act 2019 (2019 No 38).
 - Section 550(1)﻿(e): inserted, on 30 January 2021, by section 172(2) of the Trusts Act 2019 (2019 No 38).
 - Section 550(2)﻿(b): amended, on 9 August 2017, by section 93 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 550(2)﻿(d): amended, on 30 June 2022, by section 22(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Section 550(2)﻿(d): amended, on 9 April 2019, by section 50(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(2)﻿(d): amended, on 1 July 2026, by section 66 of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 550(2)﻿(da): inserted, on 9 April 2019, by section 50(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)﻿(db): inserted, on 9 April 2019, by section 50(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)﻿(e): replaced, on 30 June 2022, by section 22(3) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).

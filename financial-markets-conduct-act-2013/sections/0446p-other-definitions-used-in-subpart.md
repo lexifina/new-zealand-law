@@ -1,6 +1,6 @@
 # Section 446P: Other definitions used in subpart
 
-- **(1)** In this subpart and section 546,—
+- **(1)** In this subpart,—
 
   **arrange**, in relation to a contract for a service or for the acquisition of a product, includes to negotiate, solicit, or procure the contract
 
@@ -52,8 +52,6 @@
 
     - **(ii)** a contract that is subject to a certificate under section 446T(1)
 
-  **creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
-
   **incentive** has the meaning set out in section 446M
 
   **insurer** means a person who—
@@ -100,8 +98,10 @@
 ## History
 
 - Section 446P: inserted, on 31 March 2025, by section 12 of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446P(1): amended, on 1 July 2026, by section 62(1) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 446P(1) *consumer insurance contract* paragraph (a): replaced, on 7 April 2025, by section 17(2) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 446P(1) *contract of insurance*: repealed, on 7 April 2025, by section 17(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) *creditor*: repealed, on 1 July 2026, by section 62(2) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 446P(1) *health insurance*: repealed, on 7 April 2025, by section 17(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 446P(1) *life insurance*: repealed, on 7 April 2025, by section 17(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 446P(2)﻿(c): amended, on 7 April 2025, by section 17(3) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).

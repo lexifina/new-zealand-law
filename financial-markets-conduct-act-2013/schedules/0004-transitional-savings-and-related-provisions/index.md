@@ -235,6 +235,13 @@
 - [Clause 101: Exemptions relating to transition from Securities Act 1978 may continue in force indefinitely](0101-exemptions-relating-to-transition-from-securities-act-1978-may-continu.md)
 - [Clause 102: References to qualified auditor treated as references to qualified FMC auditor](0102-references-to-qualified-auditor-treated-as-references-to-qualified-fmc.md)
 
+### Part 11: Provisions relating to Credit Contracts and Consumer Finance Amendment Act 2026
+
+> Schedule 4 Part 11: inserted, on 1 July 2026, by section 67(3)﻿(a) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+- [Clause 103: Creditor may be treated as holding market services licence](0103-creditor-may-be-treated-as-holding-market-services-licence.md)
+- [Clause 104: FMA may exercise powers in respect of licences](0104-fma-may-exercise-powers-in-respect-of-licences.md)
+
 ## History
 
 - Schedule 4 heading: amended, on 9 April 2019, by section 59(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

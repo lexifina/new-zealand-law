@@ -64,7 +64,11 @@
 
   **class**, in relation to financial products, has the meaning set out in subsection (3)
 
-  **client**, in relation to a financial advice service or client money or property service, has the meaning set out in clause 2 of Schedule 5
+  **client**, in relation to—
+
+  - **(a)** a financial advice service or client money or property service, has the meaning set out in clause 2 of Schedule 5:
+
+  - **(b)** a service of acting as a creditor under a consumer credit contract, means a debtor under a consumer credit contract
 
   **client money or property service** has the meaning set out in section 431W(1)
 
@@ -96,7 +100,11 @@
 
   - **(b)** in the case of any other entity, the documents or instruments constituting or defining the constitution of the entity
 
-  **consumer credit contract** has the same meaning as in section 11 of the Credit Contracts and Consumer Finance Act 2003
+  **consumer credit contract**—
+
+  - **(a)** has the same meaning as in section 11 of the Credit Contracts and Consumer Finance Act 2003 (and for that purpose sections 12 to 15 and 16 and 16A of that Act apply); but
+
+  - **(b)** in subpart 6A of Part 6, has the meaning set out in section 446P
 
   **consumer insurance contract** has the meaning set out in section 446P(1)
 
@@ -133,6 +141,8 @@
   **CRD records** means the records that a climate reporting entity is required to keep by subpart 2 of Part 7A
 
   **credit union** has the same meaning as in section 2 of the Friendly Societies and Credit Unions Act 1982
+
+  **creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003 (and for that purpose sections 16 and 16A of that Act apply)
 
   **custodial service** has the meaning set out in section 431W(2)
 
@@ -264,6 +274,8 @@
 
   - **(d)** a consumer credit contract; or
 
+  - **(da)** a buy-back transaction or consumer lease (within the meaning of section 5 of the Credit Contracts and Consumer Finance Act 2003); or
+
   - **(e)** any other product declared by the regulations to be a financial advice product; or
 
   - **(f)** a renewal or variation of the terms or conditions of an existing financial advice product
@@ -306,7 +318,11 @@
 
   - **(a)** has the same meaning as in section 5 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
 
-  - **(b)** includes a market service; but
+  - **(b)** includes—
+
+    - **(i)** a market service; and
+
+    - **(ii)** a relevant CCCFA service (as defined in section 92A of the Credit Contracts and Consumer Finance Act 2003); but
 
   - **(c)** does not include, for the purposes of any provision of this Act, any class or classes of services declared by the regulations not to be financial services for the purposes of that provision
 
@@ -512,6 +528,8 @@
 
   - **(d)** acting as a derivatives issuer:
 
+  - **(da)** acting as a creditor under a consumer credit contract:
+
   - **(e)** acting as a custodian in respect of a registered scheme or a discretionary investment management service:
 
   - **(ea)** acting as a provider of a financial advice service:
@@ -538,7 +556,9 @@
 
     - **(i)** a governing document:
 
-    - **(ii)** the KiwiSaver Act 2006
+    - **(ii)** the KiwiSaver Act 2006:
+
+  - **(f)** in the case of a creditor under a consumer credit contract, the Credit Contracts and Consumer Finance Act 2003
 
   **material information**,—
 
@@ -904,17 +924,18 @@
 - Section 6(1) *balance date*: replaced, on 1 April 2014, by section 46(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *category 2 product*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
-- Section 6(1) *client*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *client*: replaced, on 1 July 2026, by section 57(1) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *client money or property service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *climate-related disclosure framework*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *climate reporting entity*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *climate statements*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) *code of conduct* or *code*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) *consumer credit contract*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *consumer credit contract*: replaced, on 1 July 2026, by section 57(2) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *consumer insurance contract*: inserted, on 7 April 2025, by section 14(2) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) *contract of insurance*: replaced, on 7 April 2025, by section 14(1) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) *contributor*: replaced, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *CRD records*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) *creditor*: inserted, on 1 July 2026, by section 57(3) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *custodial service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *DIMS facility*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *DIMS licensee*: amended, on 15 March 2021, by section 5(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -930,11 +951,13 @@
 - Section 6(1) *fair conduct programme*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *financial advice*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial advice product*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *financial advice product* paragraph (da): inserted, on 1 July 2026, by section 57(4) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *financial advice provider*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial advice service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial adviser*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial benchmark*: inserted, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *financial institution*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) *financial service* paragraph (b): replaced, on 1 July 2026, by section 57(5) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -956,9 +979,11 @@
 - Section 6(1) *Lloyd’s underwriter*: inserted, on 31 March 2025, by section 5(2) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) *local authority*: amended, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 6(1) *market service* paragraph (ca): inserted, on 31 March 2025, by section 5(1) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) *market service* paragraph (da): inserted, on 1 July 2026, by section 57(6) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *market service* paragraph (ea): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (eb): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (g): inserted, on 14 March 2021, by section 33(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) *market services licensee obligation* paragraph (f): inserted, on 1 July 2026, by section 57(7) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) *NBDT*: inserted, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *nominated representative*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *overseas climate reporting entity*: inserted, on 27 October 2022, by section 5(1) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
