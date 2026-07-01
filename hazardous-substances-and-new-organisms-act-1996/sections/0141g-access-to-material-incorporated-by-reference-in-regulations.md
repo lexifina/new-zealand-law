@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if material is incorporated by reference in regulations.
 
-- **(2)** The chief executive of the Ministry for the Environment must—
+- **(2)** The chief executive of the Ministry must—
 
   - **(a)** make the material referred to in subsection (5) (the **incorporated material**) available for inspection during working hours, free of charge, at—
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 141G: inserted, on 20 April 2010, by section 31 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141G(2): amended, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
