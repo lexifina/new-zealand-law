@@ -18,6 +18,8 @@ Ngāpuhi Investment Fund Limited
 
 Research and Education Advanced Network New Zealand Limited
 
+SafetyNet Critical Communications Limited
+
 Southern Response Earthquake Services Limited
 
 Tāmaki Redevelopment Company Limited
@@ -45,6 +47,8 @@ The Network for Learning Limited
 > Schedule 35 Provincial Growth Fund Limited: repealed, on 5 August 2021, by clause 3(1) of the Income Tax (Crown Regional Holdings Limited) Order 2021 (LI 2021/178).
 
 > Schedule 35 Rau Paenga Limited: repealed (with effect on 21 February 2025), on 30 March 2026, by section 145(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+> Schedule 35 SafetyNet Critical Communications Limited: inserted, on 1 July 2026, by clause 4 of the Income Tax (SafetyNet Critical Communications Limited) Order 2026 (SL 2026/138).
 
 ## History
 

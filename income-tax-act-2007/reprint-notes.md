@@ -24,6 +24,8 @@ See also PCO editorial conventions for consolidations.
 Taxation (Budget Measures) Act 2026 (2026 No 25):
 Part 1
 
+Income Tax (SafetyNet Critical Communications Limited) Order 2026
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): section 23
 
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8):
