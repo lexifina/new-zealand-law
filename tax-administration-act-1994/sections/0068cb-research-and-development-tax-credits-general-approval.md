@@ -19,7 +19,7 @@
   - **(c)** the income year immediately before the first income year, but only to the extent the activity is a supporting research and development activity described in section LY 5(1)﻿(ab)﻿(i) of the Income Tax Act 2007.
 
 - **(2B)** The person must apply in accordance with subsection (3) on or before the last day of the third month after the end of the first income year.
-  However, if the person has a balance date of 30 September, the application must be made on or before 15 January following the end of the first income year.
+  However, if the person has a balance date of 30 September, the application must be made on or before 15 January following the end of the first income year.
 
 - **(3)** A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
@@ -51,7 +51,7 @@
 
   - **(b)** the variation applied for meets the requirements of subsection (4); and
 
-  - **(c)** the application is made on or before the last day of the third month after the end of the relevant income year, except if the person has a balance date of 30 September, in which case the application must be made on or before 15 January following the end of the relevant income year.
+  - **(c)** the application is made on or before the last day of the third month after the end of the relevant income year, except if the person has a balance date of 30 September, in which case the application must be made on or before 15 January following the end of the relevant income year.
 
 - **(7B)** The Commissioner may vary an approval, upon application, to the extent to which the variation application relates solely to a supporting research and development activity for the income year immediately following the relevant income year, as provided by section LY 5(1)﻿(ab)﻿(ii) of the Income Tax Act 2007, if—
 
@@ -59,7 +59,7 @@
 
   - **(b)** the variation applied for meets the requirements of subsection (4); and
 
-  - **(c)** the application is made on or before the last day of the 15th month after the end of the relevant income year, except if the person has a balance date of 30 September, in which case the application must be made on or before 15 January of the second income year following the relevant income year.
+  - **(c)** the application is made on or before the last day of the 15th month after the end of the relevant income year, except if the person has a balance date of 30 September, in which case the application must be made on or before 15 January of the second income year following the relevant income year.
 
 - **(7BB)** If the Commissioner accepts the variation under subsection (7) or (7B), the Commissioner must notify the person in accordance with subsection (5).
 

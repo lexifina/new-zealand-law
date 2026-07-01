@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 139BB: inserted (with effect on 1 April 2025), on 30 March 2026, by section 209 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 139BB: inserted (with effect on 1 April 2025), on 30 March 2026, by section 209 of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).

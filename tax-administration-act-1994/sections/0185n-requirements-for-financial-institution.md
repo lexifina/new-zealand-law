@@ -34,7 +34,7 @@
 
   - **(b)** 30 June 2019, if the financial account is identified before that date as being a reportable account that is a pre-existing entity account or that is a pre-existing individual account and a lower value account:
 
-  - **(c)** 30 June 2027, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account or pre-existing entity account solely by virtue of the amendments to the Common Reporting Standard.
+  - **(c)** 30 June 2027, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account or pre-existing entity account solely by virtue of the amendments to the Common Reporting Standard.
 
 - **(8)** For the purposes of this section, a financial account is not an undocumented account except in a situation described in Section III, subparagraph B(5) or C(5)﻿(c) of the CRS applied standard.
 

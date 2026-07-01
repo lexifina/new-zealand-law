@@ -49,10 +49,10 @@
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by section 164(1) (and see section 164(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section 32M(1B): amended (with effect on 1 August 2010), on 30 March 2026, by section 192(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
-- Section 32M(1B): amended (with effect on 1 April 2008), on 30 March 2026, by section 192(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 32M(1B): amended (with effect on 1 August 2010), on 30 March 2026, by section 192(2) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 32M(1B): amended (with effect on 1 April 2008), on 30 March 2026, by section 192(1) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 32M(2): amended (with effect on 1 August 2010), on 30 March 2026, by section 192(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 32M(2): amended (with effect on 1 August 2010), on 30 March 2026, by section 192(3) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 32M(2): amended (with effect on 1 April 2008, until the replacement of section 32M(2) with effect on 1 August 2010), on 29 March 2025, by section 164(2) (and see section 164(4) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2B): replaced, on 30 March 2017, by section 311(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(2C): inserted, on 1 April 2025, by section 164(3) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
