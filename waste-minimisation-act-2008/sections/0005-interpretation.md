@@ -114,7 +114,7 @@
 
   **scheme manager** means the contact person for an accredited scheme
 
-  **Secretary** means the Secretary for the Environment appointed in accordance with section 29 of the Environment Act 1986
+  **Secretary** means the Secretary for the Environment within the meaning of section 2 of the Environment Act 1986
 
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -163,4 +163,5 @@
 - Section 5(1) *hazardous substance*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *local authority*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) *remediate*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) *Secretary*: replaced, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 5(1) *waste management and minimisation infrastructure*: inserted, on 1 July 2024, by section 5 of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).

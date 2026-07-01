@@ -8,7 +8,7 @@
 
   - **(b)** in daily newspapers circulating in Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
 
-  - **(c)** on a website maintained by, or on behalf of, the Ministry for the Environment.
+  - **(c)** on a website maintained by, or on behalf of, the Ministry.
 
 - **(3)** However, the Minister may appoint a person as a member of the Board whether or not he or she receives a nomination for the person under subsection (2).
 
@@ -29,3 +29,7 @@
   - **(f)** tikanga Māori.
 
 - **(6)** The Minister must notify an appointment in the *Gazette* as soon as practicable after appointing the member to the Board.
+
+## History
+
+- Section 93(2)﻿(c): amended, on 1 July 2026, by section 18 of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
