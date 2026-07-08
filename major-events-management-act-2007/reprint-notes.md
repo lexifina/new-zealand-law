@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2026
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): section 87
 
 Incorporated Societies Act 2022 (2022 No 12): section 270(1)
