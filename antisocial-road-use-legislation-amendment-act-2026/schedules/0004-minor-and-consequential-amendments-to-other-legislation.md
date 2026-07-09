@@ -4,7 +4,7 @@
 
 ### Part 1: Minor and consequential amendments to Acts
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 In section 2(1), replace the definition of **impoundment period** with:
 
