@@ -28,9 +28,9 @@
 
   - **(b)** they commence when the regulations are made or at a later time specified in the regulations, even if they are not yet published:
 
-  - **(c)** they must be presented to the House of Representatives no later than the second sitting day after they are made:
+  - **(c)** they must be presented to the House of Representatives no later than the second sitting day after they are made.
 
-  - **(d)** they must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+  - **(d)**
 
 - **(5)**
 
@@ -44,4 +44,5 @@
 - Section 150(3)﻿(d): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)﻿(e): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 150(4)﻿(d): repealed, on 10 July 2026, by section 113 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 150(5): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

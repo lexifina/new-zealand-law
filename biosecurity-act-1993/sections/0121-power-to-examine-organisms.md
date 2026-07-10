@@ -40,7 +40,7 @@
 
   - **(i)** apply any other treatment or procedure.
 
-- **(2)** Every owner or person in control of any organism, and every occupier of a place in which any organism is present, shall, whenever required by an inspector or authorised person by written notice to do so, submit the organism specified in the notice for the purposes of subsection (1A).
+- **(2)** Every owner or person in control of any organism, and every occupier of a place in which any organism is present, must, whenever required by an inspector or authorised person, submit the organism for the purposes of subsection (1A).
 
 - **(3)** Where an inspector or authorised person has under subsection (2) required the submission of any organism an inspector or authorised person may direct the owner or person in control of the organism, or the occupier of any place where it is present, to bring it—
 
@@ -69,7 +69,7 @@
 - Section 121(1): replaced, on 18 September 2012, by section 49(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(1A): inserted, on 18 September 2012, by section 49(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(1B): inserted, on 18 September 2012, by section 49(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121(2): amended, on 18 September 2012, by section 49(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 121(2): replaced, on 10 July 2026, by section 107 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 121(4)﻿(a): replaced, on 18 September 2012, by section 49(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(4)﻿(b)﻿(i): amended, on 18 September 2012, by section 49(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(4)﻿(b)﻿(ii): amended, on 8 July 2003, by section 19(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

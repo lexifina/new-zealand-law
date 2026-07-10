@@ -26,10 +26,11 @@
 
 - **(4)** If there is a dispute about eligibility for, or the amount of, compensation,—
 
-  - **(a)** the dispute must be submitted to arbitration; and
+  - **(a)** the dispute must be submitted to arbitration within 3 months after the claimant is notified of the final assessment of the claim; and
 
   - **(b)** the arbitration must be conducted under the Arbitration Act 1996.
 
 ## History
 
 - Section 100I: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100I(4)﻿(a): amended, on 10 July 2026, by section 98 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

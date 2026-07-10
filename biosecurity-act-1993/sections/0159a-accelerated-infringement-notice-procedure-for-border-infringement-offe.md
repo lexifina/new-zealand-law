@@ -17,7 +17,7 @@
 
   - **(b)** may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business.
 
-- **(3)** For the purposes of subsection (6), an infringement notice sent to a person by post is deemed to have been served on the defendant when it was posted.
+- **(3)** For the purposes of subsection (6), an infringement notice sent to a person by post is treated, in the absence of evidence to the contrary, as having been served on the defendant when it would have been delivered to the defendant in the ordinary course of the post.
 
 - **(4)** An infringement notice under this section must be in the prescribed form, and must specify—
 
@@ -83,6 +83,7 @@
 - Section 159A(1A): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159A(3): amended, on 10 July 2026, by section 119 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 159A(4)﻿(b): replaced, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(6): replaced, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 159A(7): replaced, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

@@ -14,7 +14,7 @@
 
   - **(f)**
 
-  - **(g)** Health New Zealand, as defined in section 4 of the Pae Ora (Healthy Futures) Act 2022.
+  - **(g)** Health New Zealand, as defined in section 4 of the Healthy Futures (Pae Ora) Act 2022.
 
 - **(2)** An emergency is,—
 
@@ -52,6 +52,8 @@
 
 - **(6)** The Minister may grant an exemption under subsection (5) only if the Minister is satisfied that events have occurred that make the requirement unnecessary or inappropriate.
 
+- **(6A)** Subsections (4) and (6) do not apply if the test in section 166B is met.
+
 - **(7)** Conditions on which the Minister grants an exemption must be consistent with the purpose of this Part and must be no more onerous than the requirement from which the exemption is granted.
 
 - **(8)** The Minister must determine the period of an exemption that the Minister grants.
@@ -82,7 +84,9 @@
 - Section 87(1)﻿(d): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)﻿(e): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)﻿(f): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 87(1)﻿(g): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 87(1)﻿(g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 87(6A): inserted, on 10 July 2026, by section 97 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 87(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(10)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(11): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

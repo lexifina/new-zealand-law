@@ -8,7 +8,9 @@
 
   - **(b)** a proposal to revoke an import health standard.
 
-- **(2)** However, if a chief technical officer considers that the standard needs to be amended or revoked urgently or that a proposed amendment is minor, the officer is not required to comply with section 23(3).
+- **(2)** However, if a chief technical officer considers that the standard needs to be amended or revoked urgently, the officer is not required to comply with section 23(3).
+
+- **(2A)** The officer is not required to comply with sections 23(1) to (4) if the test in section 166B is met.
 
 ### General suspension
 
@@ -42,19 +44,23 @@
 
 ### Reinstatement after general suspension
 
-- **(6)** Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a suspended import health standard to again enable the purposes of this Part to be achieved.
+- **(6)** Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way,—
 
-- **(7)** The officer may recommend to the Director-General the reinstatement of the standard.
+  - **(a)** for a reinstatement, as to cause the requirements in a suspended import health standard to again enable the purposes of this Part to be achieved; or
 
-- **(8)** After receiving the officer's recommendation, the Director-General may reinstate the standard.
+  - **(b)** for a partial reinstatement, as to cause the requirements in part of a suspended import health standard to again enable the purposes of this Part to be achieved.
+
+- **(7)** The officer may recommend to the Director-General the reinstatement or partial reinstatement of the standard.
+
+- **(8)** After receiving the officer's recommendation, the Director-General may reinstate or partially reinstate the standard.
 
 ### Reinstatement after partial suspension
 
 - **(9)** Subsections (10) and (11) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in an import health standard to again enable the purposes of this Part to be achieved in relation to 1 or more goods in respect of which the standard is suspended.
 
-- **(10)** The officer may recommend to the Director-General the reinstatement of the standard in relation to those goods.
+- **(10)** The officer may recommend to the Director-General the reinstatement or partial reinstatement of the standard in relation to those goods.
 
-- **(11)** After receiving the officer’s recommendation, the Director-General may reinstate the standard in relation to those goods.
+- **(11)** After receiving the officer’s recommendation, the Director-General may reinstate or partially reinstate the standard in relation to those goods.
 
 ### Secondary legislation
 
@@ -67,6 +73,8 @@
 ## History
 
 - Section 24B: inserted, on 18 September 2012, by section 20 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24B(2): replaced, on 10 July 2026, by section 88(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24B(2A): inserted, on 10 July 2026, by section 88(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(3) heading: replaced, on 8 September 2018, by section 14(1) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(5A) heading: inserted, on 8 September 2018, by section 14(2) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(5A): inserted, on 8 September 2018, by section 14(2) of the Statutes Amendment Act 2018 (2018 No 27).
@@ -74,9 +82,14 @@
 - Section 24B(5C): inserted, on 8 September 2018, by section 14(2) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(5D): inserted, on 8 September 2018, by section 14(2) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(6) heading: replaced, on 8 September 2018, by section 14(3) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(6): replaced, on 10 July 2026, by section 88(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24B(7): amended, on 10 July 2026, by section 88(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24B(8): amended, on 10 July 2026, by section 88(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(9) heading: inserted, on 8 September 2018, by section 14(4) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(9): inserted, on 8 September 2018, by section 14(4) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(10): inserted, on 8 September 2018, by section 14(4) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(10): amended, on 10 July 2026, by section 88(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(11): inserted, on 8 September 2018, by section 14(4) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(11): amended, on 10 July 2026, by section 88(6) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(12) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24B(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -8,7 +8,7 @@
 
   - **(c)** that is intended to be used for the commission of an offence against this Act punishable by imprisonment,—
 
-  may issue, unconditionally or subject to conditions, a warrant (in the prescribed form) authorising the entry and search of the place, at any reasonable time on 1 occasion within 14 days of the issue of the warrant.
+  may issue, unconditionally or subject to conditions, a warrant authorising the entry and search of the place, at any reasonable time on 1 occasion within 14 days of the issue of the warrant.
 
 - **(2)** The inspector or authorised person applying for a warrant under subsection (1)—
 
@@ -20,15 +20,15 @@
 
   - **(b)** shall disclose on the application for the warrant the results of the inquiries.
 
-- **(3)** Every warrant under subsection (1) shall be directed to and exercisable only by—
+- **(3)** Every warrant under subsection (1) is directed to and exercisable only by—
 
-  - **(a)** a constable specified in the warrant; or
+  - **(a)** a constable or an inspector specified in the warrant; or
 
-  - **(b)** an inspector or authorised person specified in the warrant, if accompanied by a constable; or
+  - **(b)** an authorised person specified in the warrant, if accompanied by a constable; or
 
-  - **(c)** any constable; or
+  - **(c)** any constable or inspector; or
 
-  - **(d)** any inspector or authorised person, if accompanied by a constable.
+  - **(d)** any authorised person, if accompanied by a constable.
 
 - **(4)** Where a warrant under subsection (1) has been issued subject to conditions, the person exercising it—
 
@@ -42,13 +42,9 @@
 
 ## History
 
+- Section 111(1): amended, on 10 July 2026, by section 104(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 111(1): amended, on 1 October 2012, by section 203(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 111(1): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(2): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)﻿(b): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(3)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)﻿(d): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)﻿(d): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(3): replaced, on 10 July 2026, by section 104(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 111(6): inserted, on 1 October 2012, by section 203(6) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -4,7 +4,7 @@
 
 - **(1)** The responsible Minister or the Director-General (the **maker**) may at any time apply this section to any secondary legislation that—
 
-  - **(a)** the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the secondary legislation; and
+  - **(a)** the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, by satisfying and that is subject to the same requirements for publishing the secondary legislation; and
 
   - **(b)** is not drafted by the PCO (*see* section 67 of the Legislation Act 2019).
 
@@ -12,7 +12,7 @@
 
 - **(2)** The responsible Minister, the Director-General, a chief technical officer, or a management agency (the **maker**) may at any time apply this section to any instruments that—
 
-  - **(a)** the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the instruments; and
+  - **(a)** the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, by satisfying and that are subject to the same requirements for publishing the instruments; and
 
   - **(b)** are not secondary legislation.
 
@@ -63,3 +63,5 @@
 ## History
 
 - Section 166A: inserted, on 30 November 2022, by section 16 of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 166A(1)﻿(a): amended, on 10 July 2026, by section 122(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 166A(2)﻿(a): amended, on 10 July 2026, by section 122(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

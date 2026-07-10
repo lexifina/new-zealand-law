@@ -1,6 +1,6 @@
 # Section 154D: Change or cancellation
 
-- **(1)** A compliance order may be changed or cancelled under subsection (2) or cancelled under subsection (3) by the appointer of the inspector or authorised person who made the order.
+- **(1)** A compliance order may be changed or cancelled under subsection (2) or cancelled under subsection (3) by the holder of the office authorised under section 103 to appoint the person who made the order (the **appointer**).
 
 - **(2)** If the appointer receives a written application from the person against whom the order was made to change or cancel the order, the appointer—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 154D: inserted, on 18 September 2012, by section 66 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154D(1): amended, on 10 July 2026, by section 114 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

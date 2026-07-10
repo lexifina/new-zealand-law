@@ -16,7 +16,7 @@
 
 ### Persons who carry out duties
 
-- **(3)** The duties in subsections (6), (7), (9), and (10) must be carried out by the person who is in charge of the craft.
+- **(3)** The duties in subsections (6) to (10C) must be carried out by the person who is in charge of the craft.
 
 - **(4)** The following persons may carry out the duties on behalf of the person who is in charge of the craft:
 
@@ -76,6 +76,28 @@
 
 - **(10)** After giving notice under subsection (9), the person must ensure that the craft goes directly to, and arrives in New Zealand at, the notified port or destination.
 
+### Change of intended port or destination
+
+- **(10A)** Subsections (10B) and (10C) apply when—
+
+  - **(a)** the person has given the first or second notice; and
+
+  - **(b)** the craft has subsequently entered New Zealand territory; and
+
+  - **(c)** the person learns that it is now impossible or impracticable for the craft to go to the port or destination stated in the notice.
+
+- **(10B)** The person must give the Director-General notice of the following matters:
+
+  - **(a)** where, approximately, the craft is; and
+
+  - **(b)** in relation to the craft’s arrival in New Zealand,—
+
+    - **(i)** the approved port at which it is now intended that the craft will arrive, if it is possible and practicable for the craft to go to an approved port; or
+
+    - **(ii)** the destination at which it is now intended that the craft will arrive, if it is impossible or impracticable for the craft to go to an approved port.
+
+- **(10C)** After giving notice under subsection (10B), the person must ensure that the craft goes directly to, and arrives in New Zealand at, the notified port or destination.
+
 ### Regulations may elaborate duties
 
 - **(11)** Regulations may—
@@ -109,5 +131,10 @@
 ## History
 
 - Section 17: replaced, on 18 September 2012, by section 18 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 17(3): replaced, on 10 July 2026, by section 87(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 17(5) heading: amended, on 24 June 2014, by section 5(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 17(5A): inserted, on 24 June 2014, by section 5(2) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 17(10A) heading: inserted, on 10 July 2026, by section 87(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 17(10A): inserted, on 10 July 2026, by section 87(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 17(10B): inserted, on 10 July 2026, by section 87(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 17(10C): inserted, on 10 July 2026, by section 87(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -36,6 +36,8 @@
 
   - **(b)** must, before approving the standard, consult the persons that the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard.
 
+- **(10A)** Subsection (10)﻿(b) does not apply if the test in section 166B is met.
+
 - **(11)** If the Director-General approves a standard under subsection (10)﻿(a), the Director-General must—
 
   - **(a)** decide on the date on which the standard is to come into force; and
@@ -53,5 +55,6 @@
 - Section 37: replaced, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 37(3A): inserted, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 37(10): inserted, on 8 September 2018, by section 16 of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 37(10A): inserted, on 10 July 2026, by section 92 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 37(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 37(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

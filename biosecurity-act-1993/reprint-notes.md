@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 85
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Civil Aviation Act 2023 (2023 No 10): section 486
@@ -105,8 +109,6 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 Biosecurity Amendment Act (No 2) 2008
 
 Biosecurity Amendment Act 2008
-
-Biosecurity Amendment Act 2007
 
 Summary Proceedings Amendment Act 2006 (2006 No 13): section 31
 

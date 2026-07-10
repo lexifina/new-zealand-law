@@ -2,7 +2,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** powers under this Act are exercised for the purpose of eradicating or managing an organism; and
+  - **(a)** powers under this Act are exercised in good faith (whether or not they are exercised lawfully) for the purpose of eradicating or managing an organism; and
 
   - **(b)** the powers are not exercised to implement a pest management plan or pathway management plan; and
 
@@ -36,15 +36,15 @@
 
 - **(4)** The amount of compensation paid must put the person to whom it is paid in no better or worse position than a person whose property or goods are not directly affected by the exercise of the powers.
 
-- **(5)** The period for making a claim for compensation after the date on which the loss suffered by the person ought reasonably to have been verifiable is—
+- **(5)** A person must make a claim for compensation within 1 year after the date on which the loss suffered by the person ought reasonably to have been verifiable.
 
-  - **(a)** within 1 year from the date; or
+- **(5A)** A claim for compensation received after the period specified in subsection (5) must not be declined on the basis that the claim is late, unless the claim’s lateness prejudices the decision maker in their ability to assess the claim.
 
-  - **(b)** after 1 year from the date, if the person was unable to make a claim within 1 year because of circumstances beyond the person's control.
+- **(5B)** Despite subsection (5A), compensation is not payable for a claim for compensation received later than 3 years after the date on which the loss suffered by the person ought reasonably to have been verifiable.
 
 - **(6)** If there is a dispute about eligibility for, or the amount of, compensation,—
 
-  - **(a)** the dispute must be submitted to arbitration; and
+  - **(a)** the dispute must be submitted to arbitration within 3 months after the claimant is notified of the final assessment of the claim; and
 
   - **(b)** the arbitration must be conducted under the Arbitration Act 1996.
 
@@ -53,3 +53,8 @@
 ## History
 
 - Section 162A: replaced, on 18 September 2012, by section 74 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 162A(1)﻿(a): amended, on 10 July 2026, by section 120(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(5): replaced, on 10 July 2026, by section 120(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(5A): inserted, on 10 July 2026, by section 120(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(5B): inserted, on 10 July 2026, by section 120(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(6)﻿(a): amended, on 10 July 2026, by section 120(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

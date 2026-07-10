@@ -42,9 +42,9 @@
 
   - **(a)** the guidelines and directions referred to in subsection (1)﻿(b)﻿(iii) and (d)﻿(iii):
 
-  - **(b)** the following details about decisions to give a clearance to goods under subsection (1)﻿(d):
+  - **(b)** the following details about decisions to give a clearance to goods or classes of goods under subsection (1)﻿(d):
 
-    - **(i)** the goods given clearance; and
+    - **(i)** the goods or classes of goods given clearance; and
 
     - **(ii)** the nature of the non-compliance with the requirements in an applicable import health standard; and
 
@@ -53,3 +53,5 @@
 ## History
 
 - Section 27: replaced, on 18 September 2012, by section 23 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 27(3)﻿(b): amended, on 10 July 2026, by section 90(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 27(3)﻿(b)﻿(i): amended, on 10 July 2026, by section 90(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

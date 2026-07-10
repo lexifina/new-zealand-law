@@ -26,7 +26,7 @@
 
 - **(3B)** The Director-General may amend conditions in an approval, remove conditions from an approval, or add conditions to an approval when he or she considers it necessary or desirable to do so.
 
-- **(4)** A transitional facility approval given in accordance with this section must, where the approval specifies, expire at a time specified in the approval or upon the occurrence of an event specified in the approval.
+- **(4)** A transitional facility approval and a containment facility approval given in accordance with this section must, where the approval specifies, expire at a time specified in the approval or upon the occurrence of an event specified in the approval.
 
 - **(5)** A transitional facility approval given in accordance with this section may specify the uncleared goods that may be held in the facility.
 
@@ -47,6 +47,8 @@
 - **(10)** The Director-General may approve standards for building, maintaining, or operating transitional facilities.
 
 - **(11)** The Director-General must consult the persons the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard before approving the standard.
+
+- **(11A)** Subsection (11) does not apply if the test in section 166B is met.
 
 - **(12)** If the Director-General approves a standard, the Director-General must—
 
@@ -74,9 +76,11 @@
 - Section 39(3A): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(3A): amended, on 8 September 2018, by section 17 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 39(3B): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(4): amended, on 10 July 2026, by section 93(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 39(7): amended, on 18 September 2012, by section 33(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(10) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(11A): inserted, on 10 July 2026, by section 93(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 39(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

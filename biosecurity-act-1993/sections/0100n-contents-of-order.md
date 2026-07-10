@@ -54,7 +54,11 @@
 
     - **(vii)** any other matters relating to the resolution of disputes; and
 
-  - **(k)** the remuneration payable to an auditor appointed under section 100P.
+  - **(k)** in respect of an auditor appointed under section 100P,—
+
+    - **(i)** the remuneration payable; or
+
+    - **(ii)** the process by which their remuneration must be determined.
 
 - **(2)** A levy order may specify—
 
@@ -77,3 +81,4 @@
 ## History
 
 - Section 100N: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100N(1)﻿(k): replaced, on 10 July 2026, by section 100 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

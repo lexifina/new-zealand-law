@@ -22,6 +22,7 @@
 - [Section 7D: Regulations may continue exemption](sections/0007d-regulations-may-continue-exemption.md)
 - [Section 7E: Border information supplied using JBMS must be supplied in approved form and manner](sections/0007e-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 - [Section 7F: Duty to use JBMS to supply border information to Ministry](sections/0007f-duty-to-use-jbms-to-supply-border-information-to-ministry.md)
+- [Section 7G: Transitional, savings, and related provisions](sections/0007g-transitional-savings-and-related-provisions.md)
 
 ### Part 2: Functions, powers, and duties
 
@@ -548,6 +549,7 @@
 - [Section 165A: Regulations relating to definition of Ministry-related border management function in section 41A(1)](sections/0165a-regulations-relating-to-definition-of-ministry-related-border-manageme.md)
 - [Section 166: General provisions as to regulations](sections/0166-general-provisions-as-to-regulations.md)
 - [Section 166A: Certain secondary legislation or published instruments may be consolidated](sections/0166a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+- [Section 166B: Making instruments that make minor amendments or correct minor or technical errors](sections/0166b-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 - [Section 167: Repeals and revocations](sections/0167-repeals-and-revocations.md)
 - [Section 168: Enactments amended](sections/0168-enactments-amended.md)
 
@@ -575,6 +577,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Matters for consideration in the preparation of proposals for pest management strategies](schedules/0001-matters-for-consideration-in-the-preparation-of-proposals-for-pest-man.md) *(repealed)*
 - [Schedule 2: Board of inquiry procedure](schedules/0002-board-of-inquiry-procedure.md) *(repealed)*
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

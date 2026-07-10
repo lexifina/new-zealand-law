@@ -6,9 +6,9 @@
 
 - **(3)** Auditors conduct audits of the following kinds as to the previous and current positions and as to the likely future position:
 
-  - **(a)** audits of the effectiveness and appropriateness of standards issued under this Act in achieving the objectives of the standards:
+  - **(a)** audits of the effectiveness and appropriateness of standards issued under this Act or approved under section 11(1)﻿(fc) of the Hazardous Substances and New Organisms Act 1996 in achieving the objectives of the standards:
 
-  - **(b)** audits of compliance with standards issued under this Act:
+  - **(b)** audits of compliance with standards issued under this Act or approved under section 11(1)﻿(fc) of the Hazardous Substances and New Organisms Act 1996:
 
   - **(c)** audits of the effectiveness and appropriateness of the Ministry’s internal systems and procedures for the administration of this Act:
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 105C: inserted, on 18 September 2012, by section 41 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 105C(3)﻿(a): amended, on 10 July 2026, by section 103(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 105C(3)﻿(b): amended, on 10 July 2026, by section 103(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

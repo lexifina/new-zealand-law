@@ -14,13 +14,17 @@
 
 - **(3)** A person in a biosecurity control area must, if asked to do so by an inspector, provide the inspector with the person's passport or any evidence of identity that the person has that is not a passport.
 
-- **(4)** An inspector to whom a passport or evidence of identity is provided under subsection (3)—
+- **(3A)** A person in a biosecurity control area must, if asked to do so by an inspector, provide the inspector with any documentation relating to imported goods.
+
+- **(3B)** The purpose for which the inspector may ask for information under subsection (3A) is to determine whether biosecurity clearance can be given for imported goods.
+
+- **(4)** An inspector to whom a passport or evidence of identity is provided under subsection (3) or documentation is provided under subsection (3A)—
 
   - **(a)** may take a copy; and
 
   - **(b)** may keep the copy for a lawful purpose; and
 
-  - **(c)** must return the passport or evidence immediately after—
+  - **(c)** must return the passport, evidence, or documentation immediately after—
 
     - **(i)** inspecting it; or
 
@@ -35,3 +39,7 @@
 ## History
 
 - Section 35: replaced, on 18 September 2012, by section 29 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 35(3A): inserted, on 10 July 2026, by section 91(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 35(3B): inserted, on 10 July 2026, by section 91(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 35(4): amended, on 10 July 2026, by section 91(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 35(4)﻿(c): amended, on 10 July 2026, by section 91(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

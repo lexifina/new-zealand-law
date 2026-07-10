@@ -20,6 +20,8 @@
 
 - **(4)** The Minister may grant an exemption under subsection (3) only if the Minister is satisfied that events have occurred that make the requirement unnecessary or inappropriate.
 
+- **(4A)** Subsections (2) and (4) do not apply if the test in section 166B is met.
+
 - **(5)** Conditions on which the Minister grants an exemption must be consistent with the purpose of this Part and must be no more onerous than the requirement from which the exemption is granted.
 
 - **(6)** The Minister must determine the period of an exemption that the Minister grants.
@@ -47,6 +49,7 @@
 ## History
 
 - Section 67: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 67(4A): inserted, on 10 July 2026, by section 96 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 67(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 67(8)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 67(9): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
