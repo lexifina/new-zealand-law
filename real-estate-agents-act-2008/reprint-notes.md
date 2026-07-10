@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43):
+Part 3
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 34
 
