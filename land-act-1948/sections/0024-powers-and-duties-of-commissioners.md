@@ -20,7 +20,7 @@
 
   - **(i)** to recover rents, purchase moneys, and other moneys due to the Crown in respect of any sales, leases, licences, or other disposition of Crown land:
 
-  - **(ia)** to support the New Zealand Walking Access Commission as far as practicable in meeting its public access objective where that relates to pastoral land:
+  - **(ia)** to support the Outdoor Access Commission as far as practicable in meeting its public access objective where that relates to pastoral land:
 
   - **(j)** such other duties as may from time to time be assigned to him by the Board.
 
@@ -41,6 +41,7 @@
 - Section 24(1)﻿(e): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 24(1)﻿(e): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 24(1)﻿(ia): inserted, on 17 November 2022, by section 21(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 24(1)﻿(ia): amended, on 10 July 2026, by section 356 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24(2A): inserted, on 17 November 2022, by section 21(2) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 24(2A): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(3): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
