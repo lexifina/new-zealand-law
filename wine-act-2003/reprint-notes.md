@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41):
+Part 21
+
 Statutes Amendment Act 2022 (2022 No 75):
 Part 41
 
@@ -28,7 +31,7 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): regu
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
@@ -38,8 +41,6 @@ Part 3
 Food Act 2014 (2014 No 32): section 447
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16 and 18(5)
-
-Wine Amendment Act 2013
 
 Wine Amendment Act 2012
 

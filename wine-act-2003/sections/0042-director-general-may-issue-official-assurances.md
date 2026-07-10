@@ -6,7 +6,7 @@
 
   - **(a)** any specified process has been completed under this Act with respect to the wine concerned:
 
-  - **(b)** the wine concerned meets the relevant wine standards and any supplementary notices and any relevant New Zealand food standards for that wine:
+  - **(b)** the wine concerned meets the relevant wine standards and any supplementary notices and any relevant adopted joint food standards, domestic food standards, and temporary food standards for that wine:
 
   - **(c)** any overseas market access requirements of any foreign government that are recognised by New Zealand, and that are stated in the assurance, have been met by the system under which the wine was made:
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 42(2)﻿(b): amended, on 10 July 2026, by section 376 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 42(2)﻿(b): amended, on 2 March 2018, by section 210 of the Food Safety Law Reform Act 2018 (2018 No 3).

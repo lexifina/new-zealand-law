@@ -2,11 +2,15 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **adopted joint food standard** has the meaning given to it by section 397 of the Food Act 2014
+
   **automated electronic system** means a system that is the subject of an arrangement under section 118A
 
   **commodity** means any plant material or honey used for the making of wine
 
   **Director-General** means the chief executive of the Ministry
+
+  **domestic food standard** has the meaning given to it by section 404 of the Food Act 2014
 
   **export eligibility requirements** means those requirements imposed on exports of any class, kind, or description of wine by regulations made under section 38
 
@@ -32,7 +36,29 @@
 
   **food control plan** has the meaning given to it in the Food Act 2014
 
-  **fruit wine or vegetable wine**, subject to subsection (3), means the product prepared from the complete or partial fermentation of any fruit, vegetables, grains, cereals, or preparations of fruit, vegetables, grains, or cereals, other than that produced solely from grapes
+  **fruit wine or vegetable wine**, subject to subsection (3), means—
+
+  - **(a)** a product that—
+
+    - **(i)** is prepared from the complete or partial fermentation of any fruit, vegetables, grains, cereals, or any combination or preparation of those foods; and
+
+    - **(ii)** is not a grape wine or a wine product; or
+
+  - **(b)** a product defined in paragraph (a) with any of the following added during production:
+
+    - **(i)** fruit juice and fruit juice products:
+
+    - **(ii)** vegetable juice and vegetable juice products:
+
+    - **(iii)** sugars:
+
+    - **(iv)** honey:
+
+    - **(v)** spices:
+
+    - **(vi)** alcohol:
+
+    - **(vii)** water
 
   **grape wine**, subject to subsection (3), means the product of the complete or partial fermentation of fresh grapes, or a mixture of that product and products derived solely from grapes
 
@@ -83,8 +109,6 @@
   **Ministry** means the Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
 
   **national programme** has the meaning given to it in the Food Act 2014
-
-  **New Zealand food standard** means a food standard issued under the Food Act 2014
 
   **notice of recognition** means, as applicable,—
 
@@ -178,6 +202,8 @@
 
   - **(f)** every other method of disposition for valuable consideration
 
+  **temporary food standard** means a temporary food standard issued under section 404A of the Food Act 2014
+
   **verification** includes the application of methods, procedures, tests, and other checks to confirm—
 
   - **(a)** in relation to a wine standards management plan,—
@@ -192,7 +218,7 @@
 
   - **(c)** whether a regulated person has complied with a requirement imposed by or under this Act
 
-  **verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+  **verifier** means a recognised person or recognised class whose specified functions and activities include carrying out verification functions and activities
 
   **verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
@@ -224,9 +250,9 @@
 
   **winemaker** means a person who, for reward (otherwise than as an employee) or for purposes of trade, makes wine.
 
-- **(2)** In this Act, **fit for intended purpose**, used in relation to wine, means wine that has been made in accordance with the requirements of this Act and that meets any relevant wine standards and supplementary notices and any relevant New Zealand food standards.
+- **(2)** In this Act, **fit for intended purpose**, used in relation to wine, means wine that has been made in accordance with the requirements of this Act and that meets any relevant wine standards and supplementary notices and any relevant adopted joint food standards, domestic food standards, and temporary food standards.
 
-- **(3)** The Governor-General may, by Order in Council, amend or substitute the definitions of fruit wine or vegetable wine, grape wine, label, mead, and wine product to ensure consistency with New Zealand food standards.
+- **(3)** The Governor-General may, by Order in Council, amend or substitute the definitions of fruit wine or vegetable wine, grape wine, label, mead, and wine product to ensure consistency with adopted joint food standards, domestic food standards, and temporary food standards.
 
 - **(4)** Nothing in the definitions of fruit wine or vegetable wine, grape wine, mead, or wine product prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 2014.
 
@@ -238,19 +264,22 @@
 
 ## History
 
+- Section 4(1) *adopted joint food standard*: inserted, on 10 July 2026, by section 368(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *automated electronic system*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *domestic food standard*: inserted, on 10 July 2026, by section 368(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *extension product*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *extension product* paragraph (d): amended, on 2 March 2018, by section 169(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *Food Act regime*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *food control plan*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *food safety programme*: repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *fruit wine or vegetable wine*: replaced, on 10 July 2026, by section 368(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *industry organisation* paragraph (a): replaced, on 2 March 2018, by section 169(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *industry organisation* paragraph (c): repealed, on 2 March 2018, by section 169(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *industry organisation* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *infringement fee*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *infringement offence*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *national programme*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
-- Section 4(1) *New Zealand food standard*: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *New Zealand food standard*: repealed, on 10 July 2026, by section 368(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 4(1) *partial process product*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
@@ -267,12 +296,16 @@
 - Section 4(1) *regulations*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 4(1) *supplementary notice*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *temporary food standard*: inserted, on 10 July 2026, by section 368(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *verification*: replaced, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *verifier*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *verifier*: amended, on 10 July 2026, by section 368(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *verifying agency*: inserted, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *wine* paragraph (b): replaced, on 2 March 2018, by section 169(9) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *wine product*: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *wine standard*: replaced, on 2 March 2018, by section 169(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(2): amended, on 10 July 2026, by section 368(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(2): amended, on 2 March 2018, by section 169(10) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(3): amended, on 10 July 2026, by section 368(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(4): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -50,6 +50,10 @@
 
   - **(cb)** prescribing, in relation to minor amendments to registered wine standards management plans (*see* section 23),—
 
+    - **(iaaa)** the minor amendments that must be notified to the Director-General:
+
+    - **(iaab)** when minor amendments must be notified to the Director-General:
+
     - **(i)** the intervals at which notification must be given to the Director-General:
 
     - **(ii)** information and other material that must accompany a notification:
@@ -125,6 +129,8 @@
 - Section 119(1)﻿(c): replaced, on 2 March 2018, by section 248(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 119(1)﻿(ca): inserted, on 2 March 2018, by section 248(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 119(1)﻿(cb): inserted, on 2 March 2018, by section 248(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 119(1)﻿(cb)﻿(iaaa): inserted, on 10 July 2026, by section 383 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 119(1)﻿(cb)﻿(iaab): inserted, on 10 July 2026, by section 383 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 119(1)﻿(d): repealed, on 2 March 2018, by section 248(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 119(1)﻿(f): replaced, on 2 March 2018, by section 248(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 119(1)﻿(ga): inserted, on 2 March 2018, by section 248(4) of the Food Safety Law Reform Act 2018 (2018 No 3).

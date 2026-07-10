@@ -8,6 +8,8 @@
 
 - **(2)** Before issuing a notice under section 120 (other than for the purposes of section 41(1)), the Director-General must consult in accordance with subsection (3) and take into account the results of that consultation.
 
+- **(2A)** Subsection (2) does not apply if the test in section 120C is met.
+
 - **(3)** The Director-General must—
 
   - **(a)** do everything reasonably practicable on his or her part to consult with the persons or industry organisations that appear to the Director-General to be representative of the interests of persons likely to be substantially affected by the making of the Order in Council, regulations, or notice; and
@@ -30,6 +32,7 @@
 
 - Section 115 heading: amended, on 2 March 2018, by section 245(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 115(2): amended, on 2 March 2018, by section 245(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 115(2A): inserted, on 10 July 2026, by section 382 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 115(3)﻿(a): amended, on 2 March 2018, by section 245(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 115(4)﻿(a): amended, on 2 March 2018, by section 245(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 115(5): replaced, on 2 March 2018, by section 245(5) of the Food Safety Law Reform Act 2018 (2018 No 3).

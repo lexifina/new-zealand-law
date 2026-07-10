@@ -16,7 +16,7 @@
 
 - **(3)** In determining whether or not to recommend the making of an order the Minister is to have regard to the following:
 
-  - **(a)** the desirability of maintaining consistency between New Zealand wine standards, New Zealand Food Standards, and any relevant standards, requirements, or recommended practices that are accepted internationally:
+  - **(a)** the desirability of maintaining consistency between New Zealand wine standards, adopted joint food standards, domestic food standards, temporary food standards, and any relevant standards, requirements, or recommended practices that are accepted internationally:
 
   - **(b)** the desirability of maintaining consistency with New Zealand's international obligations:
 
@@ -36,5 +36,6 @@
 
 ## History
 
+- Section 6(3)﻿(a): amended, on 10 July 2026, by section 370 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 6(4): repealed, on 2 March 2018, by section 172 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 6(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -38,7 +38,7 @@
 
   - **(e)** as appropriate to the operations under the plan, contain the matters specified in, and otherwise comply with—
 
-    - **(i)** any relevant wine standards, other regulations, supplementary notices, and New Zealand food standards; and
+    - **(i)** any relevant wine standards, other regulations, supplementary notices, and adopted joint food standards, domestic food standards, and temporary food standards; and
 
     - **(ii)** any relevant notices issued by the Director-General under section 120 (including location of reference material and documents recording specific procedures):
 
@@ -46,7 +46,7 @@
 
   - **(g)** document all processes involved in the making of wine.
 
-- **(2A)** However, in relation to wine made for export, a wine standards management plan need not comply with a New Zealand food standard to the extent that the standard's labelling requirements conflict with the labelling requirements of the country that imports the wine.
+- **(2A)**
 
 - **(2B)** A wine standards management plan must comply with any regulations or supplementary notice requiring it to be differentiated from other information kept by the operator and prescribing how this must be done.
 
@@ -74,7 +74,8 @@
 - Section 14(2)﻿(d): replaced, on 2 March 2018, by section 179(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 14(2)﻿(da): inserted, on 2 March 2018, by section 179(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 14(2)﻿(e)﻿(i): replaced, on 2 March 2018, by section 179(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 14(2)﻿(e)﻿(i): amended, on 10 July 2026, by section 371(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 14(2)﻿(e)﻿(ii): amended, on 2 March 2018, by section 179(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 14(2A): inserted, on 5 December 2013, by section 4 of the Wine Amendment Act 2013 (2013 No 139).
+- Section 14(2A): repealed, on 10 July 2026, by section 371(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 14(2B): inserted, on 2 March 2018, by section 179(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 14(4): repealed, on 2 March 2018, by section 179(6) of the Food Safety Law Reform Act 2018 (2018 No 3).

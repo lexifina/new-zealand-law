@@ -16,6 +16,10 @@
 
   - **(c)** withhold any official assurance:
 
-  - **(d)** withhold any export eligibility certificate.
+  - **(d)** withhold any export eligibility statement.
 
 - **(3)** Where the withdrawal of any approval or registration under this section, or any suspension of operations, requires the Director-General to provide any further service, or perform any further function involved in the withdrawal or suspension, the Director-General may recover any reasonable amount for the additional service, function, or costs as a debt due from the person who owns or is responsible for the operation concerned.
+
+## History
+
+- Section 94(2)﻿(d): amended, on 10 July 2026, by section 379 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

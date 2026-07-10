@@ -18,11 +18,11 @@
 
   - **(f)** prescribe a method of arbitration or mediation in the case of disputes as to—
 
-    - **(i)** whether or not any person is required to pay, or collect, the levy concerned; or
+    - **(i)** whether any person is required to pay, or collect, the levy concerned; or
 
-    - **(ii)** the amount of levy any person is required to pay or collect—
+    - **(ii)** the amount of levy any person is required to pay or collect:
 
-    and provide for related matters, including procedures and remuneration for arbitrators or mediators.
+  - **(g)** provide for matters related to those described in paragraph (f), including procedures relating to arbitrators and mediators and the setting of their remuneration.
 
 - **(4)** The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of sections 84 and 86 have been met.
 
@@ -30,14 +30,12 @@
 
 - **(5)** Nothing in this section or in this subpart affects the power of persons within the winemaking industry to determine to introduce and impose a levy on wine in accordance with section 111.
 
-- **(6)** Regulations under this section—
-
-  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
-
-  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 89(1): replaced, on 2 March 2018, by section 234(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 89(3)﻿(f): replaced, on 10 July 2026, by section 378(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 89(3)﻿(g): inserted, on 10 July 2026, by section 378(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 89(4A): inserted, on 2 March 2018, by section 234(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 89(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(6): replaced, on 10 July 2026, by section 378(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

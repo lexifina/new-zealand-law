@@ -80,6 +80,7 @@
 - [Section 37: Prerequisites for export](sections/0037-prerequisites-for-export.md)
 - [Section 38: Export eligibility requirements](sections/0038-export-eligibility-requirements.md)
 - [Section 39: Exemption of certain consignments, wine, or persons](sections/0039-exemption-of-certain-consignments-wine-or-persons.md)
+- [Section 39A: Exemption from labelling requirements](sections/0039a-exemption-from-labelling-requirements.md)
 - [Section 40: Duties of exporters](sections/0040-duties-of-exporters.md)
 
 *Market access requirements and official assurances to foreign governments*
@@ -166,6 +167,7 @@
 - [Section 59: Power to direct disposal, etc, of wine in certain circumstances](sections/0059-power-to-direct-disposal-etc-of-wine-in-certain-circumstances.md)
 - [Section 60: Statements by Director-General](sections/0060-statements-by-director-general.md)
 - [Section 61: Delegations by Director-General](sections/0061-delegations-by-director-general.md)
+- [Section 61AAA: Approvals by Director-General](sections/0061aaa-approvals-by-director-general.md)
 
 *Powers of wine officers*
 
@@ -359,9 +361,11 @@
 
 - [Section 119: Regulations](sections/0119-regulations.md)
 - [Section 119A: Scope of regulations](sections/0119a-scope-of-regulations.md)
+- [Section 119B: Regulations about approved documents, materials, or facilities, or persons or classes of person](sections/0119b-regulations-about-approved-documents-materials-or-facilities-or-person.md)
 - [Section 120: Notices](sections/0120-notices.md)
 - [Section 120A: Notification of notices under section 120](sections/0120a-notification-of-notices-under-section-120.md)
 - [Section 120B: Certain secondary legislation or published instruments may be consolidated](sections/0120b-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+- [Section 120C: Making instruments that make minor amendments or correct minor or technical errors](sections/0120c-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 - [Section 121: Incorporation of material by reference into regulations, notices, and orders](sections/0121-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 - [Section 121A: Availability and proof of material incorporated by reference](sections/0121a-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 121B: Application of Legislation Act 2012 to incorporating instrument and incorporated material](sections/0121b-application-of-legislation-act-2012-to-incorporating-instrument-and-in.md)
