@@ -54,6 +54,7 @@
 - [Section 36: Exceptions to sections 32, 33, and 35](sections/0036-exceptions-to-sections-32-33-and-35.md)
 - [Section 37: Practice by conveyancing practitioner on his or her own account](sections/0037-practice-by-conveyancing-practitioner-on-his-or-her-own-account.md)
 - [Section 38: Exceptions to section 37](sections/0038-exceptions-to-section-37.md)
+- [Section 38A: Undertakings given by conveyancing practitioner to be enforceable](sections/0038a-undertakings-given-by-conveyancing-practitioner-to-be-enforceable.md)
 
 *Practising certificates*
 
@@ -231,6 +232,7 @@
 - [Section 133: Complaint of failure to comply with order or final determination](sections/0133-complaint-of-failure-to-comply-with-order-or-final-determination.md)
 - [Section 134: Complaint to be in writing](sections/0134-complaint-to-be-in-writing.md)
 - [Section 135: Appropriate complaints service](sections/0135-appropriate-complaints-service.md)
+- [Section 135A: Complaints service to undertake initial assessment on receipt of complaint](sections/0135a-complaints-service-to-undertake-initial-assessment-on-receipt-of-compl.md)
 - [Section 136: Complaint by Law Society or Society of Conveyancers](sections/0136-complaint-by-law-society-or-society-of-conveyancers.md)
 - [Section 137: Action on receipt of complaint](sections/0137-action-on-receipt-of-complaint.md)
 - [Section 138: Decision to take no action on complaint](sections/0138-decision-to-take-no-action-on-complaint.md)
@@ -424,6 +426,7 @@
 
 - [Section 271: Legal professional privilege](sections/0271-legal-professional-privilege.md)
 - [Section 272: Protection of New Zealand Law Society and New Zealand Society of Conveyancers and other persons](sections/0272-protection-of-new-zealand-law-society-and-new-zealand-society-of-conve.md)
+- [Section 272A: Certain persons not providing regulated services](sections/0272a-certain-persons-not-providing-regulated-services.md)
 
 ### Part 8: New Zealand Council of Legal Education
 

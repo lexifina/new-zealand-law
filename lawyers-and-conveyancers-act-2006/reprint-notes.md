@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43):
+Part 1
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Incorporated Societies Act 2022 (2022 No 12): section 270(1)

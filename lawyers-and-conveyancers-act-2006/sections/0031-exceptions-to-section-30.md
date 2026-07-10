@@ -1,6 +1,6 @@
 # Section 31: Exceptions to section 30
 
-- **(1)** Despite anything in section 30, a lawyer may, at any time, commence practice on his or her own account, whether in partnership or otherwise, if, immediately before the commencement of this section, he or she would have been entitled to do so under the Law Practitioners Act 1982 had this Act not been passed; and, for the purposes of this subsection, section 55 of that Act has effect as if it had not been repealed.
+- **(1)**
 
 - **(2)** Section 30 does not restrict the right of a lawyer—
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 31(1): repealed, on 10 July 2026, by section 4 of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
 - Section 31(4): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
