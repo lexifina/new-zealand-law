@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 294
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Civil Aviation Act 2023 (2023 No 10): section 486
@@ -74,7 +76,7 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
 
-Fishing Industry Board Repeal Act 2001 (2001 No 34):  section 5(3)
+Fishing Industry Board Repeal Act 2001 (2001 No 34): section 5(3)
 
 Public Audit Act 2001 (2001 No 10): sections 52, 53
 

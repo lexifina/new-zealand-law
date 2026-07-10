@@ -24,9 +24,9 @@
 
 - **(8)** This section does not apply to any reserve vested in an administering body under section 26.
 
-- **(9)** This section is subject to Part 2 of the Forests (West Coast Accord) Act 2000, in relation to land that is a reserve, or added to an existing reserve, as a result of a declaration under section 8(1) of that Act.
+- **(9)**
 
 ## History
 
 - Section 59A: replaced, on 1 July 1996, by section 11(1) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 59A(9): inserted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 59A(9): repealed, on 10 July 2026, by section 294 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
