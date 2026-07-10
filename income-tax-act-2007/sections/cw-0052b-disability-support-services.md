@@ -6,7 +6,7 @@
 
 ### Meaning
 
-- **(2)** In this section, *disability support services* has the meaning given in section 4 of the Pae Ora (Healthy Futures) Act 2022.
+- **(2)** In this section, *disability support services* has the meaning given in section 4 of the Healthy Futures (Pae Ora) Act 2022.
 
 *Defined in this Act: exempt income, income, pay, person*
 
@@ -17,4 +17,5 @@
 - Section CW 52B(1): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section CW 52B(1): amended (with effect on 1 July 2022), on 28 March 2024, by section 23 of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 52B(1): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section CW 52B(2) *disability support services*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section CW 52B(2) *disability support services*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
