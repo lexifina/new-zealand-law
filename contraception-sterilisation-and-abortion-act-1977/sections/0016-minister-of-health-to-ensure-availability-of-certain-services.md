@@ -1,6 +1,6 @@
 # Section 16: Minister of Health to ensure availability of certain services
 
-- **(1)** Health New Zealand must, when developing the New Zealand Health Plan under the Pae Ora (Healthy Futures) Act 2022, take reasonable steps to ensure that—
+- **(1)** Health New Zealand must, when developing the New Zealand Health Plan under the Healthy Futures (Pae Ora) Act 2022, take reasonable steps to ensure that—
 
   - **(a)** the following services are available throughout New Zealand:
 
@@ -21,6 +21,7 @@
 ## History
 
 - Section 16: replaced, on 24 March 2020, by section 8 of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 16(1): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 16(1): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 16(1): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 16(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
