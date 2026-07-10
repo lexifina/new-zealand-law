@@ -366,6 +366,12 @@
 *Recovery of costs*
 
 - [Section 182: Criteria in relation to recovery of costs](sections/0182-criteria-in-relation-to-recovery-of-costs.md)
+- [Section 182A: Fees and charges to constitute debt](sections/0182a-fees-and-charges-to-constitute-debt.md)
+- [Section 182B: Penalties for failure to pay fee or charge](sections/0182b-penalties-for-failure-to-pay-fee-or-charge.md)
+- [Section 182C: Dispute does not suspend obligation to pay fee, charge, or penalty](sections/0182c-dispute-does-not-suspend-obligation-to-pay-fee-charge-or-penalty.md)
+- [Section 182D: Penalty for failure to pay statutory debt](sections/0182d-penalty-for-failure-to-pay-statutory-debt.md)
+- [Section 182E: Waiver of penalty](sections/0182e-waiver-of-penalty.md)
+- [Section 182F: Services may be withdrawn until debt paid](sections/0182f-services-may-be-withdrawn-until-debt-paid.md)
 
 *Regulations*
 
@@ -407,7 +413,7 @@
 
 *Savings provisions*
 
-- [Section 199: Certain regulations to continue in force](sections/0199-certain-regulations-to-continue-in-force.md)
+- [Section 199: Certain regulations to continue in force](sections/0199-certain-regulations-to-continue-in-force.md) *(repealed)*
 - [Section 200: Certain bylaws to continue in force](sections/0200-certain-bylaws-to-continue-in-force.md)
 - [Section 201: Saving](sections/0201-saving.md)
 - [Section 202: Expiry of section 201](sections/0202-expiry-of-section-201.md)
@@ -427,4 +433,4 @@
 - [Schedule 4: Transitional, savings, and related provisions](schedules/0004-transitional-savings-and-related-provisions/index.md)
 - [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)
 - [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
-- [Schedule 7: Regulations continued in force as code of welfare](schedules/0007-regulations-continued-in-force-as-code-of-welfare.md)
+- [Schedule 7: Regulations continued in force as code of welfare](schedules/0007-regulations-continued-in-force-as-code-of-welfare.md) *(repealed)*

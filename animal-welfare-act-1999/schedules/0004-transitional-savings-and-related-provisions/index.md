@@ -28,6 +28,13 @@
 
 - [Clause 8: Code of welfare for pigs: compliance with certain prerequisites and processes](0008-code-of-welfare-for-pigs-compliance-with-certain-prerequisites-and-pro.md)
 
+### Part 4: Provisions relating to Regulatory Systems (Primary Industries) Amendment Act 2026
+
+> Schedule 4 Part 4: inserted, on 10 July 2026, by section 73(a) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+- [Clause 9: Interpretation](0009-interpretation.md)
+- [Clause 10: Penalty for failure to pay statutory debt](0010-penalty-for-failure-to-pay-statutory-debt.md)
+
 ## History
 
 - Schedule 4: replaced, on 10 May 2015, by section 71 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

@@ -1,7 +1,9 @@
 # Schedule 7: Regulations continued in force as code of welfare
 
+*[repealed]*
+
 *Made under s 199*
 
-### Animals Protection (Docking of Tails) Regulations 1972 (SR 1972/45)
+## History
 
-### Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 (SR 1976/10)
+- Schedule 7: repealed, on 10 July 2026, by section 74 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -42,7 +42,7 @@
 
     - **(i)** made by an accredited reviewer; and
 
-    - **(ii)** showing that the work carried out during the previous period of research, testing, or teaching was satisfactory in terms of section 106(1).
+    - **(ii)** showing that the work carried out during the previous period of research, testing, or teaching was satisfactory in terms of section 116(1), or that the applicant has taken the actions required under section 116(2) to achieve a satisfactory level of compliance.
 
 - **(3)** The Director-General must refer to the National Animal Ethics Advisory Committee for its comments every application made under section 87 and must consult with that Committee with regard to every such application.
 
@@ -52,3 +52,4 @@
 
 - Section 89(1)﻿(a): amended, on 10 May 2015, by section 39 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 89(1)﻿(c)﻿(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 89(2)﻿(c)﻿(ii): amended, on 10 July 2026, by section 69 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

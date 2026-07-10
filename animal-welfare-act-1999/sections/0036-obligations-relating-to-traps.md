@@ -16,6 +16,8 @@
 
   - **(b)** attend properly to the care of the animal or, without delay, kill the animal.
 
+- **(2A)** A person who, without reasonable excuse, fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $900.
+
 - **(3)** A person who, without reasonable excuse, fails to comply with subsection (1) commits an infringement offence.
 
 - **(4)** A person who, without reasonable excuse, fails to comply with subsection (2) commits an offence and is liable on conviction,—
@@ -28,3 +30,4 @@
 
 - Section 36: replaced, on 10 May 2015, by section 21 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 36(1): replaced, on 8 September 2018, by section 4 of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 36(2A): inserted, on 10 July 2026, by section 65 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

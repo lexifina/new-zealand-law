@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41):
+Part 4
+
 Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79):
 Part 1
 
