@@ -60,11 +60,11 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**New Zealand Walking Access Commission** or **Commission** means the New Zealand Walking Access Commission established by section 6
-
 **occupier**, in relation to land, means a person who has a right to occupy the land under a lease
 
 **offence** means an offence against a provision of this Act or any regulation or bylaw made under this Act
+
+**Outdoor Access Commission** or **Commission** means the Outdoor Access Commission continued under section 6
 
 **personal mobility device** means—
 
@@ -147,5 +147,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *New Zealand Walking Access Commission* or *Commission*: repealed, on 10 July 2026, by section 339(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4 *Outdoor Access Commission* or *Commission*: inserted, on 10 July 2026, by section 339(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4 *register*: replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 *Registrar-General*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

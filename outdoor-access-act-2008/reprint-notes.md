@@ -1,10 +1,10 @@
-# Walking Access Act 2008: reprint notes
+# Outdoor Access Act 2008: reprint notes
 
 ### Notes
 
 ### 1: General
 
-This is a consolidation of the Walking Access Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Outdoor Access Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
@@ -20,6 +20,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41):
+Part 20
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
 

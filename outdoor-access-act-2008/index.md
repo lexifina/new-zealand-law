@@ -1,4 +1,4 @@
-# Walking Access Act 2008
+# Outdoor Access Act 2008
 
 - Act 2008 No 101
 
@@ -12,16 +12,23 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 
-### Part 2: New Zealand Walking Access Commission
+### Part 2: Outdoor Access Commission
+
+> Part 2 heading: replaced, on 10 July 2026, by section 341 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 
-#### Subpart 1: Establishment, objective, and functions of Commission
+#### Subpart 1: Continuation, objective, and functions of Commission
+
+> Subpart 1 heading: amended, on 10 July 2026, by section 342 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Heading: amended, on 10 July 2026, by section 343 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 
-*Establishment of Commission*
+*Continuation of Commission*
 
-- [Section 6: New Zealand Walking Access Commission established](sections/0006-new-zealand-walking-access-commission-established.md)
+- [Section 6: New Zealand Walking Access Commission continued as Outdoor Access Commission](sections/0006-new-zealand-walking-access-commission-continued-as-outdoor-access-comm.md)
 - [Section 7: Commission is Crown entity](sections/0007-commission-is-crown-entity.md)
 - [Section 8: Board of Commission](sections/0008-board-of-commission.md)
 
@@ -132,6 +139,8 @@
 
 #### Subpart 3: Miscellaneous provisions
 
+> Heading: repealed, on 10 July 2026, pursuant to section 347 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
 
 *Liability of landholders in relation to walking access*
 
@@ -161,7 +170,7 @@
 
 *Review of Act*
 
-- [Section 80: Minister must review Act](sections/0080-minister-must-review-act.md)
+- [Section 80: Minister must review Act](sections/0080-minister-must-review-act.md) *(repealed)*
 
 *Repeal and amendments*
 
@@ -170,4 +179,5 @@
 
 ### Schedules
 
-- [Schedule : Acts amended](schedules/9999-acts-amended.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Acts amended](schedules/0001-acts-amended.md)

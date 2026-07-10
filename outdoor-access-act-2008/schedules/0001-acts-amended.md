@@ -1,4 +1,4 @@
-# Schedule : Acts amended
+# Schedule 1: Acts amended
 
 *Made under s 82*
 

@@ -20,6 +20,10 @@
 
     - **(i)** in advance of the closure (if advance notice is reasonably practicable); or
 
-    - **(ii)** immediately after the closure (if advance notice is not reasonably practicable); and
+    - **(ii)** within 48 hours of the closure (if advance notice is not reasonably practicable); and
 
   - **(b)** must notify members of the public of a closure in accordance with section 39.
+
+## History
+
+- Section 38(4)﻿(a)﻿(ii): amended, on 10 July 2026, by section 346 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
