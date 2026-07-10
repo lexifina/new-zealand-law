@@ -50,7 +50,7 @@ Section 15(2) applies to the following Acts:
 
 - **(v)** Trade in Endangered Species Act 1989:
 
-- **(w)** Walking Access Act 2008:
+- **(w)** Outdoor Access Act 2008:
 
 - **(wa)** Water Services Act 2021:
 
@@ -64,5 +64,6 @@ Section 15(2) applies to the following Acts:
 
 - Schedule 2 clause 1(ba): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).
 - Schedule 2 clause 1(ua): repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 2 clause 1(w): amended, on 10 July 2026, by section 366 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 2 clause 1(wa): inserted, on 17 February 2024, by section 12(1) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Schedule 2 clause 1(wb): inserted, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).

@@ -14,4 +14,8 @@
 
   - **(a)** clause 30 of Schedule 7 of the Local Government Act 2002; and
 
-  - **(b)** the Walking Access Act 2008.
+  - **(b)** the Outdoor Access Act 2008.
+
+## History
+
+- Section 73(2)﻿(b): amended, on 10 July 2026, by section 366 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -14,4 +14,8 @@ Te Awa Tupua is to be treated as—
 
 - **(f)** a body corporate for the purpose of applying to be a heritage protection authority under section 188 of the Resource Management Act 1991:
 
-- **(g)** a public body for the purposes of sections 4 and 35 of the Walking Access Act 2008.
+- **(g)** a public body for the purposes of sections 4 and 35 of the Outdoor Access Act 2008.
+
+## History
+
+- Section 17(g): amended, on 10 July 2026, by section 366 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
