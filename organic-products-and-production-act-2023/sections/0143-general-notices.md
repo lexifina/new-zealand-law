@@ -28,8 +28,14 @@
 
   - **(c)** section 128, in relation to notices referred to in section 140(5)﻿(b).
 
+- **(5A)** Subsections (3) and (4) do not apply if the test in section 148A is met.
+
 - **(6)** If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
 - **(7)** A notice issued under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
 
 - **(8)** A notice issued under this section that is not secondary legislation must be given to the persons to whom it applies.
+
+## History
+
+- Section 143(5A): inserted, on 10 July 2026, by section 326 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

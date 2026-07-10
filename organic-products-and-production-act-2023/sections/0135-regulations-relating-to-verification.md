@@ -8,7 +8,7 @@
 
   - **(b)** specify how changes to an operator’s approval, renewal, suspension, withdrawal, or conditions will be notified to its verifier or verifying agency:
 
-  - **(c)** prescribe the verification requirements and processes for products that are described as organic, whether or not they are restricted by an organic standard, for the export of which an official assurance may be sought:
+  - **(c)** prescribe the verification requirements and processes for products that are described as organic, whether or not they are restricted by an organic standard, and that are for export:
 
   - **(d)** prescribe the verification requirements and processes to monitor compliance by operators, and by other persons and classes of persons referred to in section 26(2), with requirements imposed by or under this Act, secondary legislation made under it, or directions given under it:
 
@@ -27,3 +27,7 @@
 - **(3)** *See* section 128 for consultation requirements that apply to the making of regulations under this section.
 
 - **(4)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 135(2)﻿(c): amended, on 10 July 2026, by section 323 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

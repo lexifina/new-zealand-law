@@ -74,6 +74,26 @@
 
   - **(h)** prescribing persons that the operator or entity must provide with information under section 59:
 
+### Public register, information, and records
+
+  - **(ha)** requiring any person, premises, or thing to be listed for the following purposes:
+
+    - **(i)** enabling members of the public to know—
+
+      - **(A)** who is authorised to carry out particular activities under this Act, regulations, and notices issued under section 142(1) or 143(1); and
+
+      - **(B)** what things are authorised to be used in the carrying out of activities under this Act, regulations, and notices issued under section 142(1) or 143(1); and
+
+      - **(C)** what premises are authorised as places for carrying out those activities:
+
+    - **(ii)** facilitating the compliance, audit, and other supporting administrative functions of the Ministry under this Act:
+
+    - **(iii)** facilitating the ability of the Director-General to advise persons required to be listed of related requirements that apply to them:
+
+    - **(iv)** facilitating the purpose of this Act:
+
+  - **(hb)** prescribing, in respect of persons, premises, and things required by regulations to be listed, procedures and requirements relating to the listing:
+
 ### Importers and exporters
 
   - **(i)** prescribing requirements for, and obligations that must be met by, importers and exporters:
@@ -121,3 +141,9 @@
 - **(2)** *See* section 128 for consultation requirements that apply to the making of regulations under this section.
 
 - **(3)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 133(1)﻿(ha) heading: inserted, on 10 July 2026, by section 322 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 133(1)﻿(ha): inserted, on 10 July 2026, by section 322 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 133(1)﻿(hb): inserted, on 10 July 2026, by section 322 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -26,11 +26,13 @@
 
   - **(g)** require the keeping of separate trust accounts for levy money received or deducted by persons responsible for collecting levies, and prescribe matters in relation to those trust accounts:
 
-  - **(h)** prescribe a method of arbitration or mediation for disputes about the following, and provide for related matters, including procedures and remuneration for arbitrators or mediators:
+  - **(h)** prescribe a method of arbitration or mediation in the case of disputes as to—
 
-    - **(i)** whether or not a person is required to pay, or collect, the levy concerned:
+    - **(i)** whether any person is required to pay, or collect, the levy concerned; or
 
-    - **(ii)** the amount of levy a person is required to pay or collect.
+    - **(ii)** the amount of levy any person is required to pay or collect:
+
+  - **(i)** provide for matters related to those described in paragraph (h), including procedures relating to arbitrators and mediators and the setting of their remuneration.
 
 - **(5)** If regulations prescribe a formula for determining a levy, the value to be attributed to a component of that formula may be—
 
@@ -41,3 +43,8 @@
 - **(6)** *See* section 128 for consultation requirements that apply to the making of regulations under this section.
 
 - **(7)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 140(4)﻿(h): replaced, on 10 July 2026, by section 324 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 140(4)﻿(i): inserted, on 10 July 2026, by section 324 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

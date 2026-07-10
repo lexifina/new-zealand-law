@@ -26,6 +26,8 @@
 
 - **(5)** Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but section 128 does not apply to an order under this section.
 
+- **(5A)** Subsections (1)﻿(a) and (b) and (5) do not apply if the test in section 148A is met.
+
 - **(6)** In the case of inconsistency between a ministerial order under this section and any organic product standard or supplementary notice, the ministerial order prevails.
 
 - **(7)** A ministerial order may be amended in the same manner as it was made.
@@ -37,3 +39,7 @@
   - **(a)** an order made under this section:
 
   - **(b)** a notice issued under subsection (4)﻿(b).
+
+## History
+
+- Section 132(5A): inserted, on 10 July 2026, by section 321 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

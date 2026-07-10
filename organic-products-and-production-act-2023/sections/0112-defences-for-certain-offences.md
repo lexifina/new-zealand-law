@@ -20,4 +20,8 @@
 
   - **(b)** specifies the circumstances relating to subsection (1) that the defendant intends to rely on as a defence under this section; and
 
-  - **(c)** is delivered at least 10 working days before the hearing is held in regard to the offence, or within such further time that the court allows.
+  - **(c)** is delivered at least 10 working days before the hearing is held in regard to the offence, or within such lesser time that the court allows.
+
+## History
+
+- Section 112(3)﻿(c): amended, on 10 July 2026, by section 320 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

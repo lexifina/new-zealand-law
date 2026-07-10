@@ -310,8 +310,13 @@
 
 - [Section 140: Regulations may impose levies](sections/0140-regulations-may-impose-levies.md)
 - [Section 141: Regulations may provide for exemptions, waivers, and refunds for class of persons or case](sections/0141-regulations-may-provide-for-exemptions-waivers-and-refunds-for-class-o.md)
+- [Section 141A: Regulations about approved documents, materials, or facilities, or persons or classes of persons](sections/0141a-regulations-about-approved-documents-materials-or-facilities-or-person.md)
 
 #### Subpart 2: Notices
+
+> Heading: inserted, on 10 July 2026, by section 331 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Heading: inserted, on 10 July 2026, by section 331 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 
 *Notices: organic standards*
@@ -332,6 +337,14 @@
 *Consolidation of certain secondary legislation or published instruments*
 
 - [Section 148: Certain secondary legislation or published instruments may be consolidated](sections/0148-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+
+*Minor amendments or correcting minor or technical errors in secondary legislation*
+
+- [Section 148A: Making instruments that make minor amendments or correct minor or technical errors](sections/0148a-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
+
+*Approvals by Director-General*
+
+- [Section 148B: Approvals by Director-General](sections/0148b-approvals-by-director-general.md)
 
 #### Subpart 3: Incorporation by reference
 

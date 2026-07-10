@@ -12,4 +12,10 @@
 
     - **(ii)** result in consumers being misled.
 
+- **(2A)** Subsection (2) does not apply if the test in section 148A is met.
+
 - **(3)** A notice issued under this section must be given to the named person it applies to.
+
+## History
+
+- Section 146(2A): inserted, on 10 July 2026, by section 329 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
