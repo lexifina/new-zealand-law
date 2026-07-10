@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 55(3)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 55(3)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

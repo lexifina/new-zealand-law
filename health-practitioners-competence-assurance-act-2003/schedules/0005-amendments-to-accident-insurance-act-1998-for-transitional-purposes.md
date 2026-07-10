@@ -2,6 +2,6 @@
 
 *Made under s 175(2)*
 
-### Accident Insurance Act 1998 (1998 No 114)
+### Accident Insurance Act 1998 (1998 No 114)
 
 *Amendment(s) incorporated in the Act(s).*

@@ -4,7 +4,7 @@
 
   - **(a)** for the purposes of the investigation and prosecution of offences:
 
-  - **(b)** for the purposes of an inquiry board appointed under the Pae Ora (Healthy Futures) Act 2022:
+  - **(b)** for the purposes of an inquiry board appointed under the Healthy Futures (Pae Ora) Act 2022:
 
   - **(c)** for the purposes of an inquiry to which section 6 of the Inquiries Act 2013 applies.
 
@@ -24,6 +24,6 @@
 
 ## History
 
+- Section 61(1)﻿(b): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 61(1)﻿(b): amended, on 6 June 2026, by section 130 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
-- Section 61(1)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 61(1)﻿(c): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 1AA clause 1: inserted, on 12 April 2019, by section 47 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Schedule 1AA clause 1: inserted, on 12 April 2019, by section 47 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
