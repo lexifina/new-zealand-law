@@ -78,6 +78,8 @@ The members of the Law Commission
 
 The members of the Mental Health and Wellbeing Commission
 
+The members of the New Zealand Parole Board
+
 The members of the Sports Tribunal of New Zealand
 
 The members of the Takeovers Panel
@@ -105,6 +107,8 @@ The Registrar of the Summary Appeal Court of New Zealand
 The Retirement Commissioner
 
 The Solicitor-General
+
+> Schedule 4: amended, on 10 July 2026, by section 17 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 > Schedule 4: amended, on 6 June 2026, by section 89 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 

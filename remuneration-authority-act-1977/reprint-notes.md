@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): section 17
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 89
 
 Public Service Amendment Act 2026 (2026 No 23): section 66
