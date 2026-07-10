@@ -52,7 +52,7 @@
 
   - **(k)** any national park constituted under the National Parks Act 1980:
 
-  - **(l)** any other place whether public or private in the open air, including any walkway within the meaning of section 4 of the Walking Access Act 2008, to which the public has access, whether with or without payment of any fee,—
+  - **(l)** any other place whether public or private in the open air, including any walkway within the meaning of section 4 of the Outdoor Access Act 2008, to which the public has access, whether with or without payment of any fee,—
 
   but does not include any site for the disposal of litter, or any receptacle installed in any such public place pursuant to this Act or any other Act
 
@@ -75,6 +75,7 @@
 - Section 2(1) *public place* paragraph (h): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *public place* paragraph (j): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *public place* paragraph (k): amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
+- Section 2(1) *public place* paragraph (l): amended, on 10 July 2026, by section 358 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *public place* paragraph (l): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *traffic officer*: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

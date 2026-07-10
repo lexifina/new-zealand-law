@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 358
+
 Civil Aviation Act 2023 (2023 No 10): section 486
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

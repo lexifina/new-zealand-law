@@ -12,7 +12,7 @@
 
   - **(e)** every harbourmaster appointed under Part 3A of the Maritime Transport Act 1994 or pursuant to the Lake Taupo Regulations 1976 while acting in the exercise of his powers or the discharge of his duties in the harbour in respect of which he was appointed:
 
-  - **(f)** every enforcement officer and honorary enforcement officer within the meaning of the Walking Access Act 2008 while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
+  - **(f)** every enforcement officer and honorary enforcement officer within the meaning of the Outdoor Access Act 2008 while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
 
   - **(g)** any officer appointed pursuant to section 196 or section 197 of the Fisheries Act 1996, and any ranger appointed pursuant to section 38 of the Wildlife Act 1953:
 
@@ -32,6 +32,7 @@
 - Section 6(1)﻿(c): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 6(1)﻿(e): amended, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 6(1)﻿(f): substituted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 6(1)﻿(f): amended, on 10 July 2026, by section 358 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 6(1)﻿(g): amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 - Section 6(1)﻿(h): substituted, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 - Section 6(1)﻿(i): inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
