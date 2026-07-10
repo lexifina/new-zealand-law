@@ -8,6 +8,9 @@
 
 - **(2)** In this clause, **issuing officer** has the meaning given in section 3(1) of the Search and Surveillance Act 2012.
 
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except for sections 118 and 119) apply.
+
 ## History
 
 - Schedule 2 clause 9: replaced, on 14 December 2019, by section 26 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 9(3): inserted, on 10 July 2026, by section 307(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -10,11 +10,9 @@
 
   - **(b)** be satisfied that the accreditation standard, in the context of the NAIT scheme, is efficient, effective, and appropriate.
 
-- **(4)** However, the NAIT organisation is not required to consult under subsection (3)﻿(a) if the NAIT organisation is satisfied that—
+- **(3A)** Subsection (3) does not apply if the test in section 70B is met.
 
-  - **(a)** the accreditation standard needs to be issued, amended, or revoked urgently; or
-
-  - **(b)** an amendment to the accreditation standard is minor and will not adversely affect the substantial interests of any person.
+- **(4)** However, the NAIT organisation is not required to consult under subsection (3)﻿(a) if the NAIT organisation is satisfied that the accreditation standard needs to be issued, amended, or revoked urgently.
 
 - **(5)** Any consultation undertaken by NAIT Limited before the commencement of subsection (3)﻿(a) in respect of an accreditation standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)﻿(a).
 
@@ -22,4 +20,6 @@
 
 ## History
 
+- Section 19(3A): inserted, on 10 July 2026, by section 302(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 19(4): replaced, on 10 July 2026, by section 302(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 19(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

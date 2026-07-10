@@ -6,7 +6,7 @@
 
   - **(b)** the Minister is satisfied that the NAIT organisation already uses, or has been adequately consulted on, the material proposed to be incorporated by reference.
 
-- **(2)** Before regulations or standards are made that incorporate material by reference (including amendment or replacement material), the chief executive of the Ministry must—
+- **(2)** Before regulations or standards are made that incorporate material by reference (including amendment or replacement material), the Director-General must—
 
   - **(a)** make copies of the material available for inspection during working hours for a reasonable period, free of charge, at the head office of the Ministry or of the NAIT organisation, as the case requires; and
 
@@ -21,3 +21,7 @@
 - **(3)** Subclause (2) applies to the chief executive of the NAIT organisation in the case of standards made by that organisation.
 
 - **(4)** A failure to comply with subclause (2) does not invalidate regulations or standards that incorporate material by reference.
+
+## History
+
+- Schedule 3 clause 4(2): amended, on 10 July 2026, by section 308(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

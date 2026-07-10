@@ -116,6 +116,8 @@
 
 > Heading: inserted, on 30 November 2022, by section 80 of the Statutes Amendment Act 2022 (2022 No 75).
 
+> Heading: inserted, on 10 July 2026, by section 305 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
 
 *Appointments*
 
@@ -154,6 +156,10 @@
 *Consolidation of secondary legislation or published instruments*
 
 - [Section 70A: Certain secondary legislation or published instruments may be consolidated](sections/0070a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+
+*Making instruments that make minor amendments or correct minor or technical errors*
+
+- [Section 70B: Making instruments that make minor amendments or correct minor or technical errors](sections/0070b-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 
 *Transitional provisions*
 

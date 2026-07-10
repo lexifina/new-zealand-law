@@ -1,6 +1,6 @@
 # Section 32A: Obligation to declare certain livestock that are not NAIT animals
 
-- **(1)** A PICA must, on or before 31 July each year, make a declaration to the NAIT organisation of prescribed livestock under the PICA’s charge.
+- **(1)** A PICA must, on or before 31 July each year, make a declaration to the NAIT organisation of prescribed livestock under the PICA’s charge.
 
 - **(2)** In this section, **prescribed livestock** means livestock that—
 

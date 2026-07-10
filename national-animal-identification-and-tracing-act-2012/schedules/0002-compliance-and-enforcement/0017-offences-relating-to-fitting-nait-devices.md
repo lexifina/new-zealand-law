@@ -1,6 +1,6 @@
 # Clause 17: Offences relating to fitting NAIT devices
 
-- **(1)** A PICA for a NAIT location or other location commits an offence who, contrary to the requirements prescribed by regulations made under this Act,—
+- **(1)** A PICA for a NAIT location or other location commits an offence who, contrary to the requirements prescribed by this Act or regulations made under this Act,—
 
   - **(a)** fails to fit a NAIT device to a NAIT animal born in that location before the animal is first moved from the location or within the time specified in regulations made under this Act, whichever is the sooner, unless an exemption applies:
 
@@ -12,7 +12,7 @@
 
   - **(c)** fits a NAIT device prescribed for 1 species or sub-group of species to an animal of another species or sub-group of species:
 
-  - **(d)** fits a NAIT device on an animal in a location other than a registered location:
+  - **(d)** fits a NAIT device on an animal outside the registered location for the device:
 
   - **(e)** unless an exemption applies, when a NAIT animal arrives at that location without a NAIT device, fails either to—
 
@@ -37,3 +37,5 @@
 ## History
 
 - Schedule 2 clause 17: replaced, on 14 December 2019, by section 26 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 17(1): amended, on 10 July 2026, by section 307(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 2 clause 17(1)﻿(d): replaced, on 10 July 2026, by section 307(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -12,7 +12,7 @@
 
   - **(d)** as provided for, by, or under this Act; or
 
-  - **(e)** in connection with an investigation or inquiry concerning proceedings for an offence against this Act.
+  - **(e)** in connection with an investigation or inquiry concerning proceedings for an offence against this Act (including any regulations made or standards issued under this Act) or any other Act.
 
 - **(3)** A person who contravenes subclause (2) commits an offence and is liable on conviction,—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Schedule 2 clause 14: replaced, on 14 December 2019, by section 26 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 14(2)﻿(e): replaced, on 10 July 2026, by section 307(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

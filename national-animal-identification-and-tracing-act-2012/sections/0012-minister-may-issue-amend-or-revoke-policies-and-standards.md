@@ -8,7 +8,7 @@
 
   - **(a)** the policy or standard needs to be issued, amended, or revoked urgently; or
 
-  - **(b)** the amendment to the policy or standard is minor and will not adversely affect the substantial interests of any person.
+  - **(b)** the test in section 70B is met.
 
 - **(4)** If the Minister issues, amends, or revokes a policy, the Minister must give notice of the issue, amendment, or revocation—
 
@@ -26,6 +26,7 @@
 
 ## History
 
+- Section 12(3)﻿(b): replaced, on 10 July 2026, by section 300 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 12(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 12(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 12(5)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
