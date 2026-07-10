@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General must appoint to enforce this Act people who are—
 
-  - **(a)** employees of the Ministry, a local authority under the Local Government Act 2002, or Health New Zealand established by the Pae Ora (Healthy Futures) Act 2022; or
+  - **(a)** employees of the Ministry, a local authority under the Local Government Act 2002, or Health New Zealand established by the Healthy Futures (Pae Ora) Act 2022; or
 
   - **(b)** employees or officers of some other person or body; or
 
@@ -39,5 +39,6 @@
 ## History
 
 - Section 91: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 91(1)﻿(a): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 91(1)﻿(a): amended, on 1 January 2023, by section 51 of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 91(1)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
