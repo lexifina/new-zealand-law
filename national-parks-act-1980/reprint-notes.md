@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 294
+
 Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36):
 Part 2
 
@@ -77,8 +79,6 @@ Local Government Act 2002 (2002 No 84): section 262
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
-
-Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
 Animal Welfare Act 1999 (1999 No 142): section 194
 

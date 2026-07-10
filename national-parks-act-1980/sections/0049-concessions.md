@@ -24,9 +24,9 @@
 
 - **(6)** Nothing in this section authorises any person to do anything on or in respect of any private land.
 
-- **(7)** This section is subject to Part 2 of the Forests (West Coast Accord) Act 2000, in relation to land that is added to a national park as a result of a declaration under section 8(1) of that Act.
+- **(7)**
 
 ## History
 
 - Section 49: replaced, on 1 July 1996, by section 5(1) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 49(7): inserted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 49(7): repealed, on 10 July 2026, by section 294 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
