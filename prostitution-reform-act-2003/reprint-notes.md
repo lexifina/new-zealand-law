@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): section 13
+
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): section 132
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
@@ -40,5 +42,3 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Policing Act 2003 (2008 No 72): section 116(a)﻿(ii)
-
-Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23

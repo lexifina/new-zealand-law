@@ -14,9 +14,9 @@
 
     - **(iii)** Part 8 (includes murder, manslaughter, assault, and abduction):
 
-    - **(iv)** sections 234 to 244 (robbery, extortion, and burglary):
+    - **(iv)** sections 231 to 239 (burglary, robbery, and blackmail):
 
-    - **(v)** section 243 (money laundering):
+    - **(v)** sections 243 to 245 (money laundering):
 
   - **(c)** an offence under the Arms Act 1983 that is punishable by imprisonment:
 
@@ -24,11 +24,12 @@
 
     - **(i)** an offence under section 6 (other than possession of a Class C controlled drug):
 
-    - **(ii)** an offence under section 9, section 12A, section 12AB, or section 12B:
+    - **(ii)** an offence under section 9, section 12A, or section 12AB:
 
     - **(iii)** an offence under any other section, but only if it relates to a Class A or a Class B controlled drug.
 
 ## History
 
-- Section 36(2)﻿(b)﻿(v): editorial change made by the PCO, on 27 May 2025, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
-- Section 36(2)﻿(d)﻿(ii): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 36(2)﻿(b)﻿(iv): replaced, on 10 July 2026, by section 13(1) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 36(2)﻿(b)﻿(v): replaced, on 10 July 2026, by section 13(1) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 36(2)﻿(d)﻿(ii): amended, on 10 July 2026, by section 13(2) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
