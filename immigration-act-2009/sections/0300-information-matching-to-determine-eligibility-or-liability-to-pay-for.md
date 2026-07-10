@@ -90,9 +90,9 @@
 
   **identifying information** means information that identifies a person, such as the person’s full name, date or place of birth, gender, or alias or a unique identifying number used for the person
 
-  **responsible department** means the department of State for the time being responsible for the administration of the Pae Ora (Healthy Futures) Act 2022.
+  **responsible department** means the department of State for the time being responsible for the administration of the Healthy Futures (Pae Ora) Act 2022
 
-  **services** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **services** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022.
 
 ## History
 
@@ -104,5 +104,7 @@
 - Section 300(3)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 300(8A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 300(9) *publicly funded health and disability support services*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(9) *responsible department*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 300(9) *responsible department*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 300(9) *services*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 300(9) *services*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

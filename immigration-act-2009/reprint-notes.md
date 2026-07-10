@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025
 
 Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48):
