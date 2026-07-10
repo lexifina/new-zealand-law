@@ -102,9 +102,9 @@
 
   - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-  - **(b)** must be presented to the House of Representatives not later than the 16th sitting day after the day on which they are made; and
+  - **(b)** must be presented to the House of Representatives not later than the 16th sitting day after the day on which they are made.
 
-  - **(c)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+  - **(c)**
 
 ## History
 
@@ -126,3 +126,4 @@
 - Section 3(10): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(11): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(12)﻿(c): repealed, on 10 July 2026, by section 333 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
