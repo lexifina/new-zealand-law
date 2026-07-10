@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Drug and Substance Checking Legislation Act 2021 (2021 No 50): sections 15–17

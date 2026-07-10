@@ -100,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 **psychoactive substance** has the meaning given in section 9
 
-**public health** has the same meaning as in section 4 of the Pae Ora (Healthy Futures) Act 2022
+**public health** has the same meaning as in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
 **publicly notify** means to publish a notice—
 
@@ -160,4 +160,5 @@ In this Act, unless the context otherwise requires,—
 - Section 8 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 8 *drug and substance checking service provider*: inserted, on 7 December 2021 (immediately after being repealed by section 21 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by section 15 of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 8 *importation* and *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8 *public health*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 8 *public health*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
