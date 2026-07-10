@@ -30,6 +30,12 @@
 
   - **(e)** any solicitor's costs incurred by the latter party in respect of the preparation of the documents necessary for the filing of those proceedings, which costs shall not exceed the amount prescribed in relation to that matter under rules made under the District Court Act 2016.
 
+- **(5)** In any other case, the Tribunal may order a respondent to pay an applicant the cost of any filing fee paid by the applicant under section 24 if the applicant’s claim succeeds in whole or in part.
+
+- **(6)** However, the Tribunal must not make an order under subsection (5) if the Tribunal has, under section 18(3), approved a settlement agreed by the applicant and the respondent in relation to the claim.
+
+- **(7)** The monetary restrictions provided for by sections 10(1A) and (3) and 19(4) to (6) do not apply in respect of any costs claimed, payable, or ordered to be paid under this section.
+
 ## History
 
 - Section 43(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -38,3 +44,6 @@
 - Section 43(4)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 43(4)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 43(4)﻿(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 43(5): inserted, on 10 July 2026, by section 5 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 43(6): inserted, on 10 July 2026, by section 5 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 43(7): inserted, on 10 July 2026, by section 5 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).

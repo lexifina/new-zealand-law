@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): sections 4–6
+
 Disputes Tribunal Amendment Act 2025 (2025 No 60):
 Part 1
 
@@ -69,8 +71,6 @@ Disputes Tribunals Amendment Act 2002
 Trade Marks Act 2002 (2002 No 49): section 201
 
 Sentencing Act 2002 (2002 No 9): section 186
-
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): section 337(1)
 
 Hire Purchase Amendment Act 1999 (1999 No 6): section 3(a)
 

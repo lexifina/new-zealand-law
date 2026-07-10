@@ -110,7 +110,7 @@
 - [Section 56A: Online publication of information about procedures, time frames, and progress of decisions](sections/0056a-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 - [Section 57: Publication of orders](sections/0057-publication-of-orders.md)
 - [Section 58: Protection of Referees, Investigators, etc](sections/0058-protection-of-referees-investigators-etc.md)
-- [Section 59: Referee to be employee for accident compensation purposes](sections/0059-referee-to-be-employee-for-accident-compensation-purposes.md)
+- [Section 59: Referee to be employee for accident compensation purposes](sections/0059-referee-to-be-employee-for-accident-compensation-purposes.md) *(repealed)*
 - [Section 60: Rules](sections/0060-rules.md)
 - [Section 61: Crown Proceedings Act 1950 not restricted](sections/0061-crown-proceedings-act-1950-not-restricted.md)
 
