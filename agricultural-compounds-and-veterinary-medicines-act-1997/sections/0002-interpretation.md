@@ -24,7 +24,11 @@
 
     - **(vii)** enhancing the effectiveness of an agricultural compound used for the treatment of plants and animals; or
 
-    - **(viii)** marking animals; and
+    - **(viii)** marking animals; or
+
+    - **(ix)** mitigating adverse impacts on the environment; or
+
+    - **(x)** mitigating emissions that contribute to climate change; and
 
   - **(b)** includes—
 
@@ -32,7 +36,9 @@
 
     - **(ii)** anything used or intended to be used as feed for animals; and
 
-    - **(iii)** any substance, mixture of substances, or biological compound declared to be an agricultural compound for the purposes of this Act by Order in Council made under subsection (2)
+    - **(iii)** any substance, mixture of substances, or biological compound declared to be an agricultural compound for the purposes of this Act by Order in Council made under subsection (2); and
+
+    - **(iv)** any substance, mixture of substances, or biological compound used, or intended for use, for a purpose specified by Order in Council made under subsection (2)
 
   **agricultural security** means the exclusion, eradication, and effective management of—
 
@@ -170,15 +176,15 @@
 
   - **(b)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
-- **(2)** The Governor-General may from time to time, by Order in Council, declare—
+- **(2)** The Governor-General may from time to time, by Order in Council, for the purposes of this Act,—
 
-  - **(a)** any substance to be an agricultural compound; or
+  - **(a)** declare any substance, mixture of substances, or biological compound to be an agricultural compound; or
 
-  - **(b)** any entity to be a pest; or
+  - **(b)** specify for the purpose of paragraph (b)﻿(iv) of the definition of **agricultural compound** a purpose for which a substance, mixture of substances, or biological compound is used or intended to be used; or
 
-  - **(c)** any entity not to be a pest—
+  - **(c)** declare any entity to be a pest; or
 
-  for the purposes of this Act.
+  - **(d)** declare any entity not to be a pest.
 
 - **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -187,6 +193,9 @@
 - Section 2(1) *accredited person*: repealed, on 18 October 2007, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *ACVM officer*: inserted, on 18 October 2007, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *agricultural compound*: replaced, on 18 October 2007, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *agricultural compound* paragraph (a)﻿(ix): inserted, on 10 July 2026, by section 4(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 2(1) *agricultural compound* paragraph (a)﻿(x): inserted, on 10 July 2026, by section 4(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 2(1) *agricultural compound* paragraph (b)﻿(iv): inserted, on 10 July 2026, by section 4(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *authorised person*: repealed, on 18 October 2007, by section 4(4)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *authorised place*: amended, on 18 October 2007, by section 4(4)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *code of practice*: repealed, on 18 October 2007, by section 4(4)﻿(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -206,4 +215,5 @@
 - Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(2): replaced, on 10 July 2026, by section 4(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

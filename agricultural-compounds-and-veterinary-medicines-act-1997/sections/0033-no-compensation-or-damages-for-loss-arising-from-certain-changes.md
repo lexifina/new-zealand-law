@@ -14,8 +14,11 @@ No compensation or damages are payable to any person for any loss whatsoever ari
 
 - **(f)** the revocation of the registration of a trade name product under section 57; or
 
-- **(g)** the issuance of a prohibition order under section 57A.
+- **(g)** the issuance of a prohibition order under section 57A; or
+
+- **(h)** the withdrawal of or refusal to provide a service under section 81J(1)﻿(c).
 
 ## History
 
 - Section 33: replaced, on 31 August 2012, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 33(h): inserted, on 10 July 2026, by section 9 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

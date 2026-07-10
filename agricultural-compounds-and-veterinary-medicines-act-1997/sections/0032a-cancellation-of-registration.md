@@ -18,9 +18,9 @@
 
 - **(4)** The registration may be cancelled if—
 
-  - **(a)** fees or charges under this Act or under regulations are payable for the registration or for the trade name product; and
+  - **(a)** fees, charges, or levies under this Act or under regulations are payable for the registration or for the trade name product; and
 
-  - **(b)** the fees or charges are not paid within 20 working days after the Director-General sends a written demand for payment to the person liable to pay.
+  - **(b)** the fees, charges, or levies are not paid within 20 working days after the Director-General sends a written demand for payment to the person liable to pay.
 
 - **(5)** If the Director-General decides to cancel any registration under this section, he or she must give written notice of the decision to the registrant, specifying—
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 32A: inserted, on 31 August 2012, by section 9 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 32A(4)﻿(a): amended, on 10 July 2026, by section 8 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 32A(4)﻿(b): amended, on 10 July 2026, by section 8 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

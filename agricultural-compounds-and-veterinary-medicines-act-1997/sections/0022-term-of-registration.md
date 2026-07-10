@@ -2,7 +2,7 @@
 
 - **(1)** The registration of a trade name product remains in force until—
 
-  - **(a)** the registration expires in accordance with section 21(2) or section 27(3); or
+  - **(a)** the registration expires in accordance with section 21(2), 22B(2), or section 27(3); or
 
   - **(b)** the registration is cancelled in accordance with section 27(6) or 32A; or
 
@@ -36,6 +36,7 @@
 
 ## History
 
+- Section 22(1)﻿(a): amended, on 10 July 2026, by section 6 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 22(1)﻿(b): amended, on 31 August 2012, by section 5 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 22(2)﻿(b): amended, on 18 October 2007, by section 15(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 22(3): replaced, on 18 October 2007, by section 15(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

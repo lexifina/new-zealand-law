@@ -26,13 +26,9 @@
 
 - **(4)** The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of sections 81 and 81B have been met.
 
-- **(5)** Regulations under this section—
-
-  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
-
-  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+- **(5)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 81E: inserted, on 18 October 2007, by section 51 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 81E(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81E(5): replaced, on 10 July 2026, by section 13 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

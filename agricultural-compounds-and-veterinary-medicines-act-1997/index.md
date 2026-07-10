@@ -52,6 +52,8 @@
 - [Section 20: Evaluation of risks and benefits](sections/0020-evaluation-of-risks-and-benefits.md)
 - [Section 21: Decision on application](sections/0021-decision-on-application.md)
 - [Section 22: Term of registration](sections/0022-term-of-registration.md)
+- [Section 22A: Renewal of registration](sections/0022a-renewal-of-registration.md)
+- [Section 22B: Decision on application for renewal](sections/0022b-decision-on-application-for-renewal.md)
 - [Section 23: Conditions on trade name products](sections/0023-conditions-on-trade-name-products.md)
 - [Section 24: Register of trade name products](sections/0024-register-of-trade-name-products.md)
 - [Section 25: Certificate of registration](sections/0025-certificate-of-registration.md)
@@ -261,8 +263,9 @@
 > Heading: inserted, on 18 October 2007, by section 52 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 - [Section 75: Regulations](sections/0075-regulations.md)
-- [Section 76A: Director-General may set specifications and other detailed requirements](sections/0076a-director-general-may-set-specifications-and-other-detailed-requirement.md)
+- [Section 76A: Director-General may set specifications and other detailed requirements](sections/0076a-director-general-may-set-specifications-and-other-detailed-requirement.md) *(repealed)*
 - [Section 76: Recommendation of Order in Council](sections/0076-recommendation-of-order-in-council.md)
+- [Section 76A: Director-General may set specifications and other detailed requirements](sections/0076a-director-general-may-set-specifications-and-other-detailed-requirement-part-0007.md)
 - [Section 77: Warranties](sections/0077-warranties.md)
 - [Section 77A: Right of review of decisions made under delegated authority](sections/0077a-right-of-review-of-decisions-made-under-delegated-authority.md)
 - [Section 78: Consultation before making of Orders in Council](sections/0078-consultation-before-making-of-orders-in-council.md)
