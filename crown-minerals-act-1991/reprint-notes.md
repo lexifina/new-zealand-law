@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Offshore Renewable Energy Act 2026 (2026 No 39):
+Part 5 subpart 1
+
 Ngāti Hei Claims Settlement Act 2026 (2026 No 20): section 162
 
 Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19): section 104

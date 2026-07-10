@@ -218,6 +218,8 @@
 
   **offshore** means anywhere that is the seaward side of the mean high-water mark
 
+  **ORE designated area** has the meaning given in section 60 of the Offshore Renewable Energy Act 2026
+
   **owner** means—
 
   - **(a)** in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
@@ -431,6 +433,7 @@
 - Section 2(1) *occupier* paragraph (b): amended, on 24 May 2013, by section 9(10) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *offshore*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *onshore Taranaki region*: repealed, on 6 August 2025, by section 5(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2(1) *ORE designated area*: inserted, on 10 July 2026, by section 180 of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *participating interest*: replaced, on 2 December 2021, by section 4(2) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *permit*: amended, on 2 December 2021, by section 4(3) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).

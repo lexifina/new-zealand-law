@@ -18,6 +18,12 @@
 
   - **(d)** extend the duration of the permit.
 
+- **(2A)** However, if a designation notice has effect under subpart 5 of Part 2 of the Offshore Renewable Energy Act 2026, despite anything to the contrary in this Act,—
+
+  - **(a)** the land to which a prospecting, exploration, or mining permit for minerals other than petroleum relates cannot be extended to include any of the ORE designated areas; and
+
+  - **(b)** a permit for petroleum cannot be changed to relate to minerals other than petroleum in the ORE designated areas.
+
 - **(2A)**
 
 - **(3)** An application under subsection (1)﻿(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under subpart 2 of Part 1B, or the holder of a permit relating to minerals to complete mine-closure activities and rehabilitation work.
@@ -72,6 +78,7 @@
 
 - Section 36(1): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(2): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(2A): inserted, on 10 July 2026, by section 186 of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 36(2A): repealed, on 6 August 2025, by section 24(1) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 36(3): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(3): amended, on 6 August 2025, by section 24(2) of the Crown Minerals Amendment Act 2025 (2025 No 40).

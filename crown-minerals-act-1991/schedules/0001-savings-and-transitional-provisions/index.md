@@ -120,6 +120,12 @@
 
 - [Clause 51: Regulations providing for transitional matters](0051-regulations-providing-for-transitional-matters.md)
 
+### Part 7: Provision relating to Offshore Renewable Energy Act 2026
+
+> Schedule 1 Part 7: inserted, on 10 July 2026, by section 187(1) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+- [Clause 52: Certain undetermined applications for minerals permits](0052-certain-undetermined-applications-for-minerals-permits.md)
+
 ## History
 
 - Schedule 1: replaced, on 24 May 2013, by section 60 of the Crown Minerals Amendment Act 2013 (2013 No 14).

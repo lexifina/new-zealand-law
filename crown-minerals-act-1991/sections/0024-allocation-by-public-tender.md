@@ -24,6 +24,8 @@
 
 - **(5)** The Minister may decline to grant any permit pursuant to a tender.
 
+- **(5A)** If a designation notice has effect under subpart 5 of Part 2 of the Offshore Renewable Energy Act 2026, the Minister must decline to grant a permit for minerals other than petroleum pursuant to a tender in respect of any of the ORE designated areas despite anything to the contrary in this Act.
+
 - **(5A)**
 
 - **(6)** A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
@@ -34,4 +36,5 @@
 - Section 24(2)﻿(ca): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(2)﻿(cb): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by section 20A(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 24(5A): inserted, on 10 July 2026, by section 184 of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 24(5A): repealed, on 6 August 2025, by section 15 of the Crown Minerals Amendment Act 2025 (2025 No 40).

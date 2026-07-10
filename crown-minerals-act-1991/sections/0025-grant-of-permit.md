@@ -52,6 +52,8 @@
 
 - **(7)** If an existing privilege exists, the Minister must not grant a permit in respect of all or part of the land and the mineral to which the privilege relates without the consent of the current holder of the privilege.
 
+- **(7A)** If a designation notice has effect under subpart 5 of Part 2 of the Offshore Renewable Energy Act 2026, the Minister must not grant a prospecting, exploration, or mining permit for minerals other than petroleum in respect of any of the ORE designated areas despite anything to the contrary in this Act.
+
 - **(8)** Subsection (1) is subject to section 5A(3) of the Continental Shelf Act 1964.
 
 ## History
@@ -63,3 +65,4 @@
 - Section 25(6)﻿(c): inserted, on 19 May 2026, by section 134(2) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
 - Section 25(6)﻿(d): inserted, on 19 May 2026, by section 104(2) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
 - Section 25(6)﻿(e): inserted, on 19 May 2026, by section 162(2) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
+- Section 25(7A): inserted, on 10 July 2026, by section 185 of the Offshore Renewable Energy Act 2026 (2026 No 39).
