@@ -28,7 +28,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | New Zealand Tourism Board |  |  |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |  |  |
 | New Zealand Transport Agency |  |  |  |  |  |  |  |
-| New Zealand Walking Access Commission |  |  |  |  |  |  | ✓ |
+| Outdoor Access Commission |  |  |  |  |  |  | ✓ |
 | Pharmaceutical Management Agency |  |  |  |  |  |  |  |
 | Real Estate Agents Authority |  |  |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |  |  |
@@ -88,7 +88,9 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Schedule 1 Part 1 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+> Schedule 1 Part 1 New Zealand Walking Access Commission: repealed, on 10 July 2026, by section 350 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Schedule 1 Part 1 Outdoor Access Commission: inserted, on 10 July 2026, by section 350 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 > Schedule 1 Part 1 Real Estate Agents Authority: inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 

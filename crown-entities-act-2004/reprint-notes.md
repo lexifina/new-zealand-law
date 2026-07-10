@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 350
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 85
 
 Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026
@@ -141,8 +143,6 @@ Electricity Industry Act 2010 (2010 No 116): section 166
 Crown Entities Amendment Act 2010
 
 Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009
-
-Walking Access Act 2008 (2008 No 101): section 82
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
