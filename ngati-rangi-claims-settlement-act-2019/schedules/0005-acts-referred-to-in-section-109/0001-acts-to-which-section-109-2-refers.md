@@ -26,7 +26,7 @@ Section 109(2) applies to the following Acts:
 
 - **(j)** Resource Management Act 1991 (in relation to preparing, varying, changing, or approving a regional policy statement, regional plan, or district plan):
 
-- **(k)** Walking Access Act 2008 (in relation to functions performed by the New Zealand Walking Access Commission):
+- **(k)** Outdoor Access Act 2008 (in relation to functions performed by the Outdoor Access Commission):
 
 - **(l)** Water Services Act 2021:
 
@@ -36,5 +36,6 @@ Section 109(2) applies to the following Acts:
 
 - Schedule 5 clause 1(ba): inserted, on 24 December 2024, by section 121 of the Fast-track Approvals Act 2024 (2024 No 56).
 - Schedule 5 clause 1(da): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 5 clause 1(k): amended, on 10 July 2026, by section 360 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 5 clause 1(l): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 5 clause 1(m): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
