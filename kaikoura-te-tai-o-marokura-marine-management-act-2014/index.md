@@ -63,7 +63,7 @@
 - [Section 21: Mangamaunu Mātaitai](sections/0021-mangamaunu-mataitai.md)
 - [Section 22: Oaro Mātaitai](sections/0022-oaro-mataitai.md)
 - [Section 23: Te Waha o te Marangai Mātaitai](sections/0023-te-waha-o-te-marangai-mataitai.md)
-- [Section 24: Appointment of Tangata Tiaki/Kaitiaki for mātaitai reserves](sections/0024-appointment-of-tangata-tiaki-kaitiaki-for-mataitai-reserves.md)
+- [Section 24: Appointment of Tangata Tiaki/Kaitiaki for mātaitai reserves](sections/0024-appointment-of-tangata-tiaki-kaitiaki-for-mataitai-reserves.md) *(repealed)*
 - [Section 25: Effect of declaration of mātaitai reserve](sections/0025-effect-of-declaration-of-mataitai-reserve.md)
 
 *Taiāpure-local fisheries declared*
