@@ -30,9 +30,9 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 **exempt assets** has, for the purpose of an assets assessment conducted under section 34, in relation to the person being means assessed, the meaning given in clause 4 of Schedule 2
 
-**funder** means an entity responsible under the Pae Ora (Healthy Futures) Act 2022 for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
+**funder** means an entity responsible under the Healthy Futures (Pae Ora) Act 2022 for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
 
-**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
 **hospital** means a hospital care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -80,7 +80,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 **section 94 notice** means a notice—
 
-- **(a)** given under section 94 of the Pae Ora (Healthy Futures) Act 2022; and
+- **(a)** given under section 94 of the Healthy Futures (Pae Ora) Act 2022; and
 
 - **(b)** in respect of the provision of LTR care
 
@@ -100,11 +100,13 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 - Section 5 *accommodation costs*: amended, on 2 March 2026, by section 17 of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 5 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *funder*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 5 *funder*: amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *Health New Zealand*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5 *section 88 notice*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 *section 94 notice*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *section 94 notice* paragraph (a): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 *service agreement* paragraph (a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 -

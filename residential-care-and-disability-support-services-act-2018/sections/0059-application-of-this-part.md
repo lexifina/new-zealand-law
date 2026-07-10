@@ -10,13 +10,13 @@
 
     - **(i)** a community services card issued under the Health Entitlement Cards Regulations 1993; or
 
-    - **(ii)** a corresponding card issued under corresponding regulations made or deemed to have been under either or both of section 102(1) of the Pae Ora (Healthy Futures) Act 2022 and section 437 of the Social Security Act 2018.
+    - **(ii)** a corresponding card issued under corresponding regulations made or deemed to have been under either or both of section 102(1) of the Healthy Futures (Pae Ora) Act 2022 and section 437 of the Social Security Act 2018.
 
 - **(2)** For the purposes of this Part and Schedules 1 and 3, **home-based disability support services** means disability services that are supplied to a person, and that are services—
 
   - **(a)** in relation to the person’s domestic affairs (other than medical services, personal care services, attendant care services, and relief care services) that support and allow the person to remain in the person’s home; and
 
-  - **(b)** of a kind that are funded under the Pae Ora (Healthy Futures) Act 2022.
+  - **(b)** of a kind that are funded under the Healthy Futures (Pae Ora) Act 2022.
 
 - **(3)** For the purposes of this Part and Schedules 1 and 3,—
 
@@ -37,5 +37,6 @@
 ## History
 
 - Section 59(1)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(1)﻿(c)﻿(ii): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 59(1)﻿(c)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 59(2)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(2)﻿(b): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
