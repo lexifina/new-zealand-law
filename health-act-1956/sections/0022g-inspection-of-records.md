@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **provider** means a person who has claimed payment for services from 1 or more of the following:
 
-  - **(a)** a department of the Crown that funds services within the meaning of section 4 of the Pae Ora (Healthy Futures) Act 2022:
+  - **(a)** a department of the Crown that funds services within the meaning of section 4 of the Healthy Futures (Pae Ora) Act 2022:
 
   - **(b)** a district health board:
 
@@ -37,6 +37,7 @@
 - Section 22G: inserted, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22G(1): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22G(1)﻿(a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(1)﻿(a): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No  40).
 - Section 22G(1)﻿(j): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(1)﻿(k): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

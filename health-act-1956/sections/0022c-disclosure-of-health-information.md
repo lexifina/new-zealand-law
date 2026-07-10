@@ -38,11 +38,11 @@
 
   - **(i)** any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
 
-  - **(j)** an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022:
+  - **(j)** an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Healthy Futures (Pae Ora) Act 2022:
 
   - **(k)**
 
-  - **(l)** an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Pae Ora (Healthy Futures) Act 2022:
+  - **(l)** an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the Healthy Futures (Pae Ora) Act 2022:
 
   - **(m)** the Inspector-General of Defence, for the purposes of exercising or performing any of that person’s powers, duties, or functions under the Inspector-General of Defence Act 2023.
 
@@ -71,8 +71,10 @@
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)﻿(j): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)﻿(j): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 22C(2)﻿(k): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22C(2)﻿(l): inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)﻿(l): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 22C(2)﻿(m): inserted, on 26 January 2025, by section 56 of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 22C(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by section 6 of the Health (Protection) Amendment Act 2016 (2016 No 35).

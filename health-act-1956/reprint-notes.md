@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 111(2)

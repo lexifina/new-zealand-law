@@ -40,7 +40,7 @@
 
   **epidemic notice** means a notice under section 5(1) of the Epidemic Preparedness Act 2006
 
-  **Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
   **health practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
@@ -80,9 +80,9 @@
 
   **passenger**, in relation to a craft means any person in or on it who is not a member of its crew
 
-  **personal health** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **personal health** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
-  **personal health services** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **personal health services** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
   **potable water** means water that—
 
@@ -94,7 +94,7 @@
 
   **prescribed** means prescribed by this Act or by regulations or bylaws thereunder
 
-  **public health** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **public health** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
   **public health order** means an order made under section 92Z
 
@@ -104,7 +104,7 @@
 
   - **(b)** the relevant circumstances of the particular case
 
-  **public health services** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **public health services** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
   **quarantinable disease** means a disease stated in Part 3 of Schedule 1
 
@@ -146,6 +146,7 @@
 - Section 2(1) *epidemic management notice*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *epidemic notice*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *Health New Zealand*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) *health practitioner*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *health protection officer*: replaced, on 1 July 1993, by section 2(3) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) *health provider*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -165,14 +166,18 @@
 - Section 2(1) *owner*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *passenger*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *personal health*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *personal health*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) *personal health services*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *personal health services*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) *port health officer*: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) *potable water*: inserted, on 15 November 2021, by section 206(1) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) *premises*: replaced, on 4 January 2017, by section 4(3) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *public health*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *public health*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) *public health order*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *public health risk*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *public health services*: replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) *public health services*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) *quarantinable disease*: replaced, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *Taumata Arowai*: repealed, on 27 August 2025, by section 111(2) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) *venereal disease*: repealed, on 4 January 2017, by section 4(5) of the Health (Protection) Amendment Act 2016 (2016 No 35).
