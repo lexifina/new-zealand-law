@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **member of Ngā Hapū o Ngāti Ranginui** means an individual referred to in section 12(1)﻿(a)
 
-**Ngā Hapū o Ngāti Ranginui Settlement Trust** means the trust of that name established by a trust deed dated 19 June 2012
+**Ngā Hapū o Ngāti Ranginui Settlement Trust** means the trust of that name established by a trust deed dated 19 June 2012
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 
 **RFR land** has the meaning given in section 90
 
-**settlement date** means 13 June 2025
+**settlement date** means 13 June 2025
 
 **Te Tāhuhu o Tawakeheimoa Trust** has the meaning given in section 13 of the Ngāti Rangiwewehi Claims Settlement Act 2014
 
@@ -126,6 +126,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
+- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington.

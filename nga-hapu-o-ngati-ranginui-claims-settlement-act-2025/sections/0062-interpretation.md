@@ -8,7 +8,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(b)** Pūwhenua
 
-**Ngāi Te Rangi Settlement Trust** means the trust of that name established by a trust deed dated 5 July 2013
+**Ngāi Te Rangi Settlement Trust** means the trust of that name established by a trust deed dated 5 July 2013
 
 **Tapuika Iwi Authority Trust** has the meaning given in section 12 of the Tapuika Claims Settlement Act 2014
 

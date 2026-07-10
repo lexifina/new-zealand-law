@@ -52,4 +52,4 @@
 
     - **(viii)** Ngāti Te Wai; and
 
-  - **(b)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840.
+  - **(b)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840.
