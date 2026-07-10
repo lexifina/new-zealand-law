@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 40):
+Part 17
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Trusts Act 2019 (2019 No 38): section 161
