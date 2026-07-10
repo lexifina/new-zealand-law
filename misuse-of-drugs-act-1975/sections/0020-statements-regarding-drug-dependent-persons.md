@@ -6,7 +6,7 @@
 
 - **(3)** The classes of persons referred to in subsection (1) are as follows:
 
-  - **(a)** employees of Health New Zealand established by section 11 of the Pae Ora (Healthy Futures) Act 2022:
+  - **(a)** employees of Health New Zealand established by section 11 of the Healthy Futures (Pae Ora) Act 2022:
 
   - **(aa)**
 
@@ -39,6 +39,7 @@
 ## History
 
 - Section 20(3)﻿(a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 20(3)﻿(a): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 20(3)﻿(aa): repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 20(3)﻿(b): replaced, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 20(3)﻿(c): replaced, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
