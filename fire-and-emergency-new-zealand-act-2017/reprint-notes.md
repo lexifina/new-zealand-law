@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Offshore Renewable Energy Act 2026 (2026 No 39): section 197
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): sections 91–94
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51

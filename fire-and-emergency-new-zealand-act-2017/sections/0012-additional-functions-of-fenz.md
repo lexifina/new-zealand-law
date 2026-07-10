@@ -46,6 +46,8 @@
 
   - **(a)** an offshore installation that is an artificial structure used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of exploration for, or the exploitation or associated processing of, any mineral; and
 
+  - **(aa)** ORE infrastructure (within the meaning of section 4 of the Offshore Renewable Energy Act 2026); and
+
   - **(b)** an artificial island; and
 
   - **(c)** a floating platform; and
@@ -53,3 +55,7 @@
   - **(d)** a submarine cable; and
 
   - **(e)** a submarine pipeline.
+
+## History
+
+- Section 12(5) *offshore marine structure* paragraph (aa): inserted, on 10 July 2026, by section 197 of the Offshore Renewable Energy Act 2026 (2026 No 39).
