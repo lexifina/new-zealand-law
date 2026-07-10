@@ -2,7 +2,7 @@
 
 - **(1)** Weekly income compensation is payable at the rate that is 80% of the average wage.
 
-- **(2)** In this section, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 April each year, as specified in the latest QES.
+- **(2)** In this section, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 April each year, as specified in the latest QES.
 
 ## History
 

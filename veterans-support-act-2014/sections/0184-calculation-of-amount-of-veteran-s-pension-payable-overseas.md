@@ -8,4 +8,4 @@ The proportion referred to in section 183(1) is to be calculated by—
 
 - **(c)** adding the number of calendar months and the quotient calculated under paragraph (b); and
 
-- **(d)** dividing the total calculated under paragraph (c) by 540.
+- **(d)** dividing the total calculated under paragraph (c) by 540.

@@ -54,7 +54,7 @@
 
 > Schedule 1 Part 4: inserted, on 6 June 2019, by section 21 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
-- [Clause 21: Exercise of powers after enactment and before 1 April 2020](0021-exercise-of-powers-after-enactment-and-before-1-april-2020.md)
+- [Clause 21: Exercise of powers after enactment and before 1 April 2020](0021-exercise-of-powers-after-enactment-and-before-1-april-2020.md)
 
 ### Part 5: Provision relating to Veterans’ Support Amendment Act 2020
 

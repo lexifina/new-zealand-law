@@ -14,6 +14,6 @@
 
 - **(2)** In this clause,—
 
-  **initial period** means the period beginning with the commencement of Part 6 and ending at the end of the day that is the first occurrence of 31 March following that commencement
+  **initial period** means the period beginning with the commencement of Part 6 and ending at the end of the day that is the first occurrence of 31 March following that commencement
 
   **Schedule 11** means Schedule 11 of the War Pensions Act 1954, as it was immediately before the commencement of Part 6 of this Act.

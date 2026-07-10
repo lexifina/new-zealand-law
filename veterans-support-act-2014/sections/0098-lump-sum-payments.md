@@ -1,6 +1,6 @@
 # Section 98: Lump sum payments
 
-- **(1)** A lump sum is payable in relation to permanent impairment if the injury or illness that caused the permanent impairment occurred on or after 1 April 2002.
+- **(1)** A lump sum is payable in relation to permanent impairment if the injury or illness that caused the permanent impairment occurred on or after 1 April 2002.
 
 - **(2)** A lump sum comprises—
 

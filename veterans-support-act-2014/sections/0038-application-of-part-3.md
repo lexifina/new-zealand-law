@@ -4,11 +4,11 @@
 
   - **(a)** every veteran with qualifying service performed—
 
-    - **(i)** before 1 April 1974; or
+    - **(i)** before 1 April 1974; or
 
-    - **(ii)** before 31 March 1975, in connection with the civilian surgical team based at Qui Nhon Provincial State Hospital, Binh Dinh province, Vietnam; or
+    - **(ii)** before 31 March 1975, in connection with the civilian surgical team based at Qui Nhon Provincial State Hospital, Binh Dinh province, Vietnam; or
 
-    - **(iii)** before 21 April 1975, in connection with 41 Squadron RNZAF in Vietnam:
+    - **(iii)** before 21 April 1975, in connection with 41 Squadron RNZAF in Vietnam:
 
   - **(b)** every spouse, partner, child, and dependant of every veteran referred to in paragraph (a).
 

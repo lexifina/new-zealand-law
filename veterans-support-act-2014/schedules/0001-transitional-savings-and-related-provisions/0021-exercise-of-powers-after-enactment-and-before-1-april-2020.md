@@ -1,4 +1,4 @@
-# Clause 21: Exercise of powers after enactment and before 1 April 2020
+# Clause 21: Exercise of powers after enactment and before 1 April 2020
 
 - **(1)** This clause applies to a power conferred by section 265(1)﻿(29A) (as that section is to be inserted by the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019).
 

@@ -202,7 +202,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(ba)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
-- **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
+- **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 ## History
 

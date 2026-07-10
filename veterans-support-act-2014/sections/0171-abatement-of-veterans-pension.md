@@ -18,7 +18,7 @@
 
   - **(b)** apply to abatement thresholds as applicable on or after the date on which the regulations have effect.
 
-- **(4)** Subsection (3) does not authorise any payment to be made before the date on which the regulations that increase the abatement threshold are made.
+- **(4)** Subsection (3) does not authorise any payment to be made before the date on which the regulations that increase the abatement threshold are made.
 
 ## History
 

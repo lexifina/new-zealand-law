@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 192(3): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 192(3): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

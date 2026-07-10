@@ -42,9 +42,9 @@
 
 ## History
 
-- Section 191(1): amended, on 1 July 2015, by section 9(1) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
-- Section 191(4): inserted, on 1 July 2015, by section 9(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(1): amended, on 1 July 2015, by section 9(1) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(4): inserted, on 1 July 2015, by section 9(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 191(4)﻿(c): replaced, on 16 November 2021, by section 12 of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
-- Section 191(5): inserted, on 1 July 2015, by section 9(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(5): inserted, on 1 July 2015, by section 9(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 191(5): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
-- Section 191(6): inserted, on 1 July 2015, by section 9(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(6): inserted, on 1 July 2015, by section 9(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).

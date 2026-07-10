@@ -21,11 +21,11 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): section 11
 
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
-
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
@@ -77,4 +77,5 @@ Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
-Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): subpart 2
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
+Part 2 subpart 2

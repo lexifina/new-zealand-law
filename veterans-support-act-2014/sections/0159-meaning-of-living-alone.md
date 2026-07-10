@@ -34,7 +34,7 @@
 
     - **(iii)** is attending a school or a tertiary educational establishment; but
 
-  - **(b)** only until the close of 31 December in the year in which the child turns 18 years old.
+  - **(b)** only until the close of 31 December in the year in which the child turns 18 years old.
 
 - **(5)** This subsection applies to a temporary visitor to person A's residence who stays there less than 13 weeks in any period of 26 weeks.
 

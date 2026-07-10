@@ -158,7 +158,7 @@ In Schedule 3A, clause 2, replace War Pensions Act 1954 with Veterans' Support A
 
 ### Part 2: Amendments to other Acts
 
-### Child Support Act 1991 (1991 No 142)
+### Child Support Act 1991 (1991 No 142)
 
 In section 131, replace Part 6 of the War Pensions Act 1954 with Part 6 of the Veterans' Support Act 2014.
 
@@ -168,35 +168,35 @@ In section 240(2)﻿(d), replace Part 6 of the War Pensions Act 1954 with Part 6
 
 In section 263(2)﻿(b)﻿(iii), replace Part 6 of the War Pensions Act 1954 with Part 6 of the Veterans' Support Act 2014.
 
-### Child Support Amendment Act 2013 (2013 No 12)
+### Child Support Amendment Act 2013 (2013 No 12)
 
 In section 38, new section 129(4)﻿(c), replace Part 6 of the War Pensions Act 1954 with Part 6 of the Veterans' Support Act 2014.
 
-### Crown Proceedings Act 1950 (1950 No 54)
+### Crown Proceedings Act 1950 (1950 No 54)
 
 Repeal section 9(1) to (2A).
 
-### Defence Act 1990 (1990 No 28)
+### Defence Act 1990 (1990 No 28)
 
 In section 46, replace War Pensions Act 1954 with Veterans' Support Act 2014.
 
 In section 80(1), replace War Pensions Act 1954 with Veterans' Support Act 2014.
 
-### District Courts Act 1947 (1947 No 16)
+### District Courts Act 1947 (1947 No 16)
 
 In section 84F, definition of **salary or wages**, after paragraph (b), insert:
 
 - **(ba)** weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act:
 
-### Health Research Council Act 1990 (1990 No 68)
+### Health Research Council Act 1990 (1990 No 68)
 
 Repeal section 51.
 
-### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
+### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
 In Schedule 2, clause 9(a)﻿(ii), replace Part 6 of the War Pensions Act 1954 with Part 6 of the Veterans' Support Act 2014.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 After section CF 1(2)﻿(h), insert:
 
@@ -238,25 +238,25 @@ In section YA 1, definition of **portable veteran’s pension**, replace paragra
 
 In section YA 1, definition of **veteran's pension**, replace Part 6 of the War Pensions Act 1954 with Part 6 of the Veterans' Support Act 2014.
 
-### Official Information Act 1982 (1982 No 156)
+### Official Information Act 1982 (1982 No 156)
 
 In Schedule 1, repeal the item relating to the War Pensions Advisory Board.
 
-### Public Audit Act 2001 (2001 No 10)
+### Public Audit Act 2001 (2001 No 10)
 
 In Schedule 2, repeal the item relating to the War Pensions Advisory Board.
 
 In Schedule 2, insert in its appropriate alphabetical order Veterans’ Medical Research Trust Fund.
 
-### Public Bodies Contracts Act 1959 (1959 No 98)
+### Public Bodies Contracts Act 1959 (1959 No 98)
 
 In Schedule 1, Part 2, repeal the item relating to the War Pensions Advisory Board.
 
-### Rates Rebate Act 1973 (1973 No 5)
+### Rates Rebate Act 1973 (1973 No 5)
 
 In section 2(1), definition of **income**, paragraph (d)﻿(vii), replace Part 6 of the War Pensions Act 1954 with Part 6 of the Veterans' Support Act 2014.
 
-### Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26)
+### Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26)
 
 In section 2(2), replace section 2 of the War Pensions Act 1954 with section 7 of the Veterans' Support Act 2014.
 

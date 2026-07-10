@@ -14,7 +14,7 @@
 
 - **(5)** A veteran to whom this subclause applies is entitled to weekly compensation at a rate that is not less than 80% of the average wage.
 
-- **(6)** In this clause, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in the latest QES.
+- **(6)** In this clause, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in the latest QES.
 
 ## History
 

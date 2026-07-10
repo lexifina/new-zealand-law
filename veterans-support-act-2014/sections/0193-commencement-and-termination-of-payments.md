@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 193(1)﻿(b): amended, on 1 July 2015, by section 10(1) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
-- Section 193(1)﻿(c): inserted, on 1 July 2015, by section 10(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 193(1)﻿(b): amended, on 1 July 2015, by section 10(1) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 193(1)﻿(c): inserted, on 1 July 2015, by section 10(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).

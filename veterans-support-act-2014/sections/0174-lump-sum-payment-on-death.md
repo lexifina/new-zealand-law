@@ -34,7 +34,7 @@
 
     - **(i)** on the date of his or her death, was receiving a veteran’s pension on account of his or her own service; and
 
-    - **(ii)** before 1 April 1990, was receiving a war veteran’s allowance under the War Pensions Act 1954:
+    - **(ii)** before 1 April 1990, was receiving a war veteran’s allowance under the War Pensions Act 1954:
 
   - **(b)** on the death of a veteran who, on the date of his or her death, was receiving a veteran’s pension on account of his or her own service:
 

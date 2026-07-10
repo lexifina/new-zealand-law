@@ -2,7 +2,7 @@
 
 - **(1)** Despite the other provisions of this Part, the weekly compensation payable under this Part must not be less than 80% of the average wage.
 
-- **(2)** In this clause, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in the latest QES.
+- **(2)** In this clause, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in the latest QES.
 
 ## History
 
