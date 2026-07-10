@@ -352,7 +352,7 @@
 - [Section 173: Jurisdiction of High Court](sections/0173-jurisdiction-of-high-court.md)
 - [Section 174: Exclusion of Tribunal’s jurisdiction prohibited](sections/0174-exclusion-of-tribunals-jurisdiction-prohibited.md)
 - [Section 175: Transfer of proceedings to District Court or High Court](sections/0175-transfer-of-proceedings-to-district-court-or-high-court.md)
-- [Section 176: Certain provisions of Residential Tenancies Act 1986 to apply](sections/0176-certain-provisions-of-residential-tenancies-act-1986-to-apply.md)
+- [Section 176: Certain provisions of Residential Tenancies Act 1986 and associated rules to apply](sections/0176-certain-provisions-of-residential-tenancies-act-1986-and-associated-ru.md)
 - [Section 176A: Principles and rules for determination of reasonable legal costs](sections/0176a-principles-and-rules-for-determination-of-reasonable-legal-costs.md)
 - [Section 176B: Tribunal may make pecuniary penalty orders](sections/0176b-tribunal-may-make-pecuniary-penalty-orders.md)
 - [Section 176C: Maximum amount of pecuniary penalty](sections/0176c-maximum-amount-of-pecuniary-penalty.md)
