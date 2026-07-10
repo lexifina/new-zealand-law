@@ -20,8 +20,6 @@ In this Act, unless the context otherwise requires,—
 
 **Health New Zealand** means the health entity established under section 11
 
-**health sector principles** means the principles set out in section 7(1)
-
 **health strategy** means any of the following health strategies:
 
 - **(a)** the New Zealand Health Strategy:
@@ -40,6 +38,8 @@ In this Act, unless the context otherwise requires,—
 
 **HQSC** means the Health Quality and Safety Commission continued under section 78
 
+**infrastructure** includes any physical assets, including buildings, facilities, and land, that are, or may be in the future, owned or controlled by Health New Zealand for the purpose of providing services
+
 **iwi-Māori partnership board** means an organisation listed in Schedule 4
 
 **locality** means a geographically defined area determined under section 54
@@ -49,8 +49,6 @@ In this Act, unless the context otherwise requires,—
 **ministerial committee** means a committee established under section 87
 
 **Ministry of Health** or **Ministry** means the department of the public service referred to by that name
-
-**New Zealand Health Charter** or **charter** means the charter made under section 57
 
 **New Zealand Health Plan** means the plan required under section 50
 
@@ -111,5 +109,8 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *health entity*: amended, on 30 June 2024, by section 4(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 *health sector principles*: repealed, on 10 July 2026, by section 6(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 4 *health strategy* paragraph (g): inserted, on 25 October 2024, by section 4 of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
+- Section 4 *infrastructure*: inserted, on 10 July 2026, by section 6(2) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 4 *Māori Health Authority*: repealed, on 30 June 2024, by section 4(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 *New Zealand health charter* or *charter*: repealed, on 10 July 2026, by section 6(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

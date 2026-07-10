@@ -88,3 +88,16 @@
 > Schedule 1 Part 3: inserted, on 25 October 2024, by section 8(a) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 
 - [Clause 44: Requirement for Mental Health and Wellbeing Strategy](0044-requirement-for-mental-health-and-wellbeing-strategy.md)
+
+### Part 4: Provisions relating to Healthy Futures (Pae Ora) Amendment Act 2026
+
+> Schedule 1 Part 4: inserted, on 10 July 2026, by section 35(2)﻿(a) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+- [Clause 45: Interpretation](0045-interpretation.md)
+- [Clause 46: References to previous Title](0046-references-to-previous-title.md)
+- [Clause 47: Board of Health New Zealand must adopt delegations policy as soon as practicable](0047-board-of-health-new-zealand-must-adopt-delegations-policy-as-soon-as-p.md)
+- [Clause 48: Board of Health New Zealand must establish infrastructure committee as soon as practicable](0048-board-of-health-new-zealand-must-establish-infrastructure-committee-as.md)
+- [Clause 49: GPS, health strategies, and New Zealand Health Plan continue to apply](0049-gps-health-strategies-and-new-zealand-health-plan-continue-to-apply.md)
+- [Clause 50: Minister must issue new GPS within 18 months](0050-minister-must-issue-new-gps-within-18-months.md)
+- [Clause 51: Minister must prepare and determine new health strategies within 24 months](0051-minister-must-prepare-and-determine-new-health-strategies-within-24-mo.md)
+- [Clause 52: Health New Zealand must develop new New Zealand Health Plan within 24 months](0052-health-new-zealand-must-develop-new-new-zealand-health-plan-within-24.md)

@@ -10,9 +10,9 @@
 
   - **(d)** maintains systems and processes to ensure that Health New Zealand—
 
-    - **(i)** has the capacity and capability to perform its functions; and
+    - **(i)** has the capacity and capability to perform its functions.
 
-    - **(ii)** has the capacity and capability to understand te Tiriti o Waitangi (the Treaty of Waitangi), kaupapa Māori services, cultural safety and responsiveness of services, mātauranga Māori, and Māori perspectives of services.
+    - **(ii)**
 
 - **(2)** The duties of the board in subsection (1) are—
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 16(1)﻿(b): repealed, on 30 June 2024, by section 12(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
-- Section 16(1)﻿(d)﻿(ii): amended, on 30 June 2024, by section 12(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 16(1)﻿(d)﻿(ii): repealed, on 10 July 2026, by section 16 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

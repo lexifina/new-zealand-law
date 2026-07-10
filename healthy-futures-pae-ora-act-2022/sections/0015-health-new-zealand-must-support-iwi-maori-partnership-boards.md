@@ -1,4 +1,4 @@
-# Section 15: Health New Zealand must support and engage with iwi-Māori partnership boards
+# Section 15: Health New Zealand must support iwi-Māori partnership boards
 
 Health New Zealand must—
 
@@ -6,10 +6,12 @@ Health New Zealand must—
 
   - **(i)** administrative, analytical, or financial support where needed; and
 
-  - **(ii)** sufficient and timely information; and
+  - **(ii)** sufficient and timely information.
 
-- **(b)** engage with iwi-Māori partnership boards when determining priorities for kaupapa Māori investment.
+- **(b)**
 
 ## History
 
 - Section 15: replaced, on 30 June 2024, by section 11 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 15 heading: amended, on 10 July 2026, by section 15(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 15(b): repealed, on 10 July 2026, by section 15(2) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

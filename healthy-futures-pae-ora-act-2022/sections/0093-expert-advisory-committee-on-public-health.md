@@ -16,10 +16,11 @@
 
   - **(b)** may, subject to any written directions that the Minister gives to the committee, regulate its procedure in any manner that the committee thinks fit.
 
-- **(4)** When determining appointments to the committee, the Minister must be satisfied that the committee collectively has knowledge of, and experience and expertise in relation to, population health, health equity, te Tiriti o Waitangi (the Treaty of Waitangi), epidemiology, health intelligence, health surveillance, health promotion, health protection, and preventative health.
+- **(4)**
 
 - **(5)** Each member of the committee is appointed on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
 
 ## History
 
 - Section 93(2): amended, on 30 June 2024, by section 37 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 93(4): repealed, on 10 July 2026, by section 34 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

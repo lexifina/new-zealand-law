@@ -1,4 +1,4 @@
-# Pae Ora (Healthy Futures) Act 2022
+# Healthy Futures (Pae Ora) Act 2022
 
 - Act 2022 No 30
 
@@ -13,7 +13,7 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Guide to this Act](sections/0005-guide-to-this-act.md)
 - [Section 6: Te Tiriti o Waitangi (the Treaty of Waitangi)](sections/0006-te-tiriti-o-waitangi-the-treaty-of-waitangi.md)
-- [Section 7: Health sector principles](sections/0007-health-sector-principles.md)
+- [Section 7: Health sector principles](sections/0007-health-sector-principles.md) *(repealed)*
 - [Section 8: Transitional, savings, and related provisions](sections/0008-transitional-savings-and-related-provisions.md)
 - [Section 9: Act binds the Crown](sections/0009-act-binds-the-crown.md)
 
@@ -26,13 +26,37 @@
 
 #### Subpart 2: Health New Zealand
 
+> Heading: inserted, on 10 July 2026, by section 18 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+> Heading: inserted, on 10 July 2026, by section 18 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+> Heading: inserted, on 10 July 2026, by section 18 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
 - [Section 11: Health New Zealand established](sections/0011-health-new-zealand-established.md)
+- [Section 11A: Obligations as Crown agent, including in relation to political neutrality](sections/0011a-obligations-as-crown-agent-including-in-relation-to-political-neutrali.md)
 - [Section 12: Board of Health New Zealand](sections/0012-board-of-health-new-zealand.md)
 - [Section 13: Objectives of Health New Zealand](sections/0013-objectives-of-health-new-zealand.md)
 - [Section 14: Functions of Health New Zealand](sections/0014-functions-of-health-new-zealand.md)
-- [Section 15: Health New Zealand must support and engage with iwi-Māori partnership boards](sections/0015-health-new-zealand-must-support-and-engage-with-iwi-maori-partnership.md)
+- [Section 15: Health New Zealand must support iwi-Māori partnership boards](sections/0015-health-new-zealand-must-support-iwi-maori-partnership-boards.md)
 - [Section 16: Additional collective duties of board of Health New Zealand](sections/0016-additional-collective-duties-of-board-of-health-new-zealand.md)
-- [Section 16A: Engaging with and reporting to Māori](sections/0016a-engaging-with-and-reporting-to-maori.md)
+- [Section 16A: Engaging with and reporting to Māori](sections/0016a-engaging-with-and-reporting-to-maori.md) *(repealed)*
+- [Section 17: Board of Health New Zealand must take into account advice from Hauora Māori Advisory Committee](sections/0017-board-of-health-new-zealand-must-take-into-account-advice-from-hauora.md)
+
+*Delegations policy*
+
+- [Section 18: Board of Health New Zealand must have delegations policy](sections/0018-board-of-health-new-zealand-must-have-delegations-policy.md)
+- [Section 19: Delegations policy must be made publicly available](sections/0019-delegations-policy-must-be-made-publicly-available.md)
+
+*Infrastructure committee*
+
+- [Section 20: Board of Health New Zealand must have infrastructure committee](sections/0020-board-of-health-new-zealand-must-have-infrastructure-committee.md)
+- [Section 21: Delegation to infrastructure committee](sections/0021-delegation-to-infrastructure-committee.md)
+- [Section 22: Chair of board of Health New Zealand may attend infrastructure committee meetings](sections/0022-chair-of-board-of-health-new-zealand-may-attend-infrastructure-committ.md)
+- [Section 23: Chair of infrastructure committee may attend meetings of board of Health New Zealand](sections/0023-chair-of-infrastructure-committee-may-attend-meetings-of-board-of-heal.md)
+
+*Director-General may attend board or executive meetings*
+
+- [Section 24: Director-General may attend Health New Zealand board or executive meetings](sections/0024-director-general-may-attend-health-new-zealand-board-or-executive-meet.md)
 
 #### Subpart 3: Māori Health Authority
 
@@ -65,6 +89,8 @@
 
 #### Subpart 6: Key health documents
 
+> Heading: repealed, on 10 July 2026, by section 29 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
 - [Section 33: Overview of important health documents](sections/0033-overview-of-important-health-documents.md)
 
 *Government Policy Statement on Health*
@@ -72,6 +98,7 @@
 - [Section 34: GPS](sections/0034-gps.md)
 - [Section 35: Preparation of GPS](sections/0035-preparation-of-gps.md)
 - [Section 36: Content of GPS](sections/0036-content-of-gps.md)
+- [Section 36A: Targets that must be included in GPS](sections/0036a-targets-that-must-be-included-in-gps.md)
 - [Section 37: GPS must be made available](sections/0037-gps-must-be-made-available.md)
 - [Section 38: Status of GPS](sections/0038-status-of-gps.md)
 - [Section 39: Health entities must give effect to GPS](sections/0039-health-entities-must-give-effect-to-gps.md)
@@ -104,9 +131,9 @@
 
 *New Zealand Health Charter*
 
-- [Section 56: New Zealand Health Charter](sections/0056-new-zealand-health-charter.md)
-- [Section 57: Making of charter](sections/0057-making-of-charter.md)
-- [Section 58: Report on charter](sections/0058-report-on-charter.md)
+- [Section 56: New Zealand Health Charter](sections/0056-new-zealand-health-charter.md) *(repealed)*
+- [Section 57: Making of charter](sections/0057-making-of-charter.md) *(repealed)*
+- [Section 58: Report on charter](sections/0058-report-on-charter.md) *(repealed)*
 
 *Consumer and whānau engagement*
 
@@ -120,6 +147,7 @@
 - [Section 63: Minister may appoint Crown manager for Health New Zealand](sections/0063-minister-may-appoint-crown-manager-for-health-new-zealand.md)
 - [Section 64: Improvement plan](sections/0064-improvement-plan.md)
 - [Section 65: Provision of information](sections/0065-provision-of-information.md)
+- [Section 65A: Minister may direct Health New Zealand regarding Public Service Commissioner](sections/0065a-minister-may-direct-health-new-zealand-regarding-public-service-commis.md)
 - [Section 66: Restrictions on directions under section 103 of Crown Entities Act 2004](sections/0066-restrictions-on-directions-under-section-103-of-crown-entities-act-200.md)
 
 ### Part 3: Other roles

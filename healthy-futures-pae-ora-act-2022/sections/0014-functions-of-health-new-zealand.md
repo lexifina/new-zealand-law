@@ -8,6 +8,8 @@
 
   - **(c)** provide or arrange for the provision of services at a national, regional, and local level; and
 
+  - **(ca)** provide and plan for infrastructure to deliver services; and
+
   - **(d)** develop and implement commissioning frameworks and models for the purpose of paragraph (c); and
 
   - **(e)** set requirements and specifications for publicly funded services; and
@@ -22,13 +24,13 @@
 
   - **(j)** improve service delivery and outcomes for all people at all levels within the publicly funded health sector; and
 
-  - **(k)** collaborate with other agencies, organisations, and individuals to improve health and wellbeing outcomes and to address the wider determinants of health outcomes; and
+  - **(k)** collaborate with other agencies, organisations, and individuals (including, to avoid doubt, private healthcare providers) to improve health and wellbeing outcomes and to address the wider determinants of health outcomes; and
 
   - **(l)**
 
   - **(m)** contribute to key health documents in subpart 6; and
 
-  - **(n)** engage with iwi-Māori partnership boards; and
+  - **(n)** engage with the Hauora Māori Advisory Committee; and
 
   - **(o)** evaluate the delivery and performance of services provided or funded by Health New Zealand; and
 
@@ -46,8 +48,14 @@
 
 - **(3)** In performing any of its functions in relation to the supply of pharmaceuticals, Health New Zealand must not act inconsistently with the pharmaceutical schedule.
 
+- **(4)** Subsection (1)﻿(n) does not limit Health New Zealand’s ability to engage with Māori to provide opportunities for Māori to contribute to decisions made by Health New Zealand.
+
 ## History
 
 - Section 14(1)﻿(a): replaced, on 30 June 2024, by section 10(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(1)﻿(ca): inserted, on 10 July 2026, by section 14(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 14(1)﻿(k): amended, on 10 July 2026, by section 14(2) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 14(1)﻿(l): repealed, on 30 June 2024, by section 10(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(1)﻿(n): amended, on 10 July 2026, by section 14(3) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 14(1)﻿(p): amended, on 30 June 2024, by section 10(3) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(4): inserted, on 10 July 2026, by section 14(4) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

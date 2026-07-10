@@ -8,7 +8,7 @@
 
   - **(c)** individuals and organisations that Health New Zealand considers appropriate.
 
-- **(2)** The plan must be submitted to the Minister after it has been audited by the Auditor-General.
+- **(2)**
 
 - **(3)** The plan is made when the Minister approves it.
 
@@ -25,4 +25,5 @@
 - Section 53(1): amended, on 30 June 2024, by section 26(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 53(1)﻿(c): amended, on 30 June 2024, by section 26(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 53(1)﻿(c): amended, on 30 June 2024, by section 26(2) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 53(2): repealed, on 10 July 2026, by section 28 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 53(4): amended, on 30 June 2024, by section 26(1) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).

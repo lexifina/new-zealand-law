@@ -1,9 +1,7 @@
 # Section 29: Purpose of iwi-Māori partnership boards
 
-The purpose of iwi-Māori partnership boards is to represent local Māori perspectives on—
+The purpose of iwi-Māori partnership boards is to represent local perspectives of Māori communities on health outcomes based on their needs and aspirations.
 
-- **(a)** the needs and aspirations of Māori in relation to hauora Māori outcomes; and
+## History
 
-- **(b)** how the health sector is performing in relation to those needs and aspirations; and
-
-- **(c)** the design and delivery of services and public health interventions within localities.
+- Section 29: replaced, on 10 July 2026, by section 19 of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

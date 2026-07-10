@@ -1,4 +1,4 @@
-# Pae Ora (Healthy Futures) Act 2022: reprint notes
+# Healthy Futures (Pae Ora) Act 2022: reprint notes
 
 ### Notes
 
@@ -20,6 +20,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40):
+Part 1
 
 Pae Ora (Iwi-Māori Partnership Boards) Order 2025
 
