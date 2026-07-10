@@ -8,7 +8,7 @@
 
   - **(b)** it is taken (otherwise than from a vessel) and transferred to a vessel and then transported (whether in that vessel or any other vessel) beyond the outer limits of the exclusive economic zone without having been lawfully purchased or acquired by a licensed fish receiver in New Zealand before transportation; or
 
-  - **(c)** it is transhipped, from the vessel that took the fish, aquatic life, or seaweed, to another vessel.
+  - **(c)** it is transhipped, from the vessel that took the fish, aquatic life, or seaweed to another vessel, and then transported (whether in that vessel or any other vessel) beyond the outer limits of the exclusive economic zone without having been lawfully purchased or acquired by a licensed fish receiver in New Zealand before transportation.
 
 - **(3)** The conditions that may be imposed on any approval granted under subsection (1) include conditions relating to 1 or more of the following:
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section 110(2)﻿(c): replaced, on 10 July 2026, by section 163 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 110(4): repealed (without coming into force), on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

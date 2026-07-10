@@ -106,7 +106,7 @@
 
   - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-  **dredge oyster** means the mollusc known as *Tiostrea chilensis*
+  **dredge oyster** means the mollusc known as *Ostrea chilensis*
 
   **effect** means the direct or indirect effect of fishing; and includes—
 
@@ -350,7 +350,7 @@
 
   **multi-species stock** means a quota management stock that consists of 2 or more species
 
-  **Nelson-Marlborough dredge oyster** means any mollusc of the species *Tiostrea chilensis lutaria* found in the Nelson-Marlborough dredge oyster fishery
+  **Nelson-Marlborough dredge oyster** means any mollusc of the species *Ostrea chilensis lutaria* found in the Nelson-Marlborough dredge oyster fishery
 
   **Nelson-Marlborough dredge oyster fishery** means those New Zealand fisheries waters defined as OYS7 in Schedule 1
 
@@ -440,7 +440,7 @@
 
   - **(b)** any quota that otherwise becomes provisional individual transferable quota in accordance with this Act
 
-  **publicly notify** means publish a notice in 1 or more daily newspapers circulating in the main metropolitan areas or, if the Minister or the chief executive (as the case may be) considers it appropriate, publish a notice in 1 or more newspapers circulating in the area to which the notice relates; and **public notification** and **publicly notified** have corresponding meanings
+  **publicly notify** has the meaning given to it by section 2A
 
   **qualifying years**, in relation to any stock, has the meaning given to it by section 33
 
@@ -478,7 +478,7 @@
 
   - **(a)** spiny rock lobster (*Jasus edwardsii*):
 
-  - **(b)** packhorse rock lobster (*Jasus verreauxi*)
+  - **(b)** packhorse rock lobster (*Sagmariasus verreauxi*)
 
   **sale**—
 
@@ -588,7 +588,7 @@
 
   - **(c)** in relation to any quota or annual catch entitlement, a caveat or discharge of a caveat over the quota or annual catch entitlement
 
-  **transhipment** means the transfer of fish, aquatic life, or seaweed from one vessel to another vessel; and **tranship** and **transhipped** have a corresponding meaning
+  **transhipment** means the transfer of fish, aquatic life, or seaweed from one vessel to another vessel (but not between a fishing vessel and its tender); and **tranship** and **transhipped** have a corresponding meaning
 
   **transportation** means—
 
@@ -606,7 +606,7 @@
 
   **vessel** means any description of vessel, aircraft, hovercraft, submersible vessel, or other vessel of whatever size
 
-  **whitebait** includes the species *Retropina retropina* and juveniles of all species of the genus *Galaxias*
+  **whitebait** includes the species *Retropinna retropinna* and juveniles of all species of the genus *Galaxias*
 
   **working day** means any day other than—
 
@@ -660,6 +660,7 @@
 - Section 2(1) *deemed value rate*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *determination*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *dredge oyster*: amended, on 10 July 2026, by section 142(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *exclusive economic zone of New Zealand* or *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *farmed fish*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *final IUU vessel list*: inserted, on 29 September 2025, by section 4(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
@@ -704,6 +705,7 @@
 - Section 2(1) *mandated iwi organisation*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *multi-species stock*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *NBEA plan*: repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) *Nelson-Marlborough dredge oyster*: amended, on 10 July 2026, by section 142(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *New Zealand national*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *ordinarily resident in New Zealand*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *outputs*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -714,7 +716,7 @@
 - Section 2(1) *port*: inserted, on 1 October 2004, by section 3(7) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *protected customary right*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *protected customary rights order* and *agreement*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *publicly notify*: replaced, on 10 July 2026, by section 142(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *regional council*: inserted, on 1 October 2011, by section 4(2) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) *regional plan*: inserted, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -723,6 +725,7 @@
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) *rock lobster* paragraph (b): amended, on 10 July 2026, by section 142(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *sale* paragraph (a)﻿(iv): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) *scampi*: inserted, on 13 August 2004, by section 3 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
 - Section 2(1) *settlement quota*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
@@ -740,6 +743,8 @@
 - Section 2(1) *territorial sea of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *total allowable commercial catch*: amended, on 23 June 1998, by section 2(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) *transaction* paragraph (b): substituted, on 26 May 2001, by section 3(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 2(1) *transhipment*: amended, on 10 July 2026, by section 142(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 2(1) *whitebait*: amended, on 10 July 2026, by section 142(6) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *working day* paragraph (a): replaced, on 12 April 2022, by wehenga 7 o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/section 7 of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1A): inserted, on 19 March 2004, by section 5 of the Fisheries Amendment Act 2004 (2004 No 6).

@@ -1,7 +1,7 @@
 # Section 369M: Expiry of section 369L(3)
 
-Section 369L(3) expires with the close of 31 January 2007.
+*[repealed]*
 
 ## History
 
-- Section 369M: inserted, on 1 July 2000, by section 16 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 369M: repealed, on 10 July 2026, by section 195 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

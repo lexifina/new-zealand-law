@@ -30,17 +30,19 @@
 
     - **(xiii)** regulating the methods by, or the circumstances under which, fish, aquatic life, or seaweed may be held, stored, conveyed, or identified, including the use of any containers, marks, or labels:
 
-    - **(xiv)** for the purposes of section 191(1)﻿(c),—
+    - **(xiv)** for the purposes of section 191(1)﻿(c)﻿,—
 
-      - **(A)** authorising the chief executive to approve alternative methods of disposal of fish, aquatic life, or seaweed:
+      - **(A)** specifying alternative methods of disposal that may be used by fishers and criteria that must be met for their use:
 
-      - **(B)** providing for applications to use an approved alternative method of disposal and prescribing requirements relating to applications:
+      - **(B)** specifying alternative methods of disposal that the chief executive may permit fishers to use and authorising the chief executive to approve their use on application by a fisher:
 
-      - **(C)** prescribing criteria that the chief executive must take into account in considering an application:
+      - **(C)** providing for applications for approval to use an alternative method of disposal and prescribing requirements relating to applications:
 
-      - **(D)** prescribing requirements relating to the disposal of fish, aquatic life, or seaweed by an approved method of disposal:
+      - **(D)** prescribing criteria that the chief executive must take into account in considering an application:
 
-      - **(E)** providing for, and prescribing requirements relating to, the verification of the alternative methods of disposal of fish, aquatic life, or seaweed.
+      - **(E)** prescribing requirements relating to the disposal of fish, aquatic life, or seaweed by an approved method of disposal:
+
+      - **(F)** providing for, and prescribing requirements relating to, the verification of the alternative methods of disposal of fish, aquatic life, or seaweed:
 
   - **(b)**
 
@@ -55,6 +57,18 @@
     - **(ii)** the holder of any such authority—
 
     to provide to the chief executive such information as the chief executive may reasonably require for the purpose of this Act:
+
+  - **(da)** prescribing requirements for registration as a fish farmer under Part 9A, which may include requirements for, or in relation to,—
+
+    - **(i)** the operation of fish farms, including processes for stock health, movement, and feed, and processes for the movement of people; and
+
+    - **(ii)** plans that describe the matters referred to in subparagraph (i) (on-farm plans); and
+
+    - **(iii)** vehicles or vessels used in the operation of fish farms; and
+
+    - **(iv)** the qualifications, training, and experience required for persons working on fish farms:
+
+  - **(db)** prescribing any information in addition to that required by section 186R(2) that must accompany an application for registration as a fish farmer:
 
   - **(e)** defining the vessels or classes or types of vessels to which any regulations are to apply:
 
@@ -194,6 +208,8 @@
 
   - **(b)** the regulations must contain a statement to that effect.
 
+- **(3B)** Regulations made under subsection (1)﻿(da) may prescribe requirements that apply to all fish farms or classes of fish farm.
+
 - **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(5)** Subsection (6) applies if regulations made under this section authorise any of the following:
@@ -220,9 +236,11 @@
 
 ## History
 
-- Section 297(1)﻿(a)﻿(xiv): inserted, on 1 November 2022, by section 15(1) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 297(1)﻿(a)﻿(xiv): replaced, on 10 July 2026, by section 191(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 297(1)﻿(b): repealed, on 1 October 2004, by section 55(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 279(1)﻿(ca): replaced, on 1 November 2022, by section 15(2) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 297(1)﻿(da): inserted, on 10 July 2026, by section 191(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 297(1)﻿(db): inserted, on 10 July 2026, by section 191(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 297(1)﻿(ga): inserted, on 9 September 1999, by section 66(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(ha): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)﻿(hb): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -249,6 +267,7 @@
 - Section 297(1)﻿(wa): inserted, on 1 November 2022, by section 15(4) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(3): substituted, on 1 May 2001, by section 26(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 297(3A): inserted, on 1 November 2022, by section 15(5) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 297(3B): inserted, on 10 July 2026, by section 191(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 297(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 297(5): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 297(6): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

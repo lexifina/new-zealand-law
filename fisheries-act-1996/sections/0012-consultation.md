@@ -16,9 +16,12 @@
 
 - **(3)** This section does not apply in respect of emergency measures under section 16.
 
+- **(4)** This section does not apply if the test in section 303A is met.
+
 ## History
 
 - Section 12(1): amended, on 9 September 1999, by section 7(1)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 12(1): amended, on 9 September 1999, by section 7(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 12(1): amended, on 9 September 1999, by section 7(1)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 12(2): amended, on 9 September 1999, by section 7(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 12(4): inserted, on 10 July 2026, by section 145 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -38,7 +38,7 @@
 
 - **(2)** For the purposes of this Part, an **eligible return**—
 
-  - **(a)** means a lawfully completed catch landing return or a catch, effort, and landing return as referred to in the Fisheries (Reporting) Regulations 2001 or the Fisheries (Reporting) Regulations 1990 that—
+  - **(a)** means a lawfully completed catch landing return or a catch, effort, and landing return as referred to in the Fisheries (Reporting) Regulations 2017, Fisheries (Reporting) Regulations 2001, or the Fisheries (Reporting) Regulations 1990 that—
 
     - **(i)** in the case of any stock referred to in subparagraph (ii) or subparagraph (iii) of subsection (1)﻿(a), was given to the chief executive on or before the 15th day after the close of each applicable qualifying year; or
 
@@ -58,3 +58,4 @@
 - Section 32(1)﻿(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 32(1A): inserted, on 29 September 2025, by section 5(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 32(2): substituted, on 1 October 2004, by section 10(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(2)﻿(a): amended, on 10 July 2026, by section 152 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

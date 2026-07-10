@@ -6,11 +6,9 @@
 
   - **(b)** those classes of persons or those approved service delivery organisations that, in the opinion of the first-mentioned Minister, have an interest in the standards and specifications.
 
-- **(2)** Despite subsection (1), the Minister is not required to consult anyone if the Minister is satisfied that—
+- **(2)** Subsection (1) does not apply if the standards and specifications need to be issued or amended urgently.
 
-  - **(a)** the standards and specifications need to be issued or amended urgently; or
-
-  - **(b)** the amendment is minor and will not adversely affect the substantial interests of any person.
+- **(2A)** Subsection (1) does not apply if the test in section 303A is met.
 
 - **(3)** When the Minister issues or amends standards and specifications, the Minister must—
 
@@ -27,3 +25,5 @@
 ## History
 
 - Section 296P: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296P(2): replaced, on 10 July 2026, by section 189 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 296P(2A): inserted, on 10 July 2026, by section 189 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

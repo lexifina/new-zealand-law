@@ -30,6 +30,8 @@
 
   - **(b)** provide for the input and participation in the decision-making process of tangata whenua with a non-commercial interest in the species or the effects of fishing in the area concerned, having particular regard to kaitiakitanga.
 
+- **(7A)** Subsections (2), (3), and (7) do not apply if the test in section 303A is met.
+
 - **(8)** A person commits an offence who, in contravention of a notice given under subsection (1),—
 
   - **(a)** takes any fish, aquatic life, or seaweed from a closed area; or
@@ -56,4 +58,5 @@
 - Section 186A(1)﻿(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186A(4): repealed, on 28 October 2021, by regulation 23 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186A(5)﻿(a): replaced, on 17 December 2016, by section 47 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 186A(7A): inserted, on 10 July 2026, by section 173 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 186A(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

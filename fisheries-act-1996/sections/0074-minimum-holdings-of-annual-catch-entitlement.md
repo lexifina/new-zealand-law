@@ -60,11 +60,7 @@
 
 - **(12)** If a person contravenes subsection (1) or subsection (2), the person commits an offence and is liable to the penalty set out in section 252(5).
 
-- **(13)** An order under subsection (7)—
-
-  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
-
-  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+- **(13)** An order made under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -85,4 +81,4 @@
 - Section 74(10): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 74(11): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(12): substituted, on 1 October 2001, by section 25(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 74(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(13): replaced, on 10 July 2026, by section 156 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

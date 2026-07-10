@@ -14,6 +14,9 @@
 
   - **(e)** such other matters as the Minister, after consultation with the Minister of Foreign Affairs and Trade, considers to be relevant.
 
+- **(3)** Subsection (2) does not apply if the test in section 303A is met.
+
 ## History
 
 - Section 82(1): amended, on 1 October 2004, by section 33 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 82(3): inserted, on 10 July 2026, by section 159 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

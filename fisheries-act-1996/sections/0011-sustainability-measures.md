@@ -54,7 +54,11 @@
 
     - **(ii)** by recommending the making of regulations under section 298.
 
+- **(4A)** The Minister may exercise the power under subsection (4)﻿(b)﻿(i) without taking into account subsection (1)﻿(a) to (c) or (2A) and without having regard to the provisions specified in subsection (2)﻿(a) to (d) if the test in section 303A is met.
+
 - **(5)** Without limiting subsection (4)﻿(a), when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in section 13(2) or section 21(1) or both those sections, as the case may require.
+
+- **(5A)** The Minister may exercise the power under subsection (4)﻿(a) without taking into account subsection (1)﻿(a) to (c) or (2A) and without having regard to the provisions specified in subsection (2)﻿(a) to (d) or (5) if the test in section 303A is met.
 
 - **(6)** A notice under subsection (4)﻿(b)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -69,5 +73,7 @@
 - Section 11(2A): inserted, on 9 September 1999, by section 5(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)﻿(b): substituted, on 9 September 1999, by section 5(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)﻿(b)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 11(4A): inserted, on 10 July 2026, by section 144(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 11(5): amended, on 23 June 1998, by section 3 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 11(5A): inserted, on 10 July 2026, by section 144(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 11(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -12,9 +12,15 @@
 
   - **(e)** section 296ZC(3)﻿(b) (approved service delivery organisation knowingly supplying false or misleading information to the Minister):
 
-  - **(f)** section 296ZC(3)﻿(c) (approved service delivery organisation knowingly omitting material particular in information supplied to the Minister).
+  - **(f)** section 296ZC(3)﻿(c) (approved service delivery organisation knowingly omitting material particular in information supplied to the Minister):
 
-- **(2)** Every person convicted of an offence against section 84(3) (licensing offences by foreign vessels) is liable to a fine not exceeding $500,000.
+  - **(g)** section 246(1) (liability of directors and managers) in respect of an offence against a provision specified in paragraphs (a) to (f).
+
+- **(2)** Every person convicted of an offence against either of the following provisions of this Act is liable to a fine not exceeding $500,000:
+
+  - **(a)** section 84(3) (licensing offences by foreign vessels):
+
+  - **(b)** section 246(1) (liability of directors and managers) in respect of an offence against section 84(3).
 
 - **(3)** Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $250,000:
 
@@ -74,11 +80,21 @@
 
   - **(p)** section 296ZC(3)﻿(a) (failure by an approved service delivery organisation to supply information to the Minister):
 
-  - **(q)** section 296ZD(2) (failure by an approved service delivery organisation to have information audited).
+  - **(q)** section 296ZD(2) (failure by an approved service delivery organisation to have information audited):
 
-- **(3A)** Every person convicted, whether in the same or separate proceedings, of 2 or more offences against section 72(4)﻿(a), (b), (c), or (d) (unlawfully returning, abandoning, or retaining fish or other animals that are aquatic life in any 24-hour period) committed within a period of 3 years is liable to a fine not exceeding $250,000 in respect of the second offence and each subsequent offence committed within that period.
+  - **(r)** section 246(1) (liability of directors and managers) in respect of an offence against a provision specified in paragraphs (c) to (q).
 
-- **(4)** Every person convicted of an offence against section 257(2) (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
+- **(3A)** Every person convicted, whether in the same or separate proceedings, of 2 or more offences against any of the following provisions of this Act committed within a period of 3 years is liable to a fine not exceeding $250,000 in respect of the second offence and each subsequent offence committed within that period:
+
+  - **(a)** section 72(4)﻿(a), (b), (c), or (d) (unlawfully returning, abandoning, or retaining fish or other animals that are aquatic life in any 1-day period):
+
+  - **(b)** section 246(1) (liability of directors and managers) in respect of an offence against section 72(4)﻿(a), (b), (c), or (d).
+
+- **(4)** Every person convicted of an offence against either of the following provisions of this Act is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000:
+
+  - **(a)** section 257(2) (prohibition of fishing activity in case of reoffending):
+
+  - **(b)** section 246(1) (liability of directors and managers) in respect of an offence against section 257(2).
 
 - **(5)** Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $100,000:
 
@@ -86,7 +102,7 @@
 
   - **(b)** section 16(6) (fishing in contravention of emergency measures):
 
-  - **(ba)** section 72(4)﻿(a)﻿(ii), (b)﻿(ii), (c)﻿(ii), or (d)﻿(ii) (unlawfully returning, abandoning, or retaining more than 50 fish or other animals that are aquatic life in any 24-hour period):
+  - **(ba)** section 72(4)﻿(a)﻿(ii), (b)﻿(ii), (c)﻿(ii), or (d)﻿(ii) (unlawfully returning, abandoning, or retaining more than 50 fish or other animals that are aquatic life in any 1-day period):
 
   - **(c)** section 74(12) (fishing without a minimum holding of annual catch entitlement):
 
@@ -124,9 +140,15 @@
 
   - **(m)** section 368A (taking Foveaux Strait dredge oyster outside season or from prohibited area):
 
-  - **(o)** section 369 (taking Northland scallops outside fishery season).
+  - **(o)** section 369 (taking Northland scallops outside fishery season):
 
-- **(5A)** Every person convicted of an offence against section 72(4)﻿(a)﻿(i), (b)﻿(i), (c)﻿(i), or (d)﻿(i) (unlawfully returning, abandoning, or retaining 50 or fewer fish or other animals that are aquatic life in any 24-hour period) is liable to a fine not exceeding $10,000.
+  - **(p)** section 246(1) (liability of directors and managers) in respect of an offence against a provision specified in paragraphs (a) to (o).
+
+- **(5A)** Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $10,000:
+
+  - **(a)** section 72(4)﻿(a)﻿(i), (b)﻿(i), (c)﻿(i), or (d)﻿(i) (unlawfully returning, abandoning, or retaining 50 or fewer fish or other animals that are aquatic life in any 1-day period):
+
+  - **(b)** section 246(1) (liability of directors and managers) in respect of an offence against section 72(4)﻿(a)﻿(i), (b)﻿(i), (c)﻿(i), or (d)﻿(i).
 
 - **(6)** Every person convicted of an offence against any of the following provisions is liable to a fine not exceeding $5,000:
 
@@ -138,7 +160,9 @@
 
   - **(ca)** section 186N(3) (failing to notify change of information in Fish Farmer Register):
 
-  - **(d)** section 288(5) (contravening provisions relating to public meetings).
+  - **(d)** section 288(5) (contravening provisions relating to public meetings):
+
+  - **(e)** section 246(1) (liability of directors and managers) in respect of an offence against a provision specified in paragraphs (a) to (d).
 
 - **(7)** Notwithstanding anything in the Sentencing Act 2002, if any person is convicted of an offence against this Act, the court may, in addition to any other sentence it may impose, sentence the defendant to serve such specified community-based sentence (as defined in section 4(1) of that Act) as the court in the circumstances of the case considers appropriate.
 
@@ -149,6 +173,8 @@
 - Section 252(1)﻿(d): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(1)﻿(e): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(1)﻿(f): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 252(1)﻿(g): inserted, on 10 July 2026, by section 183(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 252(2): replaced, on 10 July 2026, by section 183(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 252(3)﻿(a): repealed, on 1 October 2001, by section 58(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(b): repealed, on 1 November 2022, by section 11(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(3)﻿(c): substituted, on 1 October 2001, by section 23(1) of the Fisheries Amendment Act 2001 (2001 No 65).
@@ -170,8 +196,11 @@
 - Section 252(3)﻿(o): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(p): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)﻿(q): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 252(3A): inserted, on 1 November 2022, by section 11(2) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(3)﻿(r): inserted, on 10 July 2026, by section 183(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 252(3A): replaced, on 10 July 2026, by section 183(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 252(4): replaced, on 10 July 2026, by section 183(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 252(5)﻿(ba): inserted, on 1 November 2022, by section 11(3) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(5)﻿(ba): amended, on 10 July 2026, by section 183(6) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 252(5)﻿(ga): inserted, on 8 August 2014, by section 6 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 252(5)﻿(h): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)﻿(ha): inserted, on 1 October 2001, by section 21(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -186,9 +215,11 @@
 - Section 252(5)﻿(la): inserted, on 1 October 2001, by section 21(3) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)﻿(m): added, on 1 April 1998, by section 9 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 252(5)﻿(o): added, on 1 October 2001, by section 21(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 252(5A): inserted, on 1 November 2022, by section 11(4) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(5)﻿(p): inserted, on 10 July 2026, by section 183(7) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 252(5A): replaced, on 10 July 2026, by section 183(8) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 252(6): substituted, on 1 October 2001, by section 23(3) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(6)﻿(a): amended, on 29 September 2025, by section 57(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(6)﻿(c): amended, on 1 October 2004, by section 47(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(6)﻿(ca): inserted, on 1 January 2005, by section 11(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 252(6)﻿(e): inserted, on 10 July 2026, by section 183(9) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 252(7): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

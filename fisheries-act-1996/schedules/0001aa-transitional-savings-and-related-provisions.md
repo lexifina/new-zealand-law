@@ -70,7 +70,7 @@ Despite the definition of fishing year in section 2(1), and section 369S(2), the
 
 - **(1)** This clause is repealed on the earlier of—
 
-  - **(a)** 30 September 2026:
+  - **(a)** 30 September 2028:
 
   - **(b)** a date appointed by Order in Council on the recommendation of the Minister.
 
@@ -96,11 +96,11 @@ Despite the definition of fishing year in section 2(1), and section 369S(2), the
 | Trevally (*Pseudocaranx dentex*) |  | Regulation 31 |
 | Paua (*Haliotis iris* (ordinary paua)) |  | Regulation 32 |
 | Paua (*Haliotis australis* (yellow foot paua)) |  | Regulation 32 |
-| Dredge oysters (*Tiostrea chilensis*) |  | Regulation 32 |
+| Dredge oysters (*Ostrea chilensis*) |  | Regulation 32 |
 | Scallops (*Pecten novaezelandiae*) |  | Regulation 32 |
 | Female spiny rock lobster (*Jasus edwardsii*) |  | Regulation 37 |
 | Male spiny rock lobster (*Jasus edwardsii*) |  | Regulation 37 |
-| Packhorse rock lobster (*Jasus verreauxi*) |  | Regulation 37 |
+| Packhorse rock lobster (*Sagmariasus verreauxi*) |  | Regulation 37 |
 | Rock lobster (any species of rock lobster) |  | Regulation 41 |
 | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) |  | Regulation 50 |
 | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) |  | Regulation 51 |
@@ -123,6 +123,12 @@ Despite the definition of fishing year in section 2(1), and section 369S(2), the
 
 > Schedule 1AA clause 6: inserted, on 1 November 2022, by section 20(a) of the Fisheries Amendment Act 2022 (2022 No 56).
 
+> Schedule 1AA clause 6(1)﻿(a): amended, on 10 July 2026, by section 196(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Schedule 1AA clause 6(2)﻿(b) table: amended, on 10 July 2026, by section 196(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Schedule 1AA clause 6(2)﻿(b) table: amended, on 10 July 2026, by section 196(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
 ## 7: Stocks or species deemed to meet criteria in section 72A
 
 - **(1)** The Minister may make an instrument under section 72A that has effect for a specified period or indefinitely for any stock or species listed in table 1 without further authority than this subclause and as if the statutory prerequisites for making the instrument had been complied with:
@@ -131,17 +137,29 @@ Despite the definition of fishing year in section 2(1), and section 369S(2), the
 | --- | --- | --- |
 |  |  | *Fisheries (Commercial Fishing) Regulations 2001* |
 | Paua (*Haliotis iris* (ordinary paua)) |  | Regulation 32 |
-| Paua (*Haliotis australis* (yellow foot paua)) |  | Regulation 32 |
-| Dredge oysters (*Tiostrea chilensis*) |  | Regulation 32 |
-| Scallops (*Pecten novaezelandiae*) |  | Regulation 32 |
+| Paua (*Haliotis australis* (yellowfoot paua)) |  | Regulation 32 |
+| Dredge oyster (*Ostrea chilensis*) |  | Regulation 32 |
 | Female spiny rock lobster (*Jasus edwardsii*) |  | Regulation 37 |
 | Male spiny rock lobster (*Jasus edwardsii*) |  | Regulation 37 |
-| Packhorse rock lobster (*Jasus verreauxi*) |  | Regulation 37 |
-| Rock lobster (any species of rock lobster) |  | Regulation 41 |
+| Packhorse rock lobster (*Sagmariasus verreauxi*) |  | Regulation 37 |
+| Rock lobster (any species) |  | Regulation 41 |
 | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) |  | Regulation 50 |
 | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) |  | Regulation 51 |
+|  |  | *Fisheries (Central Area Commercial Fishing) Regulations 1986* |
+| Paddle crab (*Ovalipes catharus*) |  | Regulation 14D |
+| Male spiny rock lobster (*Jasus edwardsii*) |  | Regulation 14K |
+|  |  | *Fisheries (Challenger Area Commercial Fishing) Regulations 1986* |
+| Paddle crab (*Ovalipes catharus*) |  | Regulation 14E |
+|  |  | *Fisheries (South-East Area Commercial Fishing) Regulations 1986* |
+| Spiny rock lobster (*Jasus edwardsii*) |  | Regulation 6 |
+| Paddle crab (*Ovalipes catharus*) |  | Regulation 11J |
+| Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) |  | Regulation 11N |
+| Male short-finned eel (*Anguilla australis*) |  | Regulation 11O |
+|  |  | *Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986* |
+| Female spiny rock lobster (*Jasus edwardsii*) |  | Regulation 5C |
+| Paddle crab (*Ovalipes catharus*) |  | Regulation 15H |
 |  |  | *Fisheries Act 1996, Schedule 6* |
-| Rock lobster (*Jasus verreauxi*, *Jasus edwardsii*) in all New Zealand fisheries waters |  |  |
+| Rock lobster (*Sagmariasus verreauxi*, *Jasus edwardsii*) in all New Zealand fisheries waters |  |  |
 | Prawn killer (*Ibacus alticrenatus*) in all New Zealand fisheries waters |  |  |
 | Paddle crab (*Ovalipes catharus*) in all New Zealand fisheries waters |  |  |
 | Deepwater crab (*Chaceon bicolor*, *Lithodes murrayi*, *Neolithodes brodiei*, and *Jacquinotia edwardsii*) in all New Zealand fisheries waters |  |  |
@@ -149,14 +167,14 @@ Despite the definition of fishing year in section 2(1), and section 369S(2), the
 | Green-lipped mussel (*Perna canaliculus*) in quota management areas GLM1, GLM2, GLM3, GLM7A, GLM7B, GLM8, and GLM10 |  |  |
 | Green-lipped mussel (*Perna canaliculus*) in quota management area GLM9 |  |  |
 | Pipi (*Paphies australis*) in all New Zealand fisheries waters except fishery management area 10 |  |  |
-| Surf clams (*Bassina yatei*, *Dosinia anus*, *Dosinia subrosea*, *Mactra discors*, *Mactra murchisoni*, *Paphies donacina*, *Spisula aequilatera*) in all New Zealand fisheries waters except fishery management areas 6 and 10 |  |  |
+| Surf clam (*Bassina yatei*, *Dosinia anus*, *Dosinia subrosea*, *Mactra discors*, *Mactra murchisoni*, *Paphies donacina*, *Spisula aequilatera*) in all New Zealand fisheries waters except fishery management areas 6 and 10 |  |  |
 | Dredge oyster (*Ostrea chilensis*) in all New Zealand fisheries waters except quota management area OYU5 and fishery management area 10 |  |  |
 | Knobbed whelk (*Austrofusus glans*) in quota management areas KWH1, KWH2, KWH3, KWH4, KWH5, KWH6, KWH7A, KWH7B, KWH8, and KWH9 |  |  |
 | Freshwater eel (*Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii*) in all New Zealand fisheries waters |  |  |
 | Bladder kelp (*Macrocystis pyrifera*) in all New Zealand fisheries waters |  |  |
 | Kina (*Evechinus chloroticus*) in all New Zealand fisheries waters |  |  |
 
-- **(2)** The Minister may make an instrument under section 72A that has effect until a date no later than 30 September 2026 for any stock or species listed in table 2 without further authority than this subclause and as if the statutory prerequisites for making the instrument had been complied with:
+- **(2)** The Minister may make an instrument under section 72A that has effect until a date no later than 30 September 2028 for any stock or species listed in table 2 without further authority than this subclause and as if the statutory prerequisites for making the instrument had been complied with:
 
 | *Stock or species* |  | *Requirements* |
 | --- | --- | --- |
@@ -189,6 +207,12 @@ Despite the definition of fishing year in section 2(1), and section 369S(2), the
 - **(6)** If any of those stocks or species ceases to be subject to an instrument made under section 72A, the authority conferred by subclause (1) or (2) is not revived and the Minister must comply with the statutory prerequisites before including the stock or species in a subsequent instrument under that section.
 
 > Schedule 1AA clause 7: inserted, on 1 November 2022, by section 20(a) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+> Schedule 1AA clause 7(1) table: replaced, on 10 July 2026, by section 196(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Schedule 1AA clause 7(2): amended, on 10 July 2026, by section 196(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+> Schedule 1AA clause 7(2) table: amended, on 10 July 2026, by section 196(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 ### Subpart 5: References in this Act to Fisheries Act 1983
 

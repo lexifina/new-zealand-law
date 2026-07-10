@@ -8,6 +8,8 @@
 
 - **(4)** When setting a total allowable catch under subsection (1), the Minister must be satisfied that quota owners have taken, and will continue to take, all reasonable steps (including, but not limited to, modifying fishing methods, fishing areas, and times of fishing) to minimise take of the stock.
 
+- **(4A)** Subsections (2) to (4) do not apply if the test in section 303A is met.
+
 - **(5)** Every total allowable catch set under subsection (1) for any stock continues to apply in each fishing year for the stock unless varied under subsection (6).
 
 - **(6)** The Minister may from time to time, by notice in the *Gazette*, vary any total allowable catch set under subsection (1) for any stock by increasing or reducing the total allowable catch.
@@ -19,3 +21,4 @@
 ## History
 
 - Section 14B: inserted, on 9 September 1999, by section 8 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 14B(4A): inserted, on 10 July 2026, by section 148 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

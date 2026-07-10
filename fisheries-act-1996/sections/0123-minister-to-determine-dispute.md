@@ -12,10 +12,14 @@
 
 - **(4)** The Minister shall give reasons for every determination made under subsection (1).
 
-- **(5)** The Minister shall—
+- **(5)** The Minister must—
 
   - **(a)** give each of the parties to the dispute notice in writing of the determination; and
 
-  - **(b)** give notice of the determination in at least 1 newspaper circulating in the area concerned.
+  - **(b)** publicly notify the determination.
 
 - **(6)** Without limiting the generality of section 297, regulations under that section may make such provision as may be necessary or expedient for the purpose of giving effect to any determination made under this section.
+
+## History
+
+- Section 123(5): replaced, on 10 July 2026, by section 166 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -52,7 +52,7 @@ Orange roughy (*Hoplostethus atlanticus*)
 Oreos (*Allocyttus* spp.; *Pseudocyttus maculatus;
 Neocyttus rhomboidalis*)
 
-Packhorse rock lobster (*Jasus verreauxi*)
+Packhorse rock lobster (*Sagmariasus verreauxi*)
 
 Pale ghost shark (*Hydrolagus bemisi*)
 
@@ -94,6 +94,8 @@ Triangle shell (*Spisula aequilatera*)
 Trough shell (*Mactra discors*)
 
 White warehou (*Seriolella caerulea*)
+
+> Schedule 5: amended, on 10 July 2026, by section 198 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 > Schedule 5: amended, on 1 October 2010, by clause 3 of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 

@@ -28,6 +28,8 @@
 
   - **(d)** any other matter that the chief executive considers relevant.
 
+- **(3A)** Subsection (3) does not apply if the test in section 303A is met.
+
 - **(4)** The chief executive may grant an exemption to a specified fish farmer only if the fish farmer has—
 
   - **(a)** applied, on an approved form, to the chief executive for the exemption; and
@@ -48,5 +50,6 @@
 
 - Section 192A: inserted, on 1 January 2005, by section 10 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 192A(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 192A(3A): inserted, on 10 July 2026, by section 181 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 192A(6): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 192A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

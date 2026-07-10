@@ -18,27 +18,27 @@
 
   - **(a)** in contravention of subsection (1), in respect of fish or another animal that is aquatic life not listed in an instrument made under section 72A(2)﻿(c), returns or abandons—
 
-    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 1-day period; or
 
-    - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+    - **(ii)** more than 50 fish or other animals that are aquatic life in any 1-day period; or
 
   - **(b)** in contravention of subsection (2)﻿(a), fails to return or abandon—
 
-    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 1-day period; or
 
-    - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+    - **(ii)** more than 50 fish or other animals that are aquatic life in any 1-day period; or
 
   - **(c)** in contravention of subsection (2)﻿(b), fails to comply with conditions or requirements in respect of the return or abandonment of—
 
-    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 1-day period; or
 
-    - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+    - **(ii)** more than 50 fish or other animals that are aquatic life in any 1-day period; or
 
   - **(d)** in contravention of subsection (3)﻿(b), fails to comply with conditions or requirements in respect of the return or abandonment of—
 
-    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+    - **(i)** 50 or fewer fish or other animals that are aquatic life in any 1-day period; or
 
-    - **(ii)** more than 50 fish or other animals that are aquatic life in any 24-hour period.
+    - **(ii)** more than 50 fish or other animals that are aquatic life in any 1-day period.
 
 - **(5)** Without limiting the application of section 241, it is a defence to any offence under subsection (4) if—
 
@@ -80,6 +80,14 @@
 - Section 72(2): replaced, on 1 November 2022, by section 5(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 72(3): replaced, on 1 November 2022, by section 5(1) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 72(4): replaced, on 1 November 2022, by section 5(1) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(4)﻿(a)﻿(i): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(a)﻿(ii): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(b)﻿(i): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(b)﻿(ii): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(c)﻿(i): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(c)﻿(ii): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(d)﻿(i): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 72(4)﻿(d)﻿(ii): amended, on 10 July 2026, by section 154 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 72(5)﻿(ba): inserted, on 1 November 2022, by section 5(2) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 72(7): replaced, on 1 November 2022, by section 5(3) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 72(8): replaced, on 1 November 2022, by section 5(3) of the Fisheries Amendment Act 2022 (2022 No 56).

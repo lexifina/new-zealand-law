@@ -8,7 +8,7 @@
 
   - **(b)** as provided in subsection (2) or (5); or
 
-  - **(c)** by an approved alternative method of disposal in accordance with regulations made under section 297.
+  - **(c)** by an alternative method of disposal in accordance with regulations made under section 297.
 
 - **(2)** Any commercial fisher may sell or otherwise dispose of, in any one transaction, not more than—
 
@@ -53,6 +53,7 @@
 - Section 191(1A): inserted, on 1 October 2001, by section 18(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(1A): amended, on 29 September 2025, by section 54 of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 191(1): replaced, on 1 November 2022, by section 8 of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 191(1)﻿(c): amended, on 10 July 2026, by section 180 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 191(2)﻿(b): substituted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(2)﻿(ba): inserted, on 1 April 1998, by section 8 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(5)﻿(c): amended, on 1 October 2001, by section 18(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

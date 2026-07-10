@@ -14,7 +14,7 @@ Blue mussel (*Mytilus galloprovincialis*)
 
 Cockle (*Austrovenus stutchburyi*)
 
-Dredge oysters (*Tiostrea chilensis*)
+Dredge oysters (*Ostrea chilensis*)
 
 Green-lipped mussel or green shell mussel (*Perna canaliculus)*
 
@@ -37,6 +37,8 @@ Pterocladia (*Pterocladia* spp.)
 Sea lettuce (*Ulva* spp.)
 
 Sea moss (*Gracilaria* spp.)
+
+> Schedule 8A: amended, on 10 July 2026, by section 199 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 ## History
 

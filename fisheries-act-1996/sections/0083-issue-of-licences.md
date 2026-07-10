@@ -52,7 +52,7 @@
 
   - **(o)** the placing of observers on the vessel and the payment of any associated prescribed fees and charges by the licence holder:
 
-  - **(p)** the installation on the vessel and the maintenance of any automatic location communicator or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position:
+  - **(p)** the installation on the vessel and the maintenance of any geospatial position reporting device or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position:
 
   - **(q)** the carriage on board the vessel of specified charts, publications, and instruments:
 
@@ -73,3 +73,4 @@
 - Section 83(1)﻿(a): amended, on 1 October 2001, by section 15 of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 83(2A): inserted, on 1 October 2004, by section 34 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 83(3)﻿(a): substituted, on 1 October 2001, by section 6 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 83(4)﻿(p): amended, on 10 July 2026, by section 160 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -40,6 +40,8 @@
 
   - **(b)** any fish on board or property associated with such a vessel in respect of such an offence.
 
+- **(5)** In this section, a reference to section 252(5)﻿(ba) includes a reference to section 252(5)﻿(p) in respect of an offence referred to in section 252(5)﻿(ba).
+
 ## History
 
 - Section 255C: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -55,3 +57,4 @@
 - Section 255C(3): amended, on 1 November 2022, by section 13(6) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(4): added, on 1 October 2004, by section 49(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 255C(4): amended, on 1 November 2022, by section 13(7) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 255C(5): inserted, on 10 July 2026, by section 184 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

@@ -14,7 +14,11 @@
 
   - **(c)** the applicant proposes to farm a species and the farming of the species would contravene another enactment.
 
-- **(3)** The chief executive may decline an application if the applicant has been convicted within the 5 years immediately preceding the application of an offence involving fish, aquatic life, or seaweed.
+- **(3)** The chief executive may decline an application if—
+
+  - **(a)** the applicant has been convicted, within the 5 years immediately preceding the application, of an offence involving fish, aquatic life, or seaweed; or
+
+  - **(b)** the chief executive is satisfied that the applicant does not meet a requirement prescribed by regulations for registration as a fish farmer.
 
 - **(4)** The chief executive may grant an application from an applicant specified in subsection (3), but only if the registration of the fish farmer is made subject to conditions that the chief executive considers necessary or desirable to ensure that the requirements of this Act are complied with.
 
@@ -26,7 +30,11 @@
 
   - **(c)** the involvement in the operations of the fish farm of any person convicted of a fisheries offence.
 
+- **(6)** The chief executive may, by written notice to a registered fish farmer, amend, add, or revoke any conditions of registration, to take effect from a date specified in the notice.
+
 ## History
 
 - Section 186S: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 186S(2)﻿(a)﻿(i): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186S(3): replaced, on 10 July 2026, by section 177(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 186S(6): inserted, on 10 July 2026, by section 177(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

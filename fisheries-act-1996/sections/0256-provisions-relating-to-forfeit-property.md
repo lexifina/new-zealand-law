@@ -30,11 +30,11 @@
 
   - **(a)** the forfeiture occurs under any of sections 255B to 255D; and
 
-  - **(b)** the forfeit property has a total estimated value of $200 or more,—
+  - **(b)** the forfeit property has a total estimated value of $500 or more,—
 
-  the chief executive must, within 10 working days after the date of the forfeiture, publicly notify the details of the forfeit property, and the right of any person to apply to the court for relief from the effects of forfeiture.
+  the chief executive must, within 10 working days after the date of the forfeiture, publicly notify the details of the forfeit property, and the right of any person to apply to the same court with criminal jurisdiction that ordered the forfeiture for relief from the effects of forfeiture.
 
-- **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture or within such further period before the property is disposed of as the court may allow, apply to the court for relief from the effect of forfeiture on that interest.
+- **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture or within such further period before the property is disposed of as the court may allow, apply to the same court with criminal jurisdiction that ordered the forfeiture for relief from the effect of forfeiture on that interest.
 
 - **(4)** Every application under subsection (3) shall contain sufficient information to identify the interest and the property in which it is claimed, and shall include—
 
@@ -130,6 +130,9 @@
 - Section 256(1) *forfeit property* paragraph (b): substituted, on 1 October 2001, by section 60(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(1) *interest*: substituted, on 18 September 2002, by section 3(1) of the Fisheries (Foreign Fishing Crew) Amendment Act 2002 (2002 No 27).
 - Section 256(2): substituted, on 1 October 2004, by section 50 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 256(2)﻿(b): amended, on 10 July 2026, by section 186(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 256(2)﻿(b): amended, on 10 July 2026, by section 186(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 256(3): amended, on 10 July 2026, by section 186(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 256(3): amended, on 1 October 2001, by section 60(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(4): amended, on 1 October 2001, by section 60(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(4)﻿(c): repealed, on 1 October 2001, by section 28(a) of the Fisheries Amendment Act 2001 (2001 No 65).

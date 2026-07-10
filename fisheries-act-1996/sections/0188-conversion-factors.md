@@ -6,6 +6,8 @@
 
   - **(b)** the weight of the fish, aquatic life, or seaweed, when taken, to the meatweight.
 
+- **(1A)** The Minister may exercise the power under subsection (1) without consultation if the test in section 303A is met.
+
 - **(2)** The chief executive may, in respect of any vessel on which fish, aquatic life, or seaweed is processed, having regard to the method of processing or the processing history of the vessel and after consultation with the owner, operator, or master of the vessel, issue a certificate specifying conversion factors for that vessel which shall for all purposes (including any proceedings for an offence against this Act) be used to determine the weight of any fish, aquatic life, or seaweed processed by that vessel within the terms of the certificate.
 
 - **(3)** Every certificate issued under subsection (2)—
@@ -37,6 +39,7 @@
 ## History
 
 - Section 188(1): amended, on 23 June 1998, by section 18 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 188(1A): inserted, on 10 July 2026, by section 178 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 188(5): added, on 1 April 1998, by section 7 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 188(5): amended, on 1 November 2022, by section 23 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 188(6): added, on 1 April 1998, by section 7 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

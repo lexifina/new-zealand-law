@@ -2,12 +2,8 @@
 
 - **(1)** The notice authorised under section 178(2) shall be published at least twice, with an interval of not less than 7 days between each notification of the proposal, in the metropolitan newspapers and in a newspaper circulating in the locality of the area to which the proposal relates.
 
-- **(2)** A copy of the proposal shall be deposited in—
+- **(2)** A copy of the proposal must be deposited in the office of the Ministry nearest to the locality of the area to which the proposal relates.
 
-  - **(a)** the office of the Maori Land Court nearest to the locality of the area to which the proposal relates; and
+## History
 
-  - **(b)** the Ministry's head office; and
-
-  - **(c)** the office of the territorial authority for the area to which the proposal relates; and
-
-  - **(d)** the office of the regional council for the area to which the proposal relates.
+- Section 179(2): replaced, on 10 July 2026, by section 168 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

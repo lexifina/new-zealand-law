@@ -9,6 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Requirement to publicly notify](sections/0002a-requirement-to-publicly-notify.md)
 - [Section 3: Meaning of term associated person in relation to quota](sections/0003-meaning-of-term-associated-person-in-relation-to-quota.md) *(repealed)*
 - [Section 3A: Meaning of associated person in relation to issue of fishing permits](sections/0003a-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md) *(repealed)*
 - [Section 4: Meaning of terms overseas person, ordinarily resident in New Zealand, and nominee](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
@@ -267,7 +268,7 @@
 - [Section 106A: Suspension of consent to registration](sections/0106a-suspension-of-consent-to-registration.md)
 - [Section 106B: Rights of review and appeal relating to suspension of consent to registration of vessel](sections/0106b-rights-of-review-and-appeal-relating-to-suspension-of-consent-to-regis.md)
 - [Section 107: Cancellation of registration of fishing vessel](sections/0107-cancellation-of-registration-of-fishing-vessel.md)
-- [Section 108: Application of this Part to tenders](sections/0108-application-of-this-part-to-tenders.md)
+- [Section 108: Tender not required to be registered](sections/0108-tender-not-required-to-be-registered.md)
 - [Section 109: Presumption that fish on registered vessel caught in New Zealand](sections/0109-presumption-that-fish-on-registered-vessel-caught-in-new-zealand.md)
 - [Section 110: Fish taken in New Zealand fisheries waters must be landed in New Zealand](sections/0110-fish-taken-in-new-zealand-fisheries-waters-must-be-landed-in-new-zeala.md)
 - [Section 111: Fish on registered vessel deemed to have been taken for purpose of sale](sections/0111-fish-on-registered-vessel-deemed-to-have-been-taken-for-purpose-of-sal.md)
@@ -903,6 +904,7 @@
 - [Section 302: General provisions as to regulations](sections/0302-general-provisions-as-to-regulations.md)
 - [Section 302A: *Gazette* notices may be consolidated](sections/0302a-gazette-notices-may-be-consolidated.md) *(repealed)*
 - [Section 303: Certain secondary legislation or published instruments may be consolidated](sections/0303-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+- [Section 303A: Making instruments that make minor amendments or correct minor or technical errors](sections/0303a-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 - [Section 304: Circulars](sections/0304-circulars.md)
 - [Section 305: Application of Commodity Levies Act 1990](sections/0305-application-of-commodity-levies-act-1990.md)
 - [Section 305A: Powers of chief executive when false or misleading information given](sections/0305a-powers-of-chief-executive-when-false-or-misleading-information-given.md)
@@ -938,7 +940,7 @@
 - [Section 315: Change of name of Fishing Industry Board Act 1963](sections/0315-change-of-name-of-fishing-industry-board-act-1963.md) *(repealed)*
 - [Section 316: Amendments to other enactments](sections/0316-amendments-to-other-enactments.md)
 - [Section 317: Amendments to Fisheries (Catch Against Quota) Regulations 1993](sections/0317-amendments-to-fisheries-catch-against-quota-regulations-1993.md) *(repealed)*
-- [Section 318: Amendments to Fisheries (Cost Recovery Levies) Order 1995](sections/0318-amendments-to-fisheries-cost-recovery-levies-order-1995.md)
+- [Section 318: Amendments to Fisheries (Cost Recovery Levies) Order 1995](sections/0318-amendments-to-fisheries-cost-recovery-levies-order-1995.md) *(repealed)*
 - [Section 319: Amendments to Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](sections/0319-amendments-to-fisheries-quota-management-areas-total-allowable-catches.md)
 - [Section 320: Amendment to Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](sections/0320-amendment-to-fisheries-jack-mackerel-quota-management-areas-total-allo.md)
 - [Section 321: Amendment to Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](sections/0321-amendment-to-fisheries-squid-quota-management-areas-total-allowable-ca.md)
@@ -1011,7 +1013,7 @@
 - [Section 369J: Transitional provision relating to increase of total allowable catch for freshwater eel](sections/0369j-transitional-provision-relating-to-increase-of-total-allowable-catch-f.md) *(repealed)*
 - [Section 369K: Expiry of section 369J](sections/0369k-expiry-of-section-369j.md) *(repealed)*
 - [Section 369L: Change to fishing year for ANG13](sections/0369l-change-to-fishing-year-for-ang13.md)
-- [Section 369M: Expiry of section 369L(3)](sections/0369m-expiry-of-section-369l-3.md)
+- [Section 369M: Expiry of section 369L(3)](sections/0369m-expiry-of-section-369l-3.md) *(repealed)*
 
 *Introduction of scampi into quota management system*
 
@@ -1041,7 +1043,7 @@
 - [Schedule 4A: Compensation for certain Schedule 4 stocks transferred to the Crown](schedules/0004a-compensation-for-certain-schedule-4-stocks-transferred-to-the-crown.md) *(repealed)*
 - [Schedule 4B: Highly migratory species](schedules/0004b-highly-migratory-species.md)
 - [Schedule 4C: Stocks and species subject to section 93 permit moratorium](schedules/0004c-stocks-and-species-subject-to-section-93-permit-moratorium.md)
-- [Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009](schedules/0004d-species-for-which-quota-to-be-allocated-on-basis-of-provisional-catch.md)
+- [Schedule 4D: Species for which quota to be allocated on basis of provisional catch history, if brought into quota management system on or before 1 October 2009](schedules/0004d-species-for-which-quota-to-be-allocated-on-basis-of-provisional-catch.md) *(repealed)*
 - [Schedule 5: Species in respect of which any person may own no more than 45% of combined total allowable commercial catches for New Zealand fisheries waters](schedules/0005-species-in-respect-of-which-any-person-may-own-no-more-than-45-of-comb.md)
 - [Schedule 5A: Stocks to which sections 67A and 340A do not apply](schedules/0005a-stocks-to-which-sections-67a-and-340a-do-not-apply.md)
 - [Schedule 6: Stocks which may be returned to the sea or other waters in accordance with stated requirements](schedules/0006-stocks-which-may-be-returned-to-the-sea-or-other-waters-in-accordance.md) *(repealed)*
@@ -1050,7 +1052,7 @@
 - [Schedule 8A: Harvestable spat](schedules/0008a-harvestable-spat.md)
 - [Schedule 9: Quota allocations for jack mackerel, dredge oysters, and Northland scallops](schedules/0009-quota-allocations-for-jack-mackerel-dredge-oysters-and-northland-scall.md)
 - [Schedule 9A: Allocation of cost recovery settlement sum to each stock](schedules/0009a-allocation-of-cost-recovery-settlement-sum-to-each-stock.md)
-- [Schedule 10: Levies](schedules/0010-levies.md)
+- [Schedule 10: Levies](schedules/0010-levies.md) *(repealed)*
 - [Schedule 11: Bait](schedules/0011-bait.md)
 - [Schedule 12: Enactments amended](schedules/0012-enactments-amended.md)
 - [Schedule 13: Quota management areas for particular scampi stocks](schedules/0013-quota-management-areas-for-particular-scampi-stocks.md)

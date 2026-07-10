@@ -1,9 +1,7 @@
 # Section 318: Amendments to Fisheries (Cost Recovery Levies) Order 1995
 
-- **((1)–(4))** *Amendment(s) incorporated in the order(s).*
+*[repealed]*
 
-- **(5)** Nothing in this section shall affect the liability of any person to pay the levies imposed by the Fisheries (Cost Recovery Levies) Order 1995 before its revocation.
+## History
 
-- **(6)** The Fisheries (Cost Recovery Levies) Order 1995 may hereafter be amended as if the amendments effected by this section had been effected by regulation and not by this section.
-
-- **(7)** Subsections (1) to (5) shall be deemed to have come into force on 1 December 1995.
+- Section 318: repealed, on 10 July 2026, by section 194 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

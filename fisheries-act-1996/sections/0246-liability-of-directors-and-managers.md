@@ -6,10 +6,11 @@
 
   - **(b)** the director or person knew or should have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
-- **(2)** Every person to whom subsection (1) applies is liable on conviction to the appropriate penalty specified by this Act in respect of the provision creating the offence.
+- **(2)** Every person to whom subsection (1) applies commits an offence against that subsection and is liable on conviction to the penalty in section 252 that corresponds to the provision creating the offence by the body corporate.
 
 - **(3)** A person may be convicted of an offence against this section even though the body corporate has not been charged with that offence or a similar offence.
 
 ## History
 
 - Section 246: substituted, on 1 October 2001, by section 57 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 246(2): replaced, on 10 July 2026, by section 182 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

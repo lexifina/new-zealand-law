@@ -28,6 +28,8 @@
 
   - **(b)** provide for the participation in the decision-making process of tāngata whenua with a non-commercial interest in the stock or the effects of fishing in the area concerned, having regard to kaitiakitanga.
 
+- **(6A)** Subsections (2) and (6) do not apply if the test in section 303A is met.
+
 - **(7)** Every person commits an offence who, in contravention of a notice given under subsection (1),—
 
   - **(a)** takes any fish, aquatic life, or seaweed from a closed area; or
@@ -50,4 +52,5 @@
 - Section 186B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186B(3): repealed, on 28 October 2021, by regulation 24 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186B(4)﻿(a): replaced, on 17 December 2016, by section 48 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 186B(6A): inserted, on 10 July 2026, by section 174 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 186B(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

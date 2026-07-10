@@ -1,6 +1,18 @@
 # Section 181: Inquiry by tribunal
 
-- **(1)** A public inquiry shall be conducted into all objections and submissions received under section 180.
+- **(1)** A public inquiry must be conducted into all objections and submissions received under section 180, unless—
+
+  - **(a)** the proposed taiapure-local fishery is entirely within 1 or more confirmed rohe moana; and
+
+  - **(b)** all confirmed tāngata whenua agree that a public inquiry is not required; and
+
+  - **(c)** the person proposing the establishment of the taiapure-local fishery agrees that a public inquiry is not necessary.
+
+- **(1A)** In subsection (1) and in section 183,—
+
+  **confirmed rohe moana** means a customary food gathering area/rohe moana whose boundaries have been confirmed by the Minister in accordance with regulations made under this Act
+
+  **confirmed tāngata whenua** means tāngata whenua confirmed as tāngata whenua of an area/rohe moana by the Minister in accordance with regulations made under this Act.
 
 - **(2)** The inquiry shall be conducted by a tribunal consisting of a Judge of the Maori Land Court appointed by the Chief Judge of the Maori Land Court.
 
@@ -28,10 +40,19 @@
 
     - **(ii)** decline to accept all or any of those recommendations; and
 
-  - **(b)** shall publish in the *Gazette*—
+  - **(b)** must publish on the Internet—
 
     - **(i)** the report and recommendations of the tribunal; and
 
-    - **(ii)** the decision of the Minister on the report and recommendations of the tribunal.
+    - **(ii)** the decision of the Minister on the report and recommendations of the tribunal; and
+
+  - **(c)** must notify the publication under paragraph (b) in the *Gazette*.
 
 - **(10)** Subject to section 182, no appeal shall lie from any report or recommendation or decision made under this section.
+
+## History
+
+- Section 181(1): replaced, on 10 July 2026, by section 170(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 181(1A): inserted, on 10 July 2026, by section 170(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 181(9)﻿(b): replaced, on 10 July 2026, by section 170(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 181(9)﻿(c): inserted, on 10 July 2026, by section 170(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

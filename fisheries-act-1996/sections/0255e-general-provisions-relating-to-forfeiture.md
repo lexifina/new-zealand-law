@@ -14,7 +14,9 @@
 
     - **(ii)** omitting any information in any return; or
 
-    - **(iii)** completing, keeping, or providing any return.
+    - **(iii)** completing, keeping, or providing any return; or
+
+  - **(c)** section 246(1) in respect of an offence against a provision specified in paragraph (a) or (b).
 
 - **(3)** At the time of conviction of any offence against this Act, the court must determine what, if any, of the following is forfeit under any of sections 255A to 255D:
 
@@ -44,6 +46,7 @@
 
 - Section 255E: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 255E(1A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255E(2)﻿(c): inserted, on 10 July 2026, by section 185 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 255E(3)﻿(e): added, on 1 October 2001, by section 27(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255E(3A): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255E(3B): inserted, on 1 October 2001, by section 27(2) of the Fisheries Amendment Act 2001 (2001 No 65).

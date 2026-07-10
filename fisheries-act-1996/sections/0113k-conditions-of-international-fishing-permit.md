@@ -30,7 +30,7 @@
 
   - **(n)** the provision, installation, and maintenance of electronic and other equipment to observe any fishing and related activities described in paragraph (e) of the definition of fisheries services in section 2(1), and the payment of any associated prescribed fees and charges by the permit holder:
 
-  - **(o)** the installation on the vessel and the maintenance of any automatic location communicator or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position, and the payment of any associated prescribed fees and charges by the permit holder:
+  - **(o)** the installation on the vessel and the maintenance of any geospatial position reporting device or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position, and the payment of any associated prescribed fees and charges by the permit holder:
 
   - **(p)** the carriage on board the vessel of specified charts, publications, and instruments:
 
@@ -54,6 +54,7 @@
 - Section 113K heading: amended, on 29 September 2025, by section 32(1) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113K(1): amended, on 29 September 2025, by section 32(2) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113K(1)﻿(n): replaced, on 1 November 2022, by section 7 of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 113K(1)﻿(o): amended, on 10 July 2026, by section 164 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 113K(1)﻿(r): amended, on 29 September 2025, by section 32(3) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113K(2): amended, on 29 September 2025, by section 32(4) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113K(3)﻿(a): amended, on 29 September 2025, by section 32(5) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).

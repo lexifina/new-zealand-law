@@ -28,8 +28,11 @@
 
   - **(c)** such other matters as the Minister considers relevant.
 
+- **(3A)** The Minister may exercise the power under subsection (1) without consultation and without complying with subsection (3) if the test in section 303A is met.
+
 - **(4)** The Minister shall not grant any consent under subsection (1) in any case if quota shares have been acquired by any person (within the meaning of section 59(10) and (11)) in excess of the then permitted number of shares before the consent is obtained.
 
 ## History
 
+- Section 60(3A): inserted, on 10 July 2026, by section 153 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 60(4): amended, on 1 October 2001, by section 10 of the Fisheries Amendment Act 2001 (2001 No 65).

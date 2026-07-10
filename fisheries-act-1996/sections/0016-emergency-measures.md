@@ -12,6 +12,8 @@
 
 - **(2)** Before giving notice under subsection (1), the Minister shall, to the extent reasonably practicable in the circumstances, consult such persons or organisations as the Minister considers are representative of the classes of persons having an interest in the stock or area affected, including Maori, environmental, commercial, and recreational interests.
 
+- **(2A)** Subsection (2) does not apply if the test in section 303A is met.
+
 - **(3)** An emergency measure under this section may be in force for a period not exceeding 3 months and, after consultation by the Minister with such persons or organisations as the Minister considers are representative of those classes of persons having an interest in any stock or area affected, including Maori, environmental, commercial, and recreational interests, may be renewed once only for a further period not exceeding 9 months.
 
 - **(4)** This section does not empower the Minister to reduce or cause to be reduced during the fishing year to which it relates any total allowable catch set under section 13 or section 14.
@@ -39,5 +41,6 @@
 ## History
 
 - Section 16(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(2A): inserted, on 10 July 2026, by section 149 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 16(5): repealed, on 28 October 2021, by regulation 22 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 16(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

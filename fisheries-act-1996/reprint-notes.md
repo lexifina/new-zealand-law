@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41):
+Part 8
+
 Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81): section 41
 
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18):

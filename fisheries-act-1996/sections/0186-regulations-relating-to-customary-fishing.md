@@ -10,9 +10,11 @@
 
   - **(c)** provide for such matters as may be necessary or desirable to achieve the purpose of this Act in relation to mataitai reserves, including general restrictions and prohibitions in respect of the taking of fish, aquatic life, or seaweed:
 
-  - **(d)** empower any Maori Committee constituted by or under the Maori Community Development Act 1962, any marae committee, or any kaitiaki of the tangata whenua to make bylaws restricting or prohibiting the taking of fish, aquatic life, or seaweed:
+  - **(d)** empower any Maori Committee constituted by or under the Maori Community Development Act 1962, any marae committee, or any kaitiaki of the tangata whenua to make bylaws restricting or prohibiting the taking or possession of fish, aquatic life, or seaweed:
 
   - **(e)** empower any such Maori Committee, marae committee, or kaitiaki to allow the taking of fish, aquatic life, or seaweed to continue for purposes which sustain the functions of the marae concerned, notwithstanding any such bylaws.
+
+- **(2A)** Regulations may empower the Minister to declare a mataitai reserve without consultation with the local community or regard to the need to ensure sustainability in relation to the reserve if the test in section 303A is met.
 
 - **(3)** The following provisions apply in relation to bylaws made under regulations made under subsection (2)﻿(d):
 
@@ -39,6 +41,8 @@
 ## History
 
 - Section 186(2)﻿(a): substituted, on 23 June 1998, by section 16 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186(2)﻿(d): amended, on 10 July 2026, by section 172(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 186(2A): inserted, on 10 July 2026, by section 172(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 186(3)﻿(b): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186(3)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -40,6 +40,8 @@
 
 - **(6)** Before making, amending, replacing, or revoking an instrument under this section, the Minister must consult any persons or organisations that the Minister considers are representative of the classes of persons having an interest in the proposed action.
 
+- **(6A)** Subsections (3) and (6) do not apply if the test in section 303A is met.
+
 - **(7)** The decision to make an instrument under this section must be notified in the *Gazette*.
 
 - **(8)** An instrument made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
@@ -47,3 +49,4 @@
 ## History
 
 - Section 72A: inserted, on 1 November 2022, by section 6 of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72A(6A): inserted, on 10 July 2026, by section 155 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
