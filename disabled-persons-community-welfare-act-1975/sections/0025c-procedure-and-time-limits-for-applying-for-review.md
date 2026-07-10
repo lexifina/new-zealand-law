@@ -24,7 +24,7 @@
 
   - **(d)** the date on which Health New Zealand—
 
-    - **(i)** enters into a service agreement or an arrangement of the kind described in section 94 of the Pae Ora (Healthy Futures) Act 2022 with a service provider to provide residential care services to the person; or
+    - **(i)** enters into a service agreement or an arrangement of the kind described in section 94 of the Healthy Futures (Pae Ora) Act 2022 with a service provider to provide residential care services to the person; or
 
     - **(ii)** enters into a service agreement or into an arrangement of that kind in renewal of or substitution for a previous service agreement or arrangement, being a renewed or substituted agreement or arrangement that contains a change in the residential care services to be provided to the person.
 
@@ -37,4 +37,5 @@
 - Section 25C(3)﻿(c)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 25C(3)﻿(d): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 25C(3)﻿(d): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 25C(3)﻿(d)﻿(i): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 25C(3)﻿(d)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
