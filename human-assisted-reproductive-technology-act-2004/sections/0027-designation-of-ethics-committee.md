@@ -10,7 +10,7 @@
 
 - **(3)** In designating a committee under this section, the Minister must ensure that the committee—
 
-  - **(a)** complies in its composition with any applicable standard governing ethics committees determined by any relevant committee appointed under section 87 of the Pae Ora (Healthy Futures) Act 2022; and
+  - **(a)** complies in its composition with any applicable standard governing ethics committees determined by any relevant committee appointed under section 87 of the Healthy Futures (Pae Ora) Act 2022; and
 
   - **(b)** includes—
 
@@ -18,7 +18,7 @@
 
     - **(ii)** 1 or more members with expertise in human reproductive research.
 
-- **(4)** The committee designated under this section is subject to any applicable ethical standards determined by any relevant committee appointed under section 87 of the Pae Ora (Healthy Futures) Act 2022.
+- **(4)** The committee designated under this section is subject to any applicable ethical standards determined by any relevant committee appointed under section 87 of the Healthy Futures (Pae Ora) Act 2022.
 
 - **(5)** Each meeting of the ethics committee may be attended by the chairperson of the advisory committee or a member of the advisory committee nominated by the chairperson for the meeting, but a person attending under this subsection is not a member of the ethics committee.
 
@@ -37,4 +37,6 @@
 ## History
 
 - Section 27(3)﻿(a): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 27(3)﻿(a): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 27(4): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 27(4): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
