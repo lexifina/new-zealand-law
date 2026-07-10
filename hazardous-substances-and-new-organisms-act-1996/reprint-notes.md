@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
 
 Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025
