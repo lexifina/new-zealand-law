@@ -10,7 +10,7 @@
 
 - **(3)** Each Disputes Tribunal must consist of—
 
-  - **(a)** an adjudicator who must be a barrister or solicitor of the High Court of not less than 5 years' practice; and
+  - **(a)** an adjudicator who has held a practising certificate as a barrister or barrister and solicitor for at least 5 years (which need not be consecutive), whether or not the person currently holds such a certificate; and
 
   - **(b)** an assessor appointed by the adjudicator for the purposes of each hearing from a panel maintained by the Minister under section 88.
 
@@ -21,3 +21,10 @@
   - **(a)** disestablish a Disputes Tribunal; and
 
   - **(b)** direct how the records of that Disputes Tribunal are to be dealt with.
+
+- **(6)** In this section, **practising certificate** has the meaning given in section 6 of the Lawyers and Conveyancers Act 2006.
+
+## History
+
+- Section 82(3)﻿(a): replaced, on 10 July 2026, by section 11(1) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 82(6): inserted, on 10 July 2026, by section 11(2) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): section 11
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 27
 
