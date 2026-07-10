@@ -16,6 +16,12 @@
 
 - [Clause 3: Boards of inquiry in process before commencement of section 52A](0003-boards-of-inquiry-in-process-before-commencement-of-section-52a.md)
 
+### Part 3: Provision relating to Offshore Renewable Energy Act 2026
+
+> Schedule 1 Part 3: inserted, on 10 July 2026, by section 193(a) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+- [Clause 4: Stay on applications made before permit granted under Offshore Renewable Energy Act 2026](0004-stay-on-applications-made-before-permit-granted-under-offshore-renewab.md)
+
 ## History
 
 - Schedule 1: inserted, on 1 June 2017, by section 282 of the Resource Legislation Amendment Act 2017 (2017 No 15).

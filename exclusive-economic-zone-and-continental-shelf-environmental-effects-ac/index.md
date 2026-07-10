@@ -213,6 +213,9 @@
 *Application for marine consent*
 
 - [Section 38: Application for marine consent](sections/0038-application-for-marine-consent.md)
+- [Section 38A: Applicants for marine consents related to ORE generation infrastructure activities must hold permit under Offshore Renewable Energy Act 2026](sections/0038a-applicants-for-marine-consents-related-to-ore-generation-infrastructur.md)
+- [Section 38B: Marine consents related to ORE generation infrastructure activities cancelled if commercial permit under Offshore Renewable Energy Act 2026 expires or is revoked or surrendered in full](sections/0038b-marine-consents-related-to-ore-generation-infrastructure-activities-ca.md)
+- [Section 38C: Application for decommissioning offshore renewable energy infrastructure](sections/0038c-application-for-decommissioning-offshore-renewable-energy-infrastructu.md)
 - [Section 39: Impact assessment](sections/0039-impact-assessment.md)
 - [Section 40: Environmental Protection Authority must determine if application complete](sections/0040-environmental-protection-authority-must-determine-if-application-compl.md)
 - [Section 41: Environmental Protection Authority may commission independent review of impact assessment](sections/0041-environmental-protection-authority-may-commission-independent-review-o.md)
@@ -401,6 +404,10 @@
 - [Section 100B: Assessment and acceptance of decommissioning plan](sections/0100b-assessment-and-acceptance-of-decommissioning-plan.md)
 - [Section 100C: Amendment of accepted decommissioning plan](sections/0100c-amendment-of-accepted-decommissioning-plan.md)
 - [Section 100D: Requirement for public consultation](sections/0100d-requirement-for-public-consultation.md)
+- [Section 100E: Submitting decommissioning plan for offshore renewable energy infrastructure](sections/0100e-submitting-decommissioning-plan-for-offshore-renewable-energy-infrastr.md)
+- [Section 100F: Assessment and acceptance of decommissioning plan for offshore renewable energy infrastructure](sections/0100f-assessment-and-acceptance-of-decommissioning-plan-for-offshore-renewab.md)
+- [Section 100G: Amendment of accepted decommissioning plan for offshore renewable energy infrastructure](sections/0100g-amendment-of-accepted-decommissioning-plan-for-offshore-renewable-ener.md)
+- [Section 100H: Requirement for public consultation on decommissioning plan for offshore renewable energy infrastructure](sections/0100h-requirement-for-public-consultation-on-decommissioning-plan-for-offsho.md)
 
 ### Part 4: Objections, appeals, and enforcement
 

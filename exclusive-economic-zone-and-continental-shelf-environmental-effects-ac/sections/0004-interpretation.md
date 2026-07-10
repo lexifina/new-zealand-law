@@ -4,7 +4,7 @@
 
   **abatement notice** means a notice served under section 125
 
-  **accepted decommissioning plan** means a decommissioning plan accepted under section 100B
+  **accepted decommissioning plan** means a decommissioning plan accepted under section 100B or 100F
 
   **activity**,—
 
@@ -180,7 +180,7 @@
 
   - **(b)** is an activity for which regulations provide that an application for a marine consent is not to be publicly notified; or
 
-  - **(c)** is the subject of an application to which section 38(3) applies
+  - **(c)** is the subject of an application to which section 38(3) or 38C applies
 
   **notice of review** means a notice served under section 78
 
@@ -285,6 +285,7 @@
 ## History
 
 - Section 4(1) *accepted decommissioning plan*: inserted, on 1 June 2017, by section 210(11) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) *accepted decommissioning plan*: amended, on 10 July 2026, by section 189(1) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 4(1) *activity*: replaced, on 31 October 2015, by section 5(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *applicant*: amended, on 1 June 2017, by section 210(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) *customary marine title group*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -312,6 +313,7 @@
 - Section 4(1) *non-notified activity*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *non-notified activity* paragraph (b): amended, on 1 June 2017, by section 210(5) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) *non-notified activity* paragraph (c): inserted, on 1 June 2017, by section 210(6) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) *non-notified activity* paragraph (c): amended, on 10 July 2026, by section 189(2) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 4(1) *offshore installation*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *permitted activity*: amended, on 1 June 2017, by section 210(7) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) *prohibited activity*: amended, on 1 June 2017, by section 210(8) of the Resource Legislation Amendment Act 2017 (2017 No 15).

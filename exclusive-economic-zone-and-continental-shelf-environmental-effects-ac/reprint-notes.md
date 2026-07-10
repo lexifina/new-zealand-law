@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Offshore Renewable Energy Act 2026 (2026 No 39):
+Part 5 subpart 2
+
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): section 78
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
