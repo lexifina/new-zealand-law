@@ -6,7 +6,7 @@
 
   - **(a)** ceases to be subject to the Crown endowment; and
 
-  - **(b)** subject to section 99 of the Pae Ora (Healthy Futures) Act 2022, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by Health New Zealand free from the terms of the Crown endowment.
+  - **(b)** subject to section 99 of the Healthy Futures (Pae Ora) Act 2022, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by Health New Zealand free from the terms of the Crown endowment.
 
 - **(3)** The Attorney-General may declare any land vested in Health New Zealand to be Crown endowment land for the purposes of subsection (1) even if either or both of the following applies:
 
@@ -20,6 +20,7 @@
 - Section 11B(1): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(1): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 11B(2)﻿(b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11B(2)﻿(b): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 11B(2)﻿(b): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(3): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(3): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).

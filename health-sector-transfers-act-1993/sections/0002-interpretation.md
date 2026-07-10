@@ -128,7 +128,7 @@
 
   **transferring Ministers** means the Minister of Finance and the Minister of Health.
 
-- **(2)** Unless the context otherwise requires, terms defined in section 4 of the Pae Ora (Healthy Futures) Act 2022 have the same meanings in this Act.
+- **(2)** Unless the context otherwise requires, terms defined in section 4 of the Healthy Futures (Pae Ora) Act 2022 have the same meanings in this Act.
 
 - **(3)** Unless the context otherwise requires, in this Act,—
 
@@ -167,6 +167,7 @@
 - Section 2(1) *transferee*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *transferor*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(2): substituted, on 1 January 2001, by section 5(4) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(2): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(2): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(6): added, on 1 January 2001, by section 5(5) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
