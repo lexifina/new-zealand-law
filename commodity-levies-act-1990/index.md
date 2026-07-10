@@ -19,7 +19,7 @@
 - [Section 9: Financial provisions](sections/0009-financial-provisions.md)
 - [Section 10: Use of levy](sections/0010-use-of-levy.md)
 - [Section 11: Resolution of disputes](sections/0011-resolution-of-disputes.md)
-- [Section 12: Minister must indicate whether orders to continue in force](sections/0012-minister-must-indicate-whether-orders-to-continue-in-force.md)
+- [Section 12: Minister must indicate whether orders to continue in force](sections/0012-minister-must-indicate-whether-orders-to-continue-in-force.md) *(repealed)*
 - [Section 13: Levy orders in force no more than 6 years unless extended](sections/0013-levy-orders-in-force-no-more-than-6-years-unless-extended.md)
 
 ### Part 2: Miscellaneous provisions

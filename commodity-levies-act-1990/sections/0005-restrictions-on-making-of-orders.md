@@ -42,13 +42,27 @@
 
   - **(ag)** that more than half of the participants in the support referendum were supporters; and
 
-  - **(ah)** where voting in the support referendum was conducted on the basis of production of the commodity, that during the 12 months before the support referendum was held the total amount of the commodity produced by supporters was more than half of the total amount of the commodity produced of all participants; and
+  - **(ah)** where voting in the support referendum was conducted on the basis of production of the commodity, that the total amount of the commodity produced by supporters was more than half of the total amount of the commodity produced by all participants during one of the following (as specified on the ballot paper):
 
-  - **(ai)** where voting in the support referendum was conducted on the basis of the value of the commodity, that during the 12 months before the support referendum was held the value of the total amount of the commodity produced by supporters was more than half of the value of the total amount of the commodity produced of all participants; and
+    - **(i)** the 12 months before the support referendum was held:
 
-  - **(aj)** where voting in the support referendum was conducted on the basis of the area of land devoted to the production of the commodity, that during the 12 months before the support referendum was held the total area of land devoted to the production of the commodity by supporters was more than half of the total area of land devoted to the production of the commodity by all participants; and
+    - **(ii)** the full season (not exceeding 12 months) immediately preceding the date on which the support referendum was held; and
 
-  - **(ak)** where voting in the support referendum was conducted on the basis of the number, quantity, or capacity, or a thing or things of a specified kind used in connection with the production of the commodity, that during the 12 months before the support referendum was held the total number of those things, quantity of that thing, or capacity of those things, used in connection with the production of the commodity by supporters was more than half of the total number, quantity, or capacity of that thing or those things so used by all participants; and
+  - **(ai)** where voting in the support referendum was conducted on the basis of the value of the commodity, that the value of the total amount of the commodity produced by supporters was more than half of the value of the total amount of the commodity produced by all participants during one of the following (as specified on the ballot paper):
+
+    - **(i)** the 12 months before the support referendum was held:
+
+    - **(ii)** the full season (not exceeding 12 months) immediately preceding the date on which the support referendum was held; and
+
+  - **(aj)** where voting in the support referendum was conducted on the basis of the area of land devoted to the production of the commodity, that the total area of land devoted to the production of the commodity by supporters was more than half of the total area of land devoted to the production of the commodity by all participants on a date specified on the ballot paper that is within the 12-month period before the support referendum was held; and
+
+  - **(ak)** where voting in the support referendum was conducted on the basis of the number, quantity, or capacity, or a thing or things of a specified kind used in connection with the production of the commodity, that the total number of those things, quantity of that thing, or capacity of those things used in connection with the production of the commodity by supporters was more than half of the total number, quantity, or capacity of that thing or those things so used by all participants during or on one of the following (as specified on the ballot paper):
+
+    - **(i)** the 12 months before the support referendum was held:
+
+    - **(ii)** the full season (not exceeding 12 months) immediately preceding the date on which the support referendum was held:
+
+    - **(iii)** a date that is within the 12-month period before the support referendum was held; and
 
   - **(al)** where the basis on which voting in the support referendum was conducted was not the proposed basis of the levy's imposition, that the impact of imposing the levy on that proposed basis will be substantially similar to the impact of imposing it on the basis on which voting was conducted; and
 
@@ -109,10 +123,10 @@
 - Section 5(2)﻿(ae): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)﻿(af): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)﻿(ag): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)﻿(ah): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)﻿(ai): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)﻿(aj): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)﻿(ak): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ah): replaced, on 10 July 2026, by section 130(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 5(2)﻿(ai): replaced, on 10 July 2026, by section 130(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 5(2)﻿(aj): replaced, on 10 July 2026, by section 130(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 5(2)﻿(ak): replaced, on 10 July 2026, by section 130(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 5(2)﻿(al): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)﻿(am): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)﻿(a): substituted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).

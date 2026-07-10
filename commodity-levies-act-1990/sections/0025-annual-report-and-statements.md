@@ -16,13 +16,13 @@
 
 - **(2)** Notwithstanding any enactment to the contrary, an industry organisation that is required by subsection (1) to prepare statements in respect of any year shall include them in its annual report for that year.
 
-- **(3)** Subject to subsection (4), an industry organisation that is required by subsection (2) to include statements in its annual report shall, as soon as the report has been completed, give a Minister a copy; and the Minister shall table it in the House of Representatives not later than 6 sitting days after receiving it.
+- **(3)** Subject to subsection (4), an industry organisation that is required by subsection (2) to include statements in its annual report shall, as soon as the report has been completed, give a Minister a copy; and the Minister shall present it to the House of Representatives not later than 6 sitting days after receiving it.
 
 - **(4)** Where an enactment other than this Act—
 
   - **(a)** requires an industry organisation to give a Minister a copy of its annual report; and
 
-  - **(b)** requires the Minister to table it in the House of Representatives,—
+  - **(b)** requires the Minister to present it to the House of Representatives,—
 
   the organisation shall, to the extent that the enactment and subsection (3) impose different requirements, comply with that enactment and not that subsection.
 
@@ -31,3 +31,8 @@
   - **(a)** as soon as is reasonably practicable after the report has been completed; and
 
   - **(b)** whether or not they are members of the organisation.
+
+## History
+
+- Section 25(3): amended, on 10 July 2026, by section 133(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 25(4)﻿(b): amended, on 10 July 2026, by section 133(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

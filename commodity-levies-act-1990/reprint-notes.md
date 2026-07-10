@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): sections 129–133
+
 Data and Statistics Act 2022 (2022 No 39): section 107(1)
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
