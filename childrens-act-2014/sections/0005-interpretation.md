@@ -16,7 +16,7 @@
 
   - **(b)** Education and Training Act 2020:
 
-  - **(c)** Pae Ora (Healthy Futures) Act 2022:
+  - **(c)** Healthy Futures (Pae Ora) Act 2022:
 
   - **(d)** Oranga Tamariki Act 1989:
 
@@ -85,7 +85,7 @@
 - Section 5: replaced, on 21 December 2018, by section 8 of the Children's Amendment Act 2018 (2018 No 58).
 - Section 5(1) *Children and Young People’s Commission*: repealed, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) *children’s agencies* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
-- Section 5(1) *children’s agencies* paragraph (c): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5(1) *children’s agencies* paragraph (c): replaced, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5(1) *Children’s Commissioner*: inserted, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) *Children’s Commissioner*: repealed, on 1 July 2023, by section 41 of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 5(1) *UNCROC*: amended, on 1 August 2025, by section 25 of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).

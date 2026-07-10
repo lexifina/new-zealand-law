@@ -20,7 +20,7 @@
 
   - **(d)** services provided in respect of children that are for the time being prescribed under subsection (3)
 
-  **Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+  **Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
   **independent person**, in relation to a prescribed State service and its chief executive, the board of Health New Zealand, or a school board, means a person who is neither of the following:
 
@@ -79,6 +79,7 @@
 - Section 15(1) *child*: replaced, on 14 July 2017, by section 7 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
 - Section 15(1) *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) *Health New Zealand*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 15(1) *independent person*: amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) *Māori Health Authority*: repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) *prescribed State service* paragraph (aaa): inserted, on 1 July 2024, by section 57 of the Integrity Sport and Recreation Act 2023 (2023 No 48).
