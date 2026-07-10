@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): section 25
