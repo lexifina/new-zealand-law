@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): sections 13–15
+
 Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54):
 Part 2 subpart 4
 

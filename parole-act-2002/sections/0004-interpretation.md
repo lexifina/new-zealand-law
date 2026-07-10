@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **Authority** has the meaning given in section 2 of the Remuneration Authority Act 1977
+
   **biometric information** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
 
   **Board** means the New Zealand Parole Board established under section 108; and includes a panel of the Board, a panel convenor, and the chairperson acting within their respective jurisdictions
@@ -156,6 +158,7 @@
 
 ## History
 
+- Section 4(1) *Authority*: inserted, on 10 July 2026, by section 13 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 4(1) *biometric information*: inserted, on 22 August 2017, by section 50 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4(1) *bodily sample*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) *controlled drug*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).

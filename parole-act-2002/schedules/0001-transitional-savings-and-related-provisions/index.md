@@ -33,6 +33,13 @@
 - [Clause 9: Retrospective application of section 20(5)](0009-retrospective-application-of-section-20-5.md)
 - [Clause 10: Retrospective application of section 84(3) and (3A)](0010-retrospective-application-of-section-84-3-and-3a.md)
 
+### Part 5: Provisions relating to Regulatory Systems (Tribunals) Amendment Act 2026
+
+> Schedule 1 Part 5: inserted, on 10 July 2026, by section 15(a) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+- [Clause 11: Interpretation](0011-interpretation.md)
+- [Clause 12: Existing remuneration to continue until determination made](0012-existing-remuneration-to-continue-until-determination-made.md)
+
 ## History
 
 - Schedule 1: inserted, on 15 May 2017, by section 12 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).

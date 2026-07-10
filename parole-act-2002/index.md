@@ -370,7 +370,7 @@
 - [Section 119: Annual report](sections/0119-annual-report.md)
 - [Section 120: Term of appointment, and reappointment](sections/0120-term-of-appointment-and-reappointment.md)
 - [Section 121: Members ceasing to hold office](sections/0121-members-ceasing-to-hold-office.md)
-- [Section 122: Remuneration and expenses of members](sections/0122-remuneration-and-expenses-of-members.md)
+- [Section 122: Remuneration of members](sections/0122-remuneration-of-members.md)
 - [Section 123: Immunity of members](sections/0123-immunity-of-members.md)
 - [Section 124: Abolition of Parole Board and District Prisons Boards](sections/0124-abolition-of-parole-board-and-district-prisons-boards.md)
 
