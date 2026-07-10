@@ -22,6 +22,12 @@
 
 - **(5)** This section does not apply if the chief executive considers it necessary or desirable in the public interest that the power be exercised urgently.
 
+- **(5A)** This section does not apply if the test in section 443B is met.
+
 - **(6)** A failure to comply with this section does not affect the validity of specifications or requirements set out in the notice.
 
 - **(7)** This section does not apply to the chief executive's power to issue emergency notices under section 410.
+
+## History
+
+- Section 380(5A): inserted, on 10 July 2026, by section 268 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

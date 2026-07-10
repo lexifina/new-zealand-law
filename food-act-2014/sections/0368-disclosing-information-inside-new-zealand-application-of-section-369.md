@@ -24,6 +24,8 @@
 
   - **(b)** the Health Act 1956; or
 
+  - **(ba)** the Misuse of Drugs Act 1975; or
+
   - **(c)** the Testing Laboratory Registration Act 1972; or
 
   - **(d)** the Medicines Act 1981; or
@@ -101,6 +103,7 @@
 ## History
 
 - Section 368(2)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 368(3)﻿(ba): inserted, on 10 July 2026, by section 266 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 368(3)﻿(g): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)﻿(i): replaced, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 368(3)﻿(l): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

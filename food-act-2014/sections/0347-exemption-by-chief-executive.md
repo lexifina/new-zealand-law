@@ -16,6 +16,8 @@
 
   - **(c)** take into account the requirements of the overseas market or overseas markets to which the food is to be exported.
 
+- **(2A)** Subsection (2) does not apply if the test in section 443B is met.
+
 - **(3)** An exemption under subsection (1)—
 
   - **(a)** must be specific to a particular market or markets and to a particular food; and
@@ -26,4 +28,5 @@
 
 ## History
 
+- Section 347(2A): inserted, on 10 July 2026, by section 265 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 347(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

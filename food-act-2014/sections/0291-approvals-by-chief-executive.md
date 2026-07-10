@@ -44,6 +44,8 @@
 
   - **(b)** must take into account the criteria prescribed in regulations made under section 386, if there are any such regulations.
 
+- **(4A)** Subsections (4) and (5) do not apply if the test in section 443B is met.
+
 - **(5)** Before approving a person or class of persons, the chief executive—
 
   - **(a)** must be satisfied that the person or class of persons has the competencies, training, qualifications, and experience that are suitable for a purpose for which a requirement of this Act may require the person or class of person to be used; and
@@ -69,3 +71,7 @@
 - **(12)** The chief executive may suspend or withdraw an approval by issuing a notice under section 405.
 
 - **(13)** For the purposes of subsection (12), Parts 3 and 4 of Schedule 4 apply to the suspension or withdrawal of approval to the extent that they are relevant and with all necessary modifications.
+
+## History
+
+- Section 291(4A): inserted, on 10 July 2026, by section 264 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

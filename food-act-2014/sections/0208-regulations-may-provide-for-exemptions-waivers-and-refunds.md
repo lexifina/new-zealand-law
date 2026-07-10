@@ -8,9 +8,15 @@
 
   - **(c)** authorise a territorial authority to grant an exemption, waiver, or refund in any particular case or class of case.
 
-- **(2)** Regulations made under this section must—
+- **(2)** Regulations made under subsection (1)﻿(a) must—
 
   - **(a)** expire within a specified period not exceeding 5 years; and
+
+  - **(b)** set out the circumstances in which the exemption, waiver, or refund may be granted.
+
+- **(2A)** Regulations made under subsection (1)﻿(b) or (c) must—
+
+  - **(a)** provide that any exemption, waiver, or refund granted by the chief executive or the territorial authority expires within a specified period not exceeding 5 years; and
 
   - **(b)** set out the circumstances in which the exemption, waiver, or refund may be granted.
 
@@ -26,5 +32,7 @@
 
 ## History
 
+- Section 208(2): amended, on 10 July 2026, by section 262(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 208(2A): inserted, on 10 July 2026, by section 262(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 208(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 208(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

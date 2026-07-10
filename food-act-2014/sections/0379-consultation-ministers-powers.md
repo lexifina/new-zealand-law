@@ -58,6 +58,8 @@
 
   - **(28)** the Minister's power under section 404(1) (Minister may issue domestic food standards) to issue domestic food standards:
 
+  - **(28A)** the Minister’s power under section 421(6) (pre-commencement standards) to amend specified food standards:
+
   - **(29)** the Minister's responsibility under section 441 (consultation about proposed regulations) to consult before recommending the making of regulations under subpart 7 of Part 5.
 
 - **(2)** The chief executive must consult about a proposal to exercise the power.
@@ -82,8 +84,24 @@
 
 - **(6)** This section does not apply if the Minister considers it necessary or desirable in the public interest that the power be exercised urgently.
 
+- **(6A)** This section does not apply in respect of section 404(1) or 421(6) if—
+
+  - **(a)** the test in section 443B is met; or
+
+  - **(b)** in respect of an amendment, the amendment corrects an error or omission in that standard.
+
 - **(7)** Any regulations made on the recommendation of the Minister under the circumstances described in subsection (6) expire on the day that is 12 months after the date on which those regulations come into force.
 
 - **(8)** A failure to comply with this section does not affect the validity of the document resulting from the Minister's exercise of the power.
 
-- **(9)** This section does not apply to the Minister's power to issue an emergency notice under section 410.
+- **(9)** This section does not apply to—
+
+  - **(a)** the Minister’s power to issue a temporary food standard under section 404A; or
+
+  - **(b)** the Minister’s power to issue an emergency notice under section 410.
+
+## History
+
+- Section 379(1)﻿(28A): inserted, on 10 July 2026, by section 267(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 379(6A): inserted, on 10 July 2026, by section 267(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 379(9): replaced, on 10 July 2026, by section 267(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

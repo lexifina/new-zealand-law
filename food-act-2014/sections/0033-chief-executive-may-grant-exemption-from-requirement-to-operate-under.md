@@ -26,6 +26,8 @@
 
   - **(f)** any other matters that the chief executive considers relevant.
 
+- **(3A)** Subsections (2) and (3) do not apply if the test in section 443B is met.
+
 - **(4)** An exemption—
 
   - **(a)** must be granted by notice under section 405; and
@@ -50,4 +52,5 @@
 
 ## History
 
+- Section 33(3A): inserted, on 10 July 2026, by section 260 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 33(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -412,7 +412,7 @@
 
   **verification agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
-  **verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+  **verifier** means a recognised person or recognised class whose specified functions and activities include carrying out verification functions and activities
 
   **written** or **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax, email, or other electronic means.
 
@@ -426,4 +426,5 @@
 
 - Section 8(1) *authorised place* paragraph (b)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 8(1) *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(1) *verifier*: amended, on 10 July 2026, by section 259 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 8(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

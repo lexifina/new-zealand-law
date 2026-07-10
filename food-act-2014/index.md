@@ -737,6 +737,8 @@
 
 #### Subpart 5: Food standards
 
+> Heading: replaced, on 10 July 2026, by section 269 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
 
 *Adopted joint food standards*
 
@@ -748,10 +750,12 @@
 - [Section 401: Minister must not delegate power to adopt joint food standards](sections/0401-minister-must-not-delegate-power-to-adopt-joint-food-standards.md)
 - [Section 402: Proof of adopted joint food standards](sections/0402-proof-of-adopted-joint-food-standards.md) *(repealed)*
 
-*Domestic food standards*
+*Domestic and temporary food standards*
 
-- [Section 403: Purpose of section 404](sections/0403-purpose-of-section-404.md)
+- [Section 403: Purpose of sections 404 and 404A](sections/0403-purpose-of-sections-404-and-404a.md)
 - [Section 404: Minister may issue domestic food standards](sections/0404-minister-may-issue-domestic-food-standards.md)
+- [Section 404A: Minister may issue temporary food standards](sections/0404a-minister-may-issue-temporary-food-standards.md)
+- [Section 404B: Minister must not delegate power to issue domestic or temporary food standards](sections/0404b-minister-must-not-delegate-power-to-issue-domestic-or-temporary-food-s.md)
 
 #### Subpart 6: Notices
 
@@ -839,6 +843,7 @@
 *Consolidation of secondary legislation or published instruments*
 
 - [Section 443A: Certain secondary legislation or published instruments may be consolidated](sections/0443a-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+- [Section 443B: Making instruments that make minor amendments or correct minor or technical errors](sections/0443b-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 
 *Incorporation by reference*
 
