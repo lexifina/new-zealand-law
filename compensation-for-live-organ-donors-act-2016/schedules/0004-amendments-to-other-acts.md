@@ -2,7 +2,7 @@
 
 *Made under s 30*
 
-### Accident Compensation Act 2001 (2001 No 49)
+### Accident Compensation Act 2001 (2001 No 49)
 
 In section 6(1), definition of **earner**, paragraph (b), replace clause 43 or clause 44 with clause 43, 44, or 44A.
 
@@ -92,7 +92,7 @@ In Schedule 1, after clause 49(5), insert:
 
 - **(6)** In clause 51(2), **earnings** includes payments of earnings compensation under the Compensation for Live Organ Donors Act 2016.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 After section CF 1(1)﻿(f), insert:
 
@@ -106,7 +106,7 @@ After section RD 5(1)﻿(b)﻿(iii), insert:
 
 - **(iiib)** a payment of earnings compensation under the Compensation for Live Organ Donors Act 2016; and
 
-### KiwiSaver Act 2006 (2006 No 40)
+### KiwiSaver Act 2006 (2006 No 40)
 
 After section 14(1)﻿(a)﻿(i), insert:
 

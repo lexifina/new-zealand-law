@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): section 300(1)
 

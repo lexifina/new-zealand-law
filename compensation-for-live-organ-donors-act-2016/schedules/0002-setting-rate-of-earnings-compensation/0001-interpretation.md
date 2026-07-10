@@ -26,7 +26,7 @@
 
   **income from employment** has the meaning given by paragraph (a) of the definition of income from employment in section YA 1 of the Income Tax Act 2007
 
-  **most recently completed tax year**, in relation to a self-employed person or a shareholder-employee, means the most recent year ending with the balance date (whether 31 March or another date) of the self-employed person or shareholder-employee before the payment period
+  **most recently completed tax year**, in relation to a self-employed person or a shareholder-employee, means the most recent year ending with the balance date (whether 31 March or another date) of the self-employed person or shareholder-employee before the payment period
 
   **parental leave** has the meaning given by section 2(1) of the Parental Leave and Employment Protection Act 1987 (including the meaning given by paragraph (b) of that definition)
 

@@ -8,4 +8,4 @@
 
 - **(2)** The amount of income assistance paid or to be paid under the welfare programme must be deducted from the amount of earnings compensation (net of tax) otherwise payable under this Act.
 
-- **(3)** In this clause, **welfare programme** means the welfare programme published in the *Gazette* on 3 February 2005, at pp 774 to 776.
+- **(3)** In this clause, **welfare programme** means the welfare programme published in the *Gazette* on 3 February 2005, at pp 774 to 776.
