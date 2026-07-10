@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 292
+
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): section 27(2)
 
 Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25):

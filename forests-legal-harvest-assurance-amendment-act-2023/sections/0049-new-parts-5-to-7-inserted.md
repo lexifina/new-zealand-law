@@ -663,6 +663,8 @@ As long as a person’s registration for legal harvest is suspended, the person 
 
 - **(4)** The Secretary must not approve the template unless satisfied that the template complies with any requirements set in regulations.
 
+- **(4A)** Subsections (3) and (4) do not apply if the test in section 72AB is met.
+
 - **(5)** As soon as practicable after the Secretary approves a template, the Secretary must—
 
   - **(a)** publish the approval notice, or notify its making, in the *Gazette*; and
@@ -912,6 +914,8 @@ The Crown is not liable, and neither the Secretary nor any employee of the Minis
 - **(4)** The Secretary may, in the notice, specify requirements that the Secretary is satisfied are necessary or desirable for the purpose of maintaining consistency with any standards, requirements, or recommended practices that apply or are accepted internationally.
 
 - **(5)** Before imposing an export requirement under subsection (1), other than subsection (1)﻿(b), the Secretary must consult persons or organisations that the Secretary considers are reasonably likely to have an interest in the proposed change.
+
+- **(5A)** Subsections (2) and (5) do not apply if the test in section 72AB is met.
 
 - **(6)** A notice made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -1805,6 +1809,26 @@ The Secretary must—
 
 - **(2)** The breach of a term or condition of an exemption is a breach of the provision to which the exemption relates (unless the terms or conditions of the exemption otherwise provide).
 
+## 154A: Regulations may require public listing
+
+- **(1)** Regulations may require any person, premises, or thing to be listed for the following purposes:
+
+  - **(a)** enabling members of the public to know—
+
+    - **(i)** who is authorised to carry out particular activities under this Act and under secondary legislation; and
+
+    - **(ii)** what things are authorised to be used in the carrying out of activities under this Act and under secondary legislation; and
+
+    - **(iii)** what premises are authorised as places for carrying out those activities:
+
+  - **(b)** facilitating the compliance, audit, and other supporting administrative functions of the Ministry under this Act:
+
+  - **(c)** facilitating the ability of the Secretary to advise persons required to be listed of related requirements that apply to them:
+
+  - **(d)** facilitating the object of this Act.
+
+- **(2)** Regulations may prescribe, in respect of persons, premises, and things required by regulations to be listed, procedures and requirements relating to the listing.
+
 ## 155: Regulations may set fees and charges
 
 - **(1)** Regulations may do any of the following:
@@ -1901,7 +1925,7 @@ The Secretary must—
 
 - **(3)** The Secretary must not make rules under this section unless satisfied that consultation has been carried out with affected persons or representatives of persons substantially affected, including representatives of tangata whenua and forestry industry bodies.
 
-- **(4)** Consultation is not required for matters involving minor corrections or updating, or otherwise of a minor or technical nature.
+- **(4)** Subsection (3) does not apply if the test in section 72AB is met.
 
 - **(5)** A failure to consult does not affect the validity of the rules.
 
@@ -2393,6 +2417,10 @@ A reminder notice must be in the form specified in regulations and must include 
 
 ## History
 
+- Section 49: amended, on 10 July 2026, by section 292(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 49: amended, on 10 July 2026, by section 292(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 49: amended, on 10 July 2026, by section 292(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 49: amended, on 10 July 2026, by section 292(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 49: amended, on 30 June 2024, by section 15(1) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 49: amended, on 30 June 2024, by section 15(2) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 49: amended, on 30 June 2024, by section 15(3) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
