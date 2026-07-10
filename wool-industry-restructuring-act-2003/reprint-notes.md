@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 392
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
