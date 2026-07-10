@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if the HCS employer does not itself have separate legal personality, means the person or persons who have the legal authority to make decisions on behalf of that employer
 
-**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
 **home and community-based support services**—
 
@@ -98,6 +98,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *DHB*: repealed, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 *Health New Zealand*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 4 *home and community-based support services* paragraph (a)﻿(i): amended, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4 *home and community-based support services* paragraph (a)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 *home and community-based support services* paragraph (b)﻿(ii): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
