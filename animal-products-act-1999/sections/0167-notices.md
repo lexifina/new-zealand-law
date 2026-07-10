@@ -20,6 +20,8 @@
 
 - **(4)** If a provision of this Act requires the Minister to be satisfied of any matter before recommending the making of regulations, the Director-General may not issue a notice under subsection (2) to supplement those regulations unless the Director-General is satisfied of that matter.
 
+- **(4A)** Subsections (3) and (4) do not apply if the test in section 167C is met.
+
 - **(5)** A notice may—
 
   - **(a)** apply generally, or in relation to any specified, or specified class of, animal materials, animal products, persons, businesses, activities, or other matters or things:
@@ -41,5 +43,6 @@
 ## History
 
 - Section 167: replaced, on 2 March 2018, by section 164 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 167(4A): inserted, on 10 July 2026, by section 46 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 167(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(6A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

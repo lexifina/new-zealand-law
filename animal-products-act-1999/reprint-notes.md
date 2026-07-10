@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41):
+Part 2
+
 Organic Products and Production Act 2023 (2023 No 14): section 160
 
 Statutes Amendment Act 2022 (2022 No 75):
@@ -77,5 +80,3 @@ Animal Welfare Act 1999 (1999 No 142): section 194
 
 Animal Products Act 1999 (1999 No 93):
 Schedule 1 clause 1(5)
-
-Interpretation Act 1999 (1999 No 85): section 38

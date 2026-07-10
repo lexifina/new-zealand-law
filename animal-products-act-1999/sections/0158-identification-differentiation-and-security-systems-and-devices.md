@@ -18,6 +18,8 @@
 
   - **(c)** minimise the risk of misuse of approved systems and devices.
 
+- **(2A)** Subsection (2) does not apply if the test in section 167C is met.
+
 - **(3)** The Director-General may also, by notice under section 167(1), do all or any of the following:
 
   - **(a)** set out persons or classes of persons who may operate or use approved systems or devices:
@@ -41,3 +43,4 @@
 ## History
 
 - Section 158: replaced, on 2 March 2018, by section 157 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 158(2A): inserted, on 10 July 2026, by section 43 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

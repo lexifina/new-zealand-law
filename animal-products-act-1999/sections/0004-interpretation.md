@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **adopted joint food standard** has the meaning given to it by section 397 of the Food Act 2014
+
   **animal** means any member of the animal kingdom, and includes—
 
   - **(a)** any mammal, bird, finfish, shellfish, reptile, amphibian, insect, or invertebrate:
@@ -54,7 +56,7 @@
 
   - **(c)** processing of dairy material, including heat treatment, cooling, separation, concentration, filtering, blending, and extraction of milk components:
 
-  - **(d)** the addition of other material (including food, ingredients, additives, or processing aids as defined in the Food Standards Code) or other dairy material to dairy material:
+  - **(d)** the addition of other material (including food, ingredients, additives, or processing aids as defined in the adopted joint food standards, domestic food standards, or temporary food standards) or other dairy material to dairy material:
 
   - **(e)** the manufacture of products, including milk, butter, cream, milk-fat products, cheese, processed cheese, whey cheese, dried milks, milk-based infant formula, evaporated milks, condensed milks, whey, whey powder, whey products, casein, milk protein products, ice cream, low dairy fat ice cream-like products, yoghurt, other fermented milks, dairy desserts, lactose, and colostrum products:
 
@@ -66,7 +68,7 @@
 
     - **(ii)** its export:
 
-  - **(h)** further processing of dairy material that was previously dairy product with or without the addition of other material (including food, ingredients, additives, or processing aids as defined in the Food Standards Code), including reprocessing, repacking, reconstitution with water, and recombination of dairy products with or without water to make any dairy products
+  - **(h)** further processing of dairy material that was previously dairy product with or without the addition of other material (including food, ingredients, additives, or processing aids as defined in the adopted joint food standards, domestic food standards, or temporary food standards), including reprocessing, repacking, reconstitution with water, and recombination of dairy products with or without water to make any dairy products
 
   **dairy processor** means a person who, for reward (otherwise than as an employee) or for purposes of trade, carries out dairy processing; and—
 
@@ -108,6 +110,8 @@
 
   **Director-General** means the chief executive of the Ministry
 
+  **domestic food standard** has the meaning given to it by section 404 of the Food Act 2014
+
   **dual operator butcher**, or **dual operator**, means a retail butcher who—
 
   - **(a)** is listed under section 76 as a homekill or recreational catch service provider; and
@@ -143,8 +147,6 @@
   **Food Act regime** means the regime under the Food Act 2014
 
   **food control plan** has the meaning given to it in the Food Act 2014
-
-  **Food Standards Code** has the same meaning as adopted joint food standard under the Food Act 2014
 
   **game estate** has the meaning given it by section 65B
 
@@ -218,25 +220,13 @@
 
   - **(ca)** is a dairy processor; or
 
-  - **(d)** in the case of—
+  - **(d)** carries out processes specified in regulations in respect of—
 
     - **(i)** finfish or shellfish, or animal material derived from finfish or shellfish; or
 
-    - **(ii)** a mammal or bird, or animal material derived from a mammal or bird, if in the opinion of the Minister it is appropriate that the primary processing of that mammal or bird or animal material should extend beyond the matters referred to in paragraphs (a) and (b); or
+    - **(ii)** a mammal or bird, or animal material derived from a mammal or bird; or
 
-    - **(iii)** any other animal, or animal material derived from any other animal,—
-
-    processes those animals or that animal material to the extent specified by the Minister by notice (*see* subsection (4)) after consultation in accordance with section 163 and after having regard to the following matters:
-
-    - **(iv)** industry practice in relation to the animal material concerned:
-
-    - **(v)** the degree of processing and number of processing operations required in relation to the animal material:
-
-    - **(vi)** the risk factors involved in processing the animal material:
-
-    - **(vii)** whether or not the processing of the animal material is or may be appropriately addressed by any legislative regime other than this Act:
-
-    - **(viii)** such other matters as the Minister considers relevant in the particular circumstances;—
+    - **(iii)** any other animal, or animal material derived from any other animal—
 
   but does not include hunters within the meaning of paragraph (b) of the definition of primary producer
 
@@ -328,6 +318,8 @@
 
   **supplementary notice** means a notice issued under section 167(2)
 
+  **temporary food standard** means a temporary food standard issued under section 404A of the Food Act 2014
+
   **topically** means applying a substance externally to a part of the body of a human or animal
 
   **trade** means sell for human or animal consumption or use; and includes—
@@ -360,7 +352,7 @@
 
   - **(c)** whether a regulated person has complied with a requirement imposed by or under this Act
 
-  **verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+  **verifier** means a recognised person or recognised class whose specified functions and activities include carrying out verification functions and activities
 
   **verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
@@ -374,9 +366,23 @@
 
 - **(2)** For the purposes of this Act,—
 
-  - **(a)** references to the requirements of Parts 2 to 4 include references to the requirements of any regulations, standards, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and similarly, references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, notices, or directions made for the purposes of that Part or provision:
+  - **(a)** references to the requirements of Parts 2 to 4 include references to the requirements of any regulations, standards, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and
 
-  - **(b)** references to any regulations under, or made under, a particular Part include references to regulations made under any other section of this Act or section 25 of the Animal Products (Ancillary and Transitional Provisions) Act 1999, for the purposes of that Part.
+  - **(b)** references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, notices, or directions made for the purposes of that Part or provision.
+
+- **(2A)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations specifying the processes in respect of the processing of animals or animal material that qualify a person as a primary processor.
+
+- **(2B)** Before making a recommendation under subsection (2A), the Minister must consult in accordance with section 163 and have regard to the following matters:
+
+  - **(a)** industry practice in relation to the animal material concerned:
+
+  - **(b)** the degree of processing and number of processing operations required in relation to the animal material:
+
+  - **(c)** the risk factors involved in processing the animal material:
+
+  - **(d)** whether or not the processing of the animal material is or may be appropriately addressed by any legislative regime other than this Act:
+
+  - **(e)** such other matters that the Minister considers relevant in the particular circumstances.
 
 - **(3)** The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
@@ -384,7 +390,7 @@
 
   - **(a)** a declaration under paragraph (b) of the definition of animal in subsection (1):
 
-  - **(b)** a notice under paragraph (d) of the definition of primary processor in subsection (1).
+  - **(b)** regulations made under subsection (2A).
 
 - **(5)** Unless the context otherwise requires, parts of speech and grammatical forms of terms defined in this section have corresponding meanings in this Act.
 
@@ -393,22 +399,26 @@
 - Section 4(1) *accredited person*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *accredited risk management programme verifier*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *accredited verifier*: repealed, on 26 September 2002, by section 5(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *adopted joint food standard*: inserted, on 10 July 2026, by section 29(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *animal* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) *animal product standard*: replaced, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *automated electronic system*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *client hunter*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *dairy material*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *dairy processing*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *dairy processing* paragraph (d): amended, on 10 July 2026, by section 29(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(1) *dairy processing* paragraph (h): amended, on 10 July 2026, by section 29(3) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *dairy processor*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *dairy processor* paragraph (b): replaced, on 2 March 2018, by section 58(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *dairy product*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *domestic food standard*: inserted, on 10 July 2026, by section 29(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *export requirements*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *farm dairy*: inserted, on 1 June 2005, by section 5(3) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *farm dairy operator*: inserted, on 1 June 2005, by section 5(3) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *Food Act regime*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *food control plan*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *food safety programme*: repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
-- Section 4(1) *Food Standards Code*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *Food Standards Code*: repealed, on 10 July 2026, by section 29(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *game estate*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *infringement fee*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *infringement offence*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -421,9 +431,7 @@
 - Section 4(1) *permissible functions and activities* paragraph (b): repealed, on 2 March 2018, by section 58(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *primary processor* paragraph (b): substituted, on 26 September 2002, by section 5(3) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *primary processor* paragraph (ca): inserted, on 1 June 2005, by section 5(6) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) *primary processor* paragraph (d): substituted, on 26 September 2002, by section 5(4) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 4(1) *primary processor* paragraph (d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 4(1) *primary processor* paragraph (d): amended, on 2 March 2018, by section 58(7) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *primary processor* paragraph (d): replaced, on 10 July 2026, by section 29(4) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised class*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -440,9 +448,12 @@
 - Section 4(1) *risk factors*: amended, on 26 September 2002, by section 5(8) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *supplementary notice*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *temporary food standard*: inserted, on 10 July 2026, by section 29(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *verification*: replaced, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *verifier*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1): *verifier*: amended, on 10 July 2026, by section 29(5) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) *verifying agency*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(2)﻿(a): amended, on 2 March 2018, by section 58(8) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(2)﻿(b): amended, on 2 March 2018, by section 58(9) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(2): replaced, on 10 July 2026, by section 29(6) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(2A): inserted, on 10 July 2026, by section 29(6) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(2B): inserted, on 10 July 2026, by section 29(6) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(4): replaced, on 10 July 2026, by section 29(7) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

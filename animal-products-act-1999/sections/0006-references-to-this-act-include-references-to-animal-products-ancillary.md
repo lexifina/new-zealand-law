@@ -1,11 +1,7 @@
 # Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc
 
-Except where the context otherwise requires,—
-
-- **(a)** references to **this Act** include references to the Animal Products (Ancillary and Transitional Provisions) Act 1999, and to regulations or specifications or other requirements made or imposed under either Act:
-
-- **(b)** references in other Acts to this Act also include references to the Animal Products (Ancillary and Transitional Provisions) Act 1999 and to regulations or specifications or other requirements made or imposed under that Act or this Act.
+*[repealed]*
 
 ## History
 
-- Section 6: substituted, on 1 June 2005, by section 6 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 6: repealed, on 10 July 2026, by section 30 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).

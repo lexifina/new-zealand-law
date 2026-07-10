@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 129(1): amended, on 26 September 2002, by section 42 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 129(1): amended, on 26 September 2002, by section 42 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 129(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -36,6 +36,10 @@
 
   - **(ad)** prescribing, in relation to minor amendments to registered risk management programmes (*see* section 26),—
 
+    - **(iaaa)** the minor amendments that must be notified to the Director-General:
+
+    - **(iaab)** when minor amendments must be notified to the Director-General:
+
     - **(i)** the intervals at which notification must be given to the Director-General:
 
     - **(ii)** information and other material that must accompany a notification:
@@ -51,6 +55,24 @@
     - **(iii)** any other requirements relating to elections to operate under a risk management programme under section 34:
 
     - **(iv)** matters relating to the registration of food control plans as risk management programmes:
+
+  - **(af)** requiring any person, premises, or thing to be listed for the following purposes:
+
+    - **(i)** enabling members of the public to know—
+
+      - **(A)** who is authorised to carry out particular activities under the Act, regulations, notices issued under section 167(1) of the Act, and supplementary notices; and
+
+      - **(B)** what things are authorised to be used in the carrying out of activities under the Act, regulations, notices issued under section 167(1) of the Act, and supplementary notices; and
+
+      - **(C)** what premises are authorised as places for carrying out those activities:
+
+    - **(ii)** facilitating the compliance, audit, and other supporting administrative functions of the Ministry under the Act:
+
+    - **(iii)** facilitating the ability of the Director-General to advise persons required to be listed of related requirements that apply to them:
+
+    - **(iv)** facilitating the object of this Act:
+
+  - **(ag)** prescribing, in respect of persons, premises, and things required by regulations to be listed, procedures and requirements relating to the listing:
 
   - **(b)**
 
@@ -128,7 +150,11 @@
 - Section 166(1)﻿(ab): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(ac): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(ad): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(ad)﻿(iaaa): inserted, on 10 July 2026, by section 45(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 166(1)﻿(ad)﻿(iaab): inserted, on 10 July 2026, by section 45(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 166(1)﻿(ae): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(af): inserted, on 10 July 2026, by section 45(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 166(1)﻿(ag): inserted, on 10 July 2026, by section 45(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 166(1)﻿(b): repealed, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(c): repealed, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(d): replaced, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

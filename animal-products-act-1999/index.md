@@ -12,7 +12,7 @@
 - [Section 3: General scheme of Act](sections/0003-general-scheme-of-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Product processed fit for intended purpose](sections/0005-product-processed-fit-for-intended-purpose.md)
-- [Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc](sections/0006-references-to-this-act-include-references-to-animal-products-ancillary.md)
+- [Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc](sections/0006-references-to-this-act-include-references-to-animal-products-ancillary.md) *(repealed)*
 - [Section 6A: Border information supplied using JBMS must be supplied in approved form and manner](sections/0006a-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 - [Section 6B: Duty to use JBMS to supply border information](sections/0006b-duty-to-use-jbms-to-supply-border-information.md)
 - [Section 6C: Transitional, savings, and related provisions relating to amending Acts](sections/0006c-transitional-savings-and-related-provisions-relating-to-amending-acts.md)
@@ -206,6 +206,7 @@
 - [Section 84: Privileged statements by Director-General](sections/0084-privileged-statements-by-director-general.md)
 - [Section 85: Recall of animal material and animal product](sections/0085-recall-of-animal-material-and-animal-product.md)
 - [Section 86: Delegation by Director-General](sections/0086-delegation-by-director-general.md)
+- [Section 86AAA: Approvals by Director-General](sections/0086aaa-approvals-by-director-general.md)
 
 *Powers of animal product officers*
 
@@ -404,6 +405,8 @@
 
 > Heading: inserted, on 2 March 2018, by section 162 of the Food Safety Law Reform Act 2018 (2018 No 3).
 
+> Heading: repealed, on 10 July 2026, by section 49 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
 
 *Identification, differentiation, and security systems and devices*
 
@@ -440,14 +443,16 @@
 - [Section 166A: Scope of regulations](sections/0166a-scope-of-regulations.md)
 - [Section 167: Notices](sections/0167-notices.md)
 - [Section 167A: Notification of notices under section 167](sections/0167a-notification-of-notices-under-section-167.md)
+- [Section 167AA: Regulations about approved documents, materials, or facilities, or persons or classes of person](sections/0167aa-regulations-about-approved-documents-materials-or-facilities-or-person.md)
 - [Section 167B: Certain secondary legislation or published instruments may be consolidated](sections/0167b-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+- [Section 167C: Making instruments that make minor amendments or correct minor or technical errors](sections/0167c-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 - [Section 168: Incorporation of material by reference into regulations, notices, and orders](sections/0168-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 - [Section 168A: Availability and proof of material incorporated by reference](sections/0168a-availability-and-proof-of-material-incorporated-by-reference.md)
 - [Section 168B: Application of Legislation Act 2019 to material incorporated by reference](sections/0168b-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
 
 *Repeals, amendments, and transitional provisions*
 
-- [Section 169: Repeals, amendments, and transitional provisions appear in Animal Products (Ancillary and Transitional Provisions) Act 1999](sections/0169-repeals-amendments-and-transitional-provisions-appear-in-animal-produc.md)
+- [Section 169: Repeals, amendments, and transitional provisions appear in Animal Products (Ancillary and Transitional Provisions) Act 1999](sections/0169-repeals-amendments-and-transitional-provisions-appear-in-animal-produc.md) *(repealed)*
 
 ### Schedules
 

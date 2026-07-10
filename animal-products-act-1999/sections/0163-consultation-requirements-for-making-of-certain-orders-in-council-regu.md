@@ -34,7 +34,11 @@
 
   - **(j)** section 125E (Regulations about infringement offences):
 
-  - **(k)** section 166 (Regulations).
+  - **(k)** section 166 (Regulations):
+
+  - **(l)** section 167AA (regulations about approved documents, materials, or facilities, or persons or classes of persons).
+
+- **(2A)** Subsection (1A) does not apply if the test in section 167C is met.
 
 - **(3)** The Director-General must—
 
@@ -60,6 +64,8 @@
 - Section 163(1): amended, on 2 March 2018, by section 160(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(1A): inserted, on 2 March 2018, by section 160(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(2): replaced, on 2 March 2018, by section 160(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(2)﻿(l): inserted, on 10 July 2026, by section 44(1) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 163(2A): inserted, on 10 July 2026, by section 44(2) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 163(3)﻿(a): amended, on 2 March 2018, by section 160(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(3)﻿(b): amended, on 2 March 2018, by section 160(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(4)﻿(a): amended, on 2 March 2018, by section 160(6) of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -50,7 +50,10 @@
 
   - **(c)** the desirability of maintaining consistency between New Zealand animal product standards and any relevant standards, requirements, or recommended practices that apply or are accepted internationally.
 
+- **(5)** Subsection (4) does not apply if the test in section 167C is met.
+
 ## History
 
 - Section 81A: inserted, on 26 September 2002, by section 36 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 81A(1): amended, on 2 March 2018, by section 125 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 81A(5): inserted, on 10 July 2026, by section 39 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
