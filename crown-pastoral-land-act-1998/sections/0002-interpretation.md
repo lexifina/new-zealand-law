@@ -148,7 +148,7 @@ and **natural resource** has a corresponding meaning
 
 **protective mechanism** means—
 
-- **(a)** easement under section 12 of the Reserves Act 1977, section 7(2) of the Conservation Act 1987, or sections 26 to 29 of the Walking Access Act 2008; or
+- **(a)** easement under section 12 of the Reserves Act 1977, section 7(2) of the Conservation Act 1987, or sections 26 to 29 of the Outdoor Access Act 2008; or
 
 - **(b)** covenant under section 22 of the Queen Elizabeth the Second National Trust Act 1977, section 77 of the Reserves Act 1977, section 27 of the Conservation Act 1987, or section 39 of the Heritage New Zealand Pouhere Taonga Act 2014; or
 
@@ -252,6 +252,7 @@ and **natural resource** has a corresponding meaning
 - Section 2 *pastoral lease*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *permitted pastoral activity*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 *prohibited pastoral activity*: inserted, on 17 November 2022, by section 6(1) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 2 *protective mechanism* paragraph (a): amended, on 10 July 2026, by section 352 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2 *protective mechanism* paragraph (a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2 *protective mechanism* paragraph (b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2 *rent review date*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
