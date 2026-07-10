@@ -12,7 +12,7 @@
 
   - **(b)** includes services intended to prevent, or lessen the prevalence or severity of, illness or injury; and
 
-  - **(c)** includes any services within the meaning of the Pae Ora (Healthy Futures) Act 2022; and
+  - **(c)** includes any services within the meaning of the Healthy Futures (Pae Ora) Act 2022; and
 
   - **(d)** includes services intended to enable the detection, the diagnosis, the determination of the nature or extent or prognosis, or the monitoring, of any illness, injury, or other condition, the treatment of which (or the treatment of the effects of which) is or would be providing health or disability services of any kind, for example—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 5(1)﻿(c): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5(1)﻿(c): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Coroners Amendment Act 2023 (2023 No 8): section 36
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
