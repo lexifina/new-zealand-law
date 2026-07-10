@@ -90,7 +90,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** Residential Support Services
 
-**Health New Zealand** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
 **health practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
@@ -255,6 +255,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(c) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *Health New Zealand*: inserted, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 *Health New Zealand*: amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 *health practitioner*: inserted, on 7 August 2020, by section 7(3) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *level 2 qualification* paragraph (b): amended, on 1 January 2026, by section 51 of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 5 *level 2 qualification* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
