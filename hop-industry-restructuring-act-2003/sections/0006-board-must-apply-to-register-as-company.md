@@ -12,6 +12,6 @@
 
   - **(b)** 2 Board members may sign the application and any other documents required to accompany it:
 
-  - **(c)** the requirements of section 12(1)(d)(i) of the Companies Act 1993 regarding the signature of every person named as a shareholder do not apply if the Board has made all reasonable efforts to obtain the signatures of all producers.
+  - **(c)** the requirements of section 12(1)﻿(d)﻿(i) of the Companies Act 1993 regarding the signature of every person named as a shareholder do not apply if the Board has made all reasonable efforts to obtain the signatures of all producers.
 
-- **(3)** A person who is named as a shareholder in the document required by section 12(1)(d)(i) of the Companies Act 1993 must be a producer.
+- **(3)** A person who is named as a shareholder in the document required by section 12(1)﻿(d)﻿(i) of the Companies Act 1993 must be a producer.

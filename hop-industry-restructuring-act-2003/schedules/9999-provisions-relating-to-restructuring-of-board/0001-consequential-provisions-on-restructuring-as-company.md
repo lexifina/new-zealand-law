@@ -14,4 +14,4 @@
 
   - **(f)** all contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether or not in writing) entered into by, made by, given to or by, or addressed to the Board (whether alone or with any other person) existing immediately before the restructuring day are, to the extent that they were previously binding on and enforceable by, against, or in favour of the Board, binding on and enforceable by, against, or in favour of the company.
 
-- **(2)** Subclause (1)(f) applies as if the company, instead of the Board, had been the person by whom the contract, agreement, conveyance, deed, lease, instrument, or undertaking was entered into, made, given, or addressed (as the case may be).
+- **(2)** Subclause (1)﻿(f) applies as if the company, instead of the Board, had been the person by whom the contract, agreement, conveyance, deed, lease, instrument, or undertaking was entered into, made, given, or addressed (as the case may be).
