@@ -62,7 +62,7 @@
 
   - **(c)** any complainant; and
 
-  - **(d)** the chief investigator of the Complaints, Investigation, and Prosecution Unit.
+  - **(d)** the chief investigator.
 
 - **(7)** If a Licensing Authority makes an order under subsection (1)﻿(c)﻿(viii), it must as soon as practicable also give notice in writing of the order to the officer to whom it relates.
 
@@ -74,4 +74,5 @@
 - Section 78(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(5): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(6): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 78(6)﻿(d): amended, on 10 July 2026, by section 32 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 78(7): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

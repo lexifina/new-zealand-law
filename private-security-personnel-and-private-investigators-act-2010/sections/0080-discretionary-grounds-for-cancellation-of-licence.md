@@ -12,7 +12,7 @@
 
   - **(d)** a person specified in subsection (2), having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
 
-  - **(e)** a person specified in subsection (2) has been guilty of misconduct or gross negligence in the course of the business to which the licence relates:
+  - **(e)** a person specified in subsection (2) has been guilty of misconduct or gross negligence (whether or not in the course of the business to which the licence relates):
 
   - **(f)** a person specified in subsection (2) has—
 
@@ -38,3 +38,4 @@
 
 - Section 80(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 80(1)﻿(aa): inserted, on 29 October 2019, by section 206 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 80(1)﻿(e): replaced, on 10 July 2026, by section 33 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).

@@ -12,7 +12,7 @@ This section applies (and, under section 81, an Authority may cancel the certifi
 
 - **(d)** the certificate holder, having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
 
-- **(e)** the certificate holder has been guilty of misconduct or gross negligence in the course of carrying out the work to which the certificate relates:
+- **(e)** the certificate holder has been guilty of misconduct or gross negligence (whether or not in the course of the business to which the certificate of approval relates):
 
 - **(f)** the certificate holder has—
 
@@ -29,3 +29,4 @@ This section applies (and, under section 81, an Authority may cancel the certifi
 - Section 83: amended, on 14 November 2018, by section 209(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83(ab): inserted, on 29 October 2019, by section 209(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(e): replaced, on 10 July 2026, by section 35 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).

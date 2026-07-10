@@ -163,6 +163,7 @@
 
 *Complaints*
 
+- [Section 73AAA: Complaint against unlicensed persons, etc](sections/0073aaa-complaint-against-unlicensed-persons-etc.md)
 - [Section 73: Complaint against licensee](sections/0073-complaint-against-licensee.md)
 - [Section 74: Complaint against certificate holder](sections/0074-complaint-against-certificate-holder.md)
 - [Section 75: Licensing Authority may refer matter to Police or to Complaints, Investigation, and Prosecution Unit](sections/0075-licensing-authority-may-refer-matter-to-police-or-to-complaints-invest.md)
@@ -235,7 +236,8 @@
 
 - [Section 102: Appeals to District Court](sections/0102-appeals-to-district-court.md)
 - [Section 103: Appeals to High Court on questions of law only](sections/0103-appeals-to-high-court-on-questions-of-law-only.md)
-- [Section 104: Power of Police and Complaints, Investigation, and Prosecution Unit to require information](sections/0104-power-of-police-and-complaints-investigation-and-prosecution-unit-to-r.md)
+- [Section 104: Power of Police and Complaints, Investigation, and Prosecution Unit to require information for law enforcement purposes](sections/0104-power-of-police-and-complaints-investigation-and-prosecution-unit-to-r.md)
+- [Section 104A: Power of Complaints, Investigation, and Prosecution Unit to require information for regulatory purposes](sections/0104a-power-of-complaints-investigation-and-prosecution-unit-to-require-info.md)
 - [Section 105: Providing false information](sections/0105-providing-false-information.md)
 - [Section 106: Liability of officers of company for offences](sections/0106-liability-of-officers-of-company-for-offences.md)
 - [Section 107: General penalty for offences](sections/0107-general-penalty-for-offences.md)

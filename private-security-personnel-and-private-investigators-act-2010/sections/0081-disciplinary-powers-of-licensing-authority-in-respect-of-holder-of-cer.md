@@ -62,7 +62,7 @@
 
   - **(d)** the complainant (if any) if the complainant is not a constable; and
 
-  - **(e)** the chief investigator of the Complaints, Investigation, and Prosecution Unit.
+  - **(e)** the chief investigator.
 
 ## History
 
@@ -72,3 +72,4 @@
 - Section 81(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(5): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(6): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(6)﻿(e): amended, on 10 July 2026, by section 34 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).

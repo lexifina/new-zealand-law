@@ -2,7 +2,11 @@
 
 In this Act, unless the context otherwise requires,—
 
+**authorised person** means a person authorised by the chief investigator
+
 **certificate of approval** means a certificate of approval issued under section 54, or a temporary certificate of approval issued under section 60; and **certificate holder** means a person who holds a certificate of approval
+
+**chief investigator** means the chief investigator of the Complaints, Investigation, and Prosecution Unit
 
 **Complaints, Investigation, and Prosecution Unit** means the unit established under section 100
 
@@ -106,6 +110,8 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *authorised person*: inserted, on 10 July 2026, by section 19 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 4 *chief investigator*: inserted, on 10 July 2026, by section 19 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 4 *consumer goods*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4 *creditor*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4 *Licensing Authority* or *Authority*: replaced, on 14 November 2018, by section 180(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

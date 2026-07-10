@@ -16,7 +16,7 @@
 
   - **(c)** if the Licensing Authority wishes the Police to attend, to the Commissioner of Police; and
 
-  - **(d)** if the Licensing Authority received a report from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
+  - **(d)** if the Licensing Authority received a report from the Complaints, Investigation, and Prosecution Unit, to the chief investigator.
 
 - **(4)** If a Licensing Authority is holding a hearing under subsection (1)﻿(b), the Licensing Authority must, not later than 10 working days before the date of the hearing, provide the licensee or certificate holder with a statement of the reasons for this.
 
@@ -28,7 +28,7 @@
 
   - **(c)** the Commissioner of Police or any other constable on the Commissioner's behalf; and
 
-  - **(d)** the chief investigator of the Complaints, Investigation, and Prosecution Unit or any other person authorised by the chief investigator.
+  - **(d)** the chief investigator or an authorised person.
 
 - **(6)** Any party at the hearing may conduct his or her case personally or may be represented by counsel.
 
@@ -43,7 +43,9 @@
 - Section 77(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(3): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 77(3)﻿(d): amended, on 10 July 2026, by section 31(1) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 77(4): amended, on 14 November 2018, by section 202(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 77(5)﻿(d): amended, on 10 July 2026, by section 31(2) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 77(7): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(8): inserted, on 14 November 2018, by section 202(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(9): inserted, on 14 November 2018, by section 202(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

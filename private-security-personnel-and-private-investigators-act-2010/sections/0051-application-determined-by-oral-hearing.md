@@ -6,10 +6,11 @@
 
   - **(b)** if the Police have filed a notice of objection, the Police; and
 
-  - **(c)** if the Licensing Authority has received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
+  - **(c)** if the Licensing Authority has received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator.
 
 - **(2)** Section 31 applies, with any necessary modifications, in respect of the hearing in the same way as if it were an oral hearing of an application for a licence.
 
 ## History
 
 - Section 51(1): amended, on 14 November 2018, by section 194 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 51(1)﻿(c): amended, on 10 July 2026, by section 23 of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
