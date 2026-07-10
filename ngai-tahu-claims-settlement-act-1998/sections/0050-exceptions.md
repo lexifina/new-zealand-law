@@ -48,7 +48,7 @@ Section 49 does not apply to the disposal or attempted disposal of relevant land
 
   - **(iii)** section 93(4) of the Land Act 1948; or
 
-- **(j)** a trustee of a community trust the object or principal object of which is to provide, or arrange for the provision of, services within the meaning of the Pae Ora (Healthy Futures) Act 2022; or
+- **(j)** a trustee of a community trust the object or principal object of which is to provide, or arrange for the provision of, services within the meaning of the Healthy Futures (Pae Ora) Act 2022; or
 
 - **(k)** a person to whom the land is being disposed of under—
 
@@ -63,4 +63,4 @@ Section 49 does not apply to the disposal or attempted disposal of relevant land
 ## History
 
 - Section 50(c)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
-- Section 50(j): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 50(j): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

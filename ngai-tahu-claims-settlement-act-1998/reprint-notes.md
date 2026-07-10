@@ -21,7 +21,7 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): section 104
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): wehenga 7/section 7
 
