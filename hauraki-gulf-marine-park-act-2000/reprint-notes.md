@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 354
+
 Ngāti Hei Claims Settlement Act 2026 (2026 No 20): section 72
 
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): section 68

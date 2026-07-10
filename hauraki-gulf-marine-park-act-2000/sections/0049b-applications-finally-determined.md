@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 49B: inserted, on 16 June 2001, by section 3 of the Hauraki Gulf Marine Park Amendment Act 2001 (2001 No 36).
+- Section 49B: inserted, on 16 June 2001, by section 3 of the Hauraki Gulf Marine Park Amendment Act 2001 (2001 No 36).

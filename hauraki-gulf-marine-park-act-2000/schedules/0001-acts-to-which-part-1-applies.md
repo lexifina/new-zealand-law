@@ -32,6 +32,8 @@ National Parks Act 1980
 
 Native Plants Protection Act 1934
 
+Outdoor Access Act 2008
+
 Queen Elizabeth the Second National Trust Act 1977
 
 Reserves Act 1977
@@ -42,11 +44,11 @@ Soil Conservation and Rivers Control Act 1941
 
 Trade in Endangered Species Act 1989
 
-Walking Access Act 2008
-
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 10 July 2026, by section 354 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 > Schedule 1: amended, on 25 October 2025, by section 78 of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 
@@ -57,7 +59,5 @@ Wildlife Act 1953
 > Schedule 1: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-
-> Schedule 1: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 > Schedule 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
