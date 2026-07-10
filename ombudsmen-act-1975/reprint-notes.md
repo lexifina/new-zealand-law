@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 362
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 87
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
@@ -259,8 +261,6 @@ Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010
 Ombudsmen Act (Schedule 1) Order 2009
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)﻿(b)
-
-Walking Access Act 2008 (2008 No 101): section 82
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 

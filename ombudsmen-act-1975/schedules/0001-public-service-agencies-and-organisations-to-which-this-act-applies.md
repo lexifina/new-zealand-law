@@ -518,8 +518,6 @@ National Animal Welfare Advisory Committee
 
 National Pacific Radio Trust
 
-The Network for Learning Limited
-
 New Zealand 1990 Commission
 
 New Zealand Antarctic Institute
@@ -568,7 +566,7 @@ New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Ent
 
 New Zealand Transport Agency
 
-New Zealand Walking Access Commission
+Outdoor Access Commission
 
 Pacific Islands Polynesian Education Foundation Board
 
@@ -635,6 +633,8 @@ Teaching Council of Aotearoa New Zealand
 Television New Zealand Limited
 
 Tertiary Education Commission
+
+The Network for Learning Limited
 
 Toka Tū Ake – Natural Hazards Commission
 
@@ -1046,8 +1046,6 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 National Water and Soil Conservation Authority: repealed, on 1 April 1988, by section 2(b) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 
-> Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by clause 3 of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
-
 > Schedule 1 Part 2 New Zealand 1990 Commission: inserted, on 10 December 1988, by section 15 of the New Zealand 1990 Commission Act 1988 (1988 No 168).
 
 > Schedule 1 Part 2 New Zealand Antarctic Institute: inserted, on 1 July 1996, by section 18 of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
@@ -1144,9 +1142,11 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Venture Investment Fund Limited: repealed, on 27 November 2025, by section 49 of the Statutes Amendment Act 2025 (2025 No 74).
 
-> Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+> Schedule 1 Part 2 New Zealand Walking Access Commission: repealed, on 10 July 2026, by section 362 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 > Schedule 1 Part 2 Office of Film and Literature Classification: repealed, on 6 June 2026, by section 87 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+> Schedule 1 Part 2 Outdoor Access Commission: inserted, on 10 July 2026, by section 362 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 > Schedule 1 Part 2 Parent Advocacy Council: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
@@ -1313,6 +1313,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Tertiary Research Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
 > Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+> Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by clause 3 of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
 
 > Schedule 1 Part 2 Timberlands West Coast Limited: repealed, on 1 December 2015, by section 24 of the Finance Act 1991 (1991 No 93).
 
