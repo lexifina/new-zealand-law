@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Offshore Renewable Energy Act 2026 (2026 No 39):
+Part 5 subpart 3
+
 Fast-track Approvals (Buller Plateaux Continuation and Other Projects) Order 2026
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18

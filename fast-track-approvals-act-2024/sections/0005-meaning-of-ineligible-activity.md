@@ -80,9 +80,9 @@
 
     - **(iii)** an activity that is prohibited by section 15C of the Resource Management Act 1991:
 
-  - **(m)** a decommissioning-related activity (which is an activity described in section 38(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012):
+  - **(m)** a decommissioning-related activity (which is an activity described in section 38(3) or 38C(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012):
 
-  - **(n)** an activity undertaken for the purposes of an offshore renewable energy project.
+  - **(n)** an ORE infrastructure activity as defined in section 4 of the Offshore Renewable Energy Act 2026 (whether under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 or the Resource Management Act 1991) unless the applicant is the holder of a current feasibility permit or commercial permit under the Offshore Renewable Energy Act 2026 in respect of the ORE generation infrastructure activities that comprise all or part of the development.
 
 - **(2)** The agreement referred to in subsection (1)﻿(a), (b), (j), or (k) is not required for an activity that is prospecting, exploration, mining, or mining operations of Crown-owned minerals undertaken below the surface of any land or area referred to in that subsection (the **land**) if the activity—
 
@@ -109,3 +109,8 @@
   - **(c)** the person or persons responsible for managing the reserve are not in place because of a Treaty settlement.
 
 - **(6)** In subsection (2), **exploration**, **mining**, **mining operations**, and **prospecting** have the meanings given to those terms in section 2(1) of the Crown Minerals Act 1991.
+
+## History
+
+- Section 5(1)﻿(m): amended, on 10 July 2026, by section 195(1) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 5(1)﻿(n): replaced, on 10 July 2026, by section 195(2) of the Offshore Renewable Energy Act 2026 (2026 No 39).
