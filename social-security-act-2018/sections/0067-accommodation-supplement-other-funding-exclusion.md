@@ -16,7 +16,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - **(d)** P has a psychiatric, intellectual, physical, or sensory disability, and—
 
-  - **(i)** P’s accommodation costs are wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022; or
+  - **(i)** P’s accommodation costs are wholly or partly funded under the Healthy Futures (Pae Ora) Act 2022; or
 
   - **(ii)** P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
 
@@ -30,5 +30,5 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - Section 67 heading: replaced, on 2 March 2026, by section 7 of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 67(b)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
-- Section 67(d)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 67(d)﻿(i): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 67(e): replaced, on 26 November 2022, by section 5 of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).

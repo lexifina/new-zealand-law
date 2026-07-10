@@ -20,7 +20,7 @@
 
   - **(d)** neither paragraph (c) nor paragraph (ca) applies to the person, and the person is—
 
-    - **(i)** receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the Pae Ora (Healthy Futures) Act 2022; and
+    - **(i)** receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the Healthy Futures (Pae Ora) Act 2022; and
 
     - **(ii)** contributing to the cost of those services by a payment redirected under section 339(1)﻿(a) or (c)﻿(i), or sections 341 and 344, of this Act; or
 
@@ -33,4 +33,4 @@
 - Section 72(2)﻿(c): replaced, on 1 May 2019, by section 4 of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)﻿(ca): inserted, on 1 May 2019, by section 4 of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)﻿(d): replaced, on 1 May 2019, by section 4 of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
-- Section 72(2)﻿(d)﻿(i): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 72(2)﻿(d)﻿(i): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).

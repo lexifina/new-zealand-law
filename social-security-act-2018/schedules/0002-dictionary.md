@@ -562,7 +562,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a hospital care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001; but
 
-- **(b)** in sections 206 and 207, means a hospital operated by Health New Zealand within the meaning of section 4 of the Pae Ora (Healthy Futures) Act 2022
+- **(b)** in sections 206 and 207, means a hospital operated by Health New Zealand within the meaning of section 4 of the Healthy Futures (Pae Ora) Act 2022
 
 **housing assistance** is defined in section 108A(6) for the purposes of section 108A
 
@@ -1000,7 +1000,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** services within that home intended to provide satisfying activity to the person (including the provision of educational, social, recreational, and other activities); or
 
-- **(g)** clinical support services, including personal health services (within the meaning of the Pae Ora (Healthy Futures) Act 2022), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
+- **(g)** clinical support services, including personal health services (within the meaning of the Healthy Futures (Pae Ora) Act 2022), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
 
 **residential requirement** is defined in section 16 for the purposes of Part 2
 
@@ -1392,6 +1392,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *hospital* paragraph (b): replaced, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
+> Schedule 2 *hospital* paragraph (b): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
 > Schedule 2 *housing assistance*: inserted, on 2 March 2026, by section 13(2) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 > Schedule 2 *incentive payment*: amended, on 22 February 2024, by section 7(2) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
@@ -1476,7 +1478,7 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *review start deadline*: inserted, on 1 July 2026, by section 41(11) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
-> Schedule 2 *residential care services* paragraph (g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+> Schedule 2 *residential care services* paragraph (g): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 

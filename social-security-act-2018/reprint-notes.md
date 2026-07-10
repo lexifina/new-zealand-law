@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Social Security (Modernisation) Amendment Act 2026 (2026 No 27):
 Part 1 subpart 1, Part 2 subpart 1
 

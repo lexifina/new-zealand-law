@@ -10,9 +10,9 @@
 
 - **(2)** However, temporary additional support must not be granted in respect of the cost of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if—
 
-  - **(a)** the person’s accommodation costs are wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022; or
+  - **(a)** the person’s accommodation costs are wholly or partly funded under the Healthy Futures (Pae Ora) Act 2022; or
 
-  - **(b)** the person’s care (other than care in the person’s own home) is wholly or partly funded under the Pae Ora (Healthy Futures) Act 2022.
+  - **(b)** the person’s care (other than care in the person’s own home) is wholly or partly funded under the Healthy Futures (Pae Ora) Act 2022.
 
 - **(3)** Temporary additional support granted under subsection (1) must be granted in the prescribed amount and for the prescribed period.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 96(2)﻿(a): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 96(2)﻿(b): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 96(2)﻿(a): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 96(2)﻿(b): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
