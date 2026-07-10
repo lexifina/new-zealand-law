@@ -385,6 +385,8 @@
 - [Section 71B: Restrictions on exercise of power of entry](sections/0071b-restrictions-on-exercise-of-power-of-entry.md)
 - [Section 71C: Powers relating to ships](sections/0071c-powers-relating-to-ships.md) *(repealed)*
 - [Section 72: Regulations](sections/0072-regulations.md)
+- [Section 72AA: Certain secondary legislation or published instruments may be consolidated](sections/0072aa-certain-secondary-legislation-or-published-instruments-may-be-consolid.md)
+- [Section 72AB: Making instruments that make minor amendments or correct minor or technical errors](sections/0072ab-making-instruments-that-make-minor-amendments-or-correct-minor-or-tech.md)
 - [Section 72A: Remuneration and expenses](sections/0072a-remuneration-and-expenses.md)
 - [Section 73: Repeals and savings](sections/0073-repeals-and-savings.md)
 

@@ -82,7 +82,7 @@
 
   - **(a)** timber from trees that have fallen naturally:
 
-  - **(b)** timber from trees that were felled to waste before 3 July 1989:
+  - **(b)** timber from trees that were felled before 3 July 1989:
 
   - **(c)** stumps remaining from any timber felled before that date:
 
@@ -196,6 +196,7 @@
 - Section 2(1) *registered* paragraph (a): amended, on 30 March 1995, by section 2(5) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) *registered* paragraph (c): repealed, on 30 June 2024, by section 4(2) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) *salvaged timber*: replaced, on 30 March 1995, by section 2(3) of the Forests Amendment Act 1995 (1995 No 10).
+- Section 2(1) *salvaged timber* paragraph (b): amended, on 10 July 2026, by section 286 of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) *sawmill*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) *sawmill*: amended, on 1 July 1994, by section 2 of the Forests Amendment Act 1994 (1994 No 33).
 - Section 2(1) *Secretary*: replaced, on 1 March 1998, by section 4 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
