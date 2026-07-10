@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
+
 Social Security (Rates of Benefits and Allowances) Order 2026 (SL 2026/36): clauses 6, 7(2)–(3)
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024
