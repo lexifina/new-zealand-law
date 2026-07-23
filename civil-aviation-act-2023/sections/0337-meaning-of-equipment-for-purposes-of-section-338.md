@@ -6,11 +6,11 @@
 
     - **(i)** used for the purpose of carrying out the functions of Airways; and
 
-    - **(ii)** installed before 1 January 1988; and
+    - **(ii)** installed before 1 January 1988; and
 
   - **(b)** includes cables, wires, navigational aids, or other equipment.
 
-- **(2)** A certificate given by Airways containing a statement that any equipment was installed before 1 January 1988—
+- **(2)** A certificate given by Airways containing a statement that any equipment was installed before 1 January 1988—
 
   - **(a)** is admissible in evidence in any proceedings; and
 

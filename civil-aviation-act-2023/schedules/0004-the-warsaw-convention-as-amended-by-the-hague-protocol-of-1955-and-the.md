@@ -581,7 +581,7 @@ The Government of the Polish People's Republic shall promptly inform all States 
 
 ### Article XII
 
-As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the Guadalajara Convention) any reference to the Warsaw Convention contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended by Additional Protocol No. 1 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
+As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the Guadalajara Convention) any reference to the Warsaw Convention contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended by Additional Protocol No. 1 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
 
 ### Article XIII
 
@@ -591,7 +591,7 @@ The International Civil Aviation Organization shall promptly inform the Governme
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Protocol.
 
 DONE at Montreal on the twenty-fifth day of the month of September of the year One Thousand Nine Hundred and Seventy-five in four authentic texts in the English, French, Russian and Spanish languages.
-In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
+In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
 
 ### Additional Provisions of Additional Protocol No. 2 Affecting the Warsaw Convention
 
@@ -652,17 +652,17 @@ The Government of the Polish People's Republic shall promptly inform all States 
 
 ### Article XII
 
-As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the Guadalajara Convention) any reference to the Warsaw Convention contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
+As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the Guadalajara Convention) any reference to the Warsaw Convention contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
 
 ### Article XIII
 
-This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article VII at the Ministry for Foreign Affairs of the Polish People's Republic.
+This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article VII at the Ministry for Foreign Affairs of the Polish People's Republic.
 The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Protocol.
 
 DONE at Montreal on the twenty-fifth day of the month of September of the year One Thousand Nine Hundred and Seventy-five in four authentic texts in the English, French, Russian and Spanish languages.
-In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
+In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
 
 ### Additional Provisions of Protocol No. 4 Affecting the Warsaw Convention
 
@@ -730,7 +730,7 @@ The Government of the Polish People's Republic shall promptly inform all States 
 
 ### Article XXIII
 
-As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the Guadalajara Convention) any reference to the Warsaw Convention contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph (b) of the Guadalajara Convention is governed by this Protocol.
+As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the Guadalajara Convention) any reference to the Warsaw Convention contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph (b) of the Guadalajara Convention is governed by this Protocol.
 
 ### Article XXIV
 
@@ -742,10 +742,10 @@ If two or more States are Parties both to this Protocol and to the Guatemala Cit
 
 ### Article XXV
 
-This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article XVIII at the Ministry for Foreign Affairs of the Polish People's Republic.
+This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article XVIII at the Ministry for Foreign Affairs of the Polish People's Republic.
 The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Protocol.
 
 DONE AT MONTREAL on the twenty-fifth day of September of the year One Thousand Nine Hundred and Seventy-five in four authentic texts in the English, French, Russian and Spanish languages.
-In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
+In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.

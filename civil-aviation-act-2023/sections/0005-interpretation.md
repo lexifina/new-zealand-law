@@ -276,6 +276,12 @@ In this Act, unless the context otherwise requires,—
 
 **flight information service** means an air traffic service provided for the purpose of giving advice and information intended for the safe and efficient conduct of flights
 
+**foreign in-flight security officer** means an enforcement officer or authorised person from a country other than New Zealand who is—
+
+- **(a)** authorised to act on an aircraft that is in flight by the State that has issued the air operating certificate (or its equivalent) under which the air operation is conducted; and
+
+- **(b)** subject to an in-flight security officer arrangement or agreement between New Zealand and the State that has issued the air operating certificate (or its equivalent) under which the air operation is conducted
+
 **foreign international airline**, in subpart 1 of Part 6, has the meaning given to it in section 174
 
 **Guadalajara Convention**, in subpart 2 of Part 8, has the meaning given to it in section 254
@@ -293,6 +299,8 @@ In this Act, unless the context otherwise requires,—
 **identified aerodrome activity**, in Part 7 and section 411, has the meaning given to it in section 218
 
 **incident** means any occurrence, other than an accident, that is associated with the operation of an aircraft and affects, or could affect, the safety of operation
+
+**in-flight security officer** means a constable authorised under section 15A of the Aviation Crimes Act 1972
 
 **infringement fee**, in relation to an infringement offence, means the infringement fee specified in this Act for the offence or prescribed in regulations
 
@@ -487,3 +495,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes an offence to which section 391 applies
 
 **Warsaw Convention**, in subpart 2 of Part 8, has the meaning given to it in section 254.
+
+## History
+
+- Section 5 *foreign in-flight security officer*: inserted, on 23 July 2026, by section 4 of the Civil Aviation Amendment Act 2023 (2023 No 11).
+- Section 5 *in-flight security officer*: inserted, on 23 July 2026, by section 4 of the Civil Aviation Amendment Act 2023 (2023 No 11).

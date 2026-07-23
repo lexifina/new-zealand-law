@@ -22,7 +22,7 @@ HAVE AGREED AS FOLLOWS:
 
 In this Convention:
 
-- **(a)** Warsaw Convention means the Convention for the Unification of Certain Rules Relating to International Carriage by Air signed at Warsaw on 12 October 1929, or the Warsaw Convention as amended at The Hague, 1955, according to whether the carriage under the agreement referred to in paragraph (b) is governed by the one or by the other;
+- **(a)** Warsaw Convention means the Convention for the Unification of Certain Rules Relating to International Carriage by Air signed at Warsaw on 12 October 1929, or the Warsaw Convention as amended at The Hague, 1955, according to whether the carriage under the agreement referred to in paragraph (b) is governed by the one or by the other;
 
 - **(b)** contracting carrier means a person who as a principal makes an agreement for carriage governed by the Warsaw Convention with a passenger or consignor or with a person acting on behalf of the passenger or consignor;
 
@@ -134,7 +134,7 @@ The Government of the United States of Mexico shall give notice to the Internati
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorised, have signed this Convention.
 
 DONE at Guadalajara on the eighteenth day of September One Thousand Nine Hundred and Sixty-one in three authentic texts drawn up in the English, French and Spanish languages.
-In case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
+In case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
 The Government of the United States of Mexico will establish an official translation of the text of the Convention in the Russian language.
 
 This Convention shall be deposited with the Government of the United States of Mexico with which, in accordance with Article XI, it shall remain open for signature, and that Government shall send certified copies thereof to the International Civil Aviation Organization and to all States Members of the United Nations or of any Specialised Agency.

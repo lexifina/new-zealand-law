@@ -14,7 +14,7 @@ RECOGNIZING the need to modernize and consolidate the Warsaw Convention and rela
 
 RECOGNIZING the importance of ensuring protection of the interests of consumers in international carriage by air and the need for equitable compensation based on the principle of restitution;
 
-REAFFIRMING the desirability of an orderly development of international air transport operations and the smooth flow of passengers, baggage and cargo in accordance with the principles and objectives of the Convention on International Civil Aviation, done at Chicago on 7 December 1944;
+REAFFIRMING the desirability of an orderly development of international air transport operations and the smooth flow of passengers, baggage and cargo in accordance with the principles and objectives of the Convention on International Civil Aviation, done at Chicago on 7 December 1944;
 
 CONVINCED that collective State action for further harmonization and codification of certain rules governing international carriage by air through a new Convention is the most adequate means of achieving an equitable balance of interests;
 
@@ -440,8 +440,8 @@ The expression days when used in this Convention means calendar days, not workin
 
 ### Article 53: Signature, ratification and entry into force
 
-- **(1.)** This Convention shall be open for signature in Montreal on 28 May 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999.
-  After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
+- **(1.)** This Convention shall be open for signature in Montreal on 28 May 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999.
+  After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
 
 - **(2.)** The Convention shall similarly be open for signature by Regional Economic Integration Organisations.
   For the purpose of this Convention, a Regional Economic Integration Organisation means any organisation which is constituted by sovereign States of a given region which has competence in respect of certain matters governed by this Convention and has been duly authorized to sign and to ratify, accept, approve or accede to this Convention.
@@ -483,13 +483,13 @@ This Convention shall prevail over any rules which apply to international carria
 
 - **(1.)** between State Parties to this Convention by virtue of those States commonly being Party to
 
-  - **(a)** the *Convention for the Unification of Certain Rules Relating to International Carriage by Air* Signed at Warsaw on 12 October 1929 (hereinafter called the Warsaw Convention);
+  - **(a)** the *Convention for the Unification of Certain Rules Relating to International Carriage by Air* Signed at Warsaw on 12 October 1929 (hereinafter called the Warsaw Convention);
 
-  - **(b)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929*, Done at The Hague on 28 September 1955 (hereinafter called The Hague Protocol);
+  - **(b)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929*, Done at The Hague on 28 September 1955 (hereinafter called The Hague Protocol);
 
-  - **(c)** the *Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier*, signed at Guadalajara on 18 September 1961 (hereinafter called the Guadalajara Convention);
+  - **(c)** the *Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier*, signed at Guadalajara on 18 September 1961 (hereinafter called the Guadalajara Convention);
 
-  - **(d)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 as Amended by the Protocol Done at The Hague on 28 September 1955* Signed at Guatemala City on 8 March 1971 (hereinafter called the Guatemala City Protocol);
+  - **(d)** the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 as Amended by the Protocol Done at The Hague on 28 September 1955* Signed at Guatemala City on 8 March 1971 (hereinafter called the Guatemala City Protocol);
 
   - **(e)** Additional Protocol Nos. 1 to 3 and Montreal Protocol No. 4 to amend the Warsaw Convention as amended by The Hague Protocol or the Warsaw Convention as amended by both The Hague Protocol and the Guatemala City Protocol Signed at Montreal on 25 September 1975 (hereinafter called the Montreal Protocols); or
 

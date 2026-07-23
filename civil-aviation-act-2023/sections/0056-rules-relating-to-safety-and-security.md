@@ -28,4 +28,14 @@ The Minister may under section 52 make all or any of the following rules:
 
 - **(e)** rules providing for security tiers for navigation installations and for the requirements applicable to each tier:
 
-- **(f)** rules relating to security areas at aerodromes, including prescribing the persons or classes of persons who may enter, pass through, and remain in different types of security area.
+- **(f)** rules relating to security areas at aerodromes, including prescribing the persons or classes of persons who may enter, pass through, and remain in different types of security area:
+
+- **(g)** rules providing for in-flight safety and security, including, but not limited to, the following:
+
+  - **(i)** the possession, carriage, and use of a firearm, a weapon, ammunition, or any other equipment by an in-flight security officer on board an aircraft operated by an operator certified under Part 119 of the rules:
+
+  - **(ii)** the carriage of a firearm, a weapon, ammunition, or any other equipment by a foreign in-flight security officer while entering, transiting, or departing from New Zealand.
+
+## History
+
+- Section 56(g): inserted, on 23 July 2026, by section 5 of the Civil Aviation Amendment Act 2023 (2023 No 11).

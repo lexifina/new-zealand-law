@@ -274,6 +274,8 @@
 
 #### Subpart 2: Aviation security services and aviation security powers
 
+> Heading: inserted, on 23 July 2026, by section 6 of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
 - [Section 133: Interpretation](sections/0133-interpretation.md)
 
 *Provision of aviation security services*
@@ -325,6 +327,11 @@
 
 - [Section 161: Power of arrest for crimes against Aviation Crimes Act 1972 or Arms Act 1983](sections/0161-power-of-arrest-for-crimes-against-aviation-crimes-act-1972-or-arms-ac.md)
 - [Section 162: Arrest of persons delivered to Police](sections/0162-arrest-of-persons-delivered-to-police.md)
+
+*In-flight security*
+
+- [Section 162A: Director may approve firearms, weapons, ammunition, and other equipment for carriage and use by in-flight security officers](sections/0162a-director-may-approve-firearms-weapons-ammunition-and-other-equipment-f.md)
+- [Section 162B: Foreign in-flight security officers](sections/0162b-foreign-in-flight-security-officers.md)
 
 *Powers of Police under this Act*
 

@@ -46,4 +46,4 @@ In this subpart, unless the context otherwise requires,—
 
 **Protocol No 4** means Protocol No 4 to amend the Warsaw Convention and the Hague Protocol that opened for signature at Montreal on 25 September 1975
 
-**Warsaw Convention** means the Convention for the Unification of Certain Rules Relating to International Carriage by Air, which opened for signature at Warsaw on 12 October 1929, and includes the Additional Protocol to that Convention.
+**Warsaw Convention** means the Convention for the Unification of Certain Rules Relating to International Carriage by Air, which opened for signature at Warsaw on 12 October 1929, and includes the Additional Protocol to that Convention.
