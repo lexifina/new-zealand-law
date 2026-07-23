@@ -26,7 +26,9 @@
 
     - **(vi)** an employee of the body that, immediately before the commencement of the Arms Amendment Act 2000 was known as the Institute of Environmental Science and Research Ltd; or
 
-    - **(vii)** a person working in any forensic laboratory or facility that provides forensic services to the Police:
+    - **(vii)** a person working in any forensic laboratory or facility that provides forensic services to the Police; or
+
+    - **(viii)** an in-flight security officer or a foreign in-flight security officer:
 
   - **(ab)** by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the Customs and Excise Act 2018:
 
@@ -82,6 +84,8 @@
 - Section 3(2)﻿(a)﻿(v): replaced, on 25 June 2020, by section 9(3) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)﻿(a)﻿(va): inserted, on 25 June 2020, by section 9(3) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)﻿(a)﻿(vb): inserted, on 25 June 2020, by section 9(3) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(2)﻿(a)﻿(vii): amended, on 23 July 2026, by section 7 of the Civil Aviation Amendment Act 2023 (2023 No 11).
+- Section 3(2)﻿(a)﻿(viii): inserted, on 23 July 2026, by section 7 of the Civil Aviation Amendment Act 2023 (2023 No 11).
 - Section 3(2)﻿(ab): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(2)﻿(ac): inserted, on 21 May 2022, by section 48 of the Maritime Powers Act 2022 (2022 No 23).
 - Section 3(2)﻿(b): amended, on 25 June 2020, by section 9(4) of the Arms Legislation Act 2020 (2020 No 23).

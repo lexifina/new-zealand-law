@@ -29,6 +29,8 @@ Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025
 Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34):
 Part 1
 
+Civil Aviation Amendment Act 2023 (2023 No 11): section 7
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7):
 Part 1 subpart 2
 
