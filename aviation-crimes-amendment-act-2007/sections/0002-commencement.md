@@ -6,4 +6,5 @@
 
 ## History
 
-- Section 2(2): sections 7 and 8 brought into force, on 11 April 2008, by the Aviation Crimes Amendment Act 2007 Commencement Order 2008 (SR 2008/61).
+- Section 2(2): sections 4(1), 9, and 10 brought into force, on 23 July 2026, by clause 2 of the Aviation Crimes Amendment Act 2007 Commencement Order 2026 (SL 2026/192).
+- Section 2(2): sections 7 and 8 brought into force, on 11 April 2008, by clause 2 of the Aviation Crimes Amendment Act 2007 Commencement Order 2008 (SR 2008/61).

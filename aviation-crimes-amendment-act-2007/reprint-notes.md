@@ -1,27 +1,19 @@
 # Aviation Crimes Amendment Act 2007: reprint notes
 
-### Contents
-
-- **(1)** General
-
-- **(2)** About this eprint
-
-- **(3)** List of amendments incorporated in this eprint (most recent first)
-
-### Notes
+### Consolidation notes
 
 ### 1: General
 
-This is an eprint of the Aviation Crimes Amendment Act 2007.
-It incorporates all the amendments to the Aviation Crimes Amendment Act 2007 as at 11 April 2008.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007.
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a consolidation of the Aviation Crimes Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: About this consolidation
 
-This eprint has not been officialised.
-For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This consolidation is not an official version of the legislation under section 78 of the Legislation Act 2019.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: Amendments incorporated in this consolidation
+
+Aviation Crimes Amendment Act 2007 Commencement Order 2026
+
+Civil Aviation Amendment Act 2023 (2023 No 11): section 7
 
 Aviation Crimes Amendment Act 2007 Commencement Order 2008
