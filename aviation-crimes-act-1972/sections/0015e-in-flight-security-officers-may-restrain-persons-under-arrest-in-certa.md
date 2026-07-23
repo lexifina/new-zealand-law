@@ -1,0 +1,19 @@
+# Section 15E: In-flight security officers may restrain persons under arrest in certain circumstances
+
+- **(1)** An in-flight security officer may, with the use of reasonable force, or assistance that is reasonably necessary in the circumstances, restrain a person arrested under section 15D until the person is delivered as required under section 15D(4).
+
+- **(2)** Despite subsection (1), an in-flight security officer may not restrain a person without the prior approval of the commander of an aircraft unless—
+
+  - **(a)** seeking prior approval is not practicable; or
+
+  - **(b)** the in-flight security officer has reasonable grounds to believe that the person must be restrained immediately to protect the safety of the aircraft or persons or property on the aircraft.
+
+- **(3)** If an in-flight security officer restrains a person without the prior approval of the commander of an aircraft, the in-flight security officer must—
+
+  - **(a)** inform the commander of the restraint as soon as practicable; and
+
+  - **(b)** seek the commander's approval to keep the person under restraint.
+
+## History
+
+- Section 15E: inserted, on 23 July 2026, by section 10 of the Aviation Crimes Amendment Act 2007 (2007 No 88).

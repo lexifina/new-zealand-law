@@ -30,15 +30,15 @@
 
 ## History
 
-- Section 11 heading: amended, on 5 April 2025, by section 476(1) of the Civil Aviation Act 2023 (2023 No 10).
-- Section 11 heading: amended, on 26 September 2007, by section 5(1) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11 heading: amended, on 5 April 2025, by section 476(1) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 11 heading: amended, on 26 September 2007, by section 5(1) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 11(1)﻿(d): amended, on 26 September 2007, by section 5(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
-- Section 11(1)﻿(e): inserted, on 26 September 2007, by section 5(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
-- Section 11(1A): inserted, on 26 September 2007, by section 5(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
-- Section 11(1A): amended, on 5 April 2025, by section 476(2) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 11(1)﻿(d): amended, on 26 September 2007, by section 5(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1)﻿(e): inserted, on 26 September 2007, by section 5(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1A): inserted, on 26 September 2007, by section 5(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1A): amended, on 5 April 2025, by section 476(2) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 11(1A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 11(1B): inserted, on 26 September 2007, by section 5(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1B): inserted, on 26 September 2007, by section 5(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1B): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 11(1B)﻿(b): amended, on 5 April 2025, by section 476(3) of the Civil Aviation Act 2023 (2023 No 10).
-- Section 11(3): inserted, on 26 September 2007, by section 5(4) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1B)﻿(b): amended, on 5 April 2025, by section 476(3) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 11(3): inserted, on 26 September 2007, by section 5(4) of the Aviation Crimes Amendment Act 2007 (2007 No 88).

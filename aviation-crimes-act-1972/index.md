@@ -34,6 +34,13 @@
 *Powers of aircraft commander*
 
 - [Section 15: Powers of aircraft commander](sections/0015-powers-of-aircraft-commander.md)
+- [Section 15A: Commissioner of Police may authorise members of police to be in-flight security officers](sections/0015a-commissioner-of-police-may-authorise-members-of-police-to-be-in-flight.md)
+- [Section 15B: In-flight security officers may possess, carry, and use firearms, weapons, ammunition, and other equipment in certain circumstances](sections/0015b-in-flight-security-officers-may-possess-carry-and-use-firearms-weapons.md)
+- [Section 15C: In-flight security officers may take action or measures reasonably necessary to restore or preserve control of aircraft](sections/0015c-in-flight-security-officers-may-take-action-or-measures-reasonably-nec.md)
+- [Section 15D: In-flight security officers may arrest persons in certain circumstances](sections/0015d-in-flight-security-officers-may-arrest-persons-in-certain-circumstance.md)
+- [Section 15E: In-flight security officers may restrain persons under arrest in certain circumstances](sections/0015e-in-flight-security-officers-may-restrain-persons-under-arrest-in-certa.md)
+- [Section 15F: In-flight security officers may search certain persons and seize items or substances in certain circumstances](sections/0015f-in-flight-security-officers-may-search-certain-persons-and-seize-items.md)
+- [Section 15G: Circumstances in which person assisting in-flight security officer may use reasonable force](sections/0015g-circumstances-in-which-person-assisting-in-flight-security-officer-may.md)
 - [Section 16: Arrest of persons delivered to Police](sections/0016-arrest-of-persons-delivered-to-police.md)
 - [Section 17: Power to search persons on aircraft](sections/0017-power-to-search-persons-on-aircraft.md)
 

@@ -11,5 +11,5 @@
 
 ## History
 
-- Section 1(2): sections 7, 8, 15, and 16 brought into force, on 12 March 1974, by the Aviation Crimes Act Commencement Order 1974 (SR 1974/45).
+- Section 1(2): sections 7, 8, 15, and 16 brought into force, on 12 March 1974, by the Aviation Crimes Act Commencement Order 1974 (SR 1974/45).
 - Section 1(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

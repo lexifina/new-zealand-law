@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 13(1): amended, on 11 April 2008, by section 7(1) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 13(1): amended, on 11 April 2008, by section 7(1) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 13(1)﻿(b): amended, on 1 October 2012, by section 202(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 13(2): amended, on 21 November 1973, by section 2 of the Aviation Crimes Amendment Act 1973 (1973 No 50).
+- Section 13(2): amended, on 21 November 1973, by section 2 of the Aviation Crimes Amendment Act 1973 (1973 No 50).
 - Section 13(3): repealed, on 1 October 2012, by section 202(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(4): replaced, on 1 October 2012, by section 202(3) of the Search and Surveillance Act 2012 (2012 No 24).

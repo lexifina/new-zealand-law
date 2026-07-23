@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 5A: inserted, on 1 September 1999, by section 6 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 5A: inserted, on 1 September 1999, by section 6 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 5A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5A(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5A(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

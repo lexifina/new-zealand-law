@@ -62,4 +62,4 @@
 
 ## History
 
-- Section 12: replaced, on 26 September 2007, by section 6 of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 12: replaced, on 26 September 2007, by section 6 of the Aviation Crimes Amendment Act 2007 (2007 No 88).

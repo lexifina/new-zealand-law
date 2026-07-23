@@ -6,4 +6,4 @@ provided that a person charged with any such crime may be arrested, or a warrant
 
 ## History
 
-- Section 18: amended, on 1 September 1999, by section 11 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 18: amended, on 1 September 1999, by section 11 of the Aviation Crimes Amendment Act 1999 (1999 No 57).

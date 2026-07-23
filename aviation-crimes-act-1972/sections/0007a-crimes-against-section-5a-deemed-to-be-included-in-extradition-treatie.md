@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 7A: inserted, on 1 September 1999, by section 8 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 7A: inserted, on 1 September 1999, by section 8 of the Aviation Crimes Amendment Act 1999 (1999 No 57).

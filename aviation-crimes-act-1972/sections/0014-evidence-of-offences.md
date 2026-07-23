@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 14(1): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 14(1): amended, on 1 June 1977, pursuant to section 39(1) of the Misuse of Drugs Act 1975 (1975 No 116).
-- Section 14(2): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14(1): amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14(1): amended, on 1 June 1977, pursuant to section 39(1) of the Misuse of Drugs Act 1975 (1975 No 116).
+- Section 14(2): replaced, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).

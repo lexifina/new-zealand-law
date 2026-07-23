@@ -16,6 +16,10 @@
 
   **commander**, in relation to an aircraft, means the pilot for the time being in lawful command of the aircraft
 
+  **foreign in-flight security officer** has the same meaning as in section 5 of the Civil Aviation Act 2023
+
+  **in-flight security officer** means a constable authorised under section 15A
+
   **international airport** means any airport designated as an airport of entry and departure for international air traffic where the formalities incident to customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
   **landside security area** has the same meaning as in section 5 of the Civil Aviation Act 2023
@@ -38,13 +42,13 @@
 
   **sterile area** has the same meaning as in section 5 of the Civil Aviation Act 2023
 
-  **the Hague Convention** means the Convention for the Suppression of Unlawful Seizure of Aircraft, done at the Hague on 16 December 1970
+  **the Hague Convention** means the Convention for the Suppression of Unlawful Seizure of Aircraft, done at the Hague on 16 December 1970
 
-  **the Montreal Convention** means the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971
+  **the Montreal Convention** means the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971
 
-  **the Montreal Protocol** means the Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, done at Montreal on 24 February 1988
+  **the Montreal Protocol** means the Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, done at Montreal on 24 February 1988
 
-  **the Tokyo Convention** means the Convention on Offences and Certain Other Acts Committed on Board Aircraft, done at Tokyo on 14 September 1963.
+  **the Tokyo Convention** means the Convention on Offences and Certain Other Acts Committed on Board Aircraft, done at Tokyo on 14 September 1963.
 
 - **(2)** For the purposes of this Act, an aircraft is in flight from the time when all its external doors are closed after embarkation until the time when any external door is opened for disembarkation:
 
@@ -64,24 +68,26 @@
 
 ## History
 
-- Section 2(1) *act of violence*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 2(1) *act of violence*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 2(1) *act of violence* paragraph (a): amended, on 3 December 2018, by section 31(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2(1) *act of violence* paragraph (b): amended, on 3 December 2018, by section 31(2) of the Family Violence (Amendments) Act 2018 (2018 No 47).
-- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 2(1) *aviation security officer*: inserted, on 14 December 1976, by section 6(1) of the Civil Aviation Amendment Act 1976 (1976 No 153).
-- Section 2(1) *aviation security officer*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *aviation security officer*: inserted, on 14 December 1976, by section 6(1) of the Civil Aviation Amendment Act 1976 (1976 No 153).
+- Section 2(1) *aviation security officer*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *baggage*, *cargo*, *carrier*, *contract*, and *passenger*: repealed, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *carrier and contract*: inserted, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *carrier and contract*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *carrier and contract*: inserted, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *carrier and contract*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2(1) *international airport*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
-- Section 2(1) *landside security area*: inserted, on 5 April 2025, by section 475 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *foreign in-flight security officer*: inserted, on 23 July 2026, by section 4(1) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) *in-flight security officer*: inserted, on 23 July 2026, by section 4(1) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) *international airport*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 2(1) *landside security area*: inserted, on 5 April 2025, by section 475 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *New Zealand*: amended, on 1 October 1977, by section 33(2)﻿(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
-- Section 2(1) *New Zealand aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 2(1) *passenger*: inserted, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
-- Section 2(1) *security enhanced area*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 2(1) *sterile area*: inserted, on 26 September 2007, by section 4(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
-- Section 2(1) *sterile area*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
-- Section 2(1) *the Montreal Protocol*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 2(1) *New Zealand*: amended, on 1 October 1977, by section 33(2)﻿(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2(1) *New Zealand aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *passenger*: inserted, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) *security enhanced area*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *sterile area*: inserted, on 26 September 2007, by section 4(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) *sterile area*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) *the Montreal Protocol*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).

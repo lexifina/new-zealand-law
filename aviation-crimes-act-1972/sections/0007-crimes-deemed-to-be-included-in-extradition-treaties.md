@@ -1,8 +1,8 @@
 # Section 7: Crimes deemed to be included in extradition treaties
 
-- **(1)** For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, the crime of hijacking, if not already described in the treaty, is deemed to be an offence described in any extradition treaty concluded before 12 March 1974 and for the time being in force between New Zealand and any country that is a party to the Hague Convention.
+- **(1)** For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, the crime of hijacking, if not already described in the treaty, is deemed to be an offence described in any extradition treaty concluded before 12 March 1974 and for the time being in force between New Zealand and any country that is a party to the Hague Convention.
 
-- **(2)** For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, each crime in section 5 is deemed to be an offence described in any extradition treaty concluded before 12 March 1974 and for the time being in force between New Zealand and any country that is a party to the Montreal Convention.
+- **(2)** For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, each crime in section 5 is deemed to be an offence described in any extradition treaty concluded before 12 March 1974 and for the time being in force between New Zealand and any country that is a party to the Montreal Convention.
 
 - **(3)** If, under subsection (1) or subsection (2), a crime is deemed to be an offence described in an extradition treaty, a person may be surrendered for that crime in accordance with the provisions of the Extradition Act 1999 even if the act or omission occurred before the date on which the crime was deemed to be an offence described in the extradition treaty.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 7: replaced, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
+- Section 7: replaced, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).

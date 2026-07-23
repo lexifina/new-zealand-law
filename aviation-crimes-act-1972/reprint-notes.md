@@ -31,24 +31,26 @@ Search and Surveillance Act 2012 (2012 No 24): section 202
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Immigration Act 2009 (2009 No 51): section 406(1)
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Aviation Crimes Amendment Act 2007
 
-Civil Aviation Amendment Act 2004 (2004 No 8): section 41(3)
+Civil Aviation Amendment Act 2023
+
+Civil Aviation Amendment Act 2004 (2004 No 8): section 41(3)
 
 Aviation Crimes Amendment Act 1999
 
-Extradition Act 1999 (1999 No 55): section 111
+Extradition Act 1999 (1999 No 55): section 111
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
-Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)﻿(a)
+Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)﻿(a)
 
-Civil Aviation Amendment Act 1976 (1976 No 153): section 6(1)
+Civil Aviation Amendment Act 1976 (1976 No 153): section 6(1)
 
-Misuse of Drugs Act 1975 (1975 No 116): section 39(1)
+Misuse of Drugs Act 1975 (1975 No 116): section 39(1)
 
 Aviation Crimes Act Commencement Order 1974 (SR 1974/45)
 
-Aviation Crimes Amendment Act 1973 (1973 No 50)
+Aviation Crimes Amendment Act 1973 (1973 No 50)

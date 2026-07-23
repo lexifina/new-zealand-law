@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 9(1)﻿(c): amended, on 1 September 1999, by section 9(1) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
-- Section 9(1)﻿(d): inserted, on 1 September 1999, by section 9(1) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
-- Section 9(2)﻿(c): amended, on 1 September 1999, by section 9(2) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
-- Section 9(2)﻿(d): inserted, on 1 September 1999, by section 9(2) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 9(1)﻿(c): amended, on 1 September 1999, by section 9(1) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 9(1)﻿(d): inserted, on 1 September 1999, by section 9(1) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 9(2)﻿(c): amended, on 1 September 1999, by section 9(2) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 9(2)﻿(d): inserted, on 1 September 1999, by section 9(2) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
