@@ -6,7 +6,7 @@
 
   - **(a)** the transfer is—
 
-    - **(i)** authorised by Te Ohu Kai Moana Trustee Limited and the owner under section 160 of the Maori Fisheries Act 2004; or
+    - **(i)** in accordance with section 160(1)﻿(b) of the Māori Fisheries Act 2004, or authorised by Te Ohu Kai Moana Trustee Limited and the registered owner under section 160(1)﻿(a) or (c) of the Māori Fisheries Act 2004; or
 
     - **(ii)** ordered by the court; or
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 152B: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 152B(2)﻿(a)﻿(i): replaced, on 26 July 2026, by section 101 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

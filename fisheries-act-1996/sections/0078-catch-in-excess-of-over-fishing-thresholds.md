@@ -66,7 +66,7 @@
 
       - **(C)** Te Ohu Kai Moana; and
 
-  - **(ab)** Aotearoa Fisheries Limited is not to be regarded as being included with any other person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
+  - **(ab)** Aotearoa Fisheries Limited is not to be regarded as being included with any other person merely because the other person holds, or benefits from, ordinary shares in Aotearoa Fisheries Limited; and
 
   - **(b)** no person is regarded as being included with another person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
 
@@ -79,5 +79,6 @@
 - Section 78(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 78(12)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)﻿(ab): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 78(12)﻿(ab): amended, on 26 July 2026, by section 101 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 78(12)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)﻿(c): amended, on 1 July 2022, by section 300(1) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

@@ -116,7 +116,7 @@
 
   - **(e)** the reinstatement (notwithstanding the forfeiture) of any interest that was forfeit or cancelled as a result of a forfeiture.
 
-- **(11A)** If the court makes an order under subsection (11) that relates to settlement quota, the person taking possession of that quota by order of the court may only dispose of the quota in accordance with sections 161 (except subsection (2)) and 163 of the Maori Fisheries Act 2004, as if he or she were a mandated iwi organisation.
+- **(11A)** If the court makes an order under subsection (11) that relates to settlement quota, the person taking possession of that quota by order of the court may only dispose of the quota in accordance with section 161 of the Māori Fisheries Act 2004, as if he or she were a mandated iwi organisation.
 
 - **(12)** This section does not require the Crown to pay, or secure the payment of, any sum of money to any person claiming an interest in forfeit property, other than the net proceeds of sale of forfeit property under a court order made under subsection (7).
 
@@ -144,4 +144,5 @@
 - Section 256(9): repealed, on 1 October 2001, by section 60(8) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(10): repealed, on 1 October 2001, by section 60(8) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(11A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 256(11A): amended, on 26 July 2026, by section 101 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 256(14): amended, on 1 October 2001, by section 60(9) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

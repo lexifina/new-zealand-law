@@ -22,7 +22,11 @@
 
 - **(5)** In addition to giving the notice under subsection (1), if any of the quota shares are subject to a caveat registered under this Act and the mortgagee has actual notice of the name and address of the caveator, the mortgagee shall forthwith, after serving notice on the quota owner, serve a copy of the notice on the caveator; but failure to comply with this subsection does not in itself prevent any of the powers referred to in subsection (1) from becoming or being deemed to have become exercisable and does not prevent any money secured by a mortgage from becoming or being deemed to have become payable.
 
-- **(5A)** In addition to giving the notice under subsection (1), if any of the quota shares are subject to a settlement quota interest registered under section 152A, the mortgagee must, after serving notice on the quota owner, immediately serve a copy of the notice on Te Ohu Kai Moana Trustee Limited; however, failure to comply with this subsection does not in itself prevent money secured by a mortgage from being payable, or being deemed to have become payable.
+- **(5A)** In addition to giving the notice under subsection (1), if any of the quota shares are subject to a settlement quota interest registered under section 152A, the mortgagee must, after serving notice on the quota owner, immediately serve a copy of the notice on the chief executive.
+
+- **(5B)** If the mortgagee fails or refuses to serve a copy of the notice on the chief executive as required by subsection (5A), the power conferred by the mortgage to sell the quota shares that are subject to that registered settlement quota interest does not become, or is not deemed to have become, exercisable under subsection (1).
+
+- **(5C)** Despite subsection (5B), failure to comply with subsection (5A) does not in itself prevent money secured by a mortgage from being payable, or being deemed to have become payable.
 
 - **(6)** For the purposes of subsection (1), the entering into of a contract to sell or the granting of an option to purchase quota shares shall not be regarded as the exercise of a power of sale if the contract or option is conditional (either solely or together with other conditions) on the failure by the owner to remedy a default specified in a notice under this section served either before or after the contract is entered into or the option is granted, as the case may be.
 
@@ -36,4 +40,6 @@
 
 ## History
 
-- Section 140(5A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 140(5A): replaced, on 26 July 2026, by section 101 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 140(5B): inserted, on 26 July 2026, by section 101 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 140(5C): inserted, on 26 July 2026, by section 101 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

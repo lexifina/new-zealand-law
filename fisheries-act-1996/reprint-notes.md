@@ -29,6 +29,8 @@ Overseas Investment (National Interest Test and Other Matters) Amendment Act 202
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18):
 Part 1
 
+Māori Fisheries Amendment Act 2024 (2024 No 27): section 101
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
 Natural and Built Environment Act 2023 (2023 No 46): section 805(2)
