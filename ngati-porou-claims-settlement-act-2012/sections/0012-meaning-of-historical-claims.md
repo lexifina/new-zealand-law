@@ -16,7 +16,7 @@
 
       - **(E)** otherwise; and
 
-    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
+    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
 
       - **(A)** by, or on behalf of, the Crown; or
 

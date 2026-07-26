@@ -26,13 +26,13 @@
 
   - **(a)** if none of the school site remains subject to such a lease, to remove from the computer freehold register for the school site the notifications that—
 
-    - **(i)** section 24 of the Conservation Act 1987 does not apply to the school site; and
+    - **(i)** section 24 of the Conservation Act 1987 does not apply to the school site; and
 
     - **(ii)** the school site is subject to subsection (2)﻿(b); or
 
   - **(b)** if only part of the school site remains subject to such a lease (the **leased part**), to amend the notifications on the computer freehold register for the school site to record that, in relation to only the leased part,—
 
-    - **(i)** section 24 of the Conservation Act 1987 does not apply to that part; and
+    - **(i)** section 24 of the Conservation Act 1987 does not apply to that part; and
 
     - **(ii)** that part is subject to subsection (2)﻿(b).
 

@@ -16,7 +16,7 @@
 
 - **(2)** In this section, **nga hapu o Ngati Porou** means the hapu listed in Part 1 of Schedule 1.
 
-- **(3)** In this section and section 12, **Ngati Porou tipuna** means an individual who exercised customary rights within the Ngati Porou area of interest on or after 6 February 1840 by virtue of being descended from—
+- **(3)** In this section and section 12, **Ngati Porou tipuna** means an individual who exercised customary rights within the Ngati Porou area of interest on or after 6 February 1840 by virtue of being descended from—
 
   - **(a)** Porourangi (also known as Porou Ariki te Mataratara-a-whare te Tuhimareikura-a-Rauru); or
 

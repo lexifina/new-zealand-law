@@ -57,7 +57,7 @@
 
   - **(27)** Wai 1083 (Te Riu o Waiapu Lands and Resources claim):
 
-  - **(28)** Wai 1087 (Waipiro No 6 (Te Puia) Block claim):
+  - **(28)** Wai 1087 (Waipiro No 6 (Te Puia) Block claim):
 
   - **(29)** Wai 1088 (Ngati Uepohatu Lands and Resources claim):
 
@@ -157,7 +157,7 @@
 
   - **(77)** Wai 1316 (Ruawaipu Rangitukia Station Land claim):
 
-  - **(78)** Wai 1317 (Wharekahika No 1 Land claim):
+  - **(78)** Wai 1317 (Wharekahika No 1 Land claim):
 
   - **(79)** Wai 1319 (Ruawaipu Te Whanau a Kahu claim):
 

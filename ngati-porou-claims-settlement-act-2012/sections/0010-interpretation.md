@@ -90,7 +90,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown forestry rental trust** means the forestry rental trust referred to in section 34 of the Crown Forest Assets Act 1989
 
-**Crown forestry rental trust deed** means the trust deed made on 30 April 1990 establishing the Crown forestry rental trust under section 34 of the Crown Forest Assets Act 1989
+**Crown forestry rental trust deed** means the trust deed made on 30 April 1990 establishing the Crown forestry rental trust under section 34 of the Crown Forest Assets Act 1989
 
 **Crown mineral** means, for the purposes of the Crown minerals protocol, a mineral as defined in section 2(1) of the Crown Minerals Act 1991—
 

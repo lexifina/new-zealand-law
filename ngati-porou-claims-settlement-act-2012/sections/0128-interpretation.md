@@ -28,7 +28,7 @@
 
   **Ngati Porou Seafoods Limited** means the company incorporated under company number 1778412, in its capacity as the asset-holding company of the mandated iwi organisation of Ngati Porou for the purposes of the Maori Fisheries Act 2004
 
-  **Porou Ariki Trust** means the charitable trust of that name established by the Porou Ariki Trust Deed dated 23 March 2006
+  **Porou Ariki Trust** means the charitable trust of that name established by the Porou Ariki Trust Deed dated 23 March 2006
 
   **relevant subsidiaries** means—
 

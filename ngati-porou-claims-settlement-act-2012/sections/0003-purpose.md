@@ -2,7 +2,7 @@
 
 The purpose of this Act is—
 
-- **(a)** to give effect to certain provisions of the deed of settlement, which is a deed to settle the historical claims of Ngati Porou, dated 22 December 2010 and signed by—
+- **(a)** to give effect to certain provisions of the deed of settlement, which is a deed to settle the historical claims of Ngati Porou, dated 22 December 2010 and signed by—
 
   - **(i)** the Honourable Christopher Finlayson, the Minister for Treaty of Waitangi Negotiations, and the Honourable Simon William English, the Minister of Finance, on behalf of the Crown; and
 
