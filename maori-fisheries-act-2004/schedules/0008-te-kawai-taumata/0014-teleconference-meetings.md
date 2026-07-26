@@ -1,5 +1,7 @@
 # Clause 14: Teleconference meetings
 
-- **(1)** A meeting may be conducted by teleconference or by any means of communication that allows each member or his or her alternate member to participate effectively in the proceedings.
+*[repealed]*
 
-- **(2)** All the provisions in this schedule relating to the meetings of Te Kawai Taumata apply to a meeting held in accordance with this clause.
+## History
+
+- Schedule 8 clause 14: repealed, on 26 July 2026, by section 100 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

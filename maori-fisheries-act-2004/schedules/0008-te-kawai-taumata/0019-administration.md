@@ -1,3 +1,7 @@
 # Clause 19: Administration
 
-The chairperson of Te Ohu Kai Moana Trustee Limited, after consultation with the chairperson of Te Kawai Taumata, must include in the annual plan of Te Ohu Kai Moana Trustee Limited a budget for the expenses of Te Kawai Taumata, including a budget for the provision of administrative services.
+*[repealed]*
+
+## History
+
+- Schedule 8 clause 19: repealed, on 26 July 2026, by section 100 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

@@ -12,7 +12,7 @@ The kaupapa set out in this schedule—
 
 ### Kaupapa 1
 
-- **(1)** All adult members of an iwi must have the opportunity, at intervals not exceeding 3 years, to elect the directors, trustees, or officeholders, as the case may be, of the mandated iwi organisation of the iwi.
+- **(1)** All adult members of an iwi must have the opportunity, at intervals not exceeding 3 years, to participate in the election of 1 or more of the directors, trustees, or officeholders, as the case may be, of the mandated iwi organisation of the iwi.
 
 - **(2)** Elections for individual offices may be held at different times, and for different terms of office.
   However, no person elected to office may hold office for a period longer than 3 years without facing re-election.
@@ -23,15 +23,13 @@ All adult members of an iwi—
 
 - **(a)** have voting rights—
 
-  - **(i)** in elections for the appointment of directors, trustees, or other officeholders of the mandated iwi organisation; and
+  - **(i)** in elections for the appointment of 1 or more of the directors, trustees, or other officeholders of the mandated iwi organisation in accordance with the constitutional documents; and
 
   - **(ii)** on amendments to the constitutional documents of the mandated iwi organisation; and
 
-  - **(iia)** on the recognition of a new mandated iwi organisation in place of the existing mandated iwi organisation; and
+  - **(iii)** on the recognition of a new mandated iwi organisation in place of the existing mandated iwi organisation; and
 
-  - **(iii)** in relation to the disposal of income shares under section 70; and
-
-  - **(iv)** in relation to the disposal of settlement quota under sections 159 and 162; and
+  - **(iv)** on any other matter specified in the constitutional documents as a matter on which they have voting rights; and
 
 - **(b)** may put forward proposals for constitutional change for the consideration of the directors, trustees, or other officeholders, as the case may be.
 
@@ -71,7 +69,7 @@ All adult members of an iwi—
 
     - **(iii)** advice as to the address to which, and the date by which, the completed ballot paper must be returned.
 
-- **(3)** In the case of a general meeting of a mandated iwi organisation required by kaupapa 2 (which relates to elections), section 18 (which relates to changing a constitutional document), section 70 (which relates to the disposal of income shares), or by sections 159 or 162 (which relate to the conversion and disposal of settlement quota), the mandated iwi organisation—
+- **(3)** In the case of a general meeting of a mandated iwi organisation required by kaupapa 2 (which relates to elections) or by section 18 (which relates to changing a constitutional document), the mandated iwi organisation—
 
   - **(a)** must give a public notice that includes—
 
@@ -175,7 +173,7 @@ Every mandated iwi organisation must—
 
       - **(E)** the settlement quota interests that have been registered against the quota shares of the mandated iwi organisation; and
 
-      - **(F)** the value of income shares sold, exchanged, or acquired; and
+      - **(F)** the value of ordinary shares sold, exchanged, or acquired; and
 
     - **(v)** a report on the interactions of the mandated iwi organisation in fisheries matters—
 
@@ -185,13 +183,15 @@ Every mandated iwi organisation must—
 
       - **(C)** with Te Ohu Kai Moana Trustee Limited; and
 
+      - **(D)** with Aotearoa Fisheries Limited; and
+
     - **(vi)** any changes made under section 18 to the constitutional documents of the mandated iwi organisation or those of its asset-holding companies or any subsidiaries of the asset-holding companies; and
 
   - **(b)** an annual plan for the next financial year, that must include—
 
     - **(i)** the objectives of the annual plan; and
 
-    - **(ii)** the policy of the mandated iwi organisation in respect of sales and exchanges of settlement quota; and
+    - **(ii)** the policy of the mandated iwi organisation in respect of sales and exchanges of settlement quota and the acquisition of shares in Aotearoa Fisheries Limited; and
 
     - **(iii)** any changes in that policy from the policy for the previous year; and
 
@@ -221,21 +221,21 @@ There must be a dispute resolution mechanism to deal with disputes between membe
 
 - **(1)** If a mandated iwi organisation wishes to have its own fishing operation, utilising annual catch entitlement from its settlement quota to harvest, process, or market fish, or to be involved in a joint venture for those purposes, it must establish a fishing enterprise separate from, but responsible to, the mandated iwi organisation to undertake those operations.
 
-- **(2)** An enterprise set up to undertake such operations must be a separate entity from the asset-holding company or subsidiary established by an asset-holding company to which any settlement quota or income shares of the iwi are transferred.
+- **(2)** An enterprise set up to undertake such operations must be a separate entity from the asset-holding company or subsidiary established by an asset-holding company to which any settlement quota or ordinary shares of the iwi are transferred.
 
 ### *Governance*
 
 ### Kaupapa 10
 
-The elected directors, trustees, or officeholders, as the case may be, of a mandated iwi organisation must not comprise more than 40% of the total number of directors, trustees, or officeholders of an asset-holding company, a subsidiary established by an asset-holding company, or a fishing enterprise established in accordance with Kaupapa 9.
-
 ### Kaupapa 11
 
-Every mandated iwi organisation must exercise strategic governance over—
+Every mandated iwi organisation must—
 
-- **(a)** its asset-holding companies, any subsidiary of an asset-holding company, and any fishing company or joint venture referred to in Kaupapa 9; and
+- **(a)** exercise strategic governance over its asset-holding companies, any subsidiary of an asset-holding company, and any fishing company or joint venture referred to in kaupapa 9; and
 
-- **(b)** the process to examine and approve annual plans that set out—
+- **(b)** direct the exercise of the rights of a shareholder in Aotearoa Fisheries Limited held by any of its asset-holding companies or their subsidiaries; and
+
+- **(c)** exercise strategic governance over the process to examine and approve annual plans that set out—
 
   - **(i)** the key strategies for the use and development of iwi fisheries assets:
 
@@ -245,8 +245,24 @@ Every mandated iwi organisation must exercise strategic governance over—
 
     - **(A)** manage the sale of annual catch entitlements derived from the settlement quota held by asset-holding companies or their subsidiaries:
 
-    - **(B)** reorganise the settlement quota held by asset-holding companies or their subsidiaries, as by buying and selling settlement quota in accordance with this Act.
+    - **(B)** reorganise the settlement quota held by asset-holding companies or their subsidiaries by buying and selling or exchanging settlement quota in accordance with this Act.
 
-> Schedule 7 Kaupapa 2(a)﻿(iia): inserted, on 16 September 2011, by section 9(1) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+> Schedule 7 kaupapa 1(1): amended, on 26 July 2026, by section 99(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-> Schedule 7 Kaupapa 4(4): added, on 16 September 2011, by section 9(2) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+> Schedule 7 kaupapa 2(a): replaced, on 26 July 2026, by section 99(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 4(3): amended, on 26 July 2026, by section 99(3) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 4(4): added, on 16 September 2011, by section 9(2) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+> Schedule 7 kaupapa 7(2)﻿(a)﻿(iv)﻿(F): amended, on 26 July 2026, by section 99(4) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 7(2)﻿(a)﻿(v)﻿(D): inserted, on 26 July 2026, by section 99(5) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 7(2)﻿(b)﻿(ii): amended, on 26 July 2026, by section 99(6) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 9(2): amended, on 26 July 2026, by section 99(7) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 10: repealed, on 26 July 2026, by section 99(8) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Schedule 7 kaupapa 11: replaced, on 26 July 2026, by section 99(9) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

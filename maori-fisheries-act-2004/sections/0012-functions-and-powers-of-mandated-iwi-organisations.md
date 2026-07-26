@@ -4,13 +4,9 @@
 
   - **(a)** act for the benefit of all the members of the iwi, irrespective of where those members reside; and
 
-  - **(b)** perform the functions and duties conferred on it by or under this Act; and
+  - **(b)** represent the iwi (for example, by attending, speaking, and voting at meetings) as contemplated by this Act; and
 
-  - **(c)** except as restricted by section 23(2), represent its iwi by voting at any meeting convened under—
-
-    - **(i)** clause 1 or clause 6 of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata:
-
-    - **(ii)** clause 1 of Schedule 8 to appoint a member of a committee of representatives; and
+  - **(c)** perform the other functions and duties conferred on it by or under this Act; and
 
   - **(d)** ensure that it has 1 or more asset-holding companies that, in each case,—
 
@@ -37,3 +33,8 @@
   - **(d)** establish companies to undertake fishing and fisheries-related activities, including, but not limited to, any activity related to the seafood industry:
 
   - **(e)** perform other functions provided for by or under this Act.
+
+## History
+
+- Section 12(1)﻿(b): replaced, on 26 July 2026, by section 12 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 12(1)﻿(c): replaced, on 26 July 2026, by section 12 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

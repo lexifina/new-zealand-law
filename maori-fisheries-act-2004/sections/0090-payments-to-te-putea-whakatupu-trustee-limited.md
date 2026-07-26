@@ -10,4 +10,8 @@
 
 - **(5)** Te Ohu Kai Moana Trustee Limited may make payments of other money as trust capital to Te Putea Whakatupu Trustee Limited, subject to the conditions specified in section 137(2) (if that provision applies).
 
-- **(6)** Te Putea Whakatupu Trustee Limited is not entitled to receive allocations of settlement quota or income shares from Te Ohu Kai Moana Trustee Limited.
+- **(6)** Te Putea Whakatupu Trustee Limited is not entitled to receive allocations of settlement quota or ordinary shares from Te Ohu Kai Moana Trustee Limited.
+
+## History
+
+- Section 90(6): amended, on 26 July 2026, by section 58 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

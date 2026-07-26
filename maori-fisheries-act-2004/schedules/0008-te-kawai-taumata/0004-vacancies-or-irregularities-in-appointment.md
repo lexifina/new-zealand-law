@@ -1,5 +1,7 @@
 # Clause 4: Vacancies or irregularities in appointment
 
-- **(1)** Despite a vacancy in the membership of Te Kawai Taumata, its appointed members or alternate members may perform their functions, provided there is a quorum.
+*[repealed]*
 
-- **(2)** The decisions of the members or alternate members of Te Kawai Taumata are not affected if a member’s appointment, or that of an alternate member, is defective.
+## History
+
+- Schedule 8 clause 4: repealed, on 26 July 2026, by section 100 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

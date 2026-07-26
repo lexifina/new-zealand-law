@@ -1,3 +1,7 @@
 # Clause 10: Procedure
 
-Except as otherwise provided in this Act, the members or alternate members of Te Kawai Taumata may regulate the procedures of Te Kawai Taumata.
+*[repealed]*
+
+## History
+
+- Schedule 8 clause 10: repealed, on 26 July 2026, by section 100 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

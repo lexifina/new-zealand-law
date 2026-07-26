@@ -1,9 +1,7 @@
 # Clause 9: Meetings to remove members
 
-- **(1)** The only purposes of the meetings referred to in clauses 7 and 8 are—
+*[repealed]*
 
-  - **(a)** to remove a member or alternate member of Te Kawai Taumata; and
+## History
 
-  - **(b)** to appoint a new member or alternate member.
-
-- **(2)** Resolutions to remove and appoint members or alternate members must be voted on separately.
+- Schedule 8 clause 9: repealed, on 26 July 2026, by section 100 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

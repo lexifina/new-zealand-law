@@ -8,7 +8,11 @@
 
   - **(b)** have met the criteria in section 15 before the commencement of this Act.
 
-- **(3)** The 1 or more asset-holding companies of the new organisation that are to receive the transfer of the specified settlement assets under section 18E(3) must comply with section 17(1).
+- **(3)** The following must comply with section 17(1):
+
+  - **(a)** the 1 or more asset-holding companies of the new organisation, after they receive the transfer of the specified settlement assets under section 18E(3):
+
+  - **(b)** the new organisation, after the existing organisation transfers all its shares in an asset-holding company to the new organisation under section 18E(3).
 
 - **(4)** The existing organisation must—
 
@@ -28,8 +32,14 @@
 
     - **(i)** the new organisation is recognised as the mandated iwi organisation for the iwi in place of the existing organisation; and
 
-    - **(ii)** the settlement quota and income shares received under this Act and held by an asset-holding company of the existing organisation are transferred to an asset-holding company of the new organisation.
+    - **(ii)** the settlement quota and ordinary shares received under this Act and held by an asset-holding company of the existing organisation are transferred—
+
+      - **(A)** to 1 or more asset-holding companies of the new organisation; or
+
+      - **(B)** when the existing organisation transfers all its shares in an asset-holding company to the new organisation.
 
 ## History
 
 - Section 18B: inserted, on 16 September 2011, by section 4 of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18B(3): replaced, on 26 July 2026, by section 17(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 18B(5)﻿(b)﻿(ii): replaced, on 26 July 2026, by section 17(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

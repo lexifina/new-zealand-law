@@ -1,21 +1,23 @@
 # Section 119: Terms of reference
 
-- **(1)** The terms of reference required by section 118(1) must include—
+- **(1)** The principal company must set the terms of reference for the review, which must include—
 
-  - **(a)** the date for the commencement of the review (which must be not later than 6 months after the date of the notice given under section 117(2)﻿(b)); and
+  - **(a)** the date for the commencement of the review; and
 
-  - **(b)** the date by which the review report must be presented under section 125(1) (which must be not later than 6 months after the commencement date set under paragraph (a)).
+  - **(b)** the date by which the review report must be presented under section 125(1) (which must be not later than 9 months after the commencement date set under paragraph (a)).
 
-- **(2)** Before finalising the terms of reference for the review, the committee of representatives must, for the purposes of consultation,—
+- **(2)** Before finalising the terms of reference for the review, the principal company must, for the purposes of consultation,—
 
   - **(a)** provide the draft terms of reference to—
 
-    - **(i)** all mandated iwi organisations and representative Maori organisations; and
+    - **(i)** all mandated iwi organisations, recognised iwi organisations, and representative Māori organisations, and the other principal company; and
 
-    - **(ii)** the members of Te Kawai Taumata; and
+    - **(ii)** every entity under review; and
 
-    - **(iii)** the entity under review; and
+  - **(b)** allow 20 working days for written comments to be provided to the principal company.
 
-  - **(b)** allow 20 working days for written comments to be provided to the committee.
+- **(3)** The terms of reference must be consistent with the requirements of sections 122 and 124.
 
-- **(3)** The terms of reference must be consistent with the requirements of sections 122 to 124.
+## History
+
+- Section 119: replaced, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

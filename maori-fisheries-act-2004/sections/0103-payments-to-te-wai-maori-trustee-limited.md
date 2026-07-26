@@ -12,4 +12,8 @@
 
 - **(6)** Te Ohu Kai Moana Limited may make payments of other money as trust capital to Te Wai Maori Trustee Limited, subject to the conditions specified in section 137(2) (if that provision applies).
 
-- **(7)** Te Wai Maori Trustee Limited is not entitled to receive allocations of settlement quota or income shares from Te Ohu Kai Moana Trustee Limited.
+- **(7)** Te Wai Maori Trustee Limited is not entitled to receive allocations of settlement quota or ordinary shares from Te Ohu Kai Moana Trustee Limited.
+
+## History
+
+- Section 103(7): amended, on 26 July 2026, by section 64 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

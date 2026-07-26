@@ -10,6 +10,11 @@ This Part provides for the following matters:
 
 - **(d)** exceptions to the general constraint on disposal, including provisions for the exchange, of settlement quota; and
 
-- **(e)** an option to purchase (right of first refusal), with a procedure for selling bundles of assets that include settlement quota; and
+- **(e)**
 
-- **(f)** a power for Te Ohu Kai Moana Trustee Limited to make further rules for the sale or exchange of settlement quota.
+- **(f)** a power for Te Ohu Kai Moana Trustee Limited to make further rules for the exchange of settlement quota.
+
+## History
+
+- Section 155(e): repealed, on 26 July 2026, by section 76(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 155(f): amended, on 26 July 2026, by section 76(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

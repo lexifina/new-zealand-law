@@ -2,6 +2,16 @@
 
 - **(1)** Every mandated iwi organisation, asset-holding company, and subsidiary of an asset-holding company must have 1 or more constitutional documents that comply with, and implement, the kaupapa set out in Schedule 7.
 
+- **(1A)** The constitutional document of a mandated iwi organisation must provide for—
+
+  - **(a)** the types of circumstances in which the organisation may authorise sales of settlement quota—
+
+    - **(i)** by the mandated iwi organisation; or
+
+    - **(ii)** by an asset-holding company, or by a subsidiary of an asset-holding company, that is owned by the mandated iwi organisation; and
+
+  - **(b)** the process for approval, by the mandated iwi organisation, of those sales.
+
 - **(2)** The constitutional documents referred to in subsection (1) are of no effect under this Act until—
 
   - **(a)** they are approved as complying with the requirements of this Act,—
@@ -35,3 +45,7 @@
   - **(a)** an asset-holding company of a mandated iwi organisation referred to in subsection (5); and
 
   - **(b)** any subsidiary of that asset-holding company.
+
+## History
+
+- Section 17(1A): inserted, on 26 July 2026, by section 15 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

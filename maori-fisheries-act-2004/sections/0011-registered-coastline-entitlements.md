@@ -16,4 +16,8 @@
 
   - **(b)** bind, compromise, advantage or disadvantage, or operate as a precedent for any other matter; or
 
-  - **(c)** affect any customary rights, aboriginal title rights, or any rights arising under the Treaty of Waitangi in relation to any other matter.
+  - **(c)** affect any customary rights, aboriginal title rights, or any rights arising under Te Tiriti o Waitangi/the Treaty of Waitangi in relation to any other matter.
+
+## History
+
+- Section 11(4)﻿(c): amended, on 26 July 2026, by section 11 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

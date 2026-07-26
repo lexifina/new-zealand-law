@@ -2,7 +2,7 @@
 
 - **(1)** To enable Te Putea Whakatupu Trustee Limited to carry out the purpose of Te Putea Whakatupu Trust, the trust deed must provide—
 
-  - **(a)** that the directors of Te Putea Whakatupu Trustee Limited are entitled to be paid fees and reimbursing allowances or actual and reasonable expenses in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under section 37(f) and (g); and
+  - **(a)** that the directors and alternate directors of Te Putea Whakatupu Trustee Limited are entitled to be paid fees and reimbursing allowances or actual and reasonable expenses in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under section 37(f) and (g); and
 
   - **(b)** for the powers of investment of the directors of Te Putea Whakatupu Trustee Limited (and any prohibited investments); and
 
@@ -49,3 +49,7 @@
     - **(iv)** this Act.
 
 - **(4)** A provision of the trust deed or an amendment to it has no effect to the extent that it is inconsistent with this Act.
+
+## History
+
+- Section 84(1)﻿(a): amended, on 26 July 2026, by section 54 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

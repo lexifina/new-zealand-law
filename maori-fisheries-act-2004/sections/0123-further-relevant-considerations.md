@@ -1,7 +1,7 @@
 # Section 123: Further relevant considerations
 
-Every review conducted under section 114 must take into account—
+*[repealed]*
 
-- **(a)** the findings and reports of relevant audits conducted under section 105 or section 106; and
+## History
 
-- **(b)** in each case, the plan prepared under section 112(2) by the entity subject to audit.
+- Section 123: repealed, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

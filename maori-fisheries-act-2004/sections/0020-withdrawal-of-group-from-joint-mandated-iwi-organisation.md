@@ -30,10 +30,17 @@
 
     - **(ii)** other settlement assets that the joint mandated iwi organisation receives—
 
-      - **(A)** under sections 36(1)﻿(f)﻿(ii), 43, 84(1)﻿(g), and 96(1)﻿(g); and
+      - **(A)** under sections 36(1)﻿(f)﻿(ii), 84(1)﻿(g), and 96(1)﻿(g); and
 
       - **(B)** as a consequence of the allocation and transfer of settlement assets under subparts 1 and 2 of Part 3, including quota shares in respect of new species introduced into the quota management system and transferred to Te Ohu Kai Moana Trustee Limited under section 44 of the Fisheries Act 1996.
 
 - **(4)** In determining the amount of the notional iwi population to be attributed to a withdrawing group under subsection (3)﻿(a) and the proportion of the settlement assets that a withdrawing group must receive under subsection (3)﻿(b), a joint mandated iwi organisation and a withdrawing group may use any relevant information, including the relevant data from the census of 2001 or 2006 (but no other census data).
 
+- **(4A)** A joint mandated iwi organisation and a withdrawing group who determine the amount of the notional iwi population to be attributed to a withdrawing group under subsection (3)﻿(a) must notify that amount to Te Ohu Kai Moana Trustee Limited.
+
 - **(5)** If a withdrawing group chooses to withdraw from its joint mandated iwi organisation, it must commence the process of withdrawal, in accordance with the process provided for under subsection (2)﻿(a), not later than 5 years after the recognition of the relevant joint mandated iwi organisation under section 13(1).
+
+## History
+
+- Section 20(3)﻿(b)﻿(ii)﻿(A): amended, on 26 July 2026, by section 21(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 20(4A): inserted, on 26 July 2026, by section 21(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

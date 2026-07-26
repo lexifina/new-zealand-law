@@ -1,4 +1,4 @@
-# Maori Fisheries Act 2004
+# Māori Fisheries Act 2004
 
 - Act 2004 No 78
 
@@ -14,6 +14,7 @@
 
 - [Section 3: Purposes](sections/0003-purposes.md)
 - [Section 4: Outline of Act](sections/0004-outline-of-act.md)
+- [Section 4A: Duty to make available reports on amendments to Act](sections/0004a-duty-to-make-available-reports-on-amendments-to-act.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 - [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
@@ -74,11 +75,15 @@
 - [Section 28: Status of recognised iwi organisations](sections/0028-status-of-recognised-iwi-organisations.md)
 - [Section 29: Representative Maori organisations](sections/0029-representative-maori-organisations.md)
 
-### Part 2: Establishment and review of new entities
+### Part 2: Establishment and review of entities
+
+> Part 2 heading: amended, on 26 July 2026, by section 26 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 - [Section 30: Outline of this Part](sections/0030-outline-of-this-part.md)
 
 #### Subpart 1: Te Ohu Kai Moana and Te Ohu Kai Moana Trustee Limited
+
+> Heading: repealed, on 26 July 2026, by section 38 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 
 *Establishment of trust and trustee*
@@ -95,13 +100,14 @@
 *Trust deed*
 
 - [Section 36: Trust deed of Te Ohu Kai Moana](sections/0036-trust-deed-of-te-ohu-kai-moana.md)
+- [Section 36A: Strategic plan](sections/0036a-strategic-plan.md)
 - [Section 37: Matters to be included in annual plan](sections/0037-matters-to-be-included-in-annual-plan.md)
 - [Section 38: Annual report of Te Ohu Kai Moana Trustee Limited](sections/0038-annual-report-of-te-ohu-kai-moana-trustee-limited.md)
 - [Section 39: Consultation and other reporting obligations](sections/0039-consultation-and-other-reporting-obligations.md)
 - [Section 40: Obligation to establish and maintain iwi register](sections/0040-obligation-to-establish-and-maintain-iwi-register.md)
-- [Section 41: Review of revenue requirements](sections/0041-review-of-revenue-requirements.md)
-- [Section 42: Scope of revenue review](sections/0042-scope-of-revenue-review.md)
-- [Section 43: Allocation and transfer of surplus loan funds](sections/0043-allocation-and-transfer-of-surplus-loan-funds.md)
+- [Section 41: Review of revenue requirements](sections/0041-review-of-revenue-requirements.md) *(repealed)*
+- [Section 42: Scope of revenue review](sections/0042-scope-of-revenue-review.md) *(repealed)*
+- [Section 43: Allocation and transfer of surplus loan funds](sections/0043-allocation-and-transfer-of-surplus-loan-funds.md) *(repealed)*
 
 *Te Ohu Kai Moana Trustee Limited*
 
@@ -109,12 +115,12 @@
 
 *Appointment of directors*
 
-- [Section 45: First directors of Te Ohu Kai Moana Trustee Limited](sections/0045-first-directors-of-te-ohu-kai-moana-trustee-limited.md)
-- [Section 46: Subsequent appointments](sections/0046-subsequent-appointments.md)
-- [Section 47: Term of office of directors](sections/0047-term-of-office-of-directors.md)
-- [Section 48: Eligibility for office of director](sections/0048-eligibility-for-office-of-director.md)
-- [Section 49: Removal of directors](sections/0049-removal-of-directors.md)
-- [Section 50: Effect of vacancy in membership of Te Ohu Kai Moana Trustee Limited](sections/0050-effect-of-vacancy-in-membership-of-te-ohu-kai-moana-trustee-limited.md)
+- [Section 45: First directors of Te Ohu Kai Moana Trustee Limited](sections/0045-first-directors-of-te-ohu-kai-moana-trustee-limited.md) *(repealed)*
+- [Section 46: Subsequent appointments](sections/0046-subsequent-appointments.md) *(repealed)*
+- [Section 47: Term of office of directors](sections/0047-term-of-office-of-directors.md) *(repealed)*
+- [Section 48: Eligibility for office of director](sections/0048-eligibility-for-office-of-director.md) *(repealed)*
+- [Section 49: Removal of directors](sections/0049-removal-of-directors.md) *(repealed)*
+- [Section 50: Effect of vacancy in membership of board of Te Ohu Kai Moana Trustee Limited](sections/0050-effect-of-vacancy-in-membership-of-board-of-te-ohu-kai-moana-trustee-l.md)
 
 *Iwi register*
 
@@ -126,20 +132,47 @@
 
 - [Section 54: Procedures for making or amending rules](sections/0054-procedures-for-making-or-amending-rules.md)
 
+#### Subpart 1A: Funding of Te Ohu Kai Moana Trustee Limited
+
+> Subpart 1A: inserted, on 26 July 2026, by section 42 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+- [Section 54A: Application of this subpart](sections/0054a-application-of-this-subpart.md)
+- [Section 54B: Purpose of funding levy proposal](sections/0054b-purpose-of-funding-levy-proposal.md)
+- [Section 54C: Funding levy proposal](sections/0054c-funding-levy-proposal.md)
+- [Section 54D: Notice of consideration and adoption of funding levy proposal](sections/0054d-notice-of-consideration-and-adoption-of-funding-levy-proposal.md)
+- [Section 54DA: Duty to pay levy](sections/0054da-duty-to-pay-levy.md)
+- [Section 54E: Collection of levy](sections/0054e-collection-of-levy.md)
+- [Section 54F: Later funding levy proposals](sections/0054f-later-funding-levy-proposals.md)
+- [Section 54G: Surplus levy funding](sections/0054g-surplus-levy-funding.md)
+- [Section 54H: Distribution of other surplus funds](sections/0054h-distribution-of-other-surplus-funds.md)
+
 #### Subpart 2: Te Kawai Taumata
 
-- [Section 55: Establishment of Te Kawai Taumata](sections/0055-establishment-of-te-kawai-taumata.md)
-- [Section 56: Sole function of Te Kawai Taumata](sections/0056-sole-function-of-te-kawai-taumata.md)
-- [Section 57: Membership of Te Kawai Taumata](sections/0057-membership-of-te-kawai-taumata.md)
-- [Section 58: Alternate members of Te Kawai Taumata](sections/0058-alternate-members-of-te-kawai-taumata.md)
-- [Section 59: Eligibility for membership of Te Kawai Taumata](sections/0059-eligibility-for-membership-of-te-kawai-taumata.md)
+> Subpart 2: repealed, on 26 July 2026, by section 43 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+- [Section 55: Establishment of Te Kawai Taumata](sections/0055-establishment-of-te-kawai-taumata.md) *(repealed)*
+- [Section 56: Sole function of Te Kawai Taumata](sections/0056-sole-function-of-te-kawai-taumata.md) *(repealed)*
+- [Section 57: Membership of Te Kawai Taumata](sections/0057-membership-of-te-kawai-taumata.md) *(repealed)*
+- [Section 58: Alternate members of Te Kawai Taumata](sections/0058-alternate-members-of-te-kawai-taumata.md) *(repealed)*
+- [Section 59: Eligibility for membership of Te Kawai Taumata](sections/0059-eligibility-for-membership-of-te-kawai-taumata.md) *(repealed)*
 
 #### Subpart 3: Aotearoa Fisheries Limited
+
+> Heading: repealed, on 26 July 2026, by section 48 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: repealed, on 26 July 2026, by section 48 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: repealed, on 26 July 2026, by section 48 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: inserted, on 26 July 2026, by section 49 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: replaced, on 26 July 2026, by section 50 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 
 *Establishment*
 
 - [Section 60: Establishment of Aotearoa Fisheries Limited](sections/0060-establishment-of-aotearoa-fisheries-limited.md)
+- [Section 60A: Relationship of mandated iwi organisations and asset-holding companies with Aotearoa Fisheries Limited](sections/0060a-relationship-of-mandated-iwi-organisations-and-asset-holding-companies.md)
 
 *Duty of Aotearoa Fisheries Limited*
 
@@ -151,28 +184,33 @@
 
 *Directors*
 
-- [Section 63: Directors of Aotearoa Fisheries Limited](sections/0063-directors-of-aotearoa-fisheries-limited.md)
-- [Section 64: Restrictions on appointment of directors](sections/0064-restrictions-on-appointment-of-directors.md)
-- [Section 65: Directors of subcompanies](sections/0065-directors-of-subcompanies.md)
+- [Section 63: Directors of Aotearoa Fisheries Limited](sections/0063-directors-of-aotearoa-fisheries-limited.md) *(repealed)*
+- [Section 64: Restrictions on appointment of directors](sections/0064-restrictions-on-appointment-of-directors.md) *(repealed)*
+- [Section 65: Directors of subcompanies](sections/0065-directors-of-subcompanies.md) *(repealed)*
 
 *Voting shares*
 
-- [Section 66: Voting shares](sections/0066-voting-shares.md)
+- [Section 66: Voting shares](sections/0066-voting-shares.md) *(repealed)*
 
 *Income shares*
 
-- [Section 67: Income shares](sections/0067-income-shares.md)
-- [Section 68: Additional income shares](sections/0068-additional-income-shares.md)
-- [Section 69: Disposal of income shares by mandated iwi organisations](sections/0069-disposal-of-income-shares-by-mandated-iwi-organisations.md)
-- [Section 70: Process for disposal of income shares by mandated iwi organisations](sections/0070-process-for-disposal-of-income-shares-by-mandated-iwi-organisations.md)
-- [Section 71: Disposal of income shares by Te Ohu Kai Moana Trustee Limited](sections/0071-disposal-of-income-shares-by-te-ohu-kai-moana-trustee-limited.md)
-- [Section 72: Other constraints on disposal of income shares](sections/0072-other-constraints-on-disposal-of-income-shares.md)
-- [Section 73: Remedy for breach of sections 69 to 72](sections/0073-remedy-for-breach-of-sections-69-to-72.md)
-- [Section 74: Exceptions to restrictions on disposal of income shares](sections/0074-exceptions-to-restrictions-on-disposal-of-income-shares.md)
+- [Section 67: Income shares](sections/0067-income-shares.md) *(repealed)*
 
-*Transfer of assets*
+*Ordinary shares*
 
-- [Section 75: Transfer of assets to Aotearoa Fisheries Limited](sections/0075-transfer-of-assets-to-aotearoa-fisheries-limited.md)
+- [Section 67A: Who may hold ordinary shares](sections/0067a-who-may-hold-ordinary-shares.md)
+- [Section 67B: Rights and powers attaching to ordinary shares](sections/0067b-rights-and-powers-attaching-to-ordinary-shares.md)
+- [Section 68: Additional ordinary shares](sections/0068-additional-ordinary-shares.md)
+- [Section 69: Disposal of ordinary shares by mandated iwi organisations or by Aotearoa Fisheries Limited](sections/0069-disposal-of-ordinary-shares-by-mandated-iwi-organisations-or-by-aotear.md)
+- [Section 70: Process for disposal of income shares by mandated iwi organisations](sections/0070-process-for-disposal-of-income-shares-by-mandated-iwi-organisations.md) *(repealed)*
+- [Section 71: Disposal of income shares by Te Ohu Kai Moana Trustee Limited](sections/0071-disposal-of-income-shares-by-te-ohu-kai-moana-trustee-limited.md) *(repealed)*
+- [Section 72: Other constraints on disposal of ordinary shares](sections/0072-other-constraints-on-disposal-of-ordinary-shares.md)
+- [Section 73: Remedy for breach of section 69 or 72](sections/0073-remedy-for-breach-of-section-69-or-72.md)
+- [Section 74: Exceptions to restrictions on disposal of ordinary shares](sections/0074-exceptions-to-restrictions-on-disposal-of-ordinary-shares.md)
+
+*Payment of dividends*
+
+- [Section 75: Transfer of assets to Aotearoa Fisheries Limited](sections/0075-transfer-of-assets-to-aotearoa-fisheries-limited.md) *(repealed)*
 - [Section 76: Payment of dividends by Aotearoa Fisheries Limited](sections/0076-payment-of-dividends-by-aotearoa-fisheries-limited.md)
 - [Section 77: Circumstances when payments not required](sections/0077-circumstances-when-payments-not-required.md)
 
@@ -201,7 +239,7 @@
 *Directors*
 
 - [Section 88: Requirements for appointment of directors](sections/0088-requirements-for-appointment-of-directors.md)
-- [Section 89: Eligibility for office of director](sections/0089-eligibility-for-office-of-director.md)
+- [Section 89: Eligibility for office of director](sections/0089-eligibility-for-office-of-director.md) *(repealed)*
 
 *Payments*
 
@@ -232,13 +270,23 @@
 *Directors*
 
 - [Section 101: Criteria for appointment of directors](sections/0101-criteria-for-appointment-of-directors.md)
-- [Section 102: Eligibility for office of director](sections/0102-eligibility-for-office-of-director.md)
+- [Section 102: Eligibility for office of director](sections/0102-eligibility-for-office-of-director.md) *(repealed)*
 
 *Payments*
 
 - [Section 103: Payments to Te Wai Maori Trustee Limited](sections/0103-payments-to-te-wai-maori-trustee-limited.md)
 
 #### Subpart 6: Audits and reviews
+
+> Heading: replaced, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: repealed, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: replaced, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: replaced, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: replaced, on 26 July 2026, by section 69 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 - [Section 104: Interpretation](sections/0104-interpretation.md)
 
@@ -259,22 +307,22 @@
 
 *Requirement for review of entities*
 
-- [Section 114: Review of entities](sections/0114-review-of-entities.md)
-- [Section 115: Funding of reviews](sections/0115-funding-of-reviews.md)
+- [Section 114: Independent reviews](sections/0114-independent-reviews.md)
+- [Section 115: Initiation of reviews](sections/0115-initiation-of-reviews.md)
 
 *Committee of representatives*
 
-- [Section 116: Committee of representatives](sections/0116-committee-of-representatives.md)
-- [Section 117: Appointment procedure](sections/0117-appointment-procedure.md)
-- [Section 118: Functions of committee of representatives](sections/0118-functions-of-committee-of-representatives.md)
+- [Section 116: Later reviews](sections/0116-later-reviews.md)
+- [Section 117: Joint reviews](sections/0117-joint-reviews.md)
+- [Section 118: Costs of reviews](sections/0118-costs-of-reviews.md)
 - [Section 119: Terms of reference](sections/0119-terms-of-reference.md)
-- [Section 120: Procedure and remuneration of committee of representatives](sections/0120-procedure-and-remuneration-of-committee-of-representatives.md)
+- [Section 120: Procedure and remuneration of committee of representatives](sections/0120-procedure-and-remuneration-of-committee-of-representatives.md) *(repealed)*
 
 *Conduct of review*
 
 - [Section 121: Reviewer](sections/0121-reviewer.md)
 - [Section 122: Scope of review](sections/0122-scope-of-review.md)
-- [Section 123: Further relevant considerations](sections/0123-further-relevant-considerations.md)
+- [Section 123: Further relevant considerations](sections/0123-further-relevant-considerations.md) *(repealed)*
 - [Section 124: Limits to recommendations that may be made](sections/0124-limits-to-recommendations-that-may-be-made.md)
 
 *Procedure after completion of review*
@@ -282,6 +330,7 @@
 - [Section 125: Report on review](sections/0125-report-on-review.md)
 - [Section 126: Consideration of review report by entity under review](sections/0126-consideration-of-review-report-by-entity-under-review.md)
 - [Section 127: Consideration of review report](sections/0127-consideration-of-review-report.md)
+- [Section 127A: Other reviews not precluded](sections/0127a-other-reviews-not-precluded.md)
 
 *Requirement to provide information*
 
@@ -292,6 +341,8 @@
 - [Section 129: Outline of this Part](sections/0129-outline-of-this-part.md)
 
 #### Subpart 1: Allocation and transfer of settlement assets
+
+> Heading: repealed, on 26 July 2026, by section 72 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 
 *Duty*
@@ -312,13 +363,13 @@
 
 *Settlement asset money*
 
-- [Section 137: Transfer of money](sections/0137-transfer-of-money.md)
-- [Section 138: Allocation of surplus funds](sections/0138-allocation-of-surplus-funds.md)
+- [Section 137: Transfer of money](sections/0137-transfer-of-money.md) *(repealed)*
+- [Section 138: Allocation of surplus funds](sections/0138-allocation-of-surplus-funds.md) *(repealed)*
 - [Section 138A: Allocation and transfer of New Zealand units](sections/0138a-allocation-and-transfer-of-new-zealand-units.md)
 
 *Income shares*
 
-- [Section 139: Allocation of income shares](sections/0139-allocation-of-income-shares.md)
+- [Section 139: Allocation of income shares](sections/0139-allocation-of-income-shares.md) *(repealed)*
 
 #### Subpart 2: Bases for allocation of settlement quota
 
@@ -381,7 +432,7 @@
 
 *Assets held in trust*
 
-- [Section 153: When settlement assets must be held in trust](sections/0153-when-settlement-assets-must-be-held-in-trust.md)
+- [Section 153: When settlement assets and surplus funds (other than surplus levy funding) must be held in trust](sections/0153-when-settlement-assets-and-surplus-funds-other-than-surplus-levy-fundi.md)
 
 *Status of settlement assets for purposes of Inland Revenue Acts and other enactments*
 
@@ -390,7 +441,7 @@
 ### Part 4: Settlement quota interests, sales and exchanges of settlement quota, related restrictions, and option to purchase
 
 - [Section 155: Outline of this Part](sections/0155-outline-of-this-part.md)
-- [Section 156: Interpretation](sections/0156-interpretation.md)
+- [Section 156: Interpretation](sections/0156-interpretation.md) *(repealed)*
 
 #### Subpart 1: Registration of settlement quota interests
 
@@ -401,30 +452,36 @@
 
 #### Subpart 2: Restrictions on, and procedures for, disposal of settlement quota
 
+> Heading: repealed, on 26 July 2026, by section 82 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
 - [Section 161: Restrictions on disposal of settlement quota](sections/0161-restrictions-on-disposal-of-settlement-quota.md)
-- [Section 162: Prerequisites to sale of settlement quota](sections/0162-prerequisites-to-sale-of-settlement-quota.md)
+- [Section 162: Constitutional document must authorise sale of settlement quota](sections/0162-constitutional-document-must-authorise-sale-of-settlement-quota.md)
 
 *Option to purchase*
 
-- [Section 163: Offer of option to purchase](sections/0163-offer-of-option-to-purchase.md)
-- [Section 164: Procedure for selling bundle of assets](sections/0164-procedure-for-selling-bundle-of-assets.md)
-- [Section 165: Procedure to determine right to purchase](sections/0165-procedure-to-determine-right-to-purchase.md)
-- [Section 166: Basis on which sale must proceed](sections/0166-basis-on-which-sale-must-proceed.md)
+- [Section 163: Offer of option to purchase](sections/0163-offer-of-option-to-purchase.md) *(repealed)*
+- [Section 164: Procedure for selling bundle of assets](sections/0164-procedure-for-selling-bundle-of-assets.md) *(repealed)*
+- [Section 165: Procedure to determine right to purchase](sections/0165-procedure-to-determine-right-to-purchase.md) *(repealed)*
+- [Section 166: Basis on which sale must proceed](sections/0166-basis-on-which-sale-must-proceed.md) *(repealed)*
 - [Section 167: Other constraints on disposal](sections/0167-other-constraints-on-disposal.md)
-- [Section 168: Application of this subpart to Te Ohu Kai Moana Group](sections/0168-application-of-this-subpart-to-te-ohu-kai-moana-group.md)
-- [Section 169: When sale of settlement quota must be allowed](sections/0169-when-sale-of-settlement-quota-must-be-allowed.md)
+- [Section 168: Application of this subpart to AFL Group](sections/0168-application-of-this-subpart-to-afl-group.md)
+- [Section 169: When sale of settlement quota must be allowed](sections/0169-when-sale-of-settlement-quota-must-be-allowed.md) *(repealed)*
 - [Section 170: Remedy for breach of requirements under this subpart](sections/0170-remedy-for-breach-of-requirements-under-this-subpart.md)
 
 #### Subpart 3: Exceptions to application of subpart 2
 
+> Heading: repealed, on 26 July 2026, by section 87 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+> Heading: repealed, on 26 July 2026, by section 87 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
 
 *Quota sold to wholly-owned entities*
 
-- [Section 171: Settlement quota sold to wholly-owned entities](sections/0171-settlement-quota-sold-to-wholly-owned-entities.md)
+- [Section 171: Settlement quota sold to wholly-owned entities](sections/0171-settlement-quota-sold-to-wholly-owned-entities.md) *(repealed)*
 
 *Small parcels of settlement quota*
 
-- [Section 172: Rationalisation of small parcels of settlement quota](sections/0172-rationalisation-of-small-parcels-of-settlement-quota.md)
+- [Section 172: Rationalisation of small parcels of settlement quota](sections/0172-rationalisation-of-small-parcels-of-settlement-quota.md) *(repealed)*
 
 *Quota exchange*
 
@@ -435,7 +492,9 @@
 
 - [Section 175: Remedy for breach of restrictions](sections/0175-remedy-for-breach-of-restrictions.md)
 
-#### Subpart 4: Additional rules for quota sales and exchanges
+#### Subpart 4: Additional rules for quota exchanges
+
+> Subpart 4 heading: amended, on 26 July 2026, by section 90 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 - [Section 176: Additional rules](sections/0176-additional-rules.md)
 
@@ -523,5 +582,5 @@
 - [Schedule 5: Representative Maori organisations](schedules/0005-representative-maori-organisations.md)
 - [Schedule 6: Methodology for determination of coastline entitlements](schedules/0006-methodology-for-determination-of-coastline-entitlements/index.md)
 - [Schedule 7: Kaupapa applying to constitutional documents of mandated iwi organisations](schedules/0007-kaupapa-applying-to-constitutional-documents-of-mandated-iwi-organisat.md)
-- [Schedule 8: Te Kawai Taumata](schedules/0008-te-kawai-taumata/index.md)
+- [Schedule 8: Te Kawai Taumata](schedules/0008-te-kawai-taumata/index.md) *(repealed)*
 - [Schedule 9: Consequential amendments](schedules/0009-consequential-amendments.md)

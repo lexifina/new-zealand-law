@@ -2,7 +2,7 @@
 
 - **(1)** Te Ohu Kai Moana Trustee Limited may make or amend rules—
 
-  - **(a)** that change the procedures applying to the sale or exchange of settlement quota under Part 4:
+  - **(a)** that change the procedures applying to the exchange of settlement quota under Part 4:
 
   - **(b)** that affect the criteria or other requirements applying to the constitutional documents of mandated iwi organisations in accordance with section 25:
 
@@ -25,3 +25,7 @@
   - **(f)** notify the affected mandated iwi organisations of significant issues raised by the submissions and how those issues were taken into account.
 
 - **(4)** Rules must not be inconsistent with this Act or any other enactment or rule of law.
+
+## History
+
+- Section 54(1)﻿(a): amended, on 26 July 2026, by section 41 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

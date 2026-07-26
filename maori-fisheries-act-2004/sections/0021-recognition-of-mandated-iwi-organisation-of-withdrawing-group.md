@@ -20,4 +20,8 @@
 
     - **(ii)** it has an asset-holding company, as required by section 12(1)﻿(d).
 
-- **(2)** Despite subsection (1), if a group has withdrawn from a joint mandated iwi organisation as provided for under section 20, settlement assets must be distributed under section 36(1)﻿(f)﻿(ii), allocated and transferred under section 43 or Part 3, or payments must be made under section 84(1)﻿(g) or section 96(1)﻿(g), as the case may be, to the relevant joint mandated iwi organisation as if no group had withdrawn from that joint mandated iwi organisation.
+- **(2)** Despite subsection (1), if a group has withdrawn from a joint mandated iwi organisation as provided for under section 20, settlement assets must be distributed under section 36(1)﻿(f)﻿(ii), allocated and transferred under Part 3, or payments must be made under section 84(1)﻿(g) or section 96(1)﻿(g), as the case may be, to the relevant joint mandated iwi organisation as if no group had withdrawn from that joint mandated iwi organisation.
+
+## History
+
+- Section 21(2): amended, on 26 July 2026, by section 22 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

@@ -8,13 +8,21 @@
 
   - **(a)** to receive all documents, reports, and notices that must be provided to mandated iwi organisations under Part 2; and
 
-  - **(b)** to participate in the process for offering annual catch entitlement provided for in section 152; and
+  - **(b)** to approve a strategic plan of Te Ohu Kai Moana Trustee Limited under section 36A(3)﻿(b); and
 
-  - **(c)** to participate in the process for resolving a dispute referred to in section 180(1)﻿(b), (d), (e), (g), (h), (i), (k), or (l); and
+  - **(c)** to determine the number of, and appoint, directors of Te Ohu Kai Moana Trustee Limited under section 44(2)﻿(b) and (c); and
 
-  - **(d)** to represent the iwi in consultation, negotiation, and proceedings relating to a matter listed in this subsection; and
+  - **(d)** to remove directors of Te Ohu Kai Moana Trustee Limited under section 44(2)﻿(fa); and
 
-  - **(e)** to represent its iwi by voting at any meeting convened under clause 1 or clause 6 of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata.
+  - **(e)** to vote at general meetings of Te Ohu Kai Moana Trustee Limited under sections 36(1)﻿(ca) and 44(2)﻿(ma); and
+
+  - **(f)** to receive surplus levy funding returned under section 54G(2); and
+
+  - **(g)** to participate in the process for offering annual catch entitlement provided for in section 152; and
+
+  - **(h)** to participate in the process for resolving a dispute referred to in section 180(1)﻿(b), (d), (e), (g), (h), (i), (k), or (l); and
+
+  - **(i)** to represent the iwi in consultation, negotiation, and proceedings relating to a matter specified in this subsection.
 
 - **(4)** However, a recognised iwi organisation does not have the right—
 
@@ -24,7 +32,7 @@
 
   - **(c)** to purchase settlement quota; or
 
-  - **(d)** to receive or purchase income shares, or to receive dividends relating to income shares; or
+  - **(d)** to receive or purchase ordinary shares, or to receive dividends relating to ordinary shares; or
 
   - **(e)** to enter into binding agreements with other iwi over coastline claims; or
 
@@ -39,3 +47,8 @@
     - **(ii)** Te Putea Whakatupu Trust, as provided for under section 84(1)﻿(g):
 
     - **(iii)** Te Wai Maori Trust, as provided for under section 96(1)﻿(g).
+
+## History
+
+- Section 27(3): replaced, on 26 July 2026, by section 24(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 27(4)﻿(d): amended, on 26 July 2026, by section 24(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

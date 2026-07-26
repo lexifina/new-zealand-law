@@ -4,6 +4,8 @@
 
   **adult member** means a person 18 years of age or over
 
+  **AFL Group** means Aotearoa Fisheries Limited and its subcompanies
+
   **allocate**,—
 
   - **(a)** in respect of settlement assets, means the determination of the quantum of those assets to be transferred to an iwi; but
@@ -18,7 +20,7 @@
 
   **annual catch entitlement** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
-  **Aotearoa Fisheries Limited** means the company established in accordance with section 60
+  **Aotearoa Fisheries Limited** means the company established in accordance with section 60 (and *see also* section 60(3), which requires references to Aotearoa Fisheries Limited, if the company changes its name, to be read as references to the company under its new name)
 
   **appointed day** means the day specified as the appointed day by the Governor-General by Order in Council made on the recommendation of the Minister at the request of the Treaty of Waitangi Fisheries Commission, being a day not later than 45 working days after the commencement of this Act (*see* subsection (2))
 
@@ -32,11 +34,11 @@
 
   **beneficiary of the Deed of Settlement** means iwi and, through iwi, ultimately all Maori
 
+  **charitable status**, in relation to an entity, means that the entity is a charitable entity under the Charities Act 2005
+
   **Chatham zone** has the meaning set out in section 142
 
   **coastline entitlement** means a registered coastline entitlement obtained in accordance with Schedule 6
-
-  **committee of representatives** means a committee established under section 116 with the functions provided for by section 118
 
   **constitutional documents**, in relation to a company, trust, or other entity set up for the purposes of this Act, means the constitution, trust deed, or rules adopted for the governance of the company, trust, or other entity
 
@@ -82,17 +84,15 @@
 
   - **(a)** in the case of a meeting convened by Te Ohu Kai Moana Trustee Limited, is open to—
 
-    - **(i)** all mandated iwi organisations and the members of the iwi represented by each mandated iwi organisation; and
+    - **(i)** all mandated iwi organisations and recognised iwi organisations and the members of the iwi represented by each mandated iwi organisation and each recognised iwi organisation; and
 
     - **(ii)** all representative Maori organisations and their members; and
 
-    - **(iii)** the members and alternate members of Te Kawai Taumata; and
+    - **(iii)**
 
   - **(b)** in the case of a meeting convened by a mandated iwi organisation, is open to all members of the iwi; and
 
   - **(c)** in each case, complies with the constitutional documents of the organisation convening the meeting
-
-  **general power of sale** means a power included in the constitutional documents of Te Ohu Kai Moana Trustee Limited or any entity within Te Ohu Kai Moana Group to provide by special resolution for the sale, in accordance with any specified terms and conditions, of income shares or settlement quota, but without obtaining a specific power of sale by special resolution
 
   **harbour quota** means—
 
@@ -101,8 +101,6 @@
   - **(b)** the number of quota shares of any new quota management stocks brought into the quota management system under section 18 of the Fisheries Act 1996 that Te Ohu Kai Moana Trustee Limited determines to be harbour quota under section 7
 
   **He Kawai Amokura** means the report to the Minister of Fisheries referred to in paragraph (13) of the Preamble
-
-  **income share** means an income share in Aotearoa Fisheries Limited
 
   **individual transferable quota** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
@@ -138,7 +136,11 @@
 
   **mandated iwi organisation**, in relation to an iwi, means an organisation recognised by Te Ohu Kai Moana Trustee Limited under section 13(1) as the representative organisation of that iwi under this Act, and a reference to a mandated iwi organisation includes a reference to a recognised iwi organisation to the extent provided for by section 27
 
-  **Maori** has the meaning given to it in section 4 of Te Ture Whenua Maori Act 1993
+  **Māori**—
+
+  - **(a)** means a person of the Māori race of New Zealand; and
+
+  - **(b)** includes a descendant of any such person
 
   **member of an iwi** means a person who affiliates to the iwi through descent from a primary ancestor of the iwi, or a person granted that status in accordance with kaupapa 6 of Schedule 7
 
@@ -152,7 +154,17 @@
 
   **Ngati Kahungunu** means the iwi listed under the heading G—TAKITIMU in Schedule 3
 
+  **notional iwi population**, in relation to any iwi or mandated iwi organisation, means the population of the relevant iwi as shown in column 2 of Schedule 3 (subject to sections 20(3)﻿(a), 21(1)﻿(b), and 23(3)﻿(b))
+
+  **ordinary share** means a share in Aotearoa Fisheries Limited that—
+
+  - **(a)** becomes an ordinary share under clause 2 of Schedule 1AA; or
+
+  - **(b)** is later issued as an ordinary share in accordance with the constitution of Aotearoa Fisheries Limited
+
   **panui** means a notice or other form of written communication *population of an iwi* has the meaning set out in section 10
+
+  **percentage**, for a notional iwi population, means the percentage (of total notional iwi population) shown for that notional iwi population in column 3 of Schedule 3 (*see* sections 10(3), 54C(1)﻿(f), and 54H(5)﻿(b))
 
   **private notice** means a notice—
 
@@ -206,9 +218,13 @@
 
   **settlement quota interest** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
-  **special resolution**, in respect of Te Ohu Kai Moana Trustee Limited, means a resolution approved by 75% or more of the directors entitled to vote on the motion
+  **special resolution**,—
 
-  **specific power of sale** means a power included in the constitutional documents of Te Ohu Kai Moana Trustee Limited or any entity within Te Ohu Kai Moana Group to provide by special resolution for the sale, in accordance with any specified terms and conditions, of specified income shares or settlement quota
+  - **(a)** for the purposes of sections 115(1A), 116, 117, and 122(1A) (which relate to review of entities), means a resolution approved by 75% or more of the total of the votes of mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question; and
+
+  - **(b)** for Te Ohu Kai Moana Trustee Limited acting under section 13(1) or 35(1)﻿(c) (*see also* section 38(3)﻿(c)), or acting under section 54G(1) or 54H(1), means a resolution approved by 75% or more of its directors entitled to vote and voting on the question; and
+
+  - **(c)** for any company (including, without limitation, Aotearoa Fisheries Limited or any of its subcompanies, Te Ohu Kai Moana Trustee Limited, Te Pūtea Whakatupu Trustee Limited, or Te Wai Māori Trustee Limited) acting under any other provision of this Act, means a resolution approved by 75% or, if a higher percentage is required by the constitution, that higher percentage, or more of the total of the votes of those shareholders entitled to vote and voting on the question
 
   **statutory declaration** means a declaration made before a person authorised under the Oaths and Declarations Act 1957 to take a declaration
 
@@ -230,11 +246,9 @@
 
   **subsidiary** has the meaning given to it in section 5 of the Companies Act 1993
 
-  **Te Kawai Taumata** means the members of the group (or their alternate members) established in accordance with section 55
-
   **Te Ohu Kai Moana** means the trust established in accordance with section 31
 
-  **Te Ohu Kai Moana Group** means Te Ohu Kai Moana Trustee Limited and every subsidiary, trust, or other entity over which it has effective control, including Aotearoa Fisheries Limited and its subcompanies, because in relation to that subsidiary, trust, or other entity, Te Ohu Kai Moana Trustee Limited—
+  **Te Ohu Kai Moana Group** means Te Ohu Kai Moana Trustee Limited and every subsidiary, trust, or other entity over which it has effective control, because in relation to that subsidiary, trust, or other entity, Te Ohu Kai Moana Trustee Limited—
 
   - **(a)** controls, directly or indirectly, 50% or more of the votes; or
 
@@ -250,13 +264,11 @@
 
   **Te Wai Maori Trustee Limited** means the company established in accordance with section 93
 
-  **tikanga Maori** has the meaning given to it in section 4 of Te Ture Whenua Maori Act 1993
+  **tikanga Māori** means Māori customary values and practices
 
   **total allowable commercial catch** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
   **Treaty of Waitangi Fisheries Commission** means the Commission established under section 4 of the Maori Fisheries Act 1989
-
-  **voting share** means a voting share in Aotearoa Fisheries Limited
 
   **wānanga** has the same meaning as in section 10(1) of the Education and Training Act 2020.
 
@@ -264,7 +276,26 @@
 
 ## History
 
+- Section 5(1) *AFL Group*: inserted, on 26 July 2026, by section 8(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *Aotearoa Fisheries Limited*: amended, on 26 July 2026, by section 8(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 5(1) *appointed day*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(1) *charitable status*: inserted, on 26 July 2026, by section 8(3) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *committee of representatives*: repealed, on 26 July 2026, by section 8(4) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *general meeting* paragraph (a)﻿(i): amended, on 26 July 2026, by section 8(5)﻿(a) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *general meeting* paragraph (a)﻿(i): amended, on 26 July 2026, by section 8(5)﻿(b) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *general meeting* paragraph (a)﻿(iii): repealed, on 26 July 2026, by section 8(5)﻿(c) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *general power of sale*: repealed, on 26 July 2026, by section 8(6) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *income share*: repealed, on 26 July 2026, by section 8(7) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *Māori*: replaced, on 26 July 2026, by section 8(8) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *notional iwi population*: inserted, on 26 July 2026, by section 8(9) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *ordinary share*: inserted, on 26 July 2026, by section 8(9) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *percentage*: inserted, on 26 July 2026, by section 8(9) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 5(1) *settlement assets*: substituted, on 8 December 2009, by section 87(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 5(1) *special resolution*: replaced, on 26 July 2026, by section 8(10) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *specific power of sale*: repealed, on 26 July 2026, by section 8(11) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *Te Kawai Taumata*: repealed, on 26 July 2026, by section 8(12) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *Te Ohu Kai Moana Group*: amended, on 26 July 2026, by section 8(13) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *tikanga Māori*: replaced, on 26 July 2026, by section 8(14) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) *voting share*: repealed, on 26 July 2026, by section 8(15) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 5(1) *wānanga*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

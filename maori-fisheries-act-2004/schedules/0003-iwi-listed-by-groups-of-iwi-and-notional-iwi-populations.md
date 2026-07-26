@@ -1,6 +1,6 @@
 # Schedule 3: Iwi (listed by groups of iwi) and notional iwi populations
 
-*Made under ss 5, 10*
+*Made under ss 5, 10, 54H(5)*
 
 | *Name of iwi and group* |  | *Notional iwi population* |  | *Percentage of total notional iwi population* |  | *Number of members required on register of iwi members to meet requirements of section 14(d)* |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,3 +138,7 @@
   Te Ure o Uenuku-Kopako/Ngati Whakaue
 
   Waitaha.
+
+## History
+
+- Schedule 3 heading: amended, on 26 July 2026, by section 98 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

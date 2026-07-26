@@ -1,7 +1,7 @@
 # Section 171: Settlement quota sold to wholly-owned entities
 
-Subpart 2 does not apply to—
+*[repealed]*
 
-- **(a)** Te Ohu Kai Moana Group if the sales are to 1 or more of the entities within Te Ohu Kai Moana Group; or
+## History
 
-- **(b)** transfers between or among asset-holding companies wholly owned by the same mandated iwi organisation or subsidiaries of those asset-holding companies.
+- Section 171: repealed, on 26 July 2026, by section 87 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

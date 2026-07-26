@@ -12,6 +12,11 @@
 
   - **(a)** to continue to be managed by Te Ohu Kai Moana Trustee Limited on behalf of the iwi; or
 
-  - **(b)** to be transferred to an asset-holding company of the mandated iwi organisation; or
+  - **(b)** to be transferred to an asset-holding company of the mandated iwi organisation.
 
-  - **(c)** to be consolidated with other quota for sale under section 172.
+  - **(c)**
+
+## History
+
+- Section 151(3)﻿(b): replaced, on 26 July 2026, by section 73 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 151(3)﻿(c): repealed, on 26 July 2026, by section 73 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

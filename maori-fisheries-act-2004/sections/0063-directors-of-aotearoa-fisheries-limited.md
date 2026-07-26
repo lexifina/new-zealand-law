@@ -1,7 +1,7 @@
 # Section 63: Directors of Aotearoa Fisheries Limited
 
-- **(1)** Te Ohu Kai Moana Trustee Limited must appoint, and may remove, the directors of Aotearoa Fisheries Limited.
+*[repealed]*
 
-- **(2)** Aotearoa Fisheries Limited must have not fewer than 5, and not more than 8, directors.
+## History
 
-- **(3)** An extraordinary vacancy of a director does not create a breach of this section if the vacancy is filled within 3 months.
+- Section 63: repealed, on 26 July 2026, by section 48 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

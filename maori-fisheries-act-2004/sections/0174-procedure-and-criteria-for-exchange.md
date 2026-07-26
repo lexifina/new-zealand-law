@@ -28,10 +28,15 @@
 
 - **(4)** If Te Ohu Kai Moana Trustee Limited is satisfied that the requirements of subsection (3) are met, and allows the proposed exchange, it must ensure that, after the exchange, settlement quota interests—
 
-  - **(a)** remain registered against any settlement quota received in the exchange:
+  - **(a)** are registered against any non-settlement quota received in the exchange; and
 
-  - **(b)** are registered against any non-settlement quota received in the exchange.
+  - **(b)** are removed from the settlement quota provided in the exchange.
 
-- **(5)** If the quota received in an exchange was not previously settlement quota, Te Ohu Kai Moana Trustee Limited must ensure that the settlement quota interest is removed from the quota offered for exchange.
+- **(5)**
 
 - **(6)** Te Ohu Kai Moana Trustee Limited may make or amend rules under section 176 regarding the evidence required to establish the matters referred to in subsection (3).
+
+## History
+
+- Section 174(4): replaced, on 26 July 2026, by section 89 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 174(5): repealed, on 26 July 2026, by section 89 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

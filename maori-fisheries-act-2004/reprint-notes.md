@@ -1,10 +1,10 @@
-# Maori Fisheries Act 2004: reprint notes
+# Māori Fisheries Act 2004: reprint notes
 
 ### Notes
 
 ### 1: General
 
-This is a consolidation of the Maori Fisheries Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Māori Fisheries Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
@@ -23,6 +23,8 @@ See also PCO editorial conventions for consolidations.
 
 Māori Fisheries Amendment Act 2024
 
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026
+
 Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Education and Training Act 2020 (2020 No 38): section 668
@@ -32,8 +34,6 @@ Trusts Act 2019 (2019 No 38): section 161
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
-
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

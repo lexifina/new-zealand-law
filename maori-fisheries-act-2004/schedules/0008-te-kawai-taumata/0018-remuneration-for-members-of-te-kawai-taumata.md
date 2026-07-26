@@ -1,7 +1,7 @@
 # Clause 18: Remuneration for members of Te Kawai Taumata
 
-The members and alternate members of Te Kawai Taumata are entitled to receive from Te Ohu Kai Moana Trustee Limited—
+*[repealed]*
 
-- **(a)** remuneration for their attendance at meetings; and
+## History
 
-- **(b)** reimbursing allowances or actual and reasonable expenses incurred in undertaking the function of Te Kawai Taumata.
+- Schedule 8 clause 18: repealed, on 26 July 2026, by section 100 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

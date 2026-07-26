@@ -4,7 +4,7 @@
 
   - **(a)** Te Ohu Kai Moana; or
 
-  - **(b)** Te Kawai Taumata; or
+  - **(b)**
 
   - **(c)** Te Putea Whakatupu Trust; or
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 212(1)﻿(b): repealed, on 26 July 2026, by section 95 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 212(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

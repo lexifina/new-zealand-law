@@ -12,8 +12,10 @@
 
 - **(3)** Subpart 2 of Part 4 does not apply to, and section 136(1)﻿(a) does not prevent, the transfer of the specified settlement quota under section 18E(3).
 
-- **(4)** Sections 69 to 73 do not apply to the transfer of the specified income shares under section 18E(3).
+- **(4)** Sections 69, 72, and 73 do not apply to the transfer of the specified ordinary shares under section 18E(3).
 
 ## History
 
 - Section 18F: inserted, on 16 September 2011, by section 4 of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18F(4): amended, on 26 July 2026, by section 20(a) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 18F(4): amended, on 26 July 2026, by section 20(b) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

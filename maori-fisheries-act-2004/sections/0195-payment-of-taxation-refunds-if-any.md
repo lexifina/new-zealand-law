@@ -8,6 +8,10 @@
 
   - **(a)** must not be reported in the audited financial statements of Aotearoa Fisheries Limited, or of any company or subsidiary referred to in subsection (1); and
 
-  - **(b)** to avoid doubt, do not form part of the consolidated group net profit after tax of the consolidated group for the purpose of section 76(2); but
+  - **(b)** to avoid doubt, do not form part of the AFL Group net profit after tax of the AFL Group for the purpose of section 76(2); but
 
   - **(c)** must be reported in the audited financial statements of Te Ohu Kai Moana Trustee Limited.
+
+## History
+
+- Section 195(3)﻿(b): amended, on 26 July 2026, by section 94 of the Māori Fisheries Amendment Act 2024 (2024 No 27).

@@ -6,26 +6,33 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 
   - **(i)** the net proceeds of sales referred to in section 152(4); and
 
-  - **(ii)** income shares and dividends referred to in section 153(1); and
+  - **(ii)** ordinary shares and dividends referred to in section 153(1); and
 
 - **(b)** the matters referred to in section 152(5)﻿(a) (which relates to the sale of annual catch entitlement) for the year to which the plan applies, unless those matters have been included in a panui; and
 
 - **(c)** the budget for Te Ohu Kai Moana Trustee Limited; and
 
-- **(d)** the budget to be paid by Te Ohu Kai Moana Trustee Limited for Te Kawai Taumata, as provided for under clause 19 of Schedule 8, including the daily rate for meetings payable to the members and alternate members of Te Kawai Taumata under clause 18 of Schedule 8; and
+- **(d)**
 
-- **(e)** when relevant, the budget for—
+- **(e)** when relevant, the budget for a review under subpart 6 of Part 2 (*see* section 114); and
 
-  - **(i)** a review under section 114(2) and (3)﻿(a); and
+- **(f)** the fees that apply for—
 
-  - **(ii)** a committee of representatives, as provided for under section 115(1), including the daily rate for meetings payable to the members of a committee under section 120(4); and
+  - **(i)** the directors and alternate directors of Te Ohu Kai Moana Trustee Limited, to be paid by Te Ohu Kai Moana Trustee Limited; and
 
-- **(f)** the scale of fees (expressed in bands of $10,000) that applies for—
+  - **(ii)** the directors and alternate directors of Te Putea Whakatupu Trustee Limited, to be paid by Te Putea Whakatupu Trustee Limited; and
 
-  - **(i)** the directors of Te Ohu Kai Moana Trustee Limited, to be paid by Te Ohu Kai Moana Trustee Limited; and
+  - **(iii)** the directors and alternate directors of Te Wai Maori Trustee Limited, to be paid by Te Wai Maori Trustee Limited; and
 
-  - **(ii)** the directors of Te Putea Whakatupu Trustee Limited, to be paid by Te Putea Whakatupu Trustee Limited; and
+- **(g)** the policy that must apply to reimbursing allowances to, or actual and reasonable expenses of, the directors, or alternate directors, as the case may be.
 
-  - **(iii)** the directors of Te Wai Maori Trustee Limited, to be paid by Te Wai Maori Trustee Limited; and
+## History
 
-- **(g)** the policy that must apply to the payments referred to in paragraphs (d), (e), and (f) of reimbursing allowances to, or actual and reasonable expenses of, the directors, members, and alternate members, as the case may be.
+- Section 37(a)﻿(ii): amended, on 26 July 2026, by section 33(1) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(d): repealed, on 26 July 2026, by section 33(2) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(e): replaced, on 26 July 2026, by section 33(3) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f): amended, on 26 July 2026, by section 33(4)﻿(a) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f)﻿(i): amended, on 26 July 2026, by section 33(4)﻿(b) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f)﻿(ii): amended, on 26 July 2026, by section 33(4)﻿(b) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f)﻿(iii): amended, on 26 July 2026, by section 33(4)﻿(b) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(g): replaced, on 26 July 2026, by section 33(5) of the Māori Fisheries Amendment Act 2024 (2024 No 27).

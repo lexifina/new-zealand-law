@@ -18,15 +18,7 @@
 
   - **(h)** whether a mandated iwi organisation has remedied a breach of the conditions on which assistance was given to it by Te Ohu Kai Moana Trustee Limited under section 34(i) or (j), between Te Ohu Kai Moana Trustee Limited and the mandated iwi organisation to which the conditions applied:
 
-  - **(i)** compliance with the requirements for calling or conducting meetings under clause 1 or clause 7 of Schedule 8, between—
-
-    - **(i)** 1 or more mandated iwi organisations; or
-
-    - **(ii)** 1 or more representative Maori organisations; or
-
-    - **(iii)** any combination of those organisations; or
-
-    - **(iv)** a person who has been removed from Te Kawai Taumata and a mandated iwi organisation or a representative Maori organisation:
+  - **(i)**
 
   - **(j)** a decision by Te Ohu Kai Moana Trustee Limited under section 135(1) or (2), between a relevant mandated iwi organisation and Te Ohu Kai Moana Trustee Limited:
 
@@ -49,3 +41,7 @@
     - **(ii)** the constitutional documents or policies of the mandated iwi organisation.
 
 - **(2)** In this section, **relevant**, in relation to a mandated iwi organisation, means the organisation to which the decision relates directly, but does not include a third party to that decision.
+
+## History
+
+- Section 180(1)﻿(i): repealed, on 26 July 2026, by section 92 of the Māori Fisheries Amendment Act 2024 (2024 No 27).
