@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Ombudsmen (Digital Executive Board Disestablishment) Order 2026
+
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 362
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 87
@@ -94,8 +96,6 @@ Ombudsmen (Auckland Light Rail Limited) Order 2022
 Electricity Industry Amendment Act 2022 (2022 No 46): section 55
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): sections 62, 63
-
-Ombudsmen (Digital Executive Board) Order 2022
 
 Education and Training Amendment Act 2022 (2022 No 38): section 78
 

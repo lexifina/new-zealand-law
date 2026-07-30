@@ -317,7 +317,6 @@ Treasury
 | *Interdepartmental executive board* |  | *Servicing department* |  |
 | --- | --- | --- | --- |
 | Climate Change Chief Executives Board |  | Ministry for Cities, Environment, Regions, and Transport |  |
-| Digital Executive Board |  | Department of Internal Affairs |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Ministry of Justice |  |
 
 > Schedule 1 Part 1B Border Executive Board: repealed, on 1 January 2026, by clause 4 of the Ombudsmen (Border Executive Board) Order 2025 (SL 2025/269).
@@ -326,7 +325,7 @@ Treasury
 
 > Schedule 1 Part 1B Climate Change Chief Executives Board: amended, on 1 July 2026, by clause 4(4) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 
-> Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by clause 4 of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
+> Schedule 1 Part 1B Digital Executive Board: repealed, on 30 July 2026, by clause 4 of the Ombudsmen (Digital Executive Board Disestablishment) Order 2026 (SL 2026/199).
 
 > Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by clause 4 of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 
