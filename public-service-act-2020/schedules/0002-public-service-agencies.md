@@ -129,11 +129,6 @@ The Treasury
 |  |  | Ministry of Social Development |  |  |
 |  |  | National Emergency Management Agency |  |  |
 |  |  | The Treasury |  |  |
-| Digital Executive Board |  | Department of Internal Affairs |  | Department of Internal Affairs |
-|  |  | Government Communications Security Bureau |  |  |
-|  |  | Inland Revenue Department |  |  |
-|  |  | Public Service Commission |  |  |
-|  |  | Statistics New Zealand |  |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections |  | Ministry of Justice |
 |  | Ministry of Education |  |  |  |
 |  | Ministry of Health |  |  |  |
@@ -160,13 +155,7 @@ The Treasury
 
 > Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 12 May 2023, by clause 4 of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 
-> Schedule 2 Part 3 Digital Executive Board: inserted, on 8 September 2022, by clause 4 of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
-
-> Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by clause 4(1)﻿(a) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-
-> Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by clause 4(1)﻿(b) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-
-> Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by clause 4(2) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+> Schedule 2 Part 3 Digital Executive Board: repealed, on 30 July 2026, by clause 4 of the Public Service (Digital Executive Board Disestablishment) Order 2026 (SL 2026/201).
 
 > Schedule 2 Part 3 Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by clause 4 of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 

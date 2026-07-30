@@ -21,6 +21,10 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Public Service (Digital Executive Board Disestablishment) Order 2026
+
+Public Service (Chief Executive for Digital Government) Order 2026 (SL 2026/200): clause 5(1)
+
 Public Service Amendment Act 2026 (2026 No 23):
 Part 1
 
@@ -57,15 +61,11 @@ Public Service (Spatial Planning Board Disestablishment) Order 2024
 
 Public Service (Ministry for Regulation) Order 2024
 
-Public Service (Digital Executive Board) Order 2023
-
 Public Service (Spatial Planning Board) Order 2023
 
 Public Service (Climate Change Chief Executives Board) Order 2023
 
 Public Service (Chief Executive, Cyclone Recovery) Order 2023
-
-Public Service (Digital Executive Board) Order 2022
 
 Public Service (Climate Change Chief Executives Board) Order 2022
 
