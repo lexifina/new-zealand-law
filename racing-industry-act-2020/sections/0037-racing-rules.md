@@ -16,11 +16,11 @@
 
   - **(a)** the functions, duties, and powers of stipendiary stewards and racing investigators; and
 
-  - **(b)** matters relating to the breeding, care, and welfare of horses and greyhounds; and
+  - **(b)** matters relating to the breeding, care, and welfare of horses; and
 
   - **(c)** the licensing of trainers, jockeys, drivers, and apprentices, and related matters; and
 
-  - **(d)** the registration of horses, greyhounds, syndicates, and colours; and
+  - **(d)** the registration of horses, syndicates, and colours; and
 
   - **(e)** the conduct and control of race meetings, including managing risks to health and safety; and
 
@@ -35,3 +35,8 @@
   - **(j)** any other matters relating to the conduct of races and racing that the racing code thinks fit.
 
 - **(6)** Each racing club and participant must comply with relevant racing rules.
+
+## History
+
+- Section 37(5)﻿(b): amended, on 1 August 2026, by section 22(1) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 37(5)﻿(d): amended, on 1 August 2026, by section 22(2) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).

@@ -4,7 +4,7 @@
 
   - **(a)** 3 persons appointed by the Minister on the recommendation of the selection panel following:
 
-    - **(i)** the nomination of New Zealand Thoroughbred Racing Incorporated, Harness Racing New Zealand Incorporated, and New Zealand Greyhound Racing Association Incorporated (or by Racing New Zealand acting on behalf of the racing codes); and
+    - **(i)** the nomination of New Zealand Thoroughbred Racing Incorporated, and Harness Racing New Zealand Incorporated (or by Racing New Zealand acting on behalf of the racing codes); and
 
     - **(ii)** the process described in section 56; and
 
@@ -52,4 +52,5 @@
 
 ## History
 
+- Section 55(1)﻿(a)﻿(i): amended, on 1 August 2026, by section 23 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 55(5)﻿(h): inserted, on 28 June 2025, by section 4 of the Racing Industry Amendment Act 2025 (2025 No 32).

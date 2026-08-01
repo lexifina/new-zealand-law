@@ -6,7 +6,7 @@
 
   - **(b)** 1 member appointed by Harness Racing New Zealand Incorporated:
 
-  - **(c)** 1 member appointed by New Zealand Greyhound Racing Association Incorporated:
+  - **(c)**
 
   - **(d)** 2 members who are independent of the racing codes and who are appointed—
 
@@ -29,3 +29,7 @@
   - **(b)** be removed from office by the racing codes (acting jointly) for misconduct or inability or failure to perform the duties of office.
 
 - **(5)** Except as provided in this section, the board may regulate its own procedures.
+
+## History
+
+- Section 13(1)﻿(c): repealed, on 1 August 2026, by section 20 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).

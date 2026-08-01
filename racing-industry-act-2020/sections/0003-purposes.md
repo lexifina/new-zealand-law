@@ -8,7 +8,7 @@ The purposes of this Act are to—
 
   - **(ii)** promote the long-term viability of New Zealand racing; and
 
-  - **(iii)** facilitate betting on galloping, harness, and greyhound races, and other sporting events; and
+  - **(iii)** facilitate betting on galloping, harness, and overseas greyhound races, and other sporting events; and
 
   - **(iv)** ensure that the value of racing property is retained in the industry and is used for maximum industry benefit; and
 
@@ -18,4 +18,5 @@ The purposes of this Act are to—
 
 ## History
 
+- Section 3(a)﻿(iii): amended, on 1 August 2026, by section 17 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 3(aa): inserted, on 10 April 2026, by section 4 of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
