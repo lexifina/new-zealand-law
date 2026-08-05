@@ -58,4 +58,12 @@
 
     - **(ii)** grouping by geographic area avoids grouping across an entire service area wherever practical.
 
-- **(3)** Despite anything to the contrary, in subsection (2), **assets** includes water services infrastructure and related assets transferred to the water organisation by a territorial authority.
+- **(3)** Despite anything to the contrary, in subsection (2), **assets** includes—
+
+  - **(a)** water services infrastructure and related assets transferred to the water organisation by a territorial authority; and
+
+  - **(b)** eligible infrastructure that has been, or is intended to be, transferred under section 90 of the Infrastructure Funding and Financing Act 2020 by a responsible SPV to a responsible infrastructure authority that is a water organisation.
+
+## History
+
+- Section 112(3): replaced, on 5 August 2026, by section 67 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

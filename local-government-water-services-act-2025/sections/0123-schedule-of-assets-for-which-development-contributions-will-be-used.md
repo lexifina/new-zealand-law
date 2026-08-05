@@ -8,7 +8,9 @@
 
   - **(c)** the proportion of the capital cost that the water organisation proposes to recover through development contributions; and
 
-  - **(d)** the proportion of the capital cost that the water organisation proposes to recover from other sources.
+  - **(d)** the proportion of the capital cost that the water organisation proposes to recover from other sources; and
+
+  - **(e)** if the asset is eligible infrastructure that has been, or is intended to be, transferred under section 90 of the Infrastructure Funding and Financing Act 2020 by a responsible SPV to a responsible infrastructure authority that is a water organisation, that proportion of the capital cost to be funded by a levy under that Act and from other sources.
 
 - **(2)** The schedule must also include assets for which capital expenditure has already been incurred by a territorial authority or a water organisation in anticipation of development.
 
@@ -33,3 +35,7 @@
   - **(a)** provide the schedule in a publicly accessible electronic format; and
 
   - **(b)** provide and maintain an electronic link from the development contributions policy to the schedule (if the policy is on the internet) or state where a hard copy of the schedule can be found and inspected.
+
+## History
+
+- Section 123(1)﻿(e): inserted, on 5 August 2026, by section 67 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

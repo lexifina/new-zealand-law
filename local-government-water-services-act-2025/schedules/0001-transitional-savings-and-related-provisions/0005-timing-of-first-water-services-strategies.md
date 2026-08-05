@@ -6,7 +6,7 @@
 
   - **(b)** a water service provider’s first water services strategy must come into force on the earlier of—
 
-    - **(i)** 1 July 2027; and
+    - **(i)** 1 July 2027; and
 
     - **(ii)** a date determined by the water service provider when it adopts the strategy.
 
@@ -14,10 +14,10 @@
 
   - **(a)** commence on the earlier of—
 
-    - **(i)** 1 July 2027; and
+    - **(i)** 1 July 2027; and
 
     - **(ii)** the date determined under subclause (1)﻿(b)﻿(ii); and
 
-  - **(b)** continue in force until 30 June 2030.
+  - **(b)** continue in force until 30 June 2030.
 
 - **(3)** However, this clause does not apply to a water organisation that is established after the date on which this clause comes into force (*see* section 231, which applies to a water organisation in those circumstances).

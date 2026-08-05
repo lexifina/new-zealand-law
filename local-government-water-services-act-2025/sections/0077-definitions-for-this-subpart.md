@@ -12,6 +12,6 @@
 
 - **(2)** The **relevant day**in relation to a relevant territorial authority is—
 
-  - **(a)** 3 September 2030:
+  - **(a)** 3 September 2030:
 
-  - **(b)** 3 September in the year that is 5 years after the year in which it was required to provide its most recent water services delivery plan under this Act.
+  - **(b)** 3 September in the year that is 5 years after the year in which it was required to provide its most recent water services delivery plan under this Act.

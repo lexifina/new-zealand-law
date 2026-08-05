@@ -4,7 +4,7 @@
 
 - **(2)** Subpart 1 of Part 2 of the Preliminary Arrangements Act applies to a water services delivery plan provided under this subpart, subject to all necessary modifications, including the following:
 
-  - **(a)** in section 13(1)﻿(n) and (o)﻿(ii) of the Preliminary Arrangements Act, the references to 30 June 2028 must be read as referring to 30 June in the year that is 3 years after the date on which the relevant territorial authority submits the water services delivery plan to the Secretary under this Act:
+  - **(a)** in section 13(1)﻿(n) and (o)﻿(ii) of the Preliminary Arrangements Act, the references to 30 June 2028 must be read as referring to 30 June in the year that is 3 years after the date on which the relevant territorial authority submits the water services delivery plan to the Secretary under this Act:
 
   - **(b)** in section 14(1)﻿(d)﻿(i), the reference to a joint WSCCO must be read as referring to a water organisation in which there are 2 or more shareholders:
 

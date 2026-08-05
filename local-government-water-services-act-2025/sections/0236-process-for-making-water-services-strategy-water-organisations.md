@@ -10,7 +10,7 @@
 
   - **(b)** provide the draft strategy to the organisation’s shareholders for comment no later than—
 
-    - **(i)** 1 March in the financial year before the first financial year to which the draft strategy relates; or
+    - **(i)** 1 March in the financial year before the first financial year to which the draft strategy relates; or
 
     - **(ii)** any other date agreed with the shareholders.
 

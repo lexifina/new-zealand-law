@@ -34,7 +34,9 @@ In this Act, unless the context otherwise requires,—
 
 **drinking water** has the meaning set out in section 6 of the Water Services Act 2021
 
-**financial year** means a period of 12 months ending on 30 June
+**eligible infrastructure** has the same meaning as in section 8 of the Infrastructure Funding and Financing Act 2020
+
+**financial year** means a period of 12 months ending on 30 June
 
 **foundation documents**, in relation to a water organisation, means—
 
@@ -141,6 +143,10 @@ In this Act, unless the context otherwise requires,—
 - **(a)** on water service providers; or
 
 - **(b)** in relation to providing water services
+
+**responsible infrastructure authority** has the same meaning as in section 7 of the Infrastructure Funding and Financing Act 2020
+
+**responsible levy authority that is a water organisation** or **RLA that is a water organisation** has the same meaning as in section 7 of the Infrastructure Funding and Financing Act 2020
 
 **Secretary** means the Secretary for Local Government
 
@@ -346,7 +352,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** wastewater services
 
-**water services activity** means a good or service provided by, or on behalf of, a water service provider as part of providing water services in the provider’s service area
+**water services activity**—
+
+- **(a)** means a service or goods provided by, or on behalf of, a water service provider as part of providing water services in the provider’s service area; and
+
+- **(b)** in subpart 2 of Part 3 (development contributions), also includes the construction of eligible infrastructure that has been, or is intended to be, transferred under section 90 of the Infrastructure Funding and Financing Act 2020 by a responsible SPV to a responsible infrastructure authority that is a water organisation
 
 **water services annual budget** has the meaning set out in section 220
 
@@ -387,3 +397,10 @@ In this Act, unless the context otherwise requires,—
 - **(a)** along which water flows continuously; and
 
 - **(b)** that receives stormwater from, or discharges stormwater to, a stormwater network.
+
+## History
+
+- Section 4 *eligible infrastructure*: inserted, on 5 August 2026, by section 67 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 *responsible infrastructure authority*: inserted, on 5 August 2026, by section 67 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 *responsible levy authority that is a water organisation* or *RLA that is a water organisation*: inserted, on 5 August 2026, by section 67 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 *water services activity*: replaced, on 5 August 2026, by section 67 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
