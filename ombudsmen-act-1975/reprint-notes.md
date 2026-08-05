@@ -21,9 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Ombudsmen (Digital Executive Board Disestablishment) Order 2026
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46):
+Part 2 subpart 3
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 362
+
+Ombudsmen (Digital Executive Board Disestablishment) Order 2026
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 87
 

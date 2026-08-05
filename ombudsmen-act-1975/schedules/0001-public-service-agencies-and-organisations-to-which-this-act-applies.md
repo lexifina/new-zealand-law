@@ -609,7 +609,7 @@ Sponsor as defined in section 10(1) of the Education and Training Act 2020
 
 Sport and Recreation New Zealand
 
-SPVs (special purpose vehicles) within the meaning of section 7(1) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
+SPVs (special purpose vehicles) within the meaning of section 7 of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
 
 Takeovers Panel
 
@@ -1264,6 +1264,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 
 > Schedule 1 Part 2 SPVs (special purpose vehicles): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+> Schedule 1 Part 2 SPVs (special purpose vehicles): amended, on 5 August 2026, by section 76 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 > Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
