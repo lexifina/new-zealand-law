@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46):
+Part 2 subpart 2
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 155
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026

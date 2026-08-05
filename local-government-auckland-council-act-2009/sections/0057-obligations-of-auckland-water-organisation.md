@@ -14,7 +14,7 @@
 
 - **(3)** An Auckland water organisation does not breach its obligation under subsection (1)﻿(a) merely by—
 
-  - **(a)** giving an infrastructure endorsement under section 20 of the Infrastructure Funding and Financing Act 2020; or
+  - **(a)** giving an infrastructure endorsement under section 20 or 20A of the Infrastructure Funding and Financing Act 2020; or
 
   - **(b)** accepting a transfer of eligible infrastructure under section 90 of that Act; or
 
@@ -24,3 +24,4 @@
 
 - Section 57: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 57(3): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 57(3)﻿(a): amended, on 5 August 2026, by section 74 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
