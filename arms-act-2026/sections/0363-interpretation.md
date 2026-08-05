@@ -1,0 +1,55 @@
+# Section 363: Interpretation
+
+In sections 364 to 372,—
+
+**accessing agency** means—
+
+- **(a)** the Department of Conservation; and
+
+- **(b)** the Ministry of Foreign Affairs and Trade; and
+
+- **(c)** the New Zealand Customs Service
+
+**arms item** has the same meaning as in section 5 and includes, as additional classes,—
+
+- **(a)** ammunition:
+
+- **(b)** restricted ammunition
+
+**direct access**, in relation to the registry, means to do either or both of the following (whether remotely or otherwise):
+
+- **(a)** search the registry:
+
+- **(b)** copy any information stored in the registry
+
+**import and export information**, in relation to a licence holder, means details relating to—
+
+- **(a)** any permit to import issued to the licence holder under section 197, 198, or 199:
+
+- **(b)** any class or classes of arms items exported by the licence holder
+
+**licence holder** means—
+
+- **(a)** a person who is the holder of a firearms licence; and
+
+- **(b)** a person who at any time held a firearms licence
+
+**licence information**, in relation to a licence holder, means—
+
+- **(a)** the licence holder’s—
+
+  - **(i)** full name; and
+
+  - **(ii)** date of birth; and
+
+  - **(iii)** residential or electronic address; and
+
+  - **(iv)** phone number; and
+
+- **(b)** the following details about the licence holder’s firearms licence:
+
+  - **(i)** the firearms licence number; and
+
+  - **(ii)** the date of expiry of the firearms licence; and
+
+  - **(iii)** any endorsements on the firearms licence.
