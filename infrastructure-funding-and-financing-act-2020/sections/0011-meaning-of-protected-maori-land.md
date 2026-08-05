@@ -20,11 +20,19 @@
 
   - **(g)** Maori freehold land:
 
-  - **(h)** General land owned by Maori that was previously Maori freehold land, but ceased to have that status in accordance with—
+  - **(h)** General land that—
 
-    - **(i)** an order of the Māori Land Court made on or after 1 July 1993; or
+    - **(i)** ceased to have the status of Maori freehold land under—
 
-    - **(ii)** Part 1 of the Maori Affairs Amendment Act 1967:
+      - **(A)** an order of the Māori Land Court made on or after 1 July 1993; or
+
+      - **(B)** Part 1 of the Maori Affairs Amendment Act 1967; and
+
+    - **(ii)** is owned beneficially by—
+
+      - **(A)** the person or persons who beneficially owned the land immediately before the land ceased to be Maori freehold land (**class A**); or
+
+      - **(B)** the successors of class A who are members of the preferred classes of alienees:
 
   - **(i)** land held by a post-settlement governance entity if the land was acquired—
 
@@ -44,7 +52,7 @@
 
   - **(a)** a Crown entity, as defined in section 7(1) of the Crown Entities Act 2004; and
 
-  - **(b)** a State enterprise, as defined in section 2 of the State-Owned Enterprises Act 1986; and
+  - **(b)** a State enterprise; and
 
   - **(c)** the New Zealand Railways Corporation; and
 
@@ -62,7 +70,7 @@
 
   **deed of recognition** means the redress of that name included in certain Treaty settlement Acts
 
-  **General land owned by Maori** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
+  **General land** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
   **land held by a post-settlement governance entity** includes land that is, in accordance with a Treaty settlement Act, held in the name of a person such as a tipuna of the claimant group (rather than the entity itself)
 
@@ -94,6 +102,8 @@
 
     - **(iii)** an entity controlled by a hapū to which redress has been transferred by an entity referred to in paragraph (a)
 
+  **preferred classes of alienees** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
+
   **protected customary right** has the same meaning as in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
   **redress** means redress provided for, by, or under a Treaty settlement Act or Treaty settlement deed, including redress by or under—
@@ -122,4 +132,9 @@
 
 ## History
 
+- Section 11(1)﻿(h): replaced, on 5 August 2026, by section 9(1) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 11(2) *Crown body* paragraph (b): amended, on 5 August 2026, by section 9(2) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 11(2) *General land*: inserted, on 5 August 2026, by section 9(3) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 11(2) *General land owned by Maori*: repealed, on 5 August 2026, by section 9(4) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 11(2) *mana whenua*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 11(2) *preferred classes of alienees*: inserted, on 5 August 2026, by section 9(3) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

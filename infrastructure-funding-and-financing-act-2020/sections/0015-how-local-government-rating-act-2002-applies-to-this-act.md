@@ -6,7 +6,7 @@
 
   - **(a)** as if any reference to—
 
-    - **(i)** a local authority were a reference to a responsible levy authority; and
+    - **(i)** a local authority were a reference to an RLA that is a territorial authority; and
 
     - **(ii)** rates included a reference to a levy; and
 
@@ -25,3 +25,7 @@
   - **(d)** with all other necessary modifications.
 
 - **(3)** Despite subsection (2)﻿(a)﻿(i), a provision of the Local Government (Rating) Act 2002 that is applied under subpart 3 of Part 3 applies as if a reference to a local authority were a reference to a responsible SPV.
+
+## History
+
+- Section 15(2)﻿(a)﻿(i): amended, on 5 August 2026, by section 10 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

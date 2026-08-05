@@ -1,7 +1,7 @@
 # Section 98: Sections 209 and 210 of Local Government Act 2002 do not apply to those previous contributions
 
-Sections 209 and 210 of the Local Government Act 2002 do not apply to previous contributions—
+*[repealed]*
 
-- **(a)** transferred to an SPV under section 96; or
+## History
 
-- **(b)** refunded or returned to ratepayers under section 97.
+- Section 98: repealed, on 5 August 2026, by section 58 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

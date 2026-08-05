@@ -2,9 +2,9 @@
 
 - **(1)** The purpose of this Act is to provide a funding and financing model for the provision of infrastructure for urban development, that—
 
-  - **(a)** supports the functioning of urban land markets; and
+  - **(a)**
 
-  - **(b)** reduces the impact of local authority financing and funding constraints; and
+  - **(b)**
 
   - **(c)** supports community needs; and
 
@@ -21,4 +21,6 @@
 ## History
 
 - Section 3(1): amended, on 30 November 2022, by section 62(1) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 3(1)﻿(a): repealed, on 5 August 2026, by section 4 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 3(1)﻿(b): repealed, on 5 August 2026, by section 4 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 3(2): inserted, on 30 November 2022, by section 62(2) of the Statutes Amendment Act 2022 (2022 No 75).

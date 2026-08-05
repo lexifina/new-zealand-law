@@ -1,21 +1,27 @@
 # Section 76: Levy remission and levy postponement policies
 
-- **(1)** The responsible SPV and the responsible levy authority must take all reasonable steps to agree on the terms of a levy remission policy and a levy postponement policy for the purposes of this Act.
+- **(1)** The responsible SPV and the RLA that is a territorial authority must take all reasonable steps to agree on the terms of a levy remission policy and a levy postponement policy for the purposes of this Act.
 
-- **(2)** A levy remission policy may provide that there is to be no remission of levy, and a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
+- **(2)** A levy remission policy and a levy postponement policy must be consistent with any parameters or conditions, or both, specified in the levy order.
 
-- **(3)** A levy remission policy must not contain any provision in relation to development contributions or financial contributions previously received by the responsible levy authority (*see* sections 94 to 98).
+- **(3)** If it is not inconsistent with any parameters or conditions specified in the levy order,—
 
-- **(4)** The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
+  - **(a)** a levy remission policy may provide that there is to be no remission of levy:
+
+  - **(b)** a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
+
+- **(4)** A levy remission policy must not contain any provision in relation to previous contributions if section 94 applies.
+
+- **(5)** The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
 
   - **(a)** the monitor; and
 
-  - **(b)** the responsible levy authority.
+  - **(b)** the RLA.
 
-- **(5)** The monitor must publish the policies.
+- **(6)** The monitor must publish the policies.
 
-- **(6)** The responsible levy authority must also publish the policies.
+- **(7)** The RLA must also publish the policies.
 
 ## History
 
-- Section 76(3): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 76: replaced, on 5 August 2026, by section 46 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

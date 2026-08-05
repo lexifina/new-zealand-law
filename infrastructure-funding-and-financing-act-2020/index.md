@@ -19,6 +19,10 @@
 - [Section 7: Interpretation](sections/0007-interpretation.md)
 - [Section 8: Meaning of eligible infrastructure](sections/0008-meaning-of-eligible-infrastructure.md)
 - [Section 9: Meaning of eligible costs](sections/0009-meaning-of-eligible-costs.md)
+- [Section 9A: Meaning of responsible infrastructure authority](sections/0009a-meaning-of-responsible-infrastructure-authority.md)
+- [Section 9B: Responsible levy authority that is water organisation](sections/0009b-responsible-levy-authority-that-is-water-organisation.md)
+- [Section 9C: Responsible levy authority that is water organisation: Auckland water organisation](sections/0009c-responsible-levy-authority-that-is-water-organisation-auckland-water-o.md)
+- [Section 9D: Responsible levy authority that is territorial authority](sections/0009d-responsible-levy-authority-that-is-territorial-authority.md)
 - [Section 10: What is an SPV](sections/0010-what-is-an-spv.md)
 
 *Protected Māori land*
@@ -43,13 +47,16 @@
 
 - [Section 17: Who may propose levy](sections/0017-who-may-propose-levy.md)
 - [Section 18: Content of levy proposal](sections/0018-content-of-levy-proposal.md)
+- [Section 18A: Eligible infrastructure to which levy proposal relates](sections/0018a-eligible-infrastructure-to-which-levy-proposal-relates.md)
 
 *Levy proposal assessed by recommender*
 
 - [Section 19: Recommender assesses levy proposal](sections/0019-recommender-assesses-levy-proposal.md)
 - [Section 20: Infrastructure endorsement](sections/0020-infrastructure-endorsement.md)
+- [Section 20A: Infrastructure endorsement by territorial authority or water organisation](sections/0020a-infrastructure-endorsement-by-territorial-authority-or-water-organisat.md)
 - [Section 21: Levy endorsement](sections/0021-levy-endorsement.md)
 - [Section 22: Authorities not restricted by endorsement](sections/0022-authorities-not-restricted-by-endorsement.md)
+- [Section 22A: Territorial authority or water organisation not restricted by endorsement](sections/0022a-territorial-authority-or-water-organisation-not-restricted-by-endorsem.md)
 - [Section 23: Endorsements notified](sections/0023-endorsements-notified.md)
 - [Section 24: Consent to include protected Māori land](sections/0024-consent-to-include-protected-maori-land.md)
 - [Section 25: Recommendation](sections/0025-recommendation.md)
@@ -58,15 +65,20 @@
 *Responsible Minister’s consideration of levy proposal*
 
 - [Section 27: Responsible Minister may recommend levy order to Governor-General in Council](sections/0027-responsible-minister-may-recommend-levy-order-to-governor-general-in-c.md)
-- [Section 28: Consultation](sections/0028-consultation.md)
+- [Section 27A: When analysis is not required of long-term interests, affordability, and sustainability of payment](sections/0027a-when-analysis-is-not-required-of-long-term-interests-affordability-and.md)
+- [Section 28: Consultation](sections/0028-consultation.md) *(repealed)*
 
 #### Subpart 2: Levy order
 
 - [Section 29: Order in Council](sections/0029-order-in-council.md)
 - [Section 30: Monitor publishes recommender’s report](sections/0030-monitor-publishes-recommenders-report.md)
+- [Section 30A: Monitor publishes levy proposal](sections/0030a-monitor-publishes-levy-proposal.md)
 - [Section 31: Content of levy order](sections/0031-content-of-levy-order.md)
-- [Section 32: Setting levy: leviable land](sections/0032-setting-levy-leviable-land.md)
-- [Section 33: Setting levy: factors to be used in assessing liability](sections/0033-setting-levy-factors-to-be-used-in-assessing-liability.md)
+- [Section 31A: Content of levy order: one-off charges](sections/0031a-content-of-levy-order-one-off-charges.md)
+- [Section 32: Setting levy: leviable land if RLA is territorial authority](sections/0032-setting-levy-leviable-land-if-rla-is-territorial-authority.md)
+- [Section 32A: Setting levy: leviable land if RLA is water organisation](sections/0032a-setting-levy-leviable-land-if-rla-is-water-organisation.md)
+- [Section 33: Setting levy: assessing liability if RLA is territorial authority](sections/0033-setting-levy-assessing-liability-if-rla-is-territorial-authority.md)
+- [Section 33A: Setting levy: assessing liability if RLA is water organisation](sections/0033a-setting-levy-assessing-liability-if-rla-is-water-organisation.md)
 - [Section 34: Additional content of levy order](sections/0034-additional-content-of-levy-order.md)
 
 #### Subpart 3: Basis of liability for levy
@@ -77,13 +89,16 @@
 - [Section 35: Application](sections/0035-application.md)
 - [Section 36: Leviable land](sections/0036-leviable-land.md)
 - [Section 37: Who must pay levy](sections/0037-who-must-pay-levy.md)
+- [Section 37A: Who must pay levy if RLA is water organisation](sections/0037a-who-must-pay-levy-if-rla-is-water-organisation.md)
 - [Section 38: When levy payment must be made](sections/0038-when-levy-payment-must-be-made.md)
+- [Section 38A: One-off charge on development](sections/0038a-one-off-charge-on-development.md)
+- [Section 38B: One-off charge on portion of levy liability](sections/0038b-one-off-charge-on-portion-of-levy-liability.md)
 - [Section 39: Levy period](sections/0039-levy-period.md)
 
 *Responsible SPV sets annual levy*
 
 - [Section 40: Annual levy](sections/0040-annual-levy.md)
-- [Section 41: Rating information needed by SPV](sections/0041-rating-information-needed-by-spv.md)
+- [Section 41: Information needed by SPV](sections/0041-information-needed-by-spv.md)
 
 *Confirmation of annual levy*
 
@@ -105,20 +120,27 @@
 
 - [Section 52: Maximum levy revenue can be reduced](sections/0052-maximum-levy-revenue-can-be-reduced.md)
 
-### Part 3: Administration of levy
+### Part 3: Administration of levy when RLA is territorial authority
+
+> Part 3 heading: amended, on 5 August 2026, by section 41 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 - [Section 53: Outline of this Part](sections/0053-outline-of-this-part.md)
+- [Section 53A: Application of this Part](sections/0053a-application-of-this-part.md)
 
 #### Subpart 1: Who administers levy
 
-- [Section 54: Who administers levy](sections/0054-who-administers-levy.md)
+- [Section 54: Who administers levy under this Part](sections/0054-who-administers-levy-under-this-part.md)
 - [Section 55: Levy administration agreement](sections/0055-levy-administration-agreement.md)
 - [Section 56: When agreement not reached](sections/0056-when-agreement-not-reached.md)
 - [Section 57: When SPV recovers unpaid levy](sections/0057-when-spv-recovers-unpaid-levy.md)
 - [Section 58: Levy is charge against rating unit](sections/0058-levy-is-charge-against-rating-unit.md)
 - [Section 59: Invalidity of levy not ground for refusal to pay levy](sections/0059-invalidity-of-levy-not-ground-for-refusal-to-pay-levy.md)
 
-#### Subpart 2: Responsible levy authority administers levy
+#### Subpart 2: RLA that is territorial authority administers levy
+
+> Subpart 2 heading: amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 45 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 > Heading: inserted, on 1 July 2021, by section 69 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
@@ -127,11 +149,15 @@
 
 - [Section 60: Collected levy paid to responsible SPV](sections/0060-collected-levy-paid-to-responsible-spv.md)
 
+*Information sharing between water organisations and RLAs*
+
+- [Section 60A: Water organisation to give information to RLA](sections/0060a-water-organisation-to-give-information-to-rla.md)
+
 *Rating information database and rating records*
 
 - [Section 61: Rating information database](sections/0061-rating-information-database.md)
 - [Section 62: Objections by levypayers](sections/0062-objections-by-levypayers.md)
-- [Section 63: Responsible SPV to give levy-related information to responsible levy authority](sections/0063-responsible-spv-to-give-levy-related-information-to-responsible-levy-a.md)
+- [Section 63: Responsible SPV to give levy-related information to RLA](sections/0063-responsible-spv-to-give-levy-related-information-to-rla.md)
 - [Section 64: Notification of change in circumstances](sections/0064-notification-of-change-in-circumstances.md)
 - [Section 65: Rates records and objections, etc, to rates records](sections/0065-rates-records-and-objections-etc-to-rates-records.md)
 - [Section 66: Correction of errors](sections/0066-correction-of-errors.md)
@@ -140,7 +166,7 @@
 *Levy assessment and invoicing*
 
 - [Section 68: Assessment of levy liability](sections/0068-assessment-of-levy-liability.md)
-- [Section 69: When responsible levy authority must treat 2 or more rating units as 1 unit for assessing levy](sections/0069-when-responsible-levy-authority-must-treat-2-or-more-rating-units-as-1.md)
+- [Section 69: When RLA must treat 2 or more rating units as 1 unit for assessing levy](sections/0069-when-rla-must-treat-2-or-more-rating-units-as-1-unit-for-assessing-lev.md)
 - [Section 70: Levy assessment notified to levypayer](sections/0070-levy-assessment-notified-to-levypayer.md)
 - [Section 71: Information in levy assessment](sections/0071-information-in-levy-assessment.md)
 - [Section 72: Levy invoice](sections/0072-levy-invoice.md)
@@ -172,11 +198,92 @@
 
 #### Subpart 3: When responsible SPV recovers unpaid levy
 
-- [Section 82: Recovery action generally](sections/0082-recovery-action-generally.md)
-- [Section 83: Legal proceedings to recover levy](sections/0083-legal-proceedings-to-recover-levy.md)
-- [Section 84: Application of proceeds of rating sale or lease that involves levy](sections/0084-application-of-proceeds-of-rating-sale-or-lease-that-involves-levy.md)
+- [Section 82: Responsible SPV may take recovery action in relation to unpaid levy](sections/0082-responsible-spv-may-take-recovery-action-in-relation-to-unpaid-levy.md)
+- [Section 82A: Responsible SPV to notify recovery action taken](sections/0082a-responsible-spv-to-notify-recovery-action-taken.md)
+- [Section 83: Legal proceedings to recover levy](sections/0083-legal-proceedings-to-recover-levy.md) *(repealed)*
+- [Section 84: Application of proceeds of rating sale or lease that involves levy](sections/0084-application-of-proceeds-of-rating-sale-or-lease-that-involves-levy.md) *(repealed)*
 - [Section 85: Recovery action in relation to Māori freehold land](sections/0085-recovery-action-in-relation-to-maori-freehold-land.md)
-- [Section 86: Responsible levy authority must give information to responsible SPV](sections/0086-responsible-levy-authority-must-give-information-to-responsible-spv.md)
+- [Section 86: RLA must give information to responsible SPV](sections/0086-rla-must-give-information-to-responsible-spv.md)
+
+### Part 3A: Administration of levy when RLA is water organisation
+
+> Part 3A: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+- [Section 86A: Outline of this Part](sections/0086a-outline-of-this-part.md)
+- [Section 86B: Application of this Part](sections/0086b-application-of-this-part.md)
+
+#### Subpart 1: Who administers levy
+
+> Subpart 1: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+- [Section 86C: Who administers levy under this Part](sections/0086c-who-administers-levy-under-this-part.md)
+- [Section 86D: Levy administration agreement between RLA that is water organisation and SPV](sections/0086d-levy-administration-agreement-between-rla-that-is-water-organisation-a.md)
+- [Section 86E: When agreement not reached between RLA that is water organisation and SPV](sections/0086e-when-agreement-not-reached-between-rla-that-is-water-organisation-and.md)
+- [Section 86F: When RLA that is water organisation is not required to recover unpaid levy](sections/0086f-when-rla-that-is-water-organisation-is-not-required-to-recover-unpaid.md)
+- [Section 86G: Invalidity of levy not ground for refusal to pay levy to RLA that is water organisation or SPV](sections/0086g-invalidity-of-levy-not-ground-for-refusal-to-pay-levy-to-rla-that-is-w.md)
+
+#### Subpart 2: RLA that is water organisation administers levy
+
+> Subpart 2: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+
+*Levy proceeds paid to responsible SPV*
+
+- [Section 86H: Levy collected by RLA that is water organisation to be paid to responsible SPV](sections/0086h-levy-collected-by-rla-that-is-water-organisation-to-be-paid-to-respons.md)
+
+*Sharing of information*
+
+- [Section 86I: Territorial authority to give rating information to RLA that is water organisation](sections/0086i-territorial-authority-to-give-rating-information-to-rla-that-is-water.md)
+- [Section 86J: Rating information that may not be withheld](sections/0086j-rating-information-that-may-not-be-withheld.md)
+- [Section 86K: Responsible SPV to give levy-related information to RLA that is water organisation](sections/0086k-responsible-spv-to-give-levy-related-information-to-rla-that-is-water.md)
+- [Section 86L: RLA that is water organisation to give territorial authority information for purposes of land information memoranda](sections/0086l-rla-that-is-water-organisation-to-give-territorial-authority-informati.md)
+
+*Correction of errors and recovery of additional levy*
+
+- [Section 86M: Correction of errors by RLA that is water organisation](sections/0086m-correction-of-errors-by-rla-that-is-water-organisation.md)
+- [Section 86N: Amended levy assessment if error is corrected](sections/0086n-amended-levy-assessment-if-error-is-corrected.md)
+
+*Levy assessment and invoicing*
+
+- [Section 86O: Assessment of levy liability by RLA that is water organisation](sections/0086o-assessment-of-levy-liability-by-rla-that-is-water-organisation.md)
+- [Section 86P: Levy assessment notified to levypayer by RLA that is water organisation](sections/0086p-levy-assessment-notified-to-levypayer-by-rla-that-is-water-organisatio.md)
+- [Section 86Q: Information to be included in levy assessment by RLA that is water organisation](sections/0086q-information-to-be-included-in-levy-assessment-by-rla-that-is-water-org.md)
+- [Section 86R: Levy invoice delivered by RLA that is water organisation](sections/0086r-levy-invoice-delivered-by-rla-that-is-water-organisation.md)
+
+*Penalties*
+
+- [Section 86S: Penalties imposed for unpaid levy by RLA that is water organisation](sections/0086s-penalties-imposed-for-unpaid-levy-by-rla-that-is-water-organisation.md)
+
+*Remission and postponement of levy*
+
+- [Section 86T: Levy remission and levy postponement policies agreed between RLA that is water organisation and SPV](sections/0086t-levy-remission-and-levy-postponement-policies-agreed-between-rla-that.md)
+- [Section 86U: Remission of levy by RLA that is water organisation](sections/0086u-remission-of-levy-by-rla-that-is-water-organisation.md)
+- [Section 86V: RLA that is water organisation must postpone requirement to pay levy](sections/0086v-rla-that-is-water-organisation-must-postpone-requirement-to-pay-levy.md)
+
+*Recovery of unpaid levy by RLA*
+
+- [Section 86W: RLA that is water organisation may recover levy](sections/0086w-rla-that-is-water-organisation-may-recover-levy.md)
+
+#### Subpart 3: Responsible SPV may recover unpaid levy
+
+> Subpart 3: inserted, on 5 August 2026, by section 51 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+- [Section 86X: SPV may commence legal proceedings to recover levy administered under this Part](sections/0086x-spv-may-commence-legal-proceedings-to-recover-levy-administered-under.md)
+- [Section 86Y: SPV to be given information for purpose of legal proceedings](sections/0086y-spv-to-be-given-information-for-purpose-of-legal-proceedings.md)
 
 ### Part 4: Other operational and financial matters
 
@@ -190,7 +297,9 @@
 
 #### Subpart 2: Excess levy, uncollected levy, and previous contributions
 
-> Heading: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+> Heading: replaced, on 5 August 2026, by section 56 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+> Heading: inserted, on 5 August 2026, by section 58 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 
 *Excess levy at end of levy period*
@@ -200,15 +309,39 @@
 
 *Uncollected levy at end of levy period*
 
-- [Section 93: Responsible SPV may assign uncollected levy to responsible levy authority](sections/0093-responsible-spv-may-assign-uncollected-levy-to-responsible-levy-author.md)
+- [Section 93: Responsible SPV may assign uncollected levy to RLA](sections/0093-responsible-spv-may-assign-uncollected-levy-to-rla.md)
 
-*Previous development contributions and financial contributions*
+*Previous contributions*
 
 - [Section 94: Application and interpretation](sections/0094-application-and-interpretation.md)
-- [Section 95: Responsible levy authority to inform responsible SPV about previous contributions](sections/0095-responsible-levy-authority-to-inform-responsible-spv-about-previous-co.md)
-- [Section 96: Responsible SPV may direct responsible levy authority to transfer previous contributions and remit levies](sections/0096-responsible-spv-may-direct-responsible-levy-authority-to-transfer-prev.md)
-- [Section 97: Responsible levy authority must refund or return previous contributions if no direction](sections/0097-responsible-levy-authority-must-refund-or-return-previous-contribution.md)
-- [Section 98: Sections 209 and 210 of Local Government Act 2002 do not apply to those previous contributions](sections/0098-sections-209-and-210-of-local-government-act-2002-do-not-apply-to-thos.md)
+- [Section 95: RLA to inform responsible SPV about previous contributions](sections/0095-rla-to-inform-responsible-spv-about-previous-contributions.md)
+- [Section 96: Levy and previous contribution not to fund same portion of costs of construction](sections/0096-levy-and-previous-contribution-not-to-fund-same-portion-of-costs-of-co.md)
+
+*Operating and maintenance costs*
+
+- [Section 97: Authority or third party must ensure that levypayer is not charged for same operating and maintenance costs by other means](sections/0097-authority-or-third-party-must-ensure-that-levypayer-is-not-charged-for.md)
+- [Section 98: Sections 209 and 210 of Local Government Act 2002 do not apply to those previous contributions](sections/0098-sections-209-and-210-of-local-government-act-2002-do-not-apply-to-thos.md) *(repealed)*
+
+#### Subpart 2A: Accelerated recovery of IFF funding when development has failed
+
+> Subpart 2A: inserted, on 5 August 2026, by section 59 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+- [Section 98A: Interpretation](sections/0098a-interpretation.md)
+- [Section 98B: Application](sections/0098b-application.md)
+- [Section 98C: SPV may issue notice of repayment when development has failed](sections/0098c-spv-may-issue-notice-of-repayment-when-development-has-failed.md)
+- [Section 98D: Formula for repayment of IFF funding that relates to undeveloped land](sections/0098d-formula-for-repayment-of-iff-funding-that-relates-to-undeveloped-land.md)
+- [Section 98E: Legal proceedings to recover IFF funding and associated costs](sections/0098e-legal-proceedings-to-recover-iff-funding-and-associated-costs.md)
+- [Section 98F: Registration of charging order for judgment for IFF funding and associated costs](sections/0098f-registration-of-charging-order-for-judgment-for-iff-funding-and-associ.md)
+- [Section 98G: SPV may apply to Registrar for sale of undeveloped land](sections/0098g-spv-may-apply-to-registrar-for-sale-of-undeveloped-land.md)
+- [Section 98H: Sale of undeveloped land](sections/0098h-sale-of-undeveloped-land.md)
+- [Section 98I: How sale must be conducted](sections/0098i-how-sale-must-be-conducted.md)
+- [Section 98J: Further powers and duties of Registrar](sections/0098j-further-powers-and-duties-of-registrar.md)
+- [Section 98K: Execution of documents for sale](sections/0098k-execution-of-documents-for-sale.md)
+- [Section 98L: Registration of instruments](sections/0098l-registration-of-instruments.md)
+- [Section 98M: Presumption of valid sale](sections/0098m-presumption-of-valid-sale.md)
+- [Section 98N: Application of balance of proceeds](sections/0098n-application-of-balance-of-proceeds.md)
+- [Section 98O: No further levies may be charged](sections/0098o-no-further-levies-may-be-charged.md)
+- [Section 98P: Reduction of maximum levy revenue when funding recovered for undeveloped land](sections/0098p-reduction-of-maximum-levy-revenue-when-funding-recovered-for-undevelop.md)
 
 #### Subpart 3: SPV’s powers relating to construction
 
@@ -242,7 +375,7 @@
 
 *Limitations on support given to SPV*
 
-- [Section 114: Support from responsible levy authority or responsible infrastructure authority](sections/0114-support-from-responsible-levy-authority-or-responsible-infrastructure.md)
+- [Section 114: Support from RLA or responsible infrastructure authority](sections/0114-support-from-rla-or-responsible-infrastructure-authority.md)
 - [Section 115: Crown liability generally](sections/0115-crown-liability-generally.md)
 - [Section 116: Crown liability under certain contracts and arrangements](sections/0116-crown-liability-under-certain-contracts-and-arrangements.md)
 
@@ -324,7 +457,7 @@
 
 *Delegations*
 
-- [Section 157: Responsible levy authority may delegate](sections/0157-responsible-levy-authority-may-delegate.md)
+- [Section 157: RLA may delegate](sections/0157-rla-may-delegate.md)
 - [Section 158: Responsible SPV may delegate](sections/0158-responsible-spv-may-delegate.md)
 - [Section 159: Other provisions of Local Government (Rating) Act 2002 applied](sections/0159-other-provisions-of-local-government-rating-act-2002-applied.md)
 
@@ -338,5 +471,5 @@
 
 ### Schedules
 
-- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Amendments to other Acts](schedules/0002-amendments-to-other-acts.md)

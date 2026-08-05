@@ -1,6 +1,6 @@
 # Section 67: Amended levy assessment and recovery of additional levy
 
-- **(1)** The sections of the Local Government (Rating) Act 2002 that are set out in subsection (3) apply to the issue of an amended levy assessment by the responsible levy authority.
+- **(1)** The sections of the Local Government (Rating) Act 2002 that are set out in subsection (3) apply to the issue of an amended levy assessment by the RLA that is a territorial authority.
 
 - **(2)** In applying those sections, a reference—
 
@@ -17,3 +17,7 @@
   - **(b)** section 41A (amended assessment to give effect to objection to valuation under Rating Valuations Act 1998):
 
   - **(c)** section 42 (recovery of additional rates in certain cases).
+
+## History
+
+- Section 67(1): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

@@ -14,8 +14,11 @@
 
 - **(3)** In any calculation of the levy liability of trustees under section 93 of the Local Government (Rating) Act 2002, any rates assessed under that Act must first be deducted from the income referred to in that section.
 
+- **(4)** This section does not apply if the RLA is a water organisation.
+
 ## History
 
 - Section 37(1A): inserted, on 1 July 2021, by section 55(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 37(2)﻿(a): amended, on 1 July 2021, by section 55(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 37(2)﻿(c): inserted, on 1 July 2021, by section 55(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 37(4): inserted, on 5 August 2026, by section 31 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

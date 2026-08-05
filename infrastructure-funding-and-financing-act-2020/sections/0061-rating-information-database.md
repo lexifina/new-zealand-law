@@ -1,6 +1,6 @@
 # Section 61: Rating information database
 
-- **(1)** The responsible levy authority must include in its rating information database levy-related information about rating units and separate rating areas in the levy area, including all information that relates to any rating unit or separate rating area that is required to—
+- **(1)** The RLA that is a territorial authority must include in its rating information database levy-related information about rating units and separate rating areas in the levy area, including all information that relates to any rating unit or separate rating area that is required to—
 
   - **(a)** determine the category (if any) to which any rating unit or separate rating area belongs for setting a levy; and
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 61(1): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 61(1): amended, on 1 July 2021, by section 60(a) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 61(1): amended, on 1 July 2021, by section 60(b) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 61(1)﻿(a): amended, on 1 July 2021, by section 60(b) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

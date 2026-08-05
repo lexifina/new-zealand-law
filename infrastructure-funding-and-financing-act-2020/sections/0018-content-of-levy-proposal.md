@@ -1,37 +1,45 @@
 # Section 18: Content of levy proposal
 
-A levy proposal for the authorisation of a levy must include the following information:
+- **(1)** A levy proposal for the authorisation of a levy must include the following information:
 
-- **(a)** the proposed levy area:
+  - **(a)** how the proposed levy supports community needs and appropriately allocates the costs of eligible infrastructure, including consideration of—
 
-- **(b)** details of any protected Māori land in the proposed levy area:
+    - **(i)** the extent of expected benefits outside the levy area compared with expected benefits within the levy area; and
 
-- **(c)** the proposed eligible infrastructure:
+    - **(ii)** the distribution of expected benefits in the levy area as a whole or any identifiable part of the levy area, and to persons in the levy area; and
 
-- **(d)** the expected eligible costs and the expected timing of the construction:
+    - **(iii)** the extent to which the actions or inaction of particular persons or a group contribute to the need to undertake the construction work (or for the construction work to have been undertaken):
 
-- **(e)** the proposed financing of eligible costs, including details of the commercial relationships between financing entities:
+  - **(b)** if consent is required under section 24 to include protected Māori land in the proposed levy area, details of any protected Māori land in the proposed levy area:
 
-- **(f)** the proposed levy period:
+  - **(c)** if consent is not required under section 24 to include protected Māori land in the proposed levy area,—
 
-- **(g)** the proposed SPV or SPVs:
+    - **(i)** the estimated proportion of the proposed levy area that is protected Māori land; and
 
-- **(h)** if 2 or more SPVs are proposed,—
+    - **(ii)** the estimated proportion of protected Māori land that is not leviable land under section 36:
 
-  - **(i)** the proposed responsibilities of those SPVs under this Act; and
+  - **(d)** details of any consultation undertaken, including with affected landowners, iwi, or hapū:
 
-  - **(ii)** the proposed commercial relationships between those SPVs:
+  - **(e)** the proposed responsible infrastructure authority or authorities (if any):
 
-- **(i)** for each proposed SPV, forecast financial statements for each levy year, including—
+  - **(f)** to the extent that the eligible infrastructure is not proposed to be vested in, or owned by, a responsible infrastructure authority, the person who owns, or will own, the eligible infrastructure:
 
-  - **(i)** all expected eligible costs, described by category; and
+  - **(g)** the proposed RLA or RLAs:
 
-  - **(ii)** any expected funding (sources and amounts) in addition to the proposed levy; and
+  - **(h)** if the proposed RLA is a territorial authority, examples of expected assessments for a representative range of rating units:
 
-  - **(iii)** the projected levy revenue:
+  - **(i)** if the proposed RLA is a water organisation, examples of expected assessments for a representative range of properties and Māori land:
 
-- **(j)** the proposed responsible levy authority or authorities and proposed responsible infrastructure authority or authorities:
+  - **(j)** to the extent that it is proposed to include the costs described in section 9(2)﻿(ba) as eligible costs, the methodology used to estimate those costs:
 
-- **(k)** the proposed method of assessing levy liability for rating units in the levy area (including examples of expected assessments for a representative range of rating units):
+  - **(k)** all of the matters set out in sections 31 to 33A (as applicable):
 
-- **(l)** all other information necessary to enable the recommender to assess the levy proposal.
+  - **(l)** any of the matters set out in section 34 that are relevant to the levy proposal:
+
+  - **(m)** all other information necessary to enable the recommender to assess the levy proposal.
+
+- **(2)** For the purposes of subsection (1)﻿(c), estimates of the proportion of protected Māori land in the proposed levy area may be based solely on information readily available in the rating information database.
+
+## History
+
+- Section 18: replaced, on 5 August 2026, by section 11 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

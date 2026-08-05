@@ -10,4 +10,8 @@
 
   **prohibited person** means a person who, as a result of a restricted change of control occurring, becomes a shareholder, partner, or other person with an interest or a right to participate in any capital, assets, earnings, or other property of the SPV
 
-  **restricted change of control** means a change of control as defined by the levy order for the purposes of this section (*see* section 34(e)).
+  **restricted change of control** means a change of control as defined by the levy order for the purposes of this section (*see* section 34(1)﻿(e)).
+
+## History
+
+- Section 122(3) *restricted change of control*: amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

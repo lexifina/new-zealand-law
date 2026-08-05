@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46):
+Part 1
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): section 220
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6

@@ -10,7 +10,11 @@
 
     - **(iii)** a relevant change in circumstances; and
 
-  - **(b)** correcting the levy will not increase the amount of levy assessed for any rating unit or separate rating area.
+  - **(b)** correcting the levy will not increase the amount of the levy assessed—
+
+    - **(i)** for any rating unit or separate rating area, if the RLA is a territorial authority:
+
+    - **(ii)** for any property or Māori land, if the RLA is a water organisation.
 
 - **(2)** The responsible SPV may correct the annual levy only if—
 
@@ -22,15 +26,19 @@
 
 - **(4)** If correcting the annual levy results in a change to the amount of levy to be assessed for any rating unit or separate rating area,—
 
-  - **(a)** the responsible levy authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
+  - **(a)** the RLA that is a territorial authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
 
   - **(b)** section 41 of the Local Government (Rating) Act 2002 applies.
+
+- **(4A)** If correcting the annual levy results in a change to the amount of levy to be assessed for any property or Māori land, the RLA that is a water organisation must correct the levy-related information in the account for the property or Māori land as soon as practicable.
 
 - **(5)**
 
 ## History
 
-- Section 51(1)﻿(b): amended, on 1 July 2021, by section 56(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(1)﻿(b): replaced, on 5 August 2026, by section 40(1) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 51(4): amended, on 1 July 2021, by section 56(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4)﻿(a): amended, on 5 August 2026, by section 40(2) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 51(4)﻿(a): amended, on 1 July 2021, by section 56(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4A): inserted, on 5 August 2026, by section 40(3) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 51(5): repealed, on 6 June 2026, by section 220 of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).

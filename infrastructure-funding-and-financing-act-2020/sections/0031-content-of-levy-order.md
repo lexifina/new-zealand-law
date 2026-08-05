@@ -4,7 +4,7 @@
 
   - **(a)** identify the levy area; and
 
-  - **(b)** describe the eligible infrastructure that is to be constructed; and
+  - **(b)** describe the eligible infrastructure; and
 
   - **(c)** specify the eligible costs that are to be met by the levy; and
 
@@ -44,10 +44,15 @@
 
 - **(4)** For the purposes of subsection (1)﻿(e),—
 
-  - **(a)** the levy must be in accordance with sections 32 and 33; and
+  - **(a)** the levy must be in accordance with sections 31A to 33A (as applicable); and
 
   - **(b)** the description of the levy must—
 
     - **(i)** specify the maximum amount of levy revenue that may be collected under the levy order; and
 
     - **(ii)** include the intended annual levy for each levy year.
+
+## History
+
+- Section 31(1)﻿(b): amended, on 5 August 2026, by section 24(1) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 31(4)﻿(a): amended, on 5 August 2026, by section 24(2) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

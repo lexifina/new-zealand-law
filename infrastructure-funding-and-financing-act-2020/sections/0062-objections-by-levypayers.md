@@ -10,14 +10,20 @@
 
   - **(a)** determine whether the assessment was made in accordance with the levy order and the relevant annual levy resolution; and
 
-  - **(b)** inform the objector and the responsible levy authority in writing of its decision; and
+  - **(b)** inform the objector and the RLA that is a territorial authority in writing of its decision; and
 
-  - **(c)** if the assessment was not made in accordance with the levy order and the relevant annual levy resolution, direct the responsible levy authority to ensure that the assessment is corrected.
+  - **(c)** if the assessment was not made in accordance with the levy order and the relevant annual levy resolution, direct the RLA to ensure that the assessment is corrected.
 
 - **(5)** The monitor must comply with subsection (4) no later than 30 working days after the day on which the objection is lodged with the monitor.
 
-- **(6)** If directed by the monitor, the responsible levy authority must—
+- **(6)** If directed by the monitor, the RLA must—
 
   - **(a)** correct the entry in the rating information database; and
 
   - **(b)** inform the levypayer that the correction has been made.
+
+## History
+
+- Section 62(4)﻿(b): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 62(4)﻿(c): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 62(6): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

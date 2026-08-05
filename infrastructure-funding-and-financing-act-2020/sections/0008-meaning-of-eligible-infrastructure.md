@@ -20,7 +20,11 @@
 
   **community facilities** has the same meaning as in section 197(2) of the Local Government Act 2002
 
-  **community infrastructure** has the same meaning as in section 197(2) of the Local Government Act 2002
+  **community infrastructure** has the same meaning as in section 197(2) of the Local Government Act 2002, except for the following:
+
+  - **(a)** the land is not required to be owned or controlled, or to be acquired, by the territorial authority:
+
+  - **(b)** the development assets on the land are not required to be owned or controlled by the territorial authority
 
   **environmental resilience infrastructure** means infrastructure for—
 
@@ -34,10 +38,10 @@
 
   - **(a)** infrastructure that facilitates transport on land by any means; or
 
-  - **(b)** infrastructure that facilitates coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes)
-
-  **water services infrastructure** means infrastructure relating to water supply, sewerage, treatment and disposal of sewage, or stormwater drainage.
+  - **(b)** infrastructure that facilitates coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes).
 
 ## History
 
+- Section 8(3) *community infrastructure*: replaced, on 5 August 2026, by section 6(1) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 8(3) *natural hazard*: amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 8(3) *water services infrastructure*: repealed, on 5 August 2026, by section 6(2) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).

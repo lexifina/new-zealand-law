@@ -12,6 +12,8 @@
 
   - **(b)** the costs of financing the construction of eligible infrastructure that are set out in subsection (4); and
 
+  - **(ba)** the costs incurred in operating and maintaining eligible infrastructure after it is constructed (to the extent that those costs are not referred to in subsection (3)﻿(c)); and
+
   - **(c)** the costs of the administration of a levy that are set out in subsection (5); and
 
   - **(d)** any further costs incurred by a responsible SPV in complying with this Act and the levy order; and
@@ -24,7 +26,11 @@
 
   - **(b)** construction costs; and
 
-  - **(c)** costs incurred in operating, repairing, and maintaining eligible infrastructure after it is constructed and before it is vested.
+  - **(c)** costs incurred in operating, repairing, and maintaining eligible infrastructure after it is constructed and—
+
+    - **(i)** before it is vested (to the extent that it will vest in a responsible infrastructure authority); or
+
+    - **(ii)** before it is transferred to another person (to the extent that it is transferred).
 
 - **(4)** The financing costs are—
 
@@ -36,9 +42,9 @@
 
 - **(5)** The levy administration costs are—
 
-  - **(a)** costs incurred by a responsible levy authority in assessing and collecting a levy; and
+  - **(a)** costs incurred by an RLA in assessing and collecting a levy; and
 
-  - **(b)** costs incurred by a responsible levy authority or a responsible SPV in recovering unpaid levy; and
+  - **(b)** costs incurred by an RLA or a responsible SPV in recovering unpaid levy; and
 
   - **(c)** costs incurred by the recommender, the monitor, or a Crown Manager in performing their functions or duties or exercising their powers under this Act, if a responsible SPV is liable to fund or reimburse those costs.
 
@@ -72,4 +78,8 @@
 
 ## History
 
+- Section 9(2)﻿(ba): inserted, on 5 August 2026, by section 7(1) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(3)﻿(c): replaced, on 5 August 2026, by section 7(2) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(5)﻿(a): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(5)﻿(b): amended, on 5 August 2026, by section 66 of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 9(6) *establishment costs* paragraph (b): amended, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
