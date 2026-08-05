@@ -174,7 +174,8 @@
 *Legal proceedings to recover unpaid levies with unpaid rates*
 
 - [Section 75A: Unpaid levy under Infrastructure Funding and Financing Act 2020](sections/0075a-unpaid-levy-under-infrastructure-funding-and-financing-act-2020.md)
-- [Section 75B: Application of proceeds of rating sale or lease that involves levy](sections/0075b-application-of-proceeds-of-rating-sale-or-lease-that-involves-levy.md)
+- [Section 75B: Application of proceeds of sale or lease that involves levy](sections/0075b-application-of-proceeds-of-sale-or-lease-that-involves-levy.md)
+- [Section 75C: Application of proceeds of sale or lease when there are insufficient proceeds](sections/0075c-application-of-proceeds-of-sale-or-lease-when-there-are-insufficient-p.md)
 - [Section 76: Application of balance of proceeds](sections/0076-application-of-balance-of-proceeds.md)
 
 *Abandoned land*
