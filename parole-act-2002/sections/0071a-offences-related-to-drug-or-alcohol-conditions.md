@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 71A: inserted, on 15 May 2017, by section 8 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 71A: inserted, on 15 May 2017, by section 8 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).

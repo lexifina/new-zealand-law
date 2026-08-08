@@ -52,6 +52,8 @@
 
 - **(2A)** In this Part, an offence against any of the following sections of the Crimes Act 1961 is a **relevant violent offence**:
 
+  - **(aaa)** section 171A (manslaughter by strike to head or neck):
+
   - **(a)** section 172(1) (murder):
 
   - **(b)** section 173(attempt to murder):
@@ -63,6 +65,8 @@
   - **(e)** section 177 (manslaughter):
 
   - **(f)** section 188(1) and (2) (wounding with intent):
+
+  - **(fa)** section 188A (wounding with intent by strike to head or neck):
 
   - **(g)** section 189(1) (injuring with intent to cause grievous bodily harm):
 
@@ -115,5 +119,7 @@
 - Section 107B(1): replaced, on 12 December 2014, by section 7(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107B(2): replaced, on 12 December 2014, by section 7(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107B(2A): replaced, on 12 December 2014, by section 7(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107B(2A)﻿(aaa): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 107B(2A)﻿(fa): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 107B(2B): inserted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 107B(2B): amended, on 12 December 2014, by section 7(3) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
