@@ -42,6 +42,8 @@
 
     - **(v)** section 188 (wounding with intent):
 
+    - **(va)** section 188A (wounding with intent by strike to head or neck):
+
     - **(vi)** section 189(1) (intent to cause bodily harm by injury):
 
     - **(vii)** section 191 (aggravated wounding or injury):
@@ -77,3 +79,4 @@
 - Section 29A(3)﻿(b): amended, on 1 April 2021, by section 36 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 29A(3)﻿(b): amended, on 20 September 2007, by section 4 of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 29A(4): added, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(4) *specified serious offence* paragraph (c)﻿(va): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
