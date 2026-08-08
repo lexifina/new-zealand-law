@@ -29,11 +29,14 @@
 | Exploitative indecent act with person with significant impairment |  | 138(4) |
 | Murder |  | sections 167 and 168 |
 | Manslaughter |  | section 171 |
+| Manslaughter by strike to head or neck |  | section 171A |
 | Attempt to murder |  | section 173 |
 | Wounding with intent to cause grievous bodily harm |  | section 188(1) |
 | Wounding with intent to injure |  | section 188(2) |
+| Wounding with intent by strike to head or neck |  | section 188A |
 | Injuring with intent to cause grievous bodily harm |  | section 189(1) |
 | Injuring with intent to injure, or with reckless disregard for the safety of others |  | section 189(2) |
+| Injuring with intent to injure any first responder or front-line corrections worker |  | section 189(3) |
 | Aggravated wounding |  | section 191(1) |
 | Aggravated injury |  | section 191(2) |
 | Infecting with disease |  | section 201 |
@@ -66,6 +69,8 @@
 | Sexual intercourse with certain persons |  | section 138 |
 | Abduction of woman or girl |  | section 208 |
 | Abduction of child under 16 |  | section 210 |
+
+> Schedule 1 Part 1: amended, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 
 > Schedule 1 Part 1: amended, on 27 November 2025, by section 38 of the Statutes Amendment Act 2025 (2025 No 74).
 
