@@ -6,7 +6,7 @@
 
   - **(a)** an assault as defined in any of sections 192, 193, 194, 194A, 196, or 202C of the Crimes Act 1961; or
 
-  - **(b)** any of the crimes specified in sections 188, 189, 189A, 190, 191, 197, 198, 198A, 198B, 199, 200, 202, 203, or 209 of the Crimes Act 1961
+  - **(b)** any of the crimes specified in sections 188, 188A, 189, 189A, 190, 191, 197, 198, 198A, 198B, 199, 200, 202, 203, or 209 of the Crimes Act 1961
 
   **aircraft** has the same meaning as in the Civil Aviation Act 2023
 
@@ -70,6 +70,7 @@
 
 - Section 2(1) *act of violence*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 2(1) *act of violence* paragraph (a): amended, on 3 December 2018, by section 31(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 2(1) *act of violence* paragraph (b): amended, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) *act of violence* paragraph (b): amended, on 3 December 2018, by section 31(2) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2(1) *aircraft*: amended, on 5 April 2025, by section 486 of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) *aviation security officer*: inserted, on 14 December 1976, by section 6(1) of the Civil Aviation Amendment Act 1976 (1976 No 153).
