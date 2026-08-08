@@ -142,7 +142,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** a sexual crime under Part 7 of the Crimes Act 1961 punishable by 7 or more years' imprisonment, including a crime under section 144A or 144C of that Act; or
 
-  - **(ii)** an offence against any of sections 172 to 177, 188, 189(1), 191, 198 to 199, 208 to 210, 234, 235, and 236 of the Crimes Act 1961; or
+  - **(ii)** an offence against any of sections 172 to 177, 188, 188A, 189(1), 191, 198 to 199, 208 to 210, 234, 235, and 236 of the Crimes Act 1961; or
 
 - **(b)** is committed overseas and would come within the description of paragraph (a) if it had been committed in New Zealand
 
@@ -174,3 +174,4 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *prohibited item* paragraph (c): replaced, on 15 May 2017, by section 4(2) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
 - Section 3 *prohibited item* paragraph (d): replaced, on 15 May 2017, by section 4(2) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
 - Section 3 *psychoactive substance*: inserted, on 15 May 2017, by section 4(1) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 *serious sexual or violent offence* paragraph (a)﻿(ii): amended, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
