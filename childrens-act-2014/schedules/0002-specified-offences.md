@@ -50,6 +50,8 @@
 
   - **(22)** section 154 (abandoning child under 6):
 
+  - **(22A)** section 171A (manslaughter by strike to head or neck):
+
   - **(23)** section 172 (punishment of murder):
 
   - **(24)** section 173 (attempt to murder):
@@ -61,6 +63,8 @@
   - **(27)** section 182 (killing of unborn child):
 
   - **(28)** section 188 (wounding with intent):
+
+  - **(28A)** section 188A (wounding with intent by strike to head or neck):
 
   - **(29)** section 189(1) (injuring with intent to cause grievous bodily harm):
 
@@ -85,6 +89,10 @@
   - **(39)** section 210 (abduction of young person under 16).
 
 > Schedule 2 clause 1(2A): inserted, on 7 May 2015, by section 4 of the Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015 (2015 No 46).
+
+> Schedule 2 clause 1(22A): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
+
+> Schedule 2 clause 1(28A): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 
 > Schedule 2 clause 1(31): replaced, on 17 December 2016, by section 110 of the Statutes Amendment Act 2016 (2016 No 104).
 
