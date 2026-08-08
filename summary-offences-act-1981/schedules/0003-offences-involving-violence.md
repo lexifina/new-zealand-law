@@ -12,11 +12,14 @@
 | 129 |  | Attempt to commit sexual violation |
 | 167, 168 |  | Murder |
 | 171 |  | Manslaughter |
+| 171A |  | Manslaughter by strike to head or neck |
 | 173 |  | Attempt to murder |
 | 188(1) |  | Wounding with intent to cause grievous bodily harm |
 | 188(2) |  | Wounding with intent to injure |
+| 188A |  | Wounding with intent by strike to head or neck |
 | 189(1) |  | Injuring with intent to cause grievous bodily harm |
 | 189(2) |  | Injuring with intent to injure, or with reckless disregard for the safety of others |
+| 189(3) |  | Injuring with intent to injure any first responder or front-line corrections worker |
 | 191(1) |  | Aggravated wounding |
 | 191(2) |  | Aggravated injury |
 | 192 |  | Aggravated assault |
@@ -31,6 +34,8 @@
 | 236 |  | Assault with intent to rob |
 | 267 |  | Arson |
 | 269 |  | Intentional damage |
+
+> Schedule 3 Part 1: amended, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 
 > Schedule 3 Part 1: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 

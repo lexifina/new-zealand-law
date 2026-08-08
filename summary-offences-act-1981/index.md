@@ -23,7 +23,7 @@
 *Offences against persons or property*
 
 - [Section 9: Common assault](sections/0009-common-assault.md)
-- [Section 10: Assault on Police, prison, or traffic officer](sections/0010-assault-on-police-prison-or-traffic-officer.md)
+- [Section 10: Assault on Police, prison, or traffic officer](sections/0010-assault-on-police-prison-or-traffic-officer.md) *(repealed)*
 - [Section 10A: Ill-treatment or wilful neglect of child](sections/0010a-ill-treatment-or-wilful-neglect-of-child.md) *(repealed)*
 - [Section 10B: Leaving child without reasonable supervision and care](sections/0010b-leaving-child-without-reasonable-supervision-and-care.md)
 - [Section 11: Wilful damage](sections/0011-wilful-damage.md)

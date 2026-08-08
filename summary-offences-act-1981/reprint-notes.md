@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Amendment Act 2026 (2026 No 50):
+Part 2 subpart 2, section 40
+
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
 
 Secondary Legislation Act 2021 (2021 No 7): section 3

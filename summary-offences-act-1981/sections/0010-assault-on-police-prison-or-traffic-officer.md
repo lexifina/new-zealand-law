@@ -1,7 +1,7 @@
 # Section 10: Assault on Police, prison, or traffic officer
 
-Every person is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $4,000 who assaults any constable, or any prison officer, or any traffic officer, acting in the execution of his duty.
+*[repealed]*
 
 ## History
 
-- Section 10: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 10: repealed, on 8 August 2026, by section 34 of the Crimes Amendment Act 2026 (2026 No 50).
