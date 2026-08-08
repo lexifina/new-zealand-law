@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Amendment Act 2026 (2026 No 50): section 40
+
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): section 78
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): section 172

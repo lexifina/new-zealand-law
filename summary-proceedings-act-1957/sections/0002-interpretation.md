@@ -164,6 +164,8 @@
 
   - **(jm)** section 272 of the Local Government (Water Services) Act 2025; or
 
+  - **(jn)** section 38C of the Summary Offences Act 1981; or
+
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
   **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -203,7 +205,7 @@
 - Section 2(1) *infringement notice* paragraph (fa): replaced, on 1 April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *infringement notice* paragraph (fb): replaced, on 17 June 2014, by section 30 of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) *infringement notice* paragraph (g): replaced, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 2(1) *infringement notice* paragraph (ga): inserted, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 2(1) *infringement notice* paragraph (gaa): inserted, on 5 April 2026, by section 270(1) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2(1) *infringement notice* paragraph (gaa): editorial change made by the PCO, on 29 April 2026, under sections 86(1) and 87(l)﻿(iii) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *infringement notice* paragraph (ga): inserted, on 2 December 2021, by section 29 of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) *infringement notice* paragraph (h): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -241,6 +243,7 @@
 - Section 2(1) *infringement notice* paragraph (jk): repealed, on 23 December 2023, by section 6 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) *infringement notice* paragraph (jl): inserted, on 1 May 2024, by section 87 of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 2(1) *infringement notice* paragraph (jm): inserted, on 27 August 2025, by section 172 of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2(1) *infringement notice* paragraph (jn): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *medical practitioner*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
