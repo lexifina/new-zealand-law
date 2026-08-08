@@ -11,13 +11,16 @@
 |  | 142A |  | compelling indecent act with animal |  |
 |  | 167, 168 |  | murder |  |
 |  | 171 |  | manslaughter |  |
+|  | 171A |  | Manslaughter by strike to head or neck |  |
 |  | 173 |  | attempt to murder |  |
 |  | 174 |  | counselling or attempting to procure murder |  |
 |  | 176 |  | accessory after the fact to murder |  |
 |  | 188(1) |  | wounding with intent to cause grievous bodily harm |  |
 |  | 188(2) |  | wounding with intent to injure |  |
+|  | 188A |  | Wounding with intent by strike to head or neck |  |
 |  | 189(1) |  | injuring with intent to cause grievous bodily harm |  |
 |  | 189(2) |  | injuring with intent to injure, or with reckless disregard for the safety of others |  |
+|  | 189(3) |  | Injuring with intent to injure any first responder or front-line corrections worker |  |
 |  | 191(1) |  | aggravated wounding |  |
 |  | 191(2) |  | aggravated injury |  |
 |  | 192 |  | aggravated assault |  |
@@ -184,6 +187,8 @@
 |  |  | 3 |  | gifts to agent without consent of principal an offence |
 |  |  | 4 |  | acceptance of such gifts by agent an offence |
 |  |  | 8 |  | receiving secret reward for procuring contracts an offence |
+
+> Schedule 1 item 2: amended, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 
 > Schedule 1 item 4: amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
