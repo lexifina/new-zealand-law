@@ -78,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(16)** section 144A (sexual conduct with children and young people outside New Zealand):
 
+- **(16A)** section 171A (manslaughter by strike to head or neck):
+
 - **(17)** section 172 (murder):
 
 - **(18)** section 173 (attempted murder):
@@ -91,6 +93,8 @@ In this Act, unless the context otherwise requires,—
 - **(22)** section 188(1) (wounding with intent to cause grievous bodily harm):
 
 - **(23)** section 188(2) (wounding with intent to injure):
+
+- **(23A)** section 188A (wounding with intent by strike to head or neck):
 
 - **(24)** section 189(1) (injuring with intent to cause grievous bodily harm):
 
@@ -156,6 +160,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4 *immediate family* paragraph (a): amended, on 16 August 2022, by section 23(1) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4 *specified violent offence*: inserted, on 16 August 2022, by section 23(4) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 4 *specified violent offence* paragraph (16A): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 4 *specified violent offence* paragraph (23A): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 4 *victim* paragraph (a)﻿(i): amended, on 16 August 2022, by section 23(2) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4 *victim* paragraph (a)﻿(ii): amended, on 16 August 2022, by section 23(2) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4 *victim* paragraph (a)﻿(iii): amended, on 16 August 2022, by section 23(2) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).

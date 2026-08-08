@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Amendment Act 2026 (2026 No 50): section 40
+
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): sections 23–26
 
 Secondary Legislation Act 2021 (2021 No 7): section 3
