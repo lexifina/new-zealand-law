@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** an assault as defined in any of sections 192, 193, 194, 194A, 196, or 202C of the Crimes Act 1961; or
 
-- **(b)** any of the offences specified in sections 188, 189, 189A, 190, 191, 197, 198, 198A, 198B, 199, 200, 202, 203, or 209 of the Crimes Act 1961
+- **(b)** any of the offences specified in sections 188, 188A, 189, 189A, 190, 191, 197, 198, 198A, 198B, 199, 200, 202, 203, or 209 of the Crimes Act 1961
 
 **BCN weapon** means a biological weapon, a chemical weapon, or a nuclear weapon
 
@@ -120,6 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *act against a specified terrorism convention*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 *act of violence* paragraph (a): amended, on 3 December 2018, by section 41(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 2 *act of violence* paragraph (b): amended, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2 *act of violence* paragraph (b): amended, on 3 December 2018, by section 41(2) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2 *act of violence* paragraph (b): amended, on 27 May 2018, by section 6(2)﻿(a) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 *BCN weapon*: inserted, on 27 May 2018, by section 6(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).

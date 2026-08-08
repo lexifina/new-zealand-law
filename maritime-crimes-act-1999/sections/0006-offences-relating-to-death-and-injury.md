@@ -8,6 +8,8 @@
 
     - **(ii)** manslaughter under section 171 of the Crimes Act 1961; or
 
+    - **(iii)** manslaughter by strike to head or neck under section 171A of the Crimes Act 1961; or
+
   - **(b)** injures any person in connection with the commission or attempted commission of an offence against section 4(1), 4A(1), 4B(1), 4C, 5(1), or 5A(1).
 
 - **(2)** For the purposes of subsection (1), an act or omission by any person occurs **in connection with the commission or attempted commission of an offence** if it was done or omitted with the intent—
@@ -23,3 +25,4 @@
 ## History
 
 - Section 6: replaced, on 27 May 2018, by section 13 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 6(1)﻿(a)﻿(iii): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).

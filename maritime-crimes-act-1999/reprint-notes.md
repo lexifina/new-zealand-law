@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Amendment Act 2026 (2026 No 50): section 40
+
 Maritime Powers Act 2022 (2022 No 23): sections 56–57
 
 Family Violence (Amendments) Act 2018 (2018 No 47): section 41
