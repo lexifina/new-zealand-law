@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Crimes Amendment Act 2026 (2026 No 50): section 40
+
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): section 17
 
 Bail (Electronic Monitoring) Amendment Act 2025

@@ -18,9 +18,13 @@
 
   - **(f)** section 171 (manslaughter):
 
+  - **(fa)** section 171A (manslaughter by strike to head or neck):
+
   - **(g)** section 173 (attempt to murder):
 
   - **(h)** section 188 (wounding with intent):
+
+  - **(ha)** section 188A (wounding with intent by strike to head or neck):
 
   - **(i)** section 189 (injuring with intent):
 
@@ -55,3 +59,5 @@
 - Section 10(1): amended, on 1 July 2019, by section 19(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 10(1A): inserted, on 1 July 2019, by section 19(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 10(2): replaced, on 4 September 2013, by section 8 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 10(2)﻿(fa): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 10(2)﻿(ha): inserted, on 8 August 2026, by section 40 of the Crimes Amendment Act 2026 (2026 No 50).
