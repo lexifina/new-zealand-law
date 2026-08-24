@@ -1,0 +1,3 @@
+# Section 6: Interpretation of Act generally
+
+It is the intention of Parliament that the provisions of this Act are interpreted in a manner that best furthers the matters set out in the Resolution Agreement.
