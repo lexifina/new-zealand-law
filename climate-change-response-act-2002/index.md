@@ -1229,6 +1229,15 @@
 - [Section 269: Review of operation and effectiveness of levy](sections/0269-review-of-operation-and-effectiveness-of-levy.md)
 - [Section 270: Appointment and conduct of independent panel](sections/0270-appointment-and-conduct-of-independent-panel.md)
 
+### Part 8: No tort liability for emissions-related climate change effects
+
+> Part 8: inserted, on 25 August 2026, by section 4 of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+- [Section 271: Statutory bar on tort liability](sections/0271-statutory-bar-on-tort-liability.md)
+- [Section 272: Meaning of emissions-related climate change effects](sections/0272-meaning-of-emissions-related-climate-change-effects.md)
+- [Section 273: Other definitions for purposes of Part](sections/0273-other-definitions-for-purposes-of-part.md)
+- [Section 274: Statutory bar unaffected by other applicable legislation](sections/0274-statutory-bar-unaffected-by-other-applicable-legislation.md)
+
 ### Schedules
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)

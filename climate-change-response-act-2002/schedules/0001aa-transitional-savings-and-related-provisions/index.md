@@ -165,6 +165,15 @@
 
 - [Clause 50: Commission to update advice to Minister on emissions budget and revisions to notified emissions budgets](0050-commission-to-update-advice-to-minister-on-emissions-budget-and-revisi.md)
 
+### Part 7: Provisions relating to Climate Change Response (Tort Liability) Amendment Act 2026
+
+> Schedule 1AA Part 7: inserted, on 25 August 2026, by section 5(a) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+- [Clause 51: Interpretation](0051-interpretation.md)
+- [Clause 52: Activities, related activities, emissions, and effects affected by statutory bar](0052-activities-related-activities-emissions-and-effects-affected-by-statut.md)
+- [Clause 53: Proceedings affected by statutory bar](0053-proceedings-affected-by-statutory-bar.md)
+- [Clause 54: No entitlement to compensation](0054-no-entitlement-to-compensation.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

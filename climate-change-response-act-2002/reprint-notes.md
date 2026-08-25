@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52):
+Part 1
+
 Climate Change Response (2050 Target and Other Matters) Amendment Act 2025
 
 Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025
