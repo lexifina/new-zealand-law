@@ -62,4 +62,13 @@
 
 - **(8)** Aotearoa Fisheries Limited, established under section 60 of the Maori Fisheries Act 2004, is eligible to make an election.
 
+### Te Here ā Nuku Trust
+
+- **(9)** Te Here ā Nuku Trust, a discretionary trust held by the High Court in *Stafford v Attorney-General* [2024] NZHC 3110 to have been in existence since 1845 and continued by the trust deed dated 16 December 2025, is eligible to make an election.
+
 *Defined in this Act: agent, company, Maori authority, trustee*
+
+## History
+
+- Section HF 2(9) heading: inserted, on 25 August 2026, by section 20(2) (and see section 20(3) for application) of the Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51).
+- Section HF 2(9): inserted, on 25 August 2026, by section 20(2) (and see section 20(3) for application) of the Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51).
