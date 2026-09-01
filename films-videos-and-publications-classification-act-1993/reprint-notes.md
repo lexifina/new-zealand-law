@@ -23,6 +23,9 @@ See also PCO editorial conventions for consolidations.
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): sections 48–67
 
+Films, Videos, and Publications Classification (Specified CVoD Provider—Warner Bros.
+Discovery, Inc.) Order 2026
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): section 51
 
 Coroners Amendment Act 2023 (2023 No 8): section 36
