@@ -36,7 +36,7 @@
 
       - **(B)** is permitted, under the terms of the direction, to exercise the power in the circumstances.
 
-- **(2)** A person to whom or a Committee to which this section applies (a**recipient**) may, by notice in writing, require any person to provide the recipient with information that is,—
+- **(2)** A person to whom or a Committee to which this section applies (a **recipient**) may, by notice in writing, require any person to provide the recipient with information that is,—
 
   - **(a)** in the opinion of the recipient, reasonably necessary for the recipient to obtain in order to carry out emergency management; and
 
