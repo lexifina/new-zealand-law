@@ -42,3 +42,5 @@ Constitution Act · 4 versions, from 2005-05-17 (latest in force: 2026-09-04) ·
 | s 27 | [sec-027.md](sec-027.md) | 0 |  |
 | s 28 | [sec-028.md](sec-028.md) | 0 |  |
 | s 29 | [sec-029.md](sec-029.md) | 0 |  |
+
+- `notes.json`: the official consolidation notes (history note under each provision, reprint notes), written by `tools/constitution/notes.py`.
