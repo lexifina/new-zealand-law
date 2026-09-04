@@ -1,7 +1,7 @@
 # Section 14: Disclosure of previous applications
 
-Any person applying for a warrant under this Act shall, having made reasonable enquiries, disclose on the application—
+*[repealed]*
 
-- **(a)** details of any other applications for a warrant which that person knows to have been made within the previous 28 days by a member of the Serious Fraud Office in respect of the place specified; and
+## History
 
-- **(b)** the result of that application or those applications.
+- Section 14: repealed, on 4 September 2026, by section 9 of the Serious Fraud Office Amendment Act 2026 (2026 No 56).

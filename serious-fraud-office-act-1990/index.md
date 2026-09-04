@@ -7,6 +7,7 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Detection of serious or complex fraud
 
@@ -19,17 +20,40 @@
 - [Section 7: Exercise of powers under this Part](sections/0007-exercise-of-powers-under-this-part.md)
 - [Section 8: Factors to which Director may have regard](sections/0008-factors-to-which-director-may-have-regard.md)
 - [Section 9: Power to require attendance before Director, production of documents, etc](sections/0009-power-to-require-attendance-before-director-production-of-documents-et.md)
-- [Section 10: Power to obtain search warrant](sections/0010-power-to-obtain-search-warrant.md)
+- [Section 10: Application for search warrant](sections/0010-application-for-search-warrant.md)
+- [Section 10A: Issuing of search warrant](sections/0010a-issuing-of-search-warrant.md)
+- [Section 10B: Retention of documents](sections/0010b-retention-of-documents.md)
 - [Section 11: Power to assume from Police the responsibility for investigating certain cases of fraud](sections/0011-power-to-assume-from-police-the-responsibility-for-investigating-certa.md)
 
 ### Part 3: General provisions relating to warrants and exercise of powers under Parts 1 and 2
 
+> Heading: replaced, on 4 September 2026, by section 7 of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+> Heading: inserted, on 4 September 2026, by section 7 of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+> Heading: inserted, on 4 September 2026, by section 7 of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+
+*Provision relating to warrants issued under Part 1*
+
+- [Section 12: Effect of warrant issued under Part 1](sections/0012-effect-of-warrant-issued-under-part-1.md)
+- [Section 12A: Disclosure of previous applications](sections/0012a-disclosure-of-previous-applications.md)
+
+*Provisions relating to warrants issued under Part 2*
+
+- [Section 12B: Effect of warrant issued under Part 2](sections/0012b-effect-of-warrant-issued-under-part-2.md)
+- [Section 12C: Remote access search of thing authorised by warrant issued under Part 2](sections/0012c-remote-access-search-of-thing-authorised-by-warrant-issued-under-part.md)
+- [Section 12D: Identifications and notice requirements for remote access search](sections/0012d-identifications-and-notice-requirements-for-remote-access-search.md)
+- [Section 12E: Powers of person called to assist](sections/0012e-powers-of-person-called-to-assist.md)
+- [Section 12F: Securing place or other thing to be searched](sections/0012f-securing-place-or-other-thing-to-be-searched.md)
+- [Section 12G: Powers of constable executing, or assisting in execution of, warrant issued under Part 2](sections/0012g-powers-of-constable-executing-or-assisting-in-execution-of-warrant-iss.md)
+- [Section 12H: Limitation on exercise of powers](sections/0012h-limitation-on-exercise-of-powers.md)
 
 *General provisions relating to warrants*
 
-- [Section 12: Effect of warrant](sections/0012-effect-of-warrant.md)
-- [Section 13: Return of documents](sections/0013-return-of-documents.md)
-- [Section 14: Disclosure of previous applications](sections/0014-disclosure-of-previous-applications.md)
+- [Section 13: Return of documents and things](sections/0013-return-of-documents-and-things.md)
+- [Section 13A: Disposal of forensic copies](sections/0013a-disposal-of-forensic-copies.md)
+- [Section 14: Disclosure of previous applications](sections/0014-disclosure-of-previous-applications.md) *(repealed)*
 - [Section 15: Persons by whom warrant may be executed](sections/0015-persons-by-whom-warrant-may-be-executed.md)
 - [Section 16: Production of warrant](sections/0016-production-of-warrant.md)
 - [Section 17: Notice that warrant has been executed, etc](sections/0017-notice-that-warrant-has-been-executed-etc.md)
@@ -107,4 +131,5 @@
 
 ### Schedules
 
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule: Amendments to Wanganui Computer Centre Act 1976](schedules/schedule-amendments-to-wanganui-computer-centre-act-1976.md) *(repealed)*

@@ -14,8 +14,12 @@
 
   - **(b)** be retained by the Serious Fraud Office subject to such terms and conditions as the court may impose.
 
-- **(3)** No information obtained, and no documents or extracts from documents or other things removed, pursuant to the exercise of any powers declared to be unlawful, and no record of any such information or documents, shall be—
+- **(3)** No information, and no documents or extracts from documents, or other things, obtained as a consequence of the exercise of any powers conferred by this Act that have been declared to be unlawful, and no record of any such information or document,—
 
-  - **(a)** admissible as evidence in any proceedings unless the court hearing the proceedings in which the evidence is sought to be adduced is satisfied that there was no unfairness in obtaining the evidence:
+  - **(a)** are admissible as evidence in any criminal proceedings if the evidence is excluded under section 30 of the Evidence Act 2006:
 
-  - **(b)** used in connection with the exercise of any power conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
+  - **(b)** may otherwise be used in connection with the exercise of any power conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
+
+## History
+
+- Section 22(3): replaced, on 4 September 2026, by section 10 of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
