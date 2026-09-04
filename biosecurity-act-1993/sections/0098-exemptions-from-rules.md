@@ -4,7 +4,7 @@
 
   - **(a)** the New Zealand Defence Force:
 
-  - **(b)** a Civil Defence Emergency Management Group established under the Civil Defence Emergency Management Act 2002:
+  - **(b)** an Emergency Management Committee established under the Emergency Management Act 2026:
 
   - **(c)** the New Zealand Police:
 
@@ -30,7 +30,7 @@
 
     - **(v)** equipment or facilities of high value:
 
-  - **(b)** for the purposes of subsection (1)﻿(b) to (g), a situation as described in paragraphs (a) and (b) of the definition of **emergency** in section 4 of the Civil Defence Emergency Management Act 2002.
+  - **(b)** for the purposes of subsection (1)﻿(b) to (g), a situation described in section 6(1)﻿(a) and (b) of the Emergency Management Act 2026.
 
 - **(3)** The council may exempt a person from a requirement in a rule, without conditions or on conditions that the council considers appropriate.
 
@@ -85,8 +85,10 @@
 ## History
 
 - Section 98: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 98(1)﻿(b): replaced, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).
 - Section 98(1)﻿(d): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)﻿(e): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)﻿(f): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)﻿(g): amended, on 10 July 2026, by section 41(1) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 98(1)﻿(g): amended, on 1 July 2022, by section 104 of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 98(2)﻿(b): replaced, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).

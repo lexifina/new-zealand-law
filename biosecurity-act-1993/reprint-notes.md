@@ -21,9 +21,12 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
-Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): section 85
+Emergency Management Act 2026 (2026 No 53): section 235
 
-Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41):
+Part 5
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): section 6
 
