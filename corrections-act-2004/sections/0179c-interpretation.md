@@ -24,10 +24,11 @@ In this section and sections 179D and 179E, unless the context otherwise require
 
 **state of emergency affecting a prison or prisoners** means a state of emergency—
 
-- **(a)** within the meaning of section 4 of the Civil Defence Emergency Management Act 2002; and
+- **(a)** within the meaning of section 5 of the Emergency Management Act 2026; and
 
 - **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)﻿(a) in relation to the prison or prisoners affected.
 
 ## History
 
 - Section 179C: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179C *state of emergency affecting a prison or prisoners* paragraph (a): amended, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).

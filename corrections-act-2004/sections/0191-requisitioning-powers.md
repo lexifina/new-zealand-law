@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a state of emergency is in force under the Civil Defence Emergency Management Act 2002 or there is an emergency (within the meaning of section 4 of that Act); and
+  - **(a)** a state of emergency is in force under the Emergency Management Act 2026 or there is an emergency (within the meaning of section 5 of that Act); and
 
   - **(b)** in the opinion of the Minister the action authorised by this section is necessary for the safe custody and welfare of prisoners because 1 or more prisons are unable to operate as a prison as a result of the state of emergency or emergency as the case may be.
 
@@ -17,3 +17,7 @@
 - **(6)** The owner or person in control of any property immediately before it is requisitioned under this section must provide the person exercising the power under this section with any assistance that the person may reasonably require for the effective and safe use of that property.
 
 - **(7)** Any land or building that is subject to a direction under this section may only be used as a prison in accordance with a declaration under section 32(4).
+
+## History
+
+- Section 191(1)﻿(a): replaced, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).

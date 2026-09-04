@@ -546,7 +546,7 @@
 *Requisitioning of land and buildings for use as temporary corrections prisons*
 
 - [Section 191: Requisitioning powers](sections/0191-requisitioning-powers.md)
-- [Section 192: Direction not to be inconsistent with applicable civil defence emergency management plan](sections/0192-direction-not-to-be-inconsistent-with-applicable-civil-defence-emergen.md)
+- [Section 192: Direction not to be inconsistent with applicable emergency management plan](sections/0192-direction-not-to-be-inconsistent-with-applicable-emergency-management.md)
 - [Section 193: Compensation if property requisitioned](sections/0193-compensation-if-property-requisitioned.md)
 - [Section 194: Duties of chief executive](sections/0194-duties-of-chief-executive.md)
 - [Section 195: Protection from liability](sections/0195-protection-from-liability.md)
