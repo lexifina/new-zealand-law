@@ -21,6 +21,9 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Serious Fraud Office Amendment Act 2026:
+Part 2 subpart 1
+
 Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): section 78(1)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): section 134
