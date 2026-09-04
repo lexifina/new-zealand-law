@@ -47,5 +47,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Crown organisation*: amended, on 7 August 2020, by section 110(2) of the Public Service Act 2020 (2020 No 40).
 - Section 4 *departmental agency*: inserted, on 7 August 2020, by section 110(3) of the Public Service Act 2020 (2020 No 40).
 - Section 4 *government department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 4 *government-related organisation* paragraph (j): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 *government-related organisation* paragraph (j): repealed, on 30 June 2024, by section 43 of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4 *interdepartmental venture*: inserted, on 7 August 2020, by section 110(3) of the Public Service Act 2020 (2020 No 40).
