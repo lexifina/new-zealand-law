@@ -34,4 +34,4 @@
 
   - **(c)** the manufacture of biofuel or a biofuel blend by an individual on the land where his or her private dwelling is located if the individual manufactures the biofuel or biofuel blend exclusively for the individual’s personal use and not for sale or other disposition to any other person.
 
-- **(5)** The maximum amount of tobacco that an individual may manufacture under subsection (4)﻿(a) in any period of 12 months beginning with 1 July and ending with 30 June is 5 kilograms.
+- **(5)** The maximum amount of tobacco that an individual may manufacture under subsection (4)﻿(a) in any period of 12 months beginning with 1 July and ending with 30 June is 5 kilograms.

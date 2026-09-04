@@ -4,9 +4,9 @@
 
 - **(2)** The Excise and Excise-equivalent Duties Table set out in the order under subclause (1) must be the same as the Excise and Excise-equivalent Duties Table under the Customs and Excise Act 1996 as that table will be in force immediately before the specified date but with the amendments set out in Part 5 of this schedule.
 
-- **(3)** The rates of duty set out in the amendments in Part 5 of this schedule are the same as certain rates of duty set out in the Excise and Excise-equivalent Duties Table under the Customs and Excise Act 1996 as at 1 July 2017.
+- **(3)** The rates of duty set out in the amendments in Part 5 of this schedule are the same as certain rates of duty set out in the Excise and Excise-equivalent Duties Table under the Customs and Excise Act 1996 as at 1 July 2017.
 
-- **(4)** Subclause (5) applies if any of those rates of duty set out in the Excise and Excise-equivalent Duties Table under the Customs and Excise Act 1996 as at 1 July 2017 is changed on 1 or more occasions before the specified date by an Order in Council made under Part 7 of that Act.
+- **(4)** Subclause (5) applies if any of those rates of duty set out in the Excise and Excise-equivalent Duties Table under the Customs and Excise Act 1996 as at 1 July 2017 is changed on 1 or more occasions before the specified date by an Order in Council made under Part 7 of that Act.
 
 - **(5)** The amendments in Part 5 of this schedule must be incorporated into the Excise and Excise-equivalent Duties Table set out in the order under subclause (1) with the rates of duty changed as appropriate to reflect the changes to any rates of duty as referred to in subclause (4).
 

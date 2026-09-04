@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may, by Order in Council, amend the Excise and Excise-equivalent Duties Table so as to change a rate of duty that applies to an alcoholic product or a tobacco product.
 
-- **(2)** A change in a rate of duty that applies to an alcoholic product may come into force only on 1 July in any calendar year.
+- **(2)** A change in a rate of duty that applies to an alcoholic product may come into force only on 1 July in any calendar year.
 
-- **(3)** A change in a rate of duty that applies to a tobacco product may come into force only on 1 January in any calendar year.
+- **(3)** A change in a rate of duty that applies to a tobacco product may come into force only on 1 January in any calendar year.
 
 - **(4)** A new rate of duty that results from a change made by an order under this clause must not exceed the rate given by the following formula:
 

@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): section 235
+
 Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51):
 Part 1
 

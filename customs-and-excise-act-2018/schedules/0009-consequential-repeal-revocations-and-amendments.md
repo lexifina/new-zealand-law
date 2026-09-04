@@ -4,7 +4,7 @@
 
 ### Part 1: Consequential repeal of Act
 
-### Mercantile Law Act 1908 (1908 No 117)
+### Mercantile Law Act 1908 (1908 No 117)
 
 ### Part 2: Consequential revocations of instruments
 
@@ -16,7 +16,7 @@
 
 ### Part 3: Consequential amendments to Acts
 
-### Accident Compensation Act 2001 (2001 No 49)
+### Accident Compensation Act 2001 (2001 No 49)
 
 In section 213(3)﻿(a), replace section 76A of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -24,7 +24,7 @@ In section 213(3)﻿(b), replace Customs and Excise Act 1996 with Customs and Ex
 
 In section 214(4)﻿(b), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
+### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
 In section 4B(2), replace uses the JBMS with uses a JBMS.
 
@@ -34,7 +34,7 @@ Replace section 4B(3)﻿(b) with:
 
 In section 4C(2)﻿(a), replace the JBMS with a JBMS.
 
-### Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3)
+### Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3)
 
 In section 4, definition of **agency**, paragraph (b), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -42,7 +42,7 @@ In section 4, definition of **Customs**, replace means the New Zealand Customs S
 
 In section 4, definition of **processing**, paragraph (c), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Animal Products Act 1999 (1999 No 93)
+### Animal Products Act 1999 (1999 No 93)
 
 In section 6A(2), replace uses the JBMS with uses a JBMS.
 
@@ -56,7 +56,7 @@ Replace section 161(5)﻿(a)﻿(x) with:
 
 - **(x)** the Customs and Excise Act 2018:
 
-### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
+### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 In section 5, definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -112,7 +112,7 @@ Replace section 140(2)﻿(c) with:
 
 - **(c)** the Customs and Excise Act 2018:
 
-### Anti-Personnel Mines Prohibition Act 1998 (1998 No 111)
+### Anti-Personnel Mines Prohibition Act 1998 (1998 No 111)
 
 Replace section 10 with:
 
@@ -120,13 +120,13 @@ Replace section 10 with:
 
 All the provisions of the Customs and Excise Act 2018 that apply to prohibited imports and prohibited exports (except the penalty for an offence against section 388(1)﻿(a) or (b) of that Act) apply to anti-personnel mines whose importation and exportation is prohibited by section 7(1)﻿(d) of this Act as if the importation and exportation of the mines were prohibited under subpart 4 of Part 3 of the Customs and Excise Act 2018.
 
-### Arms Act 1983 (1983 No 44)
+### Arms Act 1983 (1983 No 44)
 
 After section 3(2)﻿(a), insert:
 
 - **(ab)** by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the Customs and Excise Act 2018:
 
-### Biosecurity Act 1993 (1993 No 95)
+### Biosecurity Act 1993 (1993 No 95)
 
 In section 7(3), replace Customs and Excise Act 1996 with Customs and Excise Act 2018 in each place.
 
@@ -176,7 +176,7 @@ In section 107B(1)﻿(b)﻿(v), replace Customs and Excise Act 1996 with Customs
 
 In section 117A(2)﻿(d), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Chemical Weapons (Prohibition) Act 1996 (1996 No 37)
+### Chemical Weapons (Prohibition) Act 1996 (1996 No 37)
 
 Replace section 11 with:
 
@@ -184,11 +184,11 @@ Replace section 11 with:
 
 All the provisions of the Customs and Excise Act 2018 that apply to prohibited imports and prohibited exports (except the penalty for an offence against section 388(1)﻿(a) or (b) of that Act) apply to chemicals and precursors whose importation and exportation is prohibited by section 10 of this Act as if the importation or exportation of the goods were prohibited under subpart 4 of Part 3 of the Customs and Excise Act 2018.
 
-### Civil Aviation Act 1990 (1990 No 98)
+### Civil Aviation Act 1990 (1990 No 98)
 
 In section 96(2), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Climate Change Response Act 2002 (2002 No 40)
+### Climate Change Response Act 2002 (2002 No 40)
 
 In section 4(1), definition of **export**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -246,7 +246,7 @@ In section 263(1)﻿(b)﻿(ii), replace Customs and Excise Act 1996 with Customs
 
 In Schedule 3, Part 2, paragraph (a)﻿(i), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Cluster Munitions Prohibition Act 2009 (2009 No 68)
+### Cluster Munitions Prohibition Act 2009 (2009 No 68)
 
 In section 5(1), definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -256,13 +256,13 @@ Replace section 14 with:
 
 The provisions of the Customs and Excise Act 2018 that apply to prohibited imports and prohibited exports (except the penalty for an offence against section 388(1)﻿(a) or (b) of that Act) apply to cluster munitions whose importation into and exportation from New Zealand is an offence against section 10(1) of this Act as if that importation and exportation were prohibited under subpart 4 of Part 3 of the Customs and Excise Act 2018.
 
-### Companies Act 1993 (1993 No 105)
+### Companies Act 1993 (1993 No 105)
 
 In Schedule 7, clause 1(5), replace Collector of Customs with Comptroller of Customs.
 
 In Schedule 7, clause 1(5)﻿(e), replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Copyright Act 1994 (1994 No 143)
+### Copyright Act 1994 (1994 No 143)
 
 In section 135, definition of **chief executive**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -278,7 +278,7 @@ Replace section 144B(2)﻿(d)﻿(iv) with:
 
 - **(iv)** if the person is a registered user of a registered user system (within the meaning of section 322 of the Customs and Excise Act 2018), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the registered user system in relation to that person.
 
-### Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118)
+### Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118)
 
 Replace section 20 with:
 
@@ -326,7 +326,7 @@ Replace section 29 with:
 
 In section 32(2)﻿(a), replace section 227 of the Customs and Excise Act 1996 with section 181 of the Customs and Excise Act 2018.
 
-### Dairy Industry Restructuring Act 2001 (2001 No 51)
+### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
 In section 28(2), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -342,23 +342,23 @@ In section 32(2), replace section 239(4) of the Customs and Excise Act 1996 with
 
 In section 42(1), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Electronic Transactions Act 2002 (2002 No 35)
+### Electronic Transactions Act 2002 (2002 No 35)
 
 In the Schedule, Part 4, paragraph (9), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Energy (Fuels, Levies, and References) Act 1989 (1989 No 140)
+### Energy (Fuels, Levies, and References) Act 1989 (1989 No 140)
 
 In section 1B, definition of **engine fuel**, replace section 76A of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
 In section 24(2)﻿(a), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Fair Trading Act 1986 (1986 No 121)
+### Fair Trading Act 1986 (1986 No 121)
 
 In section 26(2), replace section 54 of the Customs and Excise Act 1996 with section 96 of the Customs and Excise Act 2018.
 
 In section 33, replace section 54 of the Customs and Excise Act 1996 with section 96 of the Customs and Excise Act 2018.
 
-### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
+### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
 Replace section 118A with:
 
@@ -386,15 +386,15 @@ In section 145A(1), definition of **relevant offence**, replace paragraph (e) wi
 
 - **(e)** section 390 of the Customs and Excise Act 2018.
 
-### Financial Transactions Reporting Act 1996 (1996 No 9)
+### Financial Transactions Reporting Act 1996 (1996 No 9)
 
 In section 2(1), repeal the definition of **control of the Customs**.
 
-### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
+### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
 In section 7, replace section 8 of the Customs and Excise Act 1996 with section 274 of the Customs and Excise Act 2018.
 
-### Food Act 2014 (2014 No 32)
+### Food Act 2014 (2014 No 32)
 
 In section 8(1), definition of **authorised place**, paragraph (b)﻿(ii), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -412,7 +412,7 @@ In section 261(1), replace Customs and Excise Act 1996 with Customs and Excise A
 
 In section 368(3)﻿(l), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Game Animal Council Act 2013 (2013 No 98)
+### Game Animal Council Act 2013 (2013 No 98)
 
 In section 4(1), definition of **Customs**, replace means the New Zealand Customs Service referred to in section 5 of the Customs and Excise Act 1996 with has the meaning given to it in section 5(1) of the Customs and Excise Act 2018.
 
@@ -422,7 +422,7 @@ In section 24(3), replace Part 14 of the Customs and Excise Act 1996 with subpar
 
 In section 24(6), replace Section 237(2) of the Customs and Excise Act 1996 with Section 189(2) of the Customs and Excise Act 2018.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 In section 1(3), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -492,11 +492,11 @@ In section 12(5), replace Customs and Excise Act 1996 with Customs and Excise Ac
 
 In section 21B(1)﻿(a)﻿(ii), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Government Roading Powers Act 1989 (1989 No 75)
+### Government Roading Powers Act 1989 (1989 No 75)
 
 In section 2(1), definition of **excise duty**, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 In section 2(1), definition of **Customs officer**, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -530,11 +530,11 @@ In section 122(3), definition of **importer**, replace section 2(1) of the Custo
 
 In section 124(1)﻿(b), replace port of entry or Customs airport with Customs place.
 
-### Health and Safety at Work Act 2015 (2015 No 70)
+### Health and Safety at Work Act 2015 (2015 No 70)
 
 In section 16, definition of **importation**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Heavy Engineering Research Levy Act 1978 (1978 No 81)
+### Heavy Engineering Research Levy Act 1978 (1978 No 81)
 
 In section 2, definition of **Customs** or **the Customs**, replace has the meaning given to it by section 2(1) of the Customs and Excise Act 1996 with has the meaning given to Customs by section 5(1) of the Customs and Excise Act 2018.
 
@@ -548,7 +548,7 @@ In section 8(1), replace Customs and Excise Act 1996 with Customs and Excise Act
 
 In section 8(2), replace sections 86 and 96 to 101 of the Customs and Excise Act 1996 with sections 74, 100, 122, 123, 129 to 131, 133, and 134 of the Customs and Excise Act 2018.
 
-### Human Assisted Reproductive Technology Act 2004 (2004 No 92)
+### Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 
 In section 5, definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -568,13 +568,13 @@ In section 73(4)﻿(e), replace section 161 with section 252.
 
 In section 74, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Human Tissue Act 2008 (2008 No 28)
+### Human Tissue Act 2008 (2008 No 28)
 
 In section 6, definition of **exportation**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
 In section 6, definition of **importation**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Immigration Act 2009 (2009 No 51)
+### Immigration Act 2009 (2009 No 51)
 
 In section 4, definition of **arrival hall**, replace section 12 of the Customs and Excise Act 1996 with section 59 of the Customs and Excise Act 2018.
 
@@ -594,7 +594,7 @@ In section 303(8), definition of **specified agency**, paragraph (e), replace Cu
 
 In section 465(2), replace section 7 of the Customs and Excise Act 1996 with section 273 of the Customs and Excise Act 2018.
 
-### Imports and Exports (Restrictions) Act 1988 (1988 No 157)
+### Imports and Exports (Restrictions) Act 1988 (1988 No 157)
 
 In section 2(2), replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -602,19 +602,19 @@ Replace section 2(3) with:
 
 - **(3)** The Customs and Excise Act 2018 (except sections 374 and 388 to 391) applies to any goods the importation or exportation of which is prohibited under this Act as if the importation or exportation of the goods were prohibited, or were an offence, under the Customs and Excise Act 2018.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 In section CW 21(1)﻿(b), replace section 116 of the Customs and Excise Act 1996 with section 136 of the Customs and Excise Act 2018.
 
 In section YA 1, definition of **input tax**, paragraph (b), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Insolvency Act 2006 (2006 No 55)
+### Insolvency Act 2006 (2006 No 55)
 
 In section 274(5), replace Collector of Customs with Comptroller of Customs.
 
 In section 274(5)﻿(e), replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 In section 5(1), definition of **excise duty**, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -624,7 +624,7 @@ In section 5(1), definition of **motor spirits**, replace section 76A of the Cus
 
 In section 6(b), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Legislation Act 2012 (2012 No 119)
+### Legislation Act 2012 (2012 No 119)
 
 In Schedule 2, replace the items relating to the Customs and Excise Act 1996 with:
 
@@ -634,27 +634,27 @@ In Schedule 2, replace the items relating to the Customs and Excise Act 1996 wit
 | Customs and Excise Act 2018 |  | Clause 21(1) of Schedule 3 |
 | Customs and Excise Act 2018 |  | Clause 23(1) of Schedule 3—restriction: only if the order increases a rate of duty |
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 In section 181(1), definition of **specified engine fuel**, paragraph (a)﻿(i), replace section 76A of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
 In section 199A(1)﻿(a), replace section 76A of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Marine Mammals Protection Act 1978 (1978 No 80)
+### Marine Mammals Protection Act 1978 (1978 No 80)
 
 In section 4(3), replace section 54 or section 56 of the Customs and Excise Act 1996 with section 96 of the Customs and Excise Act 2018.
 
-### Maritime Security Act 2004 (2004 No 16)
+### Maritime Security Act 2004 (2004 No 16)
 
 In section 5, definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Maritime Transport Act 1994 (1994 No 104)
+### Maritime Transport Act 1994 (1994 No 104)
 
 In section 21(2), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
 In section 338(2), replace section 34 of the Customs and Excise Act 1996 with section 37 of the Customs and Excise Act 2018.
 
-### Meat Board Act 2004 (2004 No 58)
+### Meat Board Act 2004 (2004 No 58)
 
 In section 65(5), replace section 5 of the Customs and Excise Act 1996 with section 268 of the Customs and Excise Act 2018.
 
@@ -670,7 +670,7 @@ In section 71(2), replace section 239(4) of the Customs and Excise Act 1996 with
 
 In section 78(1), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Medicines Act 1981 (1981 No 118)
+### Medicines Act 1981 (1981 No 118)
 
 In section 2(1), definition of **Customs** or **the Customs**, replace has the meaning given to it by section 2(1) of the Customs and Excise Act 1996 with has the meaning given to Customs in section 5(1) of the Customs and Excise Act 2018.
 
@@ -682,11 +682,11 @@ In section 72(1)﻿(g), replace Customs and Excise Act 1996 with Customs and Exc
 
 In section 72(4), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100)
+### Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100)
 
 In section 11, replace section 48 of the Customs Act 1966 or section 54 of the Customs and Excise Act 1996 with section 96 of the Customs and Excise Act 2018.
 
-### Misuse of Drugs Act 1975 (1975 No 116)
+### Misuse of Drugs Act 1975 (1975 No 116)
 
 Replace section 36 with:
 
@@ -700,17 +700,17 @@ Replace section 36 with:
 
   - **(b)** any precursor substance specified or described in Schedule 4.
 
-### Misuse of Drugs Amendment Act 1978 (1978 No 65)
+### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
 In section 10(3), replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
 In section 11, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Motor Vehicle Sales Act 2003 (2003 No 12)
+### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 In section 6(1), definition of **specified offence**, paragraph (a)﻿(iii), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### New Zealand Public Health and Disability Act 2000 (2000 No 91)
+### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 In section 92(6)﻿(a), replace section 76A of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -728,11 +728,11 @@ In Schedule 4A, clause 6(2), replace Customs and Excise Act 1996 with Customs an
 
 In Schedule 4A, clause 7, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### New Zealand Railways Corporation Act 1981 (1981 No 119)
+### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 In section 22(1), replace established by the Customs and Excise Act 1996 with continued by the Customs and Excise Act 2018.
 
-### Ozone Layer Protection Act 1996 (1996 No 40)
+### Ozone Layer Protection Act 1996 (1996 No 40)
 
 Replace section 7 with:
 
@@ -742,17 +742,17 @@ All the provisions of the Customs and Excise Act 2018 that apply to prohibited e
 
 In section 24, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Policing Act 2008 (2008 No 72)
+### Policing Act 2008 (2008 No 72)
 
 In Schedule 1, Part 4, replace clause 8(f) with:
 
 - **(f)** the powers of a constable under sections 178, 210(2), 210(3), 211(2), 213, 214, 267(1), and 310 of the Customs and Excise Act 2018:
 
-### Pork Industry Board Act 1997 (1997 No 106)
+### Pork Industry Board Act 1997 (1997 No 106)
 
 In section 48(5), replace section 5 of the Customs and Excise Act 1996 with section 268 of the Customs and Excise Act 2018.
 
-### Postal Services Act 1998 (1998 No 2)
+### Postal Services Act 1998 (1998 No 2)
 
 Replace section 5(1)﻿(b)﻿(v) with:
 
@@ -760,7 +760,7 @@ Replace section 5(1)﻿(b)﻿(v) with:
 
 In section 10(2)﻿(e), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 In section 103(1A), replace section 280 of the Customs and Excise Act 1996 with section 308 of the Customs and Excise Act 2018.
 
@@ -775,7 +775,7 @@ In Schedule 3, replace the item relating to the Customs and Excise Act 1996 with
 | Customs and Excise Act 2018 | Sections 306 to 310 |
 | --- | --- |
 
-### Protected Objects Act 1975 (1975 No 41)
+### Protected Objects Act 1975 (1975 No 41)
 
 In section 2(1), definition of **craft**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -825,7 +825,7 @@ Replace section 10D(2)﻿(a)﻿(i) with:
 
 - **(i)** seize that object pursuant to its powers under the Customs and Excise Act 2018 (except sections 182, 188(2), and 189 and clause 6 of Schedule 5 of that Act); and
 
-### Psychoactive Substances Act 2013 (2013 No 53)
+### Psychoactive Substances Act 2013 (2013 No 53)
 
 In section 8, definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -835,17 +835,17 @@ In the heading to section 105, replace *Customs and Excise Act 1996* with *Custo
 
 In section 105, replace Customs and Excise Act 1996, except section 209 of that Act with Customs and Excise Act 2018, except sections 388 and 389 of that Act.
 
-### Returning Offenders (Management and Information) Act 2015 (2015 No 112)
+### Returning Offenders (Management and Information) Act 2015 (2015 No 112)
 
 In section 4(1), definition of **Customs place**, replace section 9(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Road User Charges Act 2012 (2012 No 1)
+### Road User Charges Act 2012 (2012 No 1)
 
 In section 5(1), definition of **motor spirits**, replace section 79A of the Customs and Excise Act 1996 with clause 23(3) of Schedule 3 of the Customs and Excise Act 2018.
 
 In section 5(1), definition of **petrol**, paragraph (a), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 In section 3(1), definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -867,37 +867,37 @@ In the Schedule, replace the item relating to the Customs and Excise Act 1996 wi
 |  |  | 242 |  | Customs officer may seize and detain goods or documents that he or she has cause to suspect on reasonable grounds are certain risk goods or evidence of commission of certain offences, if those goods or documents are presented or located in the course of exercising powers of inspection, search, or examination under Customs and Excise Act 2018 |  | All (except subparts 2 and 3) |
 |  |  | 243 |  | Customs officer may seize and detain goods or documents that he or she has cause to suspect on reasonable grounds are evidence of certain offences under Misuse of Drugs Act 1975 or Films, Videos, and Publications Classification Act 1993, if those goods or documents are presented or located in the course of exercising powers of inspection, search, or examination under Customs and Excise Act 2018 |  | Subparts 1, 5, 6, 7, 9, and 10 (except that sections 125(4), 131(5)﻿(f), and 133 and subpart 6 do not apply to forfeited goods) |
 
-### Sentencing Act 2002 (2002 No 9)
+### Sentencing Act 2002 (2002 No 9)
 
 In section 72(2D), replace sections 280C to 280F of the Customs and Excise Act 1996 and sections 295 to 297 of the Immigration Act 2009 with section 310 of the Customs and Excise Act 2018 and section 295 of the Immigration Act 2009.
 
-### Ship Registration Act 1992 (1992 No 89)
+### Ship Registration Act 1992 (1992 No 89)
 
 In section 2(1), definition of **certificate of clearance**, replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
 In section 2(1), definition of **Customs officer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Shop Trading Hours Act 1990 (1990 No 57)
+### Shop Trading Hours Act 1990 (1990 No 57)
 
 In section 4(1)﻿(b)﻿(ii), replace an export warehouse (within the meaning of section 2(1) of the Customs and Excise Act 1996) with an export warehouse or a duty-free store (as those terms are defined in section 5(1) of the Customs and Excise Act 2018).
 
-### Statistics Act 1975 (1975 No 1)
+### Statistics Act 1975 (1975 No 1)
 
 In section 37(6), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Student Loan Scheme Act 2011 (2011 No 62)
+### Student Loan Scheme Act 2011 (2011 No 62)
 
 In section 208(1)﻿(c), replace section 280G of the Customs and Excise Act 1996 with section 306 of the Customs and Excise Act 2018.
 
 In section 209, replace section 280I of the Customs and Excise Act 1996 with section 312 of the Customs and Excise Act 2018.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 In section 2(1), definition of **infringement notice**, after paragraph (ha), insert:
 
 - **(hb)** section 400 of the Customs and Excise Act 2018; or
 
-### Tariff Act 1988 (1988 No 155)
+### Tariff Act 1988 (1988 No 155)
 
 In section 2(1), definition of **Customs** or **the Customs**, replace it by section 2(1) of the Customs and Excise Act 1996 with Customs by section 5(1) of the Customs and Excise Act 2018.
 
@@ -915,15 +915,15 @@ In section 16B(a), replace section 116 of the Customs and Excise Act 1996 with s
 
 In section 16B(b), replace section 117 of the Customs and Excise Act 1996 with section 147 of the Customs and Excise Act 2018.
 
-### Tax Administration Act 1994 (1994 No 166)
+### Tax Administration Act 1994 (1994 No 166)
 
 In section 81(4)﻿(fc)﻿(iii), replace sections 280K and 280L of the Customs and Excise Act 1996 with sections 307 and 313 of the Customs and Excise Act 2018.
 
-### Te Urewera Act 2014 (2014 No 51)
+### Te Urewera Act 2014 (2014 No 51)
 
 In Schedule 4, Part 2, clause 17(1)﻿(d), replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Terrorism Suppression Act 2002 (2002 No 34)
+### Terrorism Suppression Act 2002 (2002 No 34)
 
 In section 47A(1)﻿(a)﻿(i), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -953,7 +953,7 @@ In section 16(1), replace sections 156 and 157 of the Customs and Excise Act 199
 
 In section 16(2), replace sections 156 and 157 of the Customs and Excise Act 1996 with sections 240 and 241 of the Customs and Excise Act 2018.
 
-### Trade in Endangered Species Act 1989 (1989 No 18)
+### Trade in Endangered Species Act 1989 (1989 No 18)
 
 In section 36(3)﻿(c), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
@@ -965,7 +965,7 @@ Sections 210, 211, 214, 251, and 252 of the Customs and Excise Act 2018 apply in
 
 In section 39(6), definition of **Customs controlled area**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Trade Marks Act 2002 (2002 No 49)
+### Trade Marks Act 2002 (2002 No 49)
 
 In section 135, definition of **chief executive**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
@@ -981,13 +981,13 @@ Replace section 155C(2)﻿(d)﻿(iv) with:
 
 - **(iv)** if the person is a registered user of a registered user system (within the meaning of section 322 of the Customs and Excise Act 2018), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the registered user system in relation to that person.
 
-### Trade (Safeguard Measures) Act 2014 (2014 No 66)
+### Trade (Safeguard Measures) Act 2014 (2014 No 66)
 
 In section 5, definition of **import**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
 In section 18(c), replace Customs and Excise Act 1996 with Customs and Excise Act 2018.
 
-### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
+### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 In Schedule 1, Category 1, replace the item relating to the Customs and Excise Act 1996 with:
 
@@ -997,15 +997,15 @@ Customs and Excise Act 2018
 
 —any Order in Council, so far as relating to imports, made or deemed to have been made under section 96 and in force
 
-### Vulnerable Children Act 2014 (2014 No 40)
+### Vulnerable Children Act 2014 (2014 No 40)
 
 In Schedule 2, clause 6, replace section 209(1A) of the Customs and Excise Act 1996 with section 390 of the Customs and Excise Act 2018.
 
-### Wheat Industry Research Levies Act 1989 (1989 No 64)
+### Wheat Industry Research Levies Act 1989 (1989 No 64)
 
 In section 2, definition of **importer**, replace section 2(1) of the Customs and Excise Act 1996 with section 5(1) of the Customs and Excise Act 2018.
 
-### Wildlife Act 1953 (1953 No 31)
+### Wildlife Act 1953 (1953 No 31)
 
 Replace section 56A with:
 
@@ -1013,7 +1013,7 @@ Replace section 56A with:
 
 Sections 210, 211, 214, 251, and 252 of the Customs and Excise Act 2018 apply in relation to the exportation of any absolutely protected or partially protected wildlife or any item of absolutely protected or partially protected wildlife as if that wildlife or item of wildlife were a prohibited export within the meaning of that Act.
 
-### Wine Act 2003 (2003 No 114)
+### Wine Act 2003 (2003 No 114)
 
 In section 113A(2), replace uses the JBMS with uses a JBMS.
 

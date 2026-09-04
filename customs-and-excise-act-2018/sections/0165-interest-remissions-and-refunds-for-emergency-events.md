@@ -20,7 +20,7 @@
 
 - **(4)** Regulations—
 
-  - **(a)** may declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in section 4 of the Civil Defence Emergency Management Act 2002 to be an emergency event for the purposes of this section:
+  - **(a)** may declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in section 6(1) of the Emergency Management Act 2026 to be an emergency event for the purposes of this section:
 
   - **(b)** may, but need not, prescribe a class or classes of persons who may apply for the remission or refunding of interest under this section in relation to the emergency event.
 
@@ -33,3 +33,7 @@
   - **(c)** may be replaced by further regulations that are made for the purposes of subsection (4) before or after the time at which the regulations are revoked.
 
 - **(6)** In this section, **payment date** has the meaning given to that term in section 155(2) or (4) or 158(2) (as applicable).
+
+## History
+
+- Section 165(4)﻿(a): amended, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).

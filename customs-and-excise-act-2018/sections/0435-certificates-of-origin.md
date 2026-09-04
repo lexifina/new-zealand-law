@@ -38,7 +38,7 @@
 
   - **(a)** the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**); or
 
-  - **(b)** the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**); or
+  - **(b)** the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**); or
 
   - **(c)** the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**); or
 
