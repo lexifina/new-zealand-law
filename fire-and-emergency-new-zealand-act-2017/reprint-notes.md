@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): section 235
+
 Offshore Renewable Energy Act 2026 (2026 No 39): section 197
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): sections 91–94

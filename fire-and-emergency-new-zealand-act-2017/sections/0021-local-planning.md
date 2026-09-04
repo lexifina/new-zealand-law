@@ -10,7 +10,7 @@
 
     - **(iii)** the fire plan for the local area; and
 
-    - **(iv)** the advice from engagement with civil defence emergency management groups; and
+    - **(iv)** the advice from engagement with Emergency Management Committees (within the meaning of section 5 of the Emergency Management Act 2026; and
 
     - **(v)** the advice from the relevant local advisory committee; and
 
@@ -35,3 +35,7 @@
   **local activities** means activities carried out by FENZ at a local area level in relation to the performance of FENZ’s main or additional functions
 
   **national activities** means activities carried out by FENZ at a national level in relation to the performance of FENZ’s main or additional functions.
+
+## History
+
+- Section 21(1)﻿(a)﻿(iv): amended, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).
