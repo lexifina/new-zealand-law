@@ -14,7 +14,7 @@
 
   - **(4)** prescribing the requirements to be an approved ammunition seller:
 
-  - **(5)** extending the expiry date of licences, approvals, and endorsements in the event of a pandemic, an epidemic, or an emergency being declared under the Civil Defence Emergency Management Act 2002:
+  - **(5)** extending the expiry date of licences, approvals, and endorsements in the event of a pandemic, an epidemic, or a state of emergency being declared under the Emergency Management Act 2026:
 
   - **(6)** providing for the issue of licences in any form:
 
@@ -161,3 +161,7 @@
 - **(3)** No regulations made under subsection (1)﻿(8) may come into force earlier than 3 months after the date of their publication under the Legislation Act 2019 unless the responsible Minister is satisfied that in all the circumstances there are reasons that justify an earlier commencement date and recommends accordingly.
 
 - **(4)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 374(1)﻿(5): amended, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).
