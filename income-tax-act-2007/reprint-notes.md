@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Disability Support Services Act 2026 (2026 No 55): section 17
+
 Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51): section 20
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
