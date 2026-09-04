@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): section 235
+
 Statutes Amendment Act 2025 (2025 No 74):
 Part 6
 
@@ -66,8 +68,6 @@ Burial and Cremation Amendment Act 2003
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
 Local Government Act 2002 (2002 No 84): section 262
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
 Burial and Cremation Amendment Act 2000
 

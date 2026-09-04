@@ -109,7 +109,7 @@
 - Section 2(1) *give a doctor's certificate*: repealed, on 31 January 2018, by section 4(1) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *health practitioner*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *Maori burial ground*: editorial change made by the PCO, on 17 March 2026, under sections 86(1) and 87(l)﻿(iii) and (o) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) *Maori burial ground*: editorial change made by the PCO, on 17 March 2026, under sections 86(1) and 87(l)﻿(iii) and (o) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *medical practitioner*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *non-GAAP standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
