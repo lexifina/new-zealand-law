@@ -6,7 +6,7 @@
 
   - **(b)** either,—
 
-    - **(i)** no state of emergency has been declared under the Civil Defence Emergency Management Act 2002; or
+    - **(i)** no state of emergency has been declared under the Emergency Management Act 2026; or
 
     - **(ii)** the emergency is not being dealt with under the Fire and Emergency New Zealand Act 2017; or
 
@@ -46,7 +46,7 @@
 
   - **(a)** 48 hours after the time of declaration; or
 
-  - **(b)** when a state of emergency is declared under the Civil Defence Emergency Management Act 2002; or
+  - **(b)** when a state of emergency is declared under the Emergency Management Act 2026; or
 
   - **(c)** when the emergency is treated by Fire and Emergency New Zealand as an emergency under the Fire and Emergency New Zealand Act 2017; or
 
@@ -61,6 +61,8 @@
 ## History
 
 - Section 136(1)﻿(b)﻿(i): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(1)﻿(b)﻿(i): amended, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).
 - Section 136(1)﻿(b)﻿(ii): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 136(4)﻿(b): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(4)﻿(b): amended, on 4 September 2026, by section 235 of the Emergency Management Act 2026 (2026 No 53).
 - Section 136(4)﻿(c): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

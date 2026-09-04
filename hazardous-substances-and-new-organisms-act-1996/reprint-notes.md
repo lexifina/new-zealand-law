@@ -21,6 +21,8 @@ See also PCO editorial conventions for consolidations.
 
 ### 4: Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): section 235
+
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): section 41(1)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): section 18
