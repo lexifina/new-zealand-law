@@ -1,0 +1,10 @@
+# Schedule 2: Overlay areas
+
+*Made under s 47*
+
+| *Overlay area* |  | *Location* |  | *Description* |
+| --- | --- | --- | --- | --- |
+| Ahuahu area |  | As shown on TTW-008-010 |  | *Wellington Land District—Whanganui District**Ahuahu Stream Conservation Area*5.2333 hectares, more or less, being Section 6 Block XIV Tauakira Survey District25.0095 hectares, more or less, being Part Section 3 Block IX Tauakira Survey District6.6130 hectares, more or less, being Part Section 2 Block IX Tauakira Survey District*Haehaekupenga Scenic Reserve*39.7856 hectares, more or less, being Part Section 2 Block XIII Tauakira Survey District*Ahuahu Conservation Area* 776.5108 hectares, more or less, being Section 3 Block XIII Tauakira Survey District680.2613 hectares, more or less, being Section 1 Block II Waipakura Survey District53.0138 hectares, more or less, being Part Te Tuhi 3A*Te Tuhi Scenic Reserve* 128.4891 hectares, more or less, being Part Te Tuhi 3B |
+| Jean D’Arcy – Powataunga area |  | As shown on TTW-008-011 |  | *Wellington Land District—Whanganui District**Powataunga Scenic Reserve* 970.0315 hectares, more or less, being Section 18 Block VIII Moumahaki Survey District*Part Jean D’Arcy Memorial Conservation Area*595.8000 hectares, more or less, being Lot 2 DP 51555 |
+| Pitangi area |  | As shown on TTW-008-012 |  | *Wellington Land District—Whanganui District**Pitangi Scenic Reserve*323.9812 hectares, more or less, being Lot 2 DP 346052495.1328 hectares, more or less, being Section 3 Block XV Tauakira Survey District278.6260 hectares, more or less, being Section 2 Block XV Tauakira Survey District*Mangahowhi Conservation Area*132.7368 hectares, more or less, being Section 1 Block XVI Tauakira Survey District |
+| Tokomaru East area |  | As shown on TTW-008-013 |  | *Wellington Land District—Whanganui District**Tokomaru East Block Conservation Area*4.4515 hectares, more or less, being Section 22 Block V Waipakura Survey District513.9305 hectares, more or less, being Part Subdivision 2 Run 28 SO 14288 |
