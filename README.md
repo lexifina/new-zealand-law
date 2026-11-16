@@ -58,6 +58,7 @@ Each change is credited to the Act or Order in Council its history note names (`
 - `tools/check_repo.py` reads all 1,574 versions back from git on the day each took effect and on the day before, and compares them with the corpus: 0 mismatches (see [`REPRODUCE.md`](REPRODUCE.md)).
 - `tools/verify.py` replays each Act version by version and compares it, unit by unit, with the newest archived official page of the Act; every version names its source page and the sha256 of its bytes (`data/versions.json`).
 - History is append-only: no merge commits, commit dates never go backwards, nothing is dated in the future, and every commit's trailers parse.
+- [vulnerabilities/](vulnerabilities/README.md): possible drafting mistakes in New Zealand law, found by global-law's detectors and checked by hand.
 
 ## What it does not show
 
