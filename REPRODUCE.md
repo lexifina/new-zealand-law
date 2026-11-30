@@ -8,6 +8,7 @@ This file is written by the build on 2026-10-29, the day the source data was ret
 | --- | --- | --- | --- |
 | New Zealand Legislation (legislation.govt.nz), Parliamentary Counsel Office | <https://www.legislation.govt.nz> | 2026-10-29 | no copyright in legislation (Copyright Act 1994 s 27); other site content Crown copyright, CC BY |
 | Internet Archive Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Internet Archive terms of use; the legislation itself has no copyright (s 27) |
+| nz-acts (open GitHub repository, built with legidiff from the PCO XML) | <https://github.com/tonyandrewmeyer/nz-acts> | 2026-11-29 | no licence file; no copyright in legislation (Copyright Act 1994 s 27); credit nz-acts and the PCO |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 

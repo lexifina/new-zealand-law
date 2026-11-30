@@ -9,9 +9,9 @@ The law of New Zealand as a git history: one file per provision, one commit per 
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is New Zealand's national law, which global-law reads at `new-zealand/national/acts/`.
 
-**What is in it now:** 50 Acts of Parliament from the Parliamentary Counsel Office's official consolidations, 45 in force and 5 repealed, with 1,574 versions from 1994 to 2026, among them the Constitution Act 1986, the New Zealand Bill of Rights Act 1990, the Crimes Act 1961 and the Employment Relations Act 2000. [`REPRODUCE.md`](REPRODUCE.md) lists every Act with its versions; [`data/laws.csv`](data/laws.csv) lists every law the history names.
+**What is in it now:** 14,478 Acts of Parliament from the Parliamentary Counsel Office's official texts and 27,897 dated versions, from 1841 to 2026. 50 Acts (45 in force, 5 repealed; 1,574 versions) are built provision by provision from archived official consolidations, among them the Constitution Act 1986, the New Zealand Bill of Rights Act 1990, the Crimes Act 1961 and the Employment Relations Act 2000. The other 14,428 Acts, with 26,323 versions, are copied from the open repository nz-acts, one commit per published version of the Act. Versions dated before 1970 are committed on 1 January 1970 with their real day in In-force. [`REPRODUCE.md`](REPRODUCE.md) lists the 50 provision-level Acts with their versions; [`data/laws.csv`](data/laws.csv) lists every law the history names.
 
-Each Act is a folder with one file per section or schedule (and its long title, where it has one), plus a `README.md` listing its provisions and their changes (`employment-relations-act/sec-067a.md` is section 67A of the Employment Relations Act 2000, 2000 No 24; `sch-01.md` is Schedule 1).
+Each Act is a folder with one file per section or schedule (and its long title, where it has one), plus a `README.md` listing its provisions and their changes (`employment-relations-act/sec-067a.md` is section 67A of the Employment Relations Act 2000, 2000 No 24; `sch-01.md` is Schedule 1). Acts copied from nz-acts keep that repository's layout in their folder (`sections/`, `schedules/`, `front.md`, `index.md`, with the history notes under each provision).
 
 The text is in English, as the PCO publishes it; none of these Acts has a te reo Māori text.
 
@@ -50,12 +50,13 @@ Each commit is dated at noon, Pacific/Auckland, on the day the change took effec
 - the day the PCO's history note for the provision gives ("Section 25: repealed, on 13 November 2025, by section 51 of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63)"); no default commencement rule is applied;
 - for a change made between two archived consolidations, the day the later one's history notes give, in the later one's words;
 - for a retroactive change, the day it was made, not the earlier day it reaches back to; a provision repealed "on the close of" a day is gone from the next day.
+- for the Acts copied from nz-acts, the date the PCO gives for that version of the Act ("version as at"), from the published XML; a version dated before 1970 is committed on 1 January 1970 with its real day in `In-force`.
 
 Each change is credited to the Act or Order in Council its history note names (`Employment Relations Amendment Act 2018 <act-2018-053@legislation.govt.nz.invalid>`), and an editorial change the PCO made under the Legislation Act 2019 to `Editorial change by the Parliamentary Counsel Office`. The first version of each Act ("oldest version available", naming the laws that shaped it) and the 149 changes no history note explains, mostly reprint restylings, are the publisher's (`Parliamentary Counsel Office (New Zealand Legislation)`).
 
 ## How it is checked
 
-- `tools/check_repo.py` reads all 1,574 versions back from git on the day each took effect and on the day before, and compares them with the corpus: 0 mismatches (see [`REPRODUCE.md`](REPRODUCE.md)).
+- For the 50 provision-level Acts, `tools/check_repo.py` reads all 1,574 versions back from git on the day each took effect and on the day before, and compares them with the corpus: 0 mismatches (see [`REPRODUCE.md`](REPRODUCE.md)).
 - `tools/verify.py` replays each Act version by version and compares it, unit by unit, with the newest archived official page of the Act; every version names its source page and the sha256 of its bytes (`data/versions.json`).
 - History is append-only: no merge commits, commit dates never go backwards, nothing is dated in the future, and every commit's trailers parse.
 - [vulnerabilities/](vulnerabilities/README.md): possible drafting mistakes in New Zealand law, found by global-law's detectors and checked by hand.

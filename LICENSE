@@ -8,6 +8,8 @@ Parliamentary Counsel Office on the New Zealand Legislation website (www.legisla
   Attribution licence (CC BY). Source: New Zealand Legislation, Parliamentary Counsel Office,
   www.legislation.govt.nz (https://www.legislation.govt.nz/copyright/).
 
+Acts added from the open GitHub repository tonyandrewmeyer/nz-acts (https://github.com/tonyandrewmeyer/nz-acts), which renders each published version of each Act from the Parliamentary Counsel Office's XML to Markdown with legidiff, are the same legislation. That repository has no licence file; its README records that there is no copyright in New Zealand legislation (section 27 of the Copyright Act 1994) and states no restriction on reuse. The basis here is that section 27, with credit to nz-acts and to the Parliamentary Counsel Office, New Zealand Legislation (www.legislation.govt.nz). Every such commit names its source in a `Source-copy: tonyandrewmeyer/nz-acts <sha> of <path>` trailer. The rendering is unofficial; the official text is the PCO's.
+
 The pages were read from Internet Archive captures (web.archive.org), whose capture timestamps are
 recorded in corpus data and REPRODUCE.md.
 
