@@ -63,9 +63,9 @@ Each change is credited to the Act or Order in Council its history note names (`
 
 ## What it does not show
 
-- **Most of New Zealand's law.** Only these 50 Acts; regulations (except as authors of changes), bills and case law are not here.
-- **The Acts as passed.** Each history starts at the oldest archived consolidation (for most, from 2007 to 2009; legislation.govt.nz began in 2008), which already holds the earlier amendments; its first commit names them.
-- **Consolidations nobody archived.** Only pages the Internet Archive captured are used. Where a provision changed twice between two archived consolidations, the text between the two changes is not known, and for that time the file reads "[The source does not give the text in force on this date.]".
+- **The rest of New Zealand's law.** The 14,478 Acts held are 50 built provision by provision and the rest copied from nz-acts, which keeps one commit per published version of an Act, not one per change; regulations (except as authors of changes), bills and case law are not here.
+- **The Acts as passed.** For the 50 provision-level Acts, each history starts at the oldest archived consolidation (for most, from 2007 to 2009; legislation.govt.nz began in 2008), which already holds the earlier amendments; its first commit names them.
+- **Consolidations nobody archived.** For the 50 provision-level Acts, only pages the Internet Archive captured are used. Where a provision changed twice between two archived consolidations, the text between the two changes is not known, and for that time the file reads "[The source does not give the text in force on this date.]".
 - **Notes and headings.** The PCO's history, reprint and editorial notes are not law text and are used only to date and credit changes; Part and cross headings are not separate files.
 - **Changes after 2026-10-29**, when the sources were read; the latest version is in force from 2026-10-01.
 
