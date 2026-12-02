@@ -1,0 +1,17 @@
+{
+ "corpus": "nz/national/acts",
+ "path": "new-zealand/national/acts",
+ "acts": 14478,
+ "future_branch": "future",
+ "publisher": "Parliamentary Counsel Office (New Zealand Legislation)",
+ "name": "New Zealand",
+ "code": "NZ",
+ "language": "en",
+ "coverage": "14478 acts, 27538 dated versions from 1841-06-23 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "1841-06-23",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Parliamentary Counsel Office (New Zealand Legislation).",
+ "in_force_trailer": "In-force"
+}
