@@ -1,0 +1,3 @@
+# Section 3: Certificates of service for electric-winding-engine drivers.
+
+The Board may grant, without examination, certificates of service to any person of good repute who applies for the same on or before the thirty-first day of December, nineteen hundred and eleven, and satisfies the Board that for six months prior to the thirty-first day of January of that year he had been acting as an electric-winding-engine driver, and who produces from his employer or employers a testimonial that the applicant has actually been employed in charge of an electric winding-engine by means whereof persons are drawn up, down, or along any shaft, pit, or inclined plane in any mine or coal-mine, or material is raised when a shaft is being sunk.

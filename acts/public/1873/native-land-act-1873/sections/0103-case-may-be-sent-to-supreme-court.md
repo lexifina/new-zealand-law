@@ -1,0 +1,3 @@
+# Section 103: Case may be sent to Supreme Court.
+
+On the application of either of the parties, or on its own motion, the Court may order that any question of law arising in any matter judicially before it shall be sent to the Supreme Court for decision, and thereupon all proceedings in such matter shall be *ad interim* stopped in the Native Land Court, and a case stating the facts and the question of law arising shall be drawn up by the parties and settled and approved by the Native Land Court, and the Supreme Court shall determine the same; and the judgment or decision given by the Supreme Court shall be returned into the Native Land Court, and be accepted by it as authoritative and final on the question submitted.

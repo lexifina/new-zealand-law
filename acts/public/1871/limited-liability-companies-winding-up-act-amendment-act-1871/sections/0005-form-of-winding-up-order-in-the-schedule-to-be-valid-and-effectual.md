@@ -1,0 +1,3 @@
+# Section 5: Form of winding-up order in the Schedule to be valid and effectual.
+
+Whenever any Company incorporated by virtue of being registered under the provisions of The Mining Companies Limited Liability Act 1865 has at any time heretofore been wound up under or by virtue of an order in the form or to the effect set forth in the Schedule hereto such order shall in all respects be deemed to be and to have been from the date of the making thereof valid and effectual to all intents and purposes whatsoever notwithstanding that it does not appear on the face of such order that the Judge or Resident Magistrate who issued or made the same had jurisdiction to make or issue the same Provided such Judge or Resident Magistrate had in fact such jurisdiction.

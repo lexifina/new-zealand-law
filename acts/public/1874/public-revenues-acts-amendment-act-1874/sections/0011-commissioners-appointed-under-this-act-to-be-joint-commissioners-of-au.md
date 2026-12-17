@@ -1,0 +1,4 @@
+# Section 11: Commissioners appointed under this Act to be Joint Commissioners of Audit within the meaning of The Public Revenues Act, 1872.
+
+The Commissioners appointed under this Act shall be Joint Commissioners of Audit within the meaning of the said second section of The Public Revenues Act, 1872:
+Provided that so long as the offices of Auditor and Comptroller aforesaid are held, then the persons holding such offices shall continue to be such Joint Commissioners of Audit; and when, upon the first happening of a vacancy in either of the said offices of Auditor or Comptroller, a Commissioner under this Act shall be appointed, then, until the other of the said offices of Auditor or Comptroller shall become vacant, the Commissioner and the person holding office as Auditor or Comptroller, as the case may be, shall be Joint Commissioners of Audit within the meaning and for the purposes of The Public Revenues Act, 1872.

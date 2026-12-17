@@ -1,0 +1,7 @@
+# Section 151: Financial adjustments on constitution of borough, or on alteration of boundaries. 1920, No. 48, s. 145
+
+- **((1))** Upon the constitution of a new borough, or any alteration of the boundaries of a borough, the several local authorities affected may, by agreements executed under the common seals of their respective Corporations, make such an adjustment of property, liabilities, contracts, and engagements, and all rights and authorities of any nature whatever, between the new borough and the county or other district out of which its area has been taken, or between the districts affected by such alteration of boundaries, as such local authorities think fit, and every such agreement shall be enforceable accordingly; but in default of any such agreement being come to it shall be lawful for the Governor-General to make the adjustment.
+
+- **((2))** The provisions contained in the Third Schedule hereto shall apply to every adjustment made under this section.
+
+- **((3))** Where, pursuant to any adjustment made under this section on the severance or addition of any area from or to a borough, any liability is imposed on the Borough Council or on any other local authority, it shall be lawful for the Council or that local authority, without taking the steps prescribed by sections nine to thirteen of the Local Bodies’ Loans Act, 1926, to raise a special loan not exceeding in amount the liability so imposed, and to secure the repayment of the same by a special rate over the area so severed or added, as the case may be.

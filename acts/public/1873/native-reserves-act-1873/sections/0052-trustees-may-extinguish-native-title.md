@@ -1,0 +1,5 @@
+# Section 52: Trustees may extinguish Native title.
+
+And whereas it may be necessary to declare the Native title over lands comprised in any Native reserve to be extinguished, and to define the title of each and every one of such reserves, and in case no specific trusts have been declared in respect of any such reserves to empower the Governor in Council to declare the trusts under which any of such reserves shall be held:
+
+In any case not specially provided for by this Act, where the Native Reserves Commissioner of any district, or the trustees for the time being of a Native reserve, shall find that the Native title over the land comprised therein has not been extinguished, and that it would be advantageous for the management of such reserve that the Native title over such land should be extinguished, it shall be lawful for such Native Reserves Commissioner or Commissioners to proceed in manner hereinbefore mentioned to have the said Native title extinguished, and thereupon the land shall vest in Her Majesty as a Native reserve, and be subject to the operation of this Act.

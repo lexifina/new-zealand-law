@@ -1,0 +1,5 @@
+# Section 57: Bankruptcy to relate back to act of bankruptcy.
+
+The bankruptcy of a debtor, if the same takes place on the petition of a creditor or creditors, shall be deemed to have relation back and to commence at the time of the act of bankruptcy on which the order is made adjudging him a bankrupt, or if the same takes place upon the debtor’s own petition to have relation back to and to commence at the time of the filing of the petition; but in either case, or if the bankrupt is proved to have committed more acts of bankruptcy than one, the bankruptcy shall have relation back to, and commence at the time of, the first of the acts of bankruptcy that may be proved to have been committed by the bankrupt within three months next preceding the order of adjudication or time of filing as the case may be.
+
+But the bankruptcy shall not relate to any prior act of bankruptcy, unless it be that at the time of committing such prior act the bankrupt was indebted to some creditor or creditors in the sum or sums sufficient to support a petition in bankruptcy, and unless such debt or debts are still remaining due at the time of the adjudication.

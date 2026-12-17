@@ -1,0 +1,3 @@
+# Section 120: Public notice to be given of result of election.
+
+The Returning Officer shall make up, from the list made out by him as last aforesaid, and from the list so transmitted by the Deputy Returning Officers as aforesaid (corrected by disallowing votes if need be), the general state of the poll, and shall, as soon as conveniently may be on or after the day of the poll, give public notice of the number of votes received by each candidate, and declare the candidate or candidates, not exceeding the number to be elected, who have received in the aggregate at all the polling-places the greatest number of votes, to be duly elected as member or members for the district.

@@ -1,0 +1,3 @@
+# Section 5: Governor may reserve or grant portions in manner required by Natives, in certain cases.
+
+With respect to any lands acquired under the provisions of The Immigration and Public Works Act, 1870, and any Act amending the same, out of moneys available for the purchase of lands in the North Island, or any estate or interest therein, it shall be lawful for the Governor to give effect to any stipulation made in any instrument of sale or transfer to Her Majesty of any such land by Natives, for the reservation, sale, or grant to them of any portions of such land, and for that purpose to reserve or to grant such portions accordingly in manner required by the aforesaid Natives.

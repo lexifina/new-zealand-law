@@ -1,0 +1,3 @@
+# Section 129: Number of votes to be ascertained on close of poll.
+
+The Returning Officer, and every Deputy, at the polling-place at which each presides, shall, as soon as practicable after the close of the poll, in the presence of such of the scrutineers as choose to be present, and the poll-clerks (if any), but of no other persons, open the ballot-boxes, and, taking therefrom all the ballot-papers therein, proceed to ascertain the number of votes for each candidate, and shall, upon and after such opening, both abstain himself from inspecting the writing upon the back of the ballot-papers and take care that the same is not seen by any person present before the papers are enclosed in a sealed parcel as hereinafter mentioned.

@@ -1,0 +1,68 @@
+# Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010
+
+- Act 2010 No 2
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Principal Act amended](sections/0003-principal-act-amended.md)
+
+### Part 1: Amendments to principal Act
+
+- [Section 4: Purpose of Part](sections/0004-purpose-of-part.md)
+- [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 6: Principles](sections/0006-principles.md)
+- [Section 7: Custody of child or young person pending hearing](sections/0007-custody-of-child-or-young-person-pending-hearing.md)
+- [Section 8: Restrictions on power of Court to order child or young person to be detained in custody](sections/0008-restrictions-on-power-of-court-to-order-child-or-young-person-to-be-de.md)
+- [Section 9: New section 255 substituted](sections/0009-new-section-255-substituted.md)
+- [Section 10: Functions of family group conference](sections/0010-functions-of-family-group-conference.md)
+- [Section 11: New section 259A inserted](sections/0011-new-section-259a-inserted.md)
+- [Section 12: Family group conference may make decisions, recommendations, and plans relating to care or protection of child or young person](sections/0012-family-group-conference-may-make-decisions-recommendations-and-plans-r.md)
+- [Section 13: New section 269A inserted](sections/0013-new-section-269a-inserted.md)
+- [Section 14: Jurisdiction of Youth Court](sections/0014-jurisdiction-of-youth-court.md)
+- [Section 15: New section 272A inserted](sections/0015-new-section-272a-inserted.md)
+- [Section 16: Manner of dealing with purely indictable offences or where person elects jury trial](sections/0016-manner-of-dealing-with-purely-indictable-offences-or-where-person-elec.md)
+- [Section 17: Young person may forego right to jury trial and elect to have proceedings determined by Youth Court](sections/0017-young-person-may-forego-right-to-jury-trial-and-elect-to-have-proceedi.md)
+- [Section 18: Young person may plead guilty and elect to be dealt with by Youth Court](sections/0018-young-person-may-plead-guilty-and-elect-to-be-dealt-with-by-youth-cour.md)
+- [Section 19: Provisions applicable where young person charged jointly with person who is not a young person](sections/0019-provisions-applicable-where-young-person-charged-jointly-with-person-w.md)
+- [Section 20: New section 280A inserted](sections/0020-new-section-280a-inserted.md)
+- [Section 21: Court not to make orders unless family group conference held](sections/0021-court-not-to-make-orders-unless-family-group-conference-held.md)
+- [Section 22: Power of Court to discharge information](sections/0022-power-of-court-to-discharge-information.md)
+- [Section 23: New section 283 substituted](sections/0023-new-section-283-substituted.md)
+- [Section 24: Factors to be taken into account on sentencing](sections/0024-factors-to-be-taken-into-account-on-sentencing.md)
+- [Section 25: Restrictions on power of Court to make certain orders under section 283](sections/0025-restrictions-on-power-of-court-to-make-certain-orders-under-section-28.md)
+- [Section 26: Person or organisation not to be required to supervise young person without consent](sections/0026-person-or-organisation-not-to-be-required-to-supervise-young-person-wi.md)
+- [Section 27: New section 286A inserted](sections/0027-new-section-286a-inserted.md)
+- [Section 28: New sections 288 to 290A substituted](sections/0028-new-sections-288-to-290a-substituted.md)
+- [Section 29: New headings and sections 296 to 296M substituted](sections/0029-new-headings-and-sections-296-to-296m-substituted.md)
+- [Section 30: New headings and sections 297A and 297B inserted](sections/0030-new-headings-and-sections-297a-and-297b-inserted.md)
+- [Section 31: Community work order](sections/0031-community-work-order.md)
+- [Section 32: Sections 299 to 301 repealed](sections/0032-sections-299-to-301-repealed.md)
+- [Section 33: New section 307 substituted](sections/0033-new-section-307-substituted.md)
+- [Section 34: New sections 308A to 308C inserted](sections/0034-new-sections-308a-to-308c-inserted.md)
+- [Section 35: Sections 309 and 310 repealed](sections/0035-sections-309-and-310-repealed.md)
+- [Section 36: New section 311 substituted](sections/0036-new-section-311-substituted.md)
+- [Section 37: Effect of supervision with residence order](sections/0037-effect-of-supervision-with-residence-order.md)
+- [Section 38: New section 314 substituted](sections/0038-new-section-314-substituted.md)
+- [Section 39: Court may cancel supervision with residence order if young person absconds](sections/0039-court-may-cancel-supervision-with-residence-order-if-young-person-absc.md)
+- [Section 40: New heading and section 319A inserted](sections/0040-new-heading-and-section-319a-inserted.md)
+- [Section 41: Report to be made to Court on effectiveness of certain orders](sections/0041-report-to-be-made-to-court-on-effectiveness-of-certain-orders.md)
+- [Section 42: Report by social worker](sections/0042-report-by-social-worker.md)
+- [Section 43: Report to be accompanied by plan](sections/0043-report-to-be-accompanied-by-plan.md)
+- [Section 44: Privilege for reports](sections/0044-privilege-for-reports.md)
+- [Section 45: Access to reports and plans under this Part of this Act](sections/0045-access-to-reports-and-plans-under-this-part-of-this-act.md)
+- [Section 46: New section 340 substituted](sections/0046-new-section-340-substituted.md)
+- [Section 47: Appeals from decisions of Youth Court by young person](sections/0047-appeals-from-decisions-of-youth-court-by-young-person.md)
+- [Section 48: Appeal by parents or guardians or other persons having care of young person](sections/0048-appeal-by-parents-or-guardians-or-other-persons-having-care-of-young-p.md)
+- [Section 49: Chief executive may place children and young persons in residences](sections/0049-chief-executive-may-place-children-and-young-persons-in-residences.md)
+- [Section 50: Closing of residences and transfer of residents](sections/0050-closing-of-residences-and-transfer-of-residents.md)
+- [Section 51: Person executing warrant to produce evidence of authority and identity](sections/0051-person-executing-warrant-to-produce-evidence-of-authority-and-identity.md)
+- [Section 52: Authority to use facsimile copy of warrant](sections/0052-authority-to-use-facsimile-copy-of-warrant.md)
+- [Section 53: Regulations](sections/0053-regulations.md)
+- [Section 54: New heading and section 456A inserted](sections/0054-new-heading-and-section-456a-inserted.md)
+
+### Part 2: Amendments to other enactments
+
+- [Section 55: Amendments to Criminal Investigations (Bodily Samples) Act 1995](sections/0055-amendments-to-criminal-investigations-bodily-samples-act-1995.md)
+- [Section 56: Amendment to Criminal Justice Act 1985](sections/0056-amendment-to-criminal-justice-act-1985.md)

@@ -1,3 +1,0 @@
-# Section 55: Section 75 repealed
-
-Section 75 is repealed.

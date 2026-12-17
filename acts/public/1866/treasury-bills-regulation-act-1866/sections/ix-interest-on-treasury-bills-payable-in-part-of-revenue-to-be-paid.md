@@ -1,0 +1,3 @@
+# Section IX: Interest on Treasury Bills payable in part of Revenue to be paid.
+
+The interest which shall from time to time be due upon any Treasury Bill or Bills which may be hereafter issued and which shall be made payable in part of any duties granted to Her Majesty shall be allowed to all persons bodies politic and corporate paying the same to any Receiver or Collector Receivers or Collectors of any duties granted to Her Majesty to the respective days upon which such Bill or Bills shall be so paid Provided always that all interest upon or for any such Bill or Bills so paid into the hands of any of the said Receivers or Collectors shall cease on and from the day of such payment.

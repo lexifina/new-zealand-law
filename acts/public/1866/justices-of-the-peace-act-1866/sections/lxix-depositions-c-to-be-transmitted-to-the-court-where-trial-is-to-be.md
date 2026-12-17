@@ -1,0 +1,3 @@
+# Section LXIX: Depositions &c. to be transmitted to the Court where trial is to be.
+
+When after such examination as aforesaid any person shall be committed or held to bail to take his trial for an indictable offence the several recognizances so taken together with the written information (if any) the depositions the statement of the accused and the recognizance of bail (if any) shall be delivered by the said Justices or they shall cause the same to be delivered to the proper officer of the Court in which the trial is to be had before or at the opening of the said Court on the first day of the sitting thereof or at such other time as the judge who is to preside in such Court at the said trial shall order.

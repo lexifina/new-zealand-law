@@ -1,0 +1,5 @@
+# Section XIV: Powers of Mining Boards.
+
+Every Mining Board shall, subject to the provisions of this Act, have power to frame rules and regulations touching their own proceedings, and for regulating the quantity and form of land which may be occupied under any Miner’s Rights, or Business Licenses, and the conditions under, and mode in which such land shall be worked, assigned, or forfeited; and all such other rules and regulations, relating to mining under Miners’ Rights, and applicable to the Mining District for which they may be elected, as they shall deem most beneficial:
+Provided always that when any Mining Board shall be established in any Mining District the power of the Governor to make rules and regulations for such District for any of the purposes mentioned in this section shall cease:
+Provided also that no such rule shall be in force until it shall have received the assent of the Governor, and been published in the *New Zealand Gazette*, and at least one of the local newspapers best calculated, in the opinion of the Governor, to give publicity to the same amongst the persons specially interested.

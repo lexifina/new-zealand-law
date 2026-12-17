@@ -1,0 +1,5 @@
+# Mental Hospitals Reserves Act 1908: long title
+
+An Act to authorise the Disposal by Lease or otherwise of certain Mental Hospitals Reserves.
+
+PreambleWhereas the land described in Schedule 1 and 2 is vested in His Majesty for the purposes of a lunatic asylum by the Wellington Asylum, Home, Hospital, and Orphanage Reserves Act 1888:And whereas the whole of the said land is no longer required for such purpose, and it is expedient to make provision for the disposal of such part thereof as is described in Schedule 2 in the manner hereinafter appearing:And whereas the land described in Schedule 4 was by deed of grant dated 11 February 1856, vested in the Superintendent of the Province of Nelson as an endowment for hospitals and lunatic asylums:And whereas by virtue of the Abolition of Provinces Act 1875, and the Nelson Hospital Reserves Act 1888, the last-mentioned land is now vested in His Majesty as an endowment for mental hospitals, and it is desirable to make provision for the leasing thereof:

@@ -1,0 +1,3 @@
+# Section 3: Treatment of victims
+
+Members of the Police, prosecutors, judicial officers, counsel, officials, and other persons dealing with victims should treat them with courtesy, compassion, and respect for their personal dignity and privacy.

@@ -1,0 +1,3 @@
+# Section 12: Appeals on matters of fact under section 81 or 82 of The Gold Fields Act 1866 how to be heard.
+
+It is hereby declared and enacted that where any appeal is made under the eighty-first or eighty-second section of the said Act in cases where the appeal is on matter of fact the District Court or Supreme Court as the case may he may either order a re-hearing of the case in the Court below or may order such issues to be tried by the Court below as it may think fit or the District Court or Supreme Court may itself hear and determine such appeal either alone or by directing an issue to be tried before such Appeal Court with assessors and in the manner provided in the said Act with regard to original suits in the District Court.

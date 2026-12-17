@@ -1,0 +1,3 @@
+# Section 2: Forging the signature of the Governor.
+
+Whosoever shall forge or counterfeit or shall utter knowing the same to be forged or counterfeited the signature of the Governor or Colonial Secretary of New Zealand or of any of Her Majesty’s Principal or Under Secretaries of State to any grant commission warrant or order with intent to defraud shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour.

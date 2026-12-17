@@ -1,0 +1,3 @@
+# Section 39: Provisions when inmate entitled to property.
+
+If any inmate shall be entitled to any real or personal property whatsoever in the colony, or to any interest therein, and whether the same be vested in any trustee on behalf of such inmate or not, then and in such case, and whether or not any order for contribution to the support of such inmate shall have been made as hereinbefore provided, and if such an order has been made, whether the moneys payable in pursuance of such order have been or are being duly paid in accordance therewith or not, the Minister in writing may direct the Public Trustee to proceed to act in accordance with the five following sections with respect to the property of such inmate.

@@ -1,0 +1,5 @@
+# Section LXXXIII: Agreements *in esse* for cession of territory may be completed
+
+And whereas at various times agreements have been or may be hereafter made between the owners of Native Land or other persons interested therein on the one part and officers duly authorized to enter into the same on the other part for the cession of Native Land to Her Majesty
+
+Be it enacted it shall be lawful for the Governor to refer any such agreement to the Court and the Court shall investigate the title to and the interests in such land in the manner prescribed in this Act and the Court shall make such orders either for the completion of the agreement upon such terms and conditions as the Court shall think fit or for the apportionment of the land between the parties interested therein in such manner as the Court shall think equitable Provided that all Native Lands in respect to which any such agreement shall be outstanding and incomplete at the time of the passing of this Act shall unless the Governor shall otherwise direct be excluded from the operation of this Act until the thirty-first day of December one thousand eight hundred and sixty-six.

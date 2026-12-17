@@ -1,0 +1,5 @@
+# Section 120: Election or poll not invalid by reason of certain irregularities
+
+- **((1))** An election or poll shall not be disputed by reason only of any defect in the title or any want of title of the person conducting the election or poll, if that person was actually appointed or was acting in the office giving a right to conduct that election or poll.
+
+- **((2))** An election or poll shall not be declared invalid by reason of any irregularity in any of the proceedings preliminary to the voting, or by reason of any failure to hold the election or poll at any place appointed for holding the election or poll, or to comply with the directions contained in this Act as to the taking of the election or poll or the counting of the votes, or by reason of any mistake in the use of the forms in the First Schedule to this Act, if it appears to the Magistrate having cognisance of the question that the election or poll was conducted in accordance with the principles laid down in this Act, and that the irregularity, failure, or mistake did not affect the result of the election or poll.

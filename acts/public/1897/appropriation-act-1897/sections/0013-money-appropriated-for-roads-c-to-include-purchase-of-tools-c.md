@@ -1,0 +1,5 @@
+# Section 13: Money appropriated for roads, &c., to include purchase of tools, &c.
+
+- **((1.))** The moneys appropriated by this Act for the construction or improvement of public roads or other public works shall be deemed to include and be available for the expenses incurred in the purchase of tools, plant, provisions, clothing, or other requisites necessitated by the employment of labour, whether the same are to be used for the benefit of or lent or sold to workmen employed on such works or not, and also the expenses incurred in the payment of fares and freights by land or sea in respect of the transit of such workmen and their families and effects to or from such works.
+
+- **((2.))** Except where otherwise specially directed by the Minister in charge of the department in connection with which such expenses are incurred, all such expenses shall be deducted in such manner as the said Minister directs from the amounts earned by such workmen from time to time, anything in The Truck Act, 1891, or any other Act to the contrary notwithstanding.

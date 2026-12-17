@@ -1,0 +1,3 @@
+# Section 56: Proceedings as to nuisances and sanitary defects under other Acts
+
+Where it appears to an Inspector that any nuisance or sanitary defect in respect of which he has power to issue a requisition may more effectually be dealt with under any enactment relating to public health or local government, he shall give notice of that nuisance or defect to the appropriate local authority; and in that case it shall be the duty of that local authority to take all necessary action under the enactment concerned to cause that nuisance or defect to be abated, remedied, or removed; and if that local authority has failed to act within 7 days of being given notice, the Inspector shall give notice of the matter to a Medical Officer of Health.

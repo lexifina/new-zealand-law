@@ -1,3 +1,0 @@
-# 126A Court may direct holding of family group conference to consider application
-(1) Where an application is made under section 125, the court, at any stage of the proceedings, may direct a care and protection co-ordinator to convene a family group conference for the purpose of considering such matters relating to the child or young person as the court directs, and may adjourn the hearing of the application until the conference has been held.
-(2) The provisions of sections 20 to 36 shall apply with all necessary modifications with respect to the convening of a family group conference for the purposes of this section.

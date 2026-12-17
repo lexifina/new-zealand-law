@@ -1,0 +1,3 @@
+# Section 61: Provisions of last section apply where separate rate levied over district coterminous with that in which special rate levied.
+
+The provisions of the last preceding section shall, *mutatis mutandis*, apply to authorize payments of debentures issued by local bodies under this Act out of any separate rate levied under The Roads Boards Act, 1882, or The Counties Act 1876 Amendment Act, 1882, where the portion of the county or road district over which the special rate under this Act is levied is coterminous with the portion of the county or road district in which the separate rate is levied as aforesaid.

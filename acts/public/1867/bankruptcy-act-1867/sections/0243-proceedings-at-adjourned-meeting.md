@@ -1,0 +1,3 @@
+# Section 243: Proceedings at adjourned meeting.
+
+At the adjourned meeting it may be resolved by the votes of a majority in number representing three-fourths in value of the creditors present or represented thereat that the estate of the bankrupt shall be wound up out of bankruptcy or that any other arrangement for the payment of his debts or of a composition thereon be adopted (with or without a deed) and that the jurisdiction of the court over his estate shall as from the date of such resolution either wholly cease or continue only to the extent and for the purposes specified in the resolution.

@@ -1,0 +1,3 @@
+# Section 130: Inspection of orphanages, &c.
+
+The Governor may cause all orphanages or kindred institutions to be inspected from time to time by such Inspectors of the Department as are specially approved by him, for the purpose of ascertaining that the children maintained under the directions of such institutions are receiving efficient instruction, and that such institutions are in their management acting consistently with the Acts and regulations for the time being in force in New Zealand for the proper conduct of schools, orphanages, or other institutions established for the education, care, and upbringing of children maintained apart from thei parents or guardians.

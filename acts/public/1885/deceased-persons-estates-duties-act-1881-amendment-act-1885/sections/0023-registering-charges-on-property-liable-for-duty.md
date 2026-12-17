@@ -1,0 +1,3 @@
+# Section 23: Registering charges on property liable for duty.
+
+Where under the said Act or this Act the liability to duty is declared to be the first charge upon real estate, the Commissioner may register in the Land Transfer District or the Deeds Registration District, as the case may be, against the real estate so charged a memorandum under his hand setting forth the property intended to be affected and the amount of duty chargeable, and upon the registration of such memorandum as aforesaid the same shall be deemed and taken to be notice to all persons of the existence of such charge as aforesaid, and to take priority over all dealings and dispositions made subsequent to such memorandum as aforesaid being registered.

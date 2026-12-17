@@ -1,0 +1,3 @@
+# Section 3: Declaration. Penalty for false declaration.
+
+In any case wherein any local authority shall, in pursuance of the discretionary power by the proviso to section two of this Act conferred, have determined to permit the registration of dogs kept for either of the purposes therein mentioned at any reduced fee, every person claiming to register any dog at such reduced fee shall be required to sign a declaration in the form of the First Schedule hereto; and if any such declaration be false or untrue, the person wilfully making such false declaration shall be liable to a penalty not exceeding twenty pounds, or to imprisonment for any period not exceeding one month.

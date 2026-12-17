@@ -1,0 +1,3 @@
+# Section 33: Acknowledging recognizances bail *cognovit* &c. in the name of another. Ib. s. 34.
+
+Whosoever without lawful authority or excuse (the proof whereof shall lie on the party accused) shall in the name of any other person acknowledge any recognizance or bail or any *cognovit actionemx* or judgment or any deed or other instrument before any Court Judge or other person lawfully authorized in that behalf shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding seven years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 216: Proceedings not to be avoided for errors.
+
+The proceedings in any bankruptcy shall not be annulled or set aside by reason of any defect, misnomer, inaccurate description, or by the omission of anything required to be done in or concerning any such proceedings, provided that no person is injuriously affected thereby respectively; and the Court may, in any case where any such omission has been made or error committed, direct the same to be rectified and shall order the proceedings to be continued upon such terms as it shall think best and most conducive to the interests of all persons concerned.

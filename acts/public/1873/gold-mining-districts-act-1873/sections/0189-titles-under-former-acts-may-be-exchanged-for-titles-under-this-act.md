@@ -1,0 +1,3 @@
+# Section 189: Titles under former Acts may be exchanged for titles under this Act.
+
+In any district in which this Act is in operation, it shall be lawful for the owner of any good and valid claim lease license water race dam reservoir machine business or residence site held occupied or enjoyed in such district under any Act of the General Assembly, or any regulation issued thereunder, to surrender and yield up the same; and in such case such owner shall be entitled to obtain a title to the land comprised in such claim lease or license, or to such water race dam or reservoir, or to such machine business or residence site under this Act, which title shall have the same force and effect as though it had been originally granted under this Act.

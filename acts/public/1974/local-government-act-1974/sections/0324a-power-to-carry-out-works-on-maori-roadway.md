@@ -1,0 +1,23 @@
+# Section 324A: Power to carry out works on Maori roadway
+
+- **(1)** The council may from time to time—
+
+  - **(a)** maintain, repair, or improve any roadway laid out in the district in accordance with Part 14 of Te Ture Whenua Maori Act 1993; or
+
+  - **(b)** contribute towards the cost of maintaining, repairing, widening, or improving any roadway of the kind described in paragraph (a).
+
+- **(2)** The council shall, before exercising in respect of any roadway, any of the powers conferred on it by subsection (1), obtain the written consent of—
+
+  - **(a)** the owners of the land comprising that roadway; and
+
+  - **(b)** the owners of the land adjoining that roadway if those owners are not the owners of the land comprising the roadway.
+
+- **(3)** In any case where the owners of land comprising or adjoining a roadway laid out pursuant to Part 14 of Te Ture Whenua Maori Act 1993 are or are believed to be Maori and their whereabouts are unknown, consent under subsection (2) may be obtained by applying to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 10 of Te Ture Whenua Maori Act 1993.
+
+- **(4)** The Maori Land Court shall deal with any application made pursuant to subsection (3) as if a notice under an enactment had been issued to the owners.
+
+## History
+
+- Section 324A: inserted, on 6 June 1989, by section 31 of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 324A(1)﻿(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 324A(3): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

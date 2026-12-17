@@ -1,0 +1,3 @@
+# Section 90: Spirits may be exported under bond.
+
+Before any spirits distilled in the Colony and deposited in any bonding warehouse shall be so exported to places beyond the boundaries of the Colony without payment of duty the person exporting the same shall pass an entry outwards at the Custom House in the usual manner and shall enter into bond in double the amount of duty which would be payable thereon if entered for home consumption with one sufficient surety to be approved of by the Collector or other Chief Officer of Customs that the same shall be landed at the place for which they shall be entered outwards or be otherwise accounted for to the satisfaction of the said Collector or other Chief Officer of Customs.

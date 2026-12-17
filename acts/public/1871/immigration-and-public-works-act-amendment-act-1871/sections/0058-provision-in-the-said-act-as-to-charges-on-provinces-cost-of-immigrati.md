@@ -1,0 +1,3 @@
+# Section 58: Provision in the said Act as to charges on Provinces cost of immigration repealed.
+
+The forty-fourth section of the said Act is hereby repealed and shall be deemed to have been repealed on the passing of the said Act and the said Act shall be construed and read as if the enactments contained in the said section had never been passed and the costs charges and expenses heretofore incurred or to be incurred in and about the introduction of immigrants and otherwise under the Fifth Part of the said Act or this Part of this Act shall not be charged against the Provinces or the County of Westland.

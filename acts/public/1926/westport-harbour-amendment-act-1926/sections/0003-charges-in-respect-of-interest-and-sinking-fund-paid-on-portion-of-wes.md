@@ -1,0 +1,7 @@
+# Section 3: Charges in respect of interest and sinking fund paid on portion of Westport Harbour loans may be recouped to Consolidated Fund from Westport Harbour Account.
+
+Whereas with respect to the moneys borrowed by the Westport Harbour Board and unpaid at the commencement of the principal Act it has been arranged that a portion of such moneys should be treated as if they had been raised for the purposes of Government railways, and that the balance should be treated as if raised for purposes of the Westport Harbour:
+And whereas it is desired that provision should be made to the effect that all moneys paid out of the Consolidated Fund by way of interest and sinking fund in respect of so much of the aforesaid loan-moneys as has been apportioned to the Westport Harbour should be made repayable to the Consolidated Fund out of the Westport Harbour Account:
+Be it therefore enacted as follows:—
+
+The authority conferred on the Minister of Finance by section four of the Finance Act, 1919, is hereby extended to authorize the transfer to the Consolidated Fund from the Westport Harbour Account of an amount equal to the amount of any moneys heretofore or hereafter paid out of the Consolidated Fund as interest or sinking fund in respect of any loan-moneys to which section four of the principal Act applies and which have, pursuant to the hereinbefore-recited arrangement, been allocated to the Westport Harbour.

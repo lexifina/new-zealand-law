@@ -1,0 +1,3 @@
+# Section X: Governor in Council may alter rules.
+
+The 132nd section of the said District Courts Act shall be and the same is hereby repealed And in lieu thereof it is enacted that it shall be lawful for the Governor in Council with the concurrence of one of the Judges of the Supreme Court to frame general rules and orders for regulating the practice of the said Courts and the form of proceedings therein and from time to time to rescind suspend alter or amend all rules orders and forms now framed or hereafter to be framed or any of them or any part thereof and such original or amended rules orders and forms or any rules rescinding the same or any of them shall be in force in any District Court respectively from a day to be fixed by the said Governor in Council.

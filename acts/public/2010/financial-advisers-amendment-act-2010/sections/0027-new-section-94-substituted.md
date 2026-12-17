@@ -1,0 +1,13 @@
+# Section 27: New section 94 substituted
+
+Section 94 is repealed and the following section substituted:
+
+## 94: Code comes into force by *Gazette* notice
+
+- **(1)** After the Minister has approved the draft code or after the 90-day deadline for approval specified in section 93 has expired, the Commissioner must give notice in the *Gazette* of the date or dates on which the provisions of the code come into force.
+
+- **(2)** The notice may state different dates for different provisions, but no date may be before the 28th day after the date on which the notice is published in the *Gazette*.
+
+- **(3)** Each provision in the code comes into force on the date stated in the notice that applies to the provision.
+
+- **(4)** The code and the notice are each regulations for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.

@@ -1,0 +1,3 @@
+# Section 51: An officer to be proceeded against on behalf of a Society.
+
+In any proceeding under this Act against a Society it shall be sufficient to make the secretary or other officer of the Society at the time of the plaint or complaint being entered or made the defendant in such proceeding by his name and the title of the office he holds in the society and the proceedings on such plaint or complaint shall be commenced and carried on against such officer on behalf of the Society and shall not be abated or prejudiced by the death resignation or removal or by any act of such officer after the commencement thereof and the summons to be issued to such officer may be served by leaving the same at the usual place of business of the Society.

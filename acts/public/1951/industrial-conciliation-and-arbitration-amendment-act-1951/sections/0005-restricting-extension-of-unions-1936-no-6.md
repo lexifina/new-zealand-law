@@ -1,0 +1,5 @@
+# Section 5: Restricting extension of unions. 1936, No. 6
+
+Section four of the Industrial Conciliation and Arbitration Amendment Act 1936 is hereby amended by inserting, after subsection one, the following subsection:—
+
+- **(“(1A))** Except with the concurrence of the Minister, it shall not be lawful for the rules of any industrial union of employers or industrial union of workers to be amended or altered for the purpose of extending the membership of the union so as to include employers or workers in or in connection with any industry if there is in the same industrial district an existing union of employers or of workers, as the case may be, registered in respect of that industry (whether or not the maximum number of members of that union is limited by its rules or otherwise), or if there is in the same industrial district an existing trade union which was registered as such before the first day of May, nineteen hundred and thirty-six, and to which employers or workers, as the case may be, in or in connection with that industry could properly belong.”

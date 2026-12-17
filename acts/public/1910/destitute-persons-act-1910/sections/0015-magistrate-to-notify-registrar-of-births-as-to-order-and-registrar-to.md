@@ -1,0 +1,3 @@
+# Section 15: Magistrate to notify Registrar of Births as to order, and Registrar to register name of father of child.
+
+Every Magistrate by whom an affiliation order is made after the birth of a child, or by whom a maintenance order is made in pursuance of an affiliation order made before the birth of a child, shall, if the child has been born in New Zealand, forthwith give notice of the order so made by him to the Registrar of Births and Deaths for the district wherein the child was born, who shall thereupon, notwithstanding anything to the contrary in the Births and Deaths Registration Act, 1908, register the person against whom the affiliation order has been made as the father of the child.

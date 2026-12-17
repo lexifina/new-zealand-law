@@ -1,0 +1,3 @@
+# Section 3: Taxes and rates to be paid out of Government Insurance Account without further appropriation.
+
+Payments of tax under any Act passed or to be hereafter passed for imposing taxation levied in accordance with the provisions of The Property Assessment Act, 1885, or The Land and Income Assessment Act, 1891, and all rates and taxes from time to time due or payable on real property vested in Her Majesty the Queen for the purposes of the Government Insurance Department, shall be payable out of the Government Insurance Account, without any further or other appropriation by the General Assembly.

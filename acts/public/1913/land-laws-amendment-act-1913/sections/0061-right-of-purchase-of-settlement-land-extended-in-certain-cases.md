@@ -1,0 +1,9 @@
+# Section 61: Right of purchase of settlement land extended in certain cases.
+
+- **((1.))** Notwithstanding anything in section sixty of the Land Laws Amendment Act, 1912, the owner of a lease in perpetuity of settlement land, or of a renewable lease of any such land, which together with all other land of any description owned, held, or occupied by him under any tenure (whether in severalty or jointly with any other person) exceeds a total area of three thousand acres, calculated in the manner provided by section ninety-seven of the Land Act, 1908, may (subject to the provisions of subsection three hereof, and to the conditions prescribed by the last preceding section or by the Land Laws Amendment Act, 1912, respectively) acquire the fee-simple of so much of the land comprised in his lease as, together with all other land owned, held, or occupied by him as aforesaid (but exclusive of that part of the land comprised in his lease of which he does not propose to acquire the fee-simple), shall not exceed the said area of three thousand acres.
+
+- **((2.))** The lessee shall continue to hold the balance of the land comprised in the lease on the same terms and conditions as those on which he held the land comprised in the original lease, save that the rent payable under the lease shall be proportionately abated.
+
+- **((3.))** A plan of the part proposed to be acquired shall be submitted to the Board for its approval, and such approval shall be given only in cases where the Board is satisfied that the balance of the land will not be injuriously affected for the purposes of closer settlement.
+
+- **((4.))** Such modifications of the methods of ascertaining the price as may be necessary for the application of the provisions of section fifty-nine of the Land Laws Amendment Act, 1912, and section sixty of this Act, respectively, to the purchase of the fee-simple of part only of the land comprised in a lease shall be made and prescribed by regulations.

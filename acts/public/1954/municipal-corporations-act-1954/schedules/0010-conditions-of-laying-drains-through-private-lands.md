@@ -1,0 +1,13 @@
+# TENTH SCHEDULE: Conditions of Laying Drains Through Private Lands
+
+*Made under Sections 218, 241(2)*
+
+Before the Council constructs any drain through or upon any private lands the following conditions shall be complied with:
+
+- **((a))** A plan and description of the drain, showing how it affects any such lands, shall be deposited for public inspection at some place within the district:
+
+- **((b))** The Council shall give notice in writing to the occupier of the lands, and also to the owner when known, of the intention to construct the drain, and shall refer in the notice to the plan and description, and state where the same are on view:
+
+- **((c))** If within one month after the notice is given the occupier or owner serves on the Council a written objection to the proposed work, the Council shall appoint a day for hearing the objection, and shall give notice of the same to the objector:
+
+- **((d))** The Council shall hold a meeting on the day so appointed, and may, after hearing any person making any objection, if present, determine to abandon the work proposed, or to proceed therewith, with or without such alterations as the Council thinks fit.

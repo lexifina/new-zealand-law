@@ -1,0 +1,3 @@
+# Section 7: Construction of Act.
+
+Where in any Statute or Ordinance passed before the commencement of this Act, and not hereby repealed, mention is made of an adjudication of bankruptcy, or of bankruptcy, or of a bankrupt, or assignees or trustees of bankrupts’ or insolvents’ estates, the same shall be construed not only in like manner as the same was before the passing of this Act, but also with reference to and so as to include and apply to the liquidation resolution or to liquidation debtors and trustees under this Act; and for such purpose the terms adjudication of bankruptcy bankruptcy and bankrupt shall respectively include liquidation resolution liquidation and debtor under this Act.

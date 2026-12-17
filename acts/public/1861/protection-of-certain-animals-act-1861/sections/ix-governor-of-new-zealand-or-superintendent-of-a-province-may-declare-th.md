@@ -1,0 +1,3 @@
+# Section IX: Governor of New Zealand or Superintendent of a Province may declare that other Animals and Birds come under operation of this Act.
+
+It shall be lawful for the Governor of New Zealand by Proclamation published in the *New Zealand Gazette* to proclaim and declare as to any parts of the Colony that any other Animals or Birds not hereinbefore mentioned or the Birds specified in the third section of this Act shall be protected and come under the operation of such of the provisions of this Act as may be specified in such Proclamation and from time to time to revoke alter or amend such Proclamation.

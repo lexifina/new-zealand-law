@@ -1,0 +1,3 @@
+# Section 7: Reduction to be made on children attaining nineteen or dying.
+
+Whenever and as often as any of the children of the said Charles William Broughton that is to say John William Katherine Emily and Charles shall die or attain the age of nineteen years the amount of the annual sum for the time being payable to the said Trustees shall be reduced by deducting therefrom the sum of eighteen pounds eighteen shillings for every child so dying or attaining the age of nineteen years And every child attaining the age of nineteen years shall thereupon cease to have any right or share in the benefit of the annual sum.

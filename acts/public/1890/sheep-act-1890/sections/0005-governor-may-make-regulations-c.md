@@ -1,0 +1,3 @@
+# Section 5: Governor may make regulations, &c.
+
+The Governor in Council may from time to time make, amend, and abolish rules and regulations for the instruction and guidance of all officers appointed under this Act, and for the general management of offices, and may fix the fees that shall be payable to any person in respect of any duty performed by such person under this Act, and as to all other matters of detail for carrying this Act into full effect, so far as the same are consistent herewith and are not herein provided for by express enactment; and such regulations, upon being gazetted, shall have the force of law as if expressed in this Act.

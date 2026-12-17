@@ -1,0 +1,3 @@
+# Section 37: Power to adopt recommendation of judge under section 3, Native Land Act Amendment Act, 1878.
+
+Where any recommendation has been made to the Governor by a Judge of the Court under the provisions of section three of The Native Land Act Amendment Act, 1878, the Governor may, notwithstanding the repeal of the said Act, either adopt or decline to adopt such recommendation, and, in case of adoption, may impose restrictions accordingly, or may, apart from such recommendation, impose such other restrictions on the alienability of the land the subject of such recommendation as to him shall seem necessary or expedient.

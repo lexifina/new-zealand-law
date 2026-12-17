@@ -1,0 +1,9 @@
+# Section 4: Regulations.
+
+### 1891, No. 26, sec, 5
+
+- **((1.))** The Governor may from time to time, by Order in Council gazetted, make regulations, not inconsistent with this Act, appointing the bank in which all public moneys are to be kept, and directing the forms in which all accounts of the same are to be kept and rendered, and generally for the guidance of all persons concerned in the receipt, custody, and expenditure of public moneys.
+
+- **((2.))** Such regulations shall have the force of law from a day named therein, and shall be laid before Parliament within ten days after its first sitting next after the gazetting thereof.
+
+- **((3.))** Any such regulation may impose upon any person in the public service liable to render an account under this Act a fine not exceeding one pound for any one offence for the breach of any regulation, or for any error in any such account; and any such fine may be imposed by the order of the Treasury, and may be recovered by deducting the same from any salary or emoluments due to the person incurring the fine.

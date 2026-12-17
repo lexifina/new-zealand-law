@@ -1,0 +1,3 @@
+# Section 297: Expenses of improvements may be charged on estate.
+
+Where it shall appear to the Court to be for the lunatic’s benefit, it may order that the whole or any part of any moneys expended or to be expended under its order for the permanent improvement, security, or advantage of the land of the lunatic, or of any particular part thereof, shall, with interest, be a charge upon and be raisable out of the lunatic’s estate and interest in the land, or such particular part thereof as aforesaid; but so that no right of sale or foreclosure during the lifetime of the lunatic be given or acquired under or by virtue of the charge.

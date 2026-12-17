@@ -1,0 +1,3 @@
+# Section 43: Governor may extend time for holding elections, &c.
+
+The Governor, by Order in Council notified in the *Gazette*, may extend the time allowed for the holding of any election or meeting of the Board, or for the doing of any act, matter, or thing, whether the day may have passed on which the same ought to have been held or done, or not, and to adopt or cause to be adopted such measures as may be necessary to remove any obstacle of a technical or formal nature by which the carrying-out of the provisions of this Act may be impeded, and to supply any deficiency which may be required to be supplied in order to enable the said provisions to be duly carried out.

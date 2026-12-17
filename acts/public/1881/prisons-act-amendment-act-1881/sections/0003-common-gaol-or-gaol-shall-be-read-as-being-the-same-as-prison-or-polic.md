@@ -1,0 +1,3 @@
+# Section 3: Common gaol or gaol shall be read as being the same as prison or police-gaol.
+
+The words common gaol or gaol, wherever used in any Act or Ordinance in force in the colony, or in any rules or regulations made thereunder, or in any warrant or other instrument, whether or not the form of the same is prescribed by any such Act, Ordinance, rules, or regulations, shall be for all purposes whatsoever, subject to the provisions of the said Act and this Act, read as being the same as the words prison or police-gaol respectively, according to the length of the term of imprisonment to which the person who may be affected by such Act, Ordinance, rule, warrant, or instrument shall have been sentenced or committed.

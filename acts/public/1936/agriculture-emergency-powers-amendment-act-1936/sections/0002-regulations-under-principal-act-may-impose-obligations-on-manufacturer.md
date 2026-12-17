@@ -1,0 +1,3 @@
+# Section 2: Regulations under principal Act may impose obligations on manufacturers of containers of dairy-produce.
+
+While regulations under the Dairy Industry Act, 1908, or any other Act, are in force requiring any dairy-produce to be packed in containers of a prescribed kind, regulations may be made under the principal Act to ensure that manufacturers or other suppliers of containers for such dairy-produce shall supply containers of the prescribed kind, anything to the contrary notwithstanding in any contract entered into by a manufacturer with the user of such containers or with any other person.

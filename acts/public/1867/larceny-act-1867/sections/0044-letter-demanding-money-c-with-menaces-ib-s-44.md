@@ -1,0 +1,3 @@
+# Section 44: Letter demanding money &c. with menaces. Ib. s. 44.
+
+Whosoever shall send deliver or utter or directly or indirectly cause to be received knowing the contents thereof any letter or writing demanding of any person with menaces and without any reasonable or probable cause any property chattel money valuable security or other valuable thing shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

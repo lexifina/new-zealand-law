@@ -1,0 +1,3 @@
+# Section 6: Judge may hear evidence.
+
+It shall thereupon be lawful for such Judge or for any other one of the Judges acting in and for the judicial district aforesaid (at such time and place and in such manner and upon such proof of notice to parties interested if any other than the petitioners as to such Judge shall seem meet) to take and hear evidence upon oath or affirmation and either orally or by affidavit in support of or in opposition to the allegations contained in such petition and in the preamble to such proposed Bill other than the allegation that the objects of the proposed Bill are not attainable otherwise than by legislation.

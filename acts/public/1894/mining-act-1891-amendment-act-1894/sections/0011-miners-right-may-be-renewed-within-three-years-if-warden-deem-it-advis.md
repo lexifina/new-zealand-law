@@ -1,0 +1,8 @@
+# Section 11: Miner’s right may be renewed within three years if Warden deem it advisable.
+
+Subject to the provision of section thirty-one of the principal Act, it is hereby declared—
+
+That if, in the course of any proceedings in the Warden’s Court, it appears that any person, party to or interested in the proceedings, whose title depends on his being the holder of a miner’s right, has neglected for more than three months and not more than three years after its expiration to take out a new one, the Warden may, on the production of such expired right, if he think it equitable so to do, by writing under his hand indorsed on such right, declare such right to be extended up till and including the day whereon such indorsement is made (being not more than three years from the date of the expiration of the right), and thereupon such right shall be deemed to be current and unexpired accordingly:
+Provided that such person forthwith applies for and obtains a new miner’s right dated of the day of such indorsement, and also pays the ordinary price of a miner’s right for every twelve months of the period elapsing between the expiration of the former right and the grant of the new one, together with the additional sum of five shillings for every three months of such period, and together also with a fine of five pounds if such period does not exceed six months, or ten pounds if it does exceed six months.
+
+If the expired right has been lost or destroyed, the Warden, upon proof of the facts, may forthwith issue a duplicate of such right, and such duplicate shall, for all the purposes of this section, be deemed to be the original.

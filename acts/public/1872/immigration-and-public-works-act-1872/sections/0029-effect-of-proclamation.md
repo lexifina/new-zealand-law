@@ -1,0 +1,3 @@
+# Section 29: Effect of Proclamation.
+
+From and after the expiration of twenty-one days from the date of every such Proclamation, the effect of such Proclamation shall be, that the lands therein mentioned and described, and the fee-simple and inheritance thereof, together with the yearly profits thereof and all the estate use trust and interest of every person therein, shall thenceforth be vested in the Queen her heirs and successors for ever, as fully and effectually to all intents and purposes as if the same had been conveyed by the persons legally entitled to sell and convey the said lands.

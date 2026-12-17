@@ -1,0 +1,3 @@
+# Section 6: Deposit by candidate.
+
+Every candidate for election as a member of the House of Representatives, or some person on his behalf, shall, before a poll shall be demanded, deposit with the Returning Officer the sum of ten pounds, which sum shall be retained by such Returning Officer until after the official declaration of the poll, and in case such candidate, not having been elected, has not polled as many votes as shall equal in number one-tenth of the number of votes polled by the successful Candidate at such election, the same shall be forfeited and paid into the Consolidated Fund, but shall otherwise be returned to the person who has paid the same.

@@ -1,0 +1,3 @@
+# Section 5: Governor may appoint local Boards in each district.
+
+The Governor may from time to time by warrant under his hand in and for each district to be constituted under this Act appoint not less than three nor more than five fit and proper persons to be called the Local Cattle Board for the ______District [*naming it*] and such local Board shall have perform and exercise all the functions and powers hereinafter mentioned The Governor may from time to time remove any one or all of the members of such Board and appoint another or others in his or their stead Any two of the members of such Board may constitute a Board and such Board shall meet together at such times and places as may be appointed from time to time by the Chairman.

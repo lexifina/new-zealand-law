@@ -1,0 +1,7 @@
+# Section 10: Authority to make temporary advances to local bodies.
+
+- **((1.))** The Minister of Finance is hereby authorised to issue and pay out of the Consolidated Fund, by way of temporary advance, any sum or sums not exceeding in the whole the sum of one thousand pounds for the purpose of defraying any charges or expenses incurred by or on behalf of any local body.
+
+- **((2.))** All such advances shall be repaid to the Consolidated Fund out of the first moneys thereafter accruing to such local body, and may be deducted or recovered by the Minister of Finance accordingly.
+
+- **((3.))** For the purposes of this section the expression local body means a County Council, Borough Council, Town Board, Road Board, River Board, Harbour Board, or Education Board; and includes any other body or persons, however designated, to whom any moneys are payable out of the Consolidated Fund.

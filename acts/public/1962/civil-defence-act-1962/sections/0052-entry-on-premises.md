@@ -1,0 +1,3 @@
+# Section 52: Entry on premises
+
+Where a state of national emergency exists or a state of major disaster exists in any area, any Regional Commissioner, any Controller, any member of the Police, and any person acting under the authority of a Regional Commissioner or of a Controller or of a member of the Police may enter upon, and if necessary break into, any building, premises, or land, where he believes on reasonable grounds that the action is necessary for saving life, or preventing injury, or rescuing and removing injured or endangered persons, or permitting or facilitating the carrying out of any urgent measures in respect of the relief of suffering or distress.

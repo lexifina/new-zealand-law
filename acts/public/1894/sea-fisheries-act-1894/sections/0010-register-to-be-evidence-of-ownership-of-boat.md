@@ -1,0 +1,3 @@
+# Section 10: Register to be evidence of ownership of boat.
+
+In all proceedings against the owner or master of, or any person belonging to, any boat registered or entered in the register for boats engaged in the taking of oysters for offences against this Act, and in all actions and suits for the recovery of damages for injury done by any such boat, such register, or the register under any Act relating to the registry of British ships, as to boats registered therein, shall be conclusive evidence that the persons registered at any date as owners of such boat were at that date owners thereof, and that the boat is engaged in the taking of oysters within the meaning of this Act.

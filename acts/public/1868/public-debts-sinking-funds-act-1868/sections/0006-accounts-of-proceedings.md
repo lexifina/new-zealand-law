@@ -1,0 +1,3 @@
+# Section 6: Accounts of proceedings.
+
+An account of the proceedings of the Commissioners of the moneys and securities vested in or held by them of the money paid by them to the Public Account of the Colony during the year preceding and of the expense attending the execution of the powers vested in them by this Act during the year shall be made up to thirtieth day of June in every year which the Commissioners shall on or before the fifteenth day of July immediately following cause to be laid before both Houses of the General Assembly if the General Assembly shall be then sitting or if the General Assembly shall not be sitting then within fourteen days after commencement of the then next sitting of the General Assembly.

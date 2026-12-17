@@ -1,0 +1,3 @@
+# Section IV: Colonial Treasurer to pay debentures thereout.
+
+Whenever the money to be from time to time paid to the credit of the said account shall amount to the sum of five hundred pounds or upwards the Colonial Treasurer is hereby authorized to give notice as hereinafter provided and at the expiration of such notice to pay off such of the debentures issued pursuant to the said Act of the Provincial Council as such moneys will from time to time extend to pay in the order to be ascertained in the manner herein provided Provided always that the moneys so as aforesaid to be received by the Colonial Treasurer shall whenever they amount to the sum of five hundred pounds be invested in General Government securities until required for the purposes of this Act.

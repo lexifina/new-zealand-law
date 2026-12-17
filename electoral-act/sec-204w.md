@@ -1,2 +1,0 @@
-# 204W Search of register
-A person may search the register for a purpose set out in section 204S.

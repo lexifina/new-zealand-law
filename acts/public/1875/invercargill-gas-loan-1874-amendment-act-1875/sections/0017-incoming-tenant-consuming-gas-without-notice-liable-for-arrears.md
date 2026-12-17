@@ -1,0 +1,3 @@
+# Section 17: Incoming tenant consuming gas without notice liable for arrears.
+
+When any consumer leaves the premises where gas has been supplied to him without paying to the Council the gas rent due from him, the Council shall be entitled to require from the next tenant payment of arrears accruing since meter shall have been last taken by the Council and left unpaid by the former tenant if such next tenant shall consume any gas of the Council without having first given to the Council twenty-four hours’ notice of his intention to do so, and if such notice shall he given, such incoming tenant shall not be liable for such arrears as aforesaid.

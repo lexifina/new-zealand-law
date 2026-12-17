@@ -1,0 +1,7 @@
+# Section 86: Wrongful use of brands
+
+- **((1))** Every person who marks any animal of a kind to which this Part of this Act applies, being an animal of which he is the owner, with a brand that is not registered in his name, or with any mark which may be mistaken for or confused with any brand, commits an offence and is liable on summary conviction to a fine not exceeding one dollar for every animal in respect of which the offence has been committed.
+
+- **((2))** Except as provided by section 84 of this Act, every person who marks any animal of a kind to which this Part of this Act applies, being an animal of which he is not the owner, with any brand, whether a brand which is registered in his name or otherwise, or with any mark which may be mistaken for or confused with any brand, commits an offence and is liable on summary conviction to a fine not exceeding four dollars for every animal in respect of which the offence has been committed.
+
+- **((3))** Nothing in this section shall make it unlawful for an owner of any racehorse to brand the horse with any mark, or system of marking, registered for his use by the New Zealand Racing Conference, the New Zealand Thoroughbred Breeders Association, the New Zealand Trotting Conference, or any other society or body corporate approved by the Director-General as having control of the sport of horse racing or trotting or breeding of thoroughbred racing or trotting stock.

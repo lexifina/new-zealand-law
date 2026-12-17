@@ -1,0 +1,6 @@
+# Section 31: Court may take notice of any matter of objection although no notice given.
+
+### Power to adjourn in such cases.
+
+Notwithstanding anything in the said Act or this Act contained, any Licensing Court may of its own motion take notice of any matter or thing which in the opinion of the Court would be an objection to the grant or issue of a certificate for a license, or for the renewal transfer or removal of a license, although no notice of objection has been given as by the said Act and this Act is provided; and in any such case the Court shall inform the applicant, and the Court shall adjourn for any period not exceeding fourteen days, in order that the person affected by any such matter of objection may have an opportunity of replying to the same:
+Provided also that the Court shall forthwith after such adjournment cause full notice in writing of the matter or thing which, in the opinion of the Court, would be such an objection as aforesaid, to be given to the person or persons affected thereby, or if he or they cannot be found, to be left at his or their last known place of abode in the place where such application shall be made; such notice shall also specify the day on which the adjourned application shall be heard.

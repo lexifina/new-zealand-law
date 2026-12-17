@@ -1,0 +1,3 @@
+# Section 2: Extension of term of patent rights.
+
+It is hereby declared that the term during which the patent rights acquired under the principal Act were protected under The Patents, Designs, and Trade-marks Act, 1889, shall (notwithstanding anything in that Act) be extended until such time as it is notified in the *Gazette*, under section eighteen of the principal Act, that the total of the moneys received under the principal Act and paid into the Consolidated Fund is equal to the total of the moneys paid out of the Consolidated Fund under the same Act; and the provisions of the principal Act shall be construed accordingly.

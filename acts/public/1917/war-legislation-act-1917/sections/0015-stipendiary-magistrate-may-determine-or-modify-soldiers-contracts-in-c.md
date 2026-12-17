@@ -1,0 +1,10 @@
+# Section 15: Stipendiary Magistrate may determine or modify soldiers’ contracts in certain cases.
+
+- **((1.))** On any such application being made the Stipendiary Magistrate shall hear the same, and for that purpose shall have the same powers in all respects as if the application were a statement of claim in an action before the Magistrate’s Court in its civil jurisdiction under the Magistrates’ Courts Act, 1908, and as if the applicant were the plaintiff in such an action and the other party or parties to the contract were the defendant or defendants in such action.
+
+- **((2.))** On hearing any such application as aforesaid the Magistrate, if he is of opinion, having regard to the obligation of the applicant to military service and to the conditions created by the present war, that it is inequitable that the applicant should be bound by the terms of his contract or that the contract should expire at the time therein provided, may, subject to such conditions as he thinks fit, make an order for the cancellation, suspension, modification, or extension of the contract, as the case may be, and for affording such other relief to the applicant as he deems just and equitable in the circumstances.
+
+- **((3.))** Every order made pursuant to this section shall have effect according to its tenor as if it were a judgment of the Magistrate’s Court in an action in its civil jurisdiction, and any contract to which such order relates shall thereafter be read and construed subject to the provisions of that order, and the rights and liabilities of the parties to the contract shall be determined accordingly.
+
+- **((4.))** An appeal shall lie to the Supreme Court from an order made by a Stipendiary Magistrate on any application under this section in the same circumstances and subject to the same conditions as if it were a judgment of the Magistrate’s Court as aforesaid.
+  On any such appeal the Supreme Court may uphold the order of the Magistrate, in whole or in part, or may quash the same, and may in lieu of such order make such other order with respect to the contract as it deems just and equitable in the circumstances.

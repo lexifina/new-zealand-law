@@ -1,0 +1,3 @@
+# Section CXXVI: Goods to be landed & shipped at legal times and places.
+
+If any goods shall without the permission of the Collector be unshipped from any Ship arriving Coastwise, or be shipped or water-borne to be shipped, to be carried Coastwise, on Sundays, or Holidays, or on any Saturday after the hour of 12 o’clock at Noon, or except in the presence, or with the authority of the proper Officer of the Customs, or except at such times and places as shall be duly appointed or approved for that purpose, the same shall be forfeited, and the Master of the Ship shall forfeit the sum of Fifty Pounds.

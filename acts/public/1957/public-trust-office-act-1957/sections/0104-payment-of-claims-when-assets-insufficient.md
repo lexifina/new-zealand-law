@@ -1,0 +1,3 @@
+# Section 104: Payment of claims when assets insufficient
+
+Where the assets of any testate or intestate estate under administration by the Public Trustee are insufficient to pay the liabilities in full, it shall be lawful for the Public Trustee to apply those assets in accordance with the priorities applicable to the distribution of assets in estates administered under Part IV of the Administration Act 1952, without the Public Trustee being under any obligation to have recourse to that Part or to administer the assets thereunder, and any surplus shall be held for the person or persons lawfully entitled to the same.

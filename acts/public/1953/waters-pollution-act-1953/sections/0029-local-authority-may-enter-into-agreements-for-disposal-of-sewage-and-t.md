@@ -1,0 +1,5 @@
+# Section 29: Local authority may enter into agreements for disposal of sewage and trade wastes.
+
+- **((1))** With the approval of the Minister, any local authority may enter into an agreement with any owner or occupier of any trade premises within its district to share the costs of construction, maintenance, and operation of any works for the reception, treatment, and disposal of domestic sewage within the whole or any part of the district of the local authority and trade wastes from the trade premises.
+
+- **((2))** With the approval of the Minister, any local authority may enter into an agreement with any owner or occupier of any trade premises within its district whereby the owner or occupier will receive domestic sewage from a local authority for treatment and disposal together with trade wastes from any such premises, and the local authority may make such contribution towards the costs of any such reception, treatment, and disposal as may be agreed upon between the parties to the agreement.

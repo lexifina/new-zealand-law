@@ -1,0 +1,7 @@
+# Section 28: Medical examination of new underground workers at quartz mines.
+
+- **((1))** Notwithstanding anything to the contrary in section two hundred and fifty-seven of the principal Act, no person who has not previously worked underground in a quartz mine shall be employed to work underground in any quartz mine unless he produces to the mine-manager a written certificate by two registered medical practitioners (of whom one shall be nominated for the purposes of this section by the owner of the mine or by an organization of mine-owners, and the other shall be nominated by the miner or by an organization of miners) to the effect that he has within three months before being so employed been examined by the medical practitioners, and that on such examination he was found to be free from any weakness of the heart or respiratory organs that would be likely to render him abnormally susceptible to disease if he worked underground in a quartz mine.
+
+- **((2))** Whenever a medical certificate is produced to the manager of a mine under this section the owner of the mine shall. forthwith forward a copy of the certificate to the Inspector.
+
+- **((3))** Every person required by this section to produce a medical certificate to the manager of a mine before he is employed at that mine shall at any time while he is so employed, on request by the Inspector, produce the medical certificate to the Inspector.

@@ -1,0 +1,3 @@
+# Section 14: Children attending a public school to be vaccinated.
+
+If the teacher of any school which is supported wholly in or part by grant or from rates or any public funds or by any endowments whether Colonial Provincial or Parochial shall have reason to believe that any child attending such school has not been vaccinated he shall give notice to the nearest Public Vaccinator and such Vaccinator shall examine the child and if upon examination he shall be of opinion that such child has not been successfully vaccinated he shall thereupon vaccinate such child Provided that in the case of persons above the age of sixteen the examination shall be conducted by a legally qualified medical practitioner and the person if necessary be vaccinated by him.

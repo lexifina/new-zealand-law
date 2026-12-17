@@ -1,0 +1,3 @@
+# Section 21: Certificate as to amount to be borrowed.
+
+A certificate in the form or to the effect set forth in the Fourth Schedule of this Act, under the common seal of the company, and purporting to be signed by two directors for the time being of the said company, stating that the sum or sums named in such last-mentioned certificate are authorized to be borrowed, shall be conclusive evidence in any Court of judicature, as against the said company, that the directors of the said company are lawfully authorized to borrow the sum or sums of money named in the certificate in this section referred to, and that all conditions had been duly performed, observed, and fulfilled.

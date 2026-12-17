@@ -1,0 +1,3 @@
+# Section 9: Each District Registrar to have a seal.
+
+Every District Land Registrar shall have and use a seal of office bearing the impression of the Royal Arms of England and having inscribed in the margin thereof the words [*Name of District*] District Land Registrar New Zealand and every instrument bearing the imprint of such seal and purporting to be signed or issued by a District Land Registrar or by his assistant or his deputy shall be received in evidence and shall be deemed to be signed or issued by or under the direction of the District Land Registrar without further proof unless the contrary be shown.

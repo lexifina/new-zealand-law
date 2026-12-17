@@ -1,0 +1,5 @@
+# Section 75: Application of this Part to Crown generally
+
+- **((1))** Any person who is directly affected by any act or omission of the Crown which, if done by a person to whom this Part of this Act applies would constitute an offence against subsection (3) or subsection (5) of section 67, subsection (3) or subsection (4) of section 68, or subsection (3) of section 70 of this Act, or any organisation representing any person so affected, may apply to a Magistrate’s Court for a declaration that the Crown has acted in contravention of subsection (3) or subsection (5) of section 67, subsection (3) or subsection (4) of section 68, or subsection (3) of section 70 of this Act, and, for the purposes of any such application, the Crown shall be deemed to be a person to whom this Part of this Act applies.
+
+- **((2))** An application under subsection (1) of this section shall be made and dealt with in accordance with the practice of Magistrates’ Courts and in accordance with any rules or regulations governing the procedure of those Courts.

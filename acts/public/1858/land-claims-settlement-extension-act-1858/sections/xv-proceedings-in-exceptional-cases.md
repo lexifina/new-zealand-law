@@ -1,0 +1,4 @@
+# Section XV: Proceedings in exceptional cases.
+
+And whereas it has been found that there are exceptional cases in which the provisions of the Act of 1856 relating to the class under which such cases would come, cannot in justice be strictly applied, or in which Claimants excluded by the said Act have remained for many years and are now in actual possession or occupation of the land comprised in their Claims, or in which the Claims were disallowed for want of evidence which has been since supplied:
+It shall be lawful for the Commissioners in their discretion, to deal with such cases in like manner as is provided for by the 50th Section of the said Act, in respect of Special Claims, and to make such Orders and Adjudications as shall in their judgment be most agreeable to justice and good conscience, but always as nearly as may be in accordance with the general provisions of the said Act.

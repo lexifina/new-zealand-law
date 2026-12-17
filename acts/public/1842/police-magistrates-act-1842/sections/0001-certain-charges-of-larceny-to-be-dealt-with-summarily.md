@@ -1,0 +1,4 @@
+# Section 1: Certain charges of larceny to be dealt with summarily.
+
+All charges of larceny, where the value of the property stolen shall not exceed twenty shillings and where the age of the party charged shall not exceed fifteen years, shall be brought before the Police Magistrate of the district within which the offence shall be alleged to have been committed, who, upon being satisfied of the value of the property and the age of the party charged, shall hear the evidence for the prosecution and defence, and in case of conviction shall sentence the offender to be imprisoned for any period not exceeding six calendar months.
+Such adjudication shall be final, although it should subsequently be proved that the value of the property and the age of the party charged shall in fact exceed the aforesaid limits.

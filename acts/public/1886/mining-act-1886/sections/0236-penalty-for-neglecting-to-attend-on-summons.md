@@ -1,0 +1,3 @@
+# Section 236: Penalty for neglecting to attend on summons.
+
+Every person duly summoned who shall fail to attend the hearing of any suit or matter to be heard or determined under the provisions of this Act, whether as Assessor, witness, or party to the suit, at such time and place as shall be named in the summons, or who shall refuse to be sworn as witness or to answer any lawful question, or to be sworn or serve as Assessor, shall, unless some reasonable cause for such non-attendance or refusal be made to appear to the Court, be liable to a penalty not exceeding five pounds as to the Court shall seem fit.

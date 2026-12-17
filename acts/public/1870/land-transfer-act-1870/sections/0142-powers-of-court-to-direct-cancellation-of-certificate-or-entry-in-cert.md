@@ -1,0 +1,3 @@
+# Section 142: Powers of Court to direct cancellation of certificate or entry in certain cases.
+
+Upon the recovery of any land estate or interest by any proceeding in any Court from the person registered as proprietor thereof it shall be lawful for the Court or Judge in any case in which such proceeding is not hereinbefore expressly barred to direct the District Land Registrar of the district within which the land is to cancel any certificate of title or other instrument or any entry or memorial in the register book relating to such land and to substitute such certificate of title or entry as the circumstances of the case may require and the District Land Registrar shall give effect to such order.

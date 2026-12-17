@@ -1,0 +1,3 @@
+# Section 68: Sheep infected with lice.
+
+If any Inspector shall be satisfied that any sheep in a district are infected with lice he shall take such steps in the matter as to him shall seem best for the cleansing of such sheep, for which purpose be shall, and may, if the sheepowner neglects to cleanse his sheep, exercise all the powers granted to him by this Act, as if the said sheep were infected with scab, and shall have power to declare them infected sheep; and all sheepowners and other persons shall, if the Inspector shall have declared the sheep to be infected sheep, be liable, in respect of sheep infected with lice, in the same manner as if such sheep were infected with scab.

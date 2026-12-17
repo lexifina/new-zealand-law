@@ -1,0 +1,3 @@
+# Section V: Savings carried to Revenue of next year.
+
+All sums of money hereby appropriated to the public service for the year ending the thirtieth day of June one thousand eight hundred and sixty-six and which shall not be expended during such year shall be carried to the credit of the following year and shall not be applied at any future time to the particular service for which the appropriation shall have been made unless a contract or engagement shall have been made or entered into before the expiration of such year by which a liability so to apply the same shall have been incurred but such sums shall be subject to be appropriated by the General Assembly as Ordinary Revenue for the year next ensuing.

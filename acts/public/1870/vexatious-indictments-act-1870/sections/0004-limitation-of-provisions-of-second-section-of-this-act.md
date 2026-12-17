@@ -1,0 +1,5 @@
+# Section 4: Limitation of provisions of second section of this Act.
+
+### 30 and 31 Vict c. 35, s. 1.
+
+The provisions of the second section of this Act shall not extend of be applicable to prevent the presentment to or finding by a Grand Jury of any bill of indictment containing a count or counts for any of the offences in the said second section mentioned, if such count or counts be such as may now be lawfully joined with the rest of such bill of indictment, and if the same count or counts be founded (in the opinion of the Court in or before which the same bill of indictment be preferred) upon the facts or evidence disclosed in any examinations or depositions taken before a Justice of the Peace in the presence of the person accused or proposed to be accused by such bill of indictment, and transmitted or delivered to such Court in due course of law; and nothing in this Act shall extend or be applicable to prevent the presentment to or finding by a Grand Jury of any bill of indictment if such bill be presented to the Grand Jury with the consent of the Court in or before which the same may be preferred.

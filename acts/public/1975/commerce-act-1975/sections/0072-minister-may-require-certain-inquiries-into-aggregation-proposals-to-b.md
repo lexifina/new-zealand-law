@@ -1,0 +1,3 @@
+# Section 72: Minister may require certain inquiries into aggregation proposals to be held in private
+
+If the Minister is of the opinion that the business or any activities or arrangements in the course of the business carried on by any person would be seriously prejudiced in a material respect if the Commission were to sit in public with respect to an aggregation proposal, he may in the notice signed by him under section 68(4) of this Act require the Commission to hold its inquiry into that proposal, or any part of it, in private and may, at the request of an interested party, direct that the notice be not published in the *Gazette*.

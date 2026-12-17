@@ -1,0 +1,3 @@
+# Section 14: Empowering local authorities in Otago and Southland to contribute towards cost of super voltage cancer unit.
+
+It shall be lawful and be deemed always to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of the Otago Land District or the Southland Land District to expend out of its general fund or account, not later than the thirty-first day of March, nineteen hundred and fifty-seven, any sum or sums of money for the purpose of contributing towards the fund established by the Otago-Southland Division of the British Empire Cancer Campaign Society (Incorporated) to meet the cost of the purchase and installation at the Dunedin Hospital of a super voltage cancer unit.

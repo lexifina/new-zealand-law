@@ -1,0 +1,3 @@
+# Section 28: Certain animals or birds not to be introduced.
+
+It shall not be lawful for any person to introduce any fox venomous reptile hawk vulture or other bird of prey into the Colony, or to liberate or allow to go at large any fox venomous reptile hawk vulture or other bird of prey which may have already been introduced, or to have any fox venomous reptile hawk vulture or other bird of prey not indigenous to the Colony in his possession; and every person offending against the provisions of this section shall be liable, on conviction thereof before any two Justices of the Peace, to a penalty not exceeding one hundred pounds, and in default of payment to be imprisoned for a period of not more than six months.

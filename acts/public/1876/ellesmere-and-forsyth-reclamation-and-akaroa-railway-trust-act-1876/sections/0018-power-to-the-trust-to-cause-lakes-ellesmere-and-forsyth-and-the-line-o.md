@@ -1,0 +1,5 @@
+# Section 18: Power to the Trust to cause Lakes Ellesmere and Forsyth and the line of railway to Akaroa to be surveyed.
+
+In order that information may be obtained as to the area of the land covered by Lakes Ellesmere and Forsyth, and as to the best means of draining and reclaiming the same, and also for the purpose of determining the best route for the said line of railway to Akaroa Harbour, the Trust may, as soon as conveniently may be after the passing of this Act, cause the same to be surveyed and examined, and for that purpose may employ such surveyors engineers or other persons as may be necessary.
+
+The Trust, or any of their surveyors or engineers, may enter into or upon any waste lands of the Crown for the purpose of carrying on any such survey or examination, and may erect and set up posts poles or other survey marks in any part of the waters of the said lakes, or on the land covered by such waters, or on the shores of the said lakes, or on any of such lands that it may be necessary to enter upon for the purposes of this Act, and may dig probe or otherwise ascertain the nature of the soil so entered upon.

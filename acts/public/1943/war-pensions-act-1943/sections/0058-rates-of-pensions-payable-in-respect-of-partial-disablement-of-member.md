@@ -1,0 +1,3 @@
+# Section 58: Rates of pensions payable in respect of partial disablement of member.
+
+In respect of the partial disablement of a member of the Emergency Reserve Corps the rates of the pensions (other than an economic pension) payable under this Part of this Act to the member or to his or her dependants shall be such less rates than the maximum rates prescribed by the last preceding section in respect of total disablement as may in each case be determined by the War Pensions Board or the War Pensions Appeal Board, as the case may be, regard being had in every such case to the nature and probable duration of the disablement.

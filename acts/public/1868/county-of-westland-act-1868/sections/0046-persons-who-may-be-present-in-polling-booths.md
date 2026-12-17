@@ -1,0 +1,5 @@
+# Section 46: Persons who may be present in polling booths.
+
+### Sixth Schedule.
+
+No other person except the Returning Officer or his Deputy the Polling Clerks (if any) and not exceeding two Agents at each polling booth for each candidate to be appointed in writing by the candidate together with a sufficient number of Constables to keep order shall remain in any polling booth during the polling and no person whatever except the Returning Officer or Deputy Returning Officer and the Poll Clerk to whom any vote shall be tendered shall speak to any elector after he shall have entered the polling booth and before he shall have signed the entry thereof to be made as hereinafter provided and any person offending against any of the provisions of this section shall forfeit a sum not exceeding twenty pounds to be recovered before any two Justices of the Peace in a summary way Provided always that no such Poll Clerk or Agent shall be employed or be permitted to be present and to remain in any polling booth during the polling unless he shall have made and subscribed in the presence of the Returning Officer or his Deputy a declaration in the form in the sixth Schedule.

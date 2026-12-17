@@ -1,0 +1,3 @@
+# Section 17: Proceedings for cancelling previous registration on change of registration.
+
+Every Registrar who inserts the name of any person on the roll in respect of any claim made under sections fourteen or fifteen of this Act shall indorse on such claim the words Registered in the Electoral District of [*name of district*], and shall sign and date the same, and forthwith transmit the same to the Registrar of the district where the claimant was previously registered, who shall forthwith erase the name of such person from the roll of such last-mentioned district, and append his initials to the erasure, and, having indorsed the claim with a note of such erasure, shall return the claim to the Registrar from whom be received it, for filing in his office.

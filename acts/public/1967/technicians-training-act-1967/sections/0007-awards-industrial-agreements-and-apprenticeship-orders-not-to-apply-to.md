@@ -1,0 +1,3 @@
+# Section 7: Awards, industrial agreements, and apprenticeship orders not to apply to trainees after establishment of technician training council
+
+As from the commencement of any Order in Council made under section 3 of this Act, or on and after a date specified in the order, no award or industrial agreement under the Industrial Conciliation and Arbitration Act 1954 or agreement under the Labour Disputes Investigation Act 1913, and no apprenticeship order under the Apprentices Act 1948, shall apply to the employment of any trainee who is affected by the order or to any contract of service entered into between any such trainee and his employer.

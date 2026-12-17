@@ -1,0 +1,3 @@
+# Section 198: Forgery of declaration or certificate a misdemeanour.
+
+Every person who knowingly and wilfully makes, or assists in making, or procures to be made, a false or fraudulent declaration or certificate with respect to any steamship requiring a certificate under the Third Part of this Act, or who forges, assists in forging, or procures to be forged, fraudulently alters, assists in fraudulently altering, or procures to be fraudulently altered, any declaration or certificate required by the Third Part of this Act, or any words or figures in any such declaration or certificate, or any signature thereto, shall be deemed guilty of a misdemeanour.

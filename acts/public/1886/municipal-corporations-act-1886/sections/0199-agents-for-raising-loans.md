@@ -1,0 +1,5 @@
+# Section 199: Agents for raising loans.
+
+The Council, or, in the case of a joint special loan, the Councils or Boards of the boroughs and the other local authorities jointly raising such loan, may appoint any incorporated company or association, or any such company or association, together with one or more persons, or any two or more persons, within or out of the colony, to be Agents for raising and managing any loan authorized to be raised under this Act, and such Agents shall have full power to raise such loan by bonds, debentures, or otherwise, in such manner, and either at once or such times, in such parts, and upon such terms and conditions, as such Council or united Councils or Boards direct.
+
+All such bonds or debentures shall be signed by the Mayor of the borough raising the loan, and countersigned by the Treasurer, or shall be signed by the Agents, if any, for raising the loan; and, in the case of a joint loan, shall be signed and countersigned in such manner as may be agreed upon by the local authorities jointly raising the loan.

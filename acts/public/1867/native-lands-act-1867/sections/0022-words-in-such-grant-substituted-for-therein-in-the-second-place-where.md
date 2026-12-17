@@ -1,0 +1,3 @@
+# Section 22: Words in such grant substituted for therein in the second place where it occurs in the forty-sixth section of the said Act.
+
+The words following that is to say in such grant shall be substituted for the word therein in the place where it secondly occurs in the forty-sixth section of the said Act and the said Act shall be construed and read as if such words had originally been inserted in the said section of the said Act instead of the said word therein in such place as aforesaid and it is hereby declared that the word therein in such place as aforesaid applies and refers to the Crown grant in the said forty-sixth section referred to and not to the certificate in the said section referred to.

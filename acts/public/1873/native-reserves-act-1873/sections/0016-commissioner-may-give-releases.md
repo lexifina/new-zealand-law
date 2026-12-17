@@ -1,0 +1,3 @@
+# Section 16: Commissioner may give releases.
+
+Upon the receipt by any Native Reserves Commissioner appointed under this Act of the accounts and reports respectively mentioned in section eleven of this Act, and upon payment and delivery to him of the moneys and other property respectively mentioned in section twelve of this Act, and whether before or after any such examination and inquiry as provided by section fourteen of this Act, it shall be lawful for such Native Reserves Commissioner appointed as aforesaid to give to the Commissioner or Delegate from whom he shall have received the same a full and complete release and discharge from all claims and demands in respect of the Native reserves referred to therein.

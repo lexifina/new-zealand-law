@@ -1,0 +1,3 @@
+# Section IX: Moneys arising from sale of land to be paid to account of Comptroller.
+
+From and after the issue of such debentures all the net moneys arising from the sale or letting of the Waste Lands of the Crown within the Province of Southland shall for the purposes of the said Act and this Act be paid into the Public Account and carried to an account to be called The Southland Debt Redemption Fund and such fund shall be charged with the payment or redemption of all debentures issued under the said Act or this Act and the repayment of all moneys and all costs charges and expenses paid or incurred under the said Act or this Act.

@@ -1,0 +1,5 @@
+# Section 103: Provisions of Act as to false description not to apply in certain cases.
+
+Where, at the commencement of this Act, a trade description is lawfully and generally applied to goods of a particular class, or manufactured by a particular method, to indicate the particular class or method of manufacture of such goods, the provisions of this Act with respect to false trade descriptions shall not apply to such trade description when so applied.
+
+But where such trade description includes the name of a place or country, and is calculated to mislead as to the place or country where the goods to which it is applied were actually made or produced, and the goods are not actually made or produced in that place or country, this section shall not apply unless there is added to the trade description, immediately before or after the name of that place or country, in an equally conspicuous manner with that name, the name of the place or country, or, if a colony, the name of the particular colony in which the goods and the material or substance thereof were actually made or produced, with a statement that they were made or produced there.

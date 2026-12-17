@@ -1,0 +1,3 @@
+# Section 3: Vacating of mortgages by companies or corporate bodies.
+
+Any receipt authorized to be given by the said section shall be deemed to have been duly signed or given if signed or given by the attorney or agent of any corporation, company, or association duly empowered to give the same, or empowered generally to give receipts and discharges for money due upon mortgage on behalf of such corporation, company, or association; and every such receipt so made or given shall be valid and effectual for the purposes of the said section and of this Act, and, in the case of a corporation, company, or association, having a common seal, shall be binding in the same way and to the same extent as if such receipt had been duly sealed with its seal.

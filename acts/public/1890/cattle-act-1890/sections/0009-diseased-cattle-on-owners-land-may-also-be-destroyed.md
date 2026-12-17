@@ -1,0 +1,5 @@
+# Section 9: Diseased cattle on owner’s land may also be destroyed.
+
+If any diseased cattle are found on any land lawfully in the occupation of the owner of such cattle, any Inspector may require such owner to destroy so many of the said cattle as the Inspector shall think necessary.
+
+If any such owner shall dispute the Inspector’s opinion as to the necessity of destroying any cattle, he may call in the evidence of any expert he may think fit, and the question of the necessity of destroying such cattle then shall be determined by a Resident Magistrate or by two Justices of the Peace upon the evidence of the Inspector who may have directed such cattle to be destroyed, and such other evidence as may be brought before him or them; and, in the event of the decision being given against the owner, the Magistrate or Justices shall order the cattle to be destroyed, and may award the costs of hearing the case, together with the amount of the expense incurred in destroying such cattle, to be paid by such owner.

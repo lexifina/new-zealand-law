@@ -1,0 +1,3 @@
+# Section HG 18: Company that ceases to be loss attributing qualifying company also ceases to be qualifying company
+
+Where any company which is a loss attributing qualifying company for any income year ceases to be a loss attributing qualifying company for the immediately succeeding income year, that company is also deemed, for the purposes of this Act, and notwithstanding any other provision of this subpart, to have ceased to be a qualifying company on the first day of that immediately succeeding income year, but without prejudice to any ability of that company subsequently to become once again a qualifying company.

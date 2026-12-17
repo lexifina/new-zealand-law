@@ -1,0 +1,4 @@
+# Section 4: Quarry or gravel-pit may be taken when required for construction of public work, or stone or gravel may be taken.
+
+Where any public work has been authorized to be carried out by or on behalf of His Majesty and gravel or stone is required in the construction of such work, any land may be taken under the principal Act for the purposes of a gravel-pit or quarry to be used in connection with such work, or the Minister may, by his servants or agents, after twenty-four hours’ notice to the occupier, enter on any such land, other than land occupied as a garden or ornamental shrubbery, and dig and take any stone, gravel, or other material therefrom.
+Reasonable compensation shall be paid for any injury done to or material taken from the land entered upon, and in the event of any dispute the amount thereof shall be determined in manner set out in Part III of the principal Act.

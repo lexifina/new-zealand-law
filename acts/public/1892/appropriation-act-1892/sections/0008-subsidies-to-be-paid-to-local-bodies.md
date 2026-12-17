@@ -1,0 +1,11 @@
+# Section 8: Subsidies to be paid to local bodies.
+
+There shall be issued and paid by the Colonial Treasurer out of the Consolidated Fund to the Council or Board of each county, road district, town district, and borough, in respect of the general rates described in the Schedule to The Local Bodies’ Finance and Powers Act, 1885 (in this section referred to as the said Act), levied for the year ending the thirty-first day of March, one thousand eight hundred and ninety-three, and actually collected on or before the thirtieth day of June ensuing next after the said thirty-first day of March, one-fourth of the amounts to which they would be entitled under the plan of distribution described in the Schedule to the said Act:
+
+Provided that seventy-five per centum, and no more, of the amount which it is estimated by the Commissioner of Taxes may become payable to any local body may be advanced to such local body within the year ending the thirty-first day of March, one thousand eight hundred and ninety-three:
+
+Provided also that on receipt by the Commissioner of Taxes of returns, duly verified by the declaration of the Chairman or Treasurer of a local body, showing the amount of the rates aforesaid actually collected to the thirtieth day of June, one thousand eight hundred and ninety-three, the amount of subsidy found to be payable in respect of such rates, less the amount (if any) advanced as aforesaid, shall be paid to such local body; and any sum advanced in excess of the amount so found to be payable shall be repaid by the local body to the Public Account or be recovered by the Colonial Treasurer out of any moneys payable to such local body.
+
+In case any doubt arises as to the several payments to be made under this section and the Schedule to the said Act, or as to payments to be made in respect of newly-formed districts wherein the Board has not had sufficient time to levy and collect rates, the Governor in Council may authoritatively decide the amounts of such payments.
+
+All statutory declarations required to be made by a local authority for the purposes of The Local Bodies’ Finance and Powers Act, 1885, shall, from and after the passing of this Act, be exempt from stamp-duty.

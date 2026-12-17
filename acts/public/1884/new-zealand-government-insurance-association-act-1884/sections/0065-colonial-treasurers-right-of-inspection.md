@@ -1,0 +1,3 @@
+# Section 65: Colonial Treasurer’s right of inspection.
+
+The Colonial Treasurer for the time being, or any person appointed by him, shall be at all times entitled to inspect all books, deeds, instruments, securities, and papers of the Board, and to be afforded all information he may desire concerning the affairs of the Board; and any director, local director, or officer of the Board who refuses or neglects to produce to the Colonial Treasurer, or such person, any books, deeds, instruments, securities, or papers which it is in his power to produce, or obstructs the examination of the same, or refuses or neglects to afford any information which it is in his power to afford, shall be liable to a penalty not exceeding one hundred pounds.

@@ -1,0 +1,3 @@
+# Section 2: Copyright law to apply to certain photographs without registration.
+
+The protection of the copyright law shall, in respect of photographs other than portraits of persons or of groups of persons, or photographs of any subject for the taking of which valuable consideration has been given, apply in all respects as if such photographs had been duly registered and protected under such law in favour of the person or firm taking and producing such photographs, for a period of five years from the date of the first taking the same, if the word Protected, followed by the name of the person or firm taking such photographs, and the true date of such taking, are made part of the original plate, and clearly appear in each reproduction thereof.

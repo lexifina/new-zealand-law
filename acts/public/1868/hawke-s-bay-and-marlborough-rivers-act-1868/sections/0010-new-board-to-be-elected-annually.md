@@ -1,0 +1,3 @@
+# Section 10: New Board to be elected annually.
+
+The members of the Board shall continue in office for one year and at the expiration of one year from the date of the first general meeting for the election of the first Board and in every succeeding year and at a convenient place within each district to be fixed by the Board or if there be no Board then by the Superintendent the voters shall in manner herein provided elect a sufficient number of persons to be a Board for the district and the chairman of such meeting shall report in writing to the Superintendent the names of the persons so elected.

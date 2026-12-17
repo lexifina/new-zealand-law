@@ -1,0 +1,5 @@
+# Section 7: Account previous to departure to be delivered to Collector.
+
+### General transires. (In lieu of sec. 128 of 21 and 22 Vict. No. 40.)
+
+Before any coasting ship in ballast or otherwise shall depart from any port an account with a duplicate thereof in the form contained in the eighth Schedule to The Customs Regulation Act 1868 or to that effect and signed by the master shall be delivered to the Collector who shall retain the duplicate and return the original account dated and signed by him and such account shall be the clearance of the ship for the voyage and the transire or pass for the goods expressed therein and if any such account shall be false or if any ship shall depart without such clearance the master shall forfeit the sum of twenty pounds Provided always that the Commissioner may whenever it shall appear to him expedient grant general transires upon such conditions as he may prescribe for the lading and clearance and for the entry and unlading of any coasting ship and goods and the same may be revoked by notice in writing under the hand of the Commissioner delivered to the master or owner of any ship or any of the crew on board.

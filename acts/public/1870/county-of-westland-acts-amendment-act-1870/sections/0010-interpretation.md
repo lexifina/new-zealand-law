@@ -1,0 +1,3 @@
+# Section 10: Interpretation.
+
+In the provisions of The Regulation of Elections Act 1870 incorporated herein the term Electoral Roll shall for the purposes of this Act mean Voters Roll and the term Clerk of the House of Representatives shall mean Registrar of the Supreme Court of the Judicial District within which the Electoral District is situate In the forty-third section of The Regulation of Elections Act 1870 as incorporated herein the expression as the Governor in Council shall appoint under ‘The Miners Representation Act 1862’ shall mean as the Returning Officer shall appoint under the fiftieth section of ‘The County of Westland Act 1868’

@@ -1,0 +1,3 @@
+# Section 39: Public Trustee to contribute to maintenance in certain cases.
+
+The Public Trustee shall, for the purposes of this Act, be deemed to be a near relative of any destitute person maintained partly or wholly by the Government of the colony, or by any local authority, or by the trustees of any benevolent institution, in the place of his or her actual near relative who has died intestate; and be is hereby authorised and shall contribute, out of the estate in his hands of any such intestate person, in the same manner in all respects as the person so dying intestate would have been liable to contribute had he been alive.

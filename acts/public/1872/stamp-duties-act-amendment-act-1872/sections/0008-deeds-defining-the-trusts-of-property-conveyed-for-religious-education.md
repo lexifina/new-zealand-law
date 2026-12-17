@@ -1,0 +1,3 @@
+# Section 8: Deeds defining the trusts of property conveyed for religious educational or charitable purposes exempt from duty.
+
+Every deed or instrument made or executed for the purpose of declaring or defining the trusts contained in or the powers or purposes for which any such conveyance assignment transfer or other assurance as last aforesaid shall have been made, or for the purpose of conveying assigning or transferring the property comprised therein to any other person or persons as a trustee or as trustees for any such religious denomination congregation society or body of persons associated or incorporated for religious or charitable purposes, or for the promotion of education, shall also be exempt from the Stamp duties imposed by the said Act and this Act.

@@ -1,0 +1,11 @@
+# Section 359: Sentence may be ordered to be served either in district where trial held or offence committed.
+
+- **((1.))** When any person is convicted of any offence at any substituted Court upon the trial of any indictment, the Judge of such substituted Court before whom any such conviction shall have taken place, or, in case sentence shall not then be passed, the Judge of such substituted Court at any subsequent sitting of such substituted Court, may order and adjudge such convict to be punished according to law at any place either within the district wherein such substituted Court is held or within the district where such offence was committed or supposed to have been committed.
+
+- **((2.))** In cases where such Judge shall order such convict to be punished in such last-mentioned district, such Judge may, after passing sentence upon such convict, make an order commanding the gaoler of the prison at or near the place of trial to which the convict was removed under any order to cause such convict to be delivered into the custody of the gaoler of such prison as he thinks lit in any such last-mentioned district, together with such order, and commanding such gaoler to receive such convict into his custody in such prison, and him there safely to keep until such sentence is executed upon such convict according to law, or until he shall be otherwise delivered by due course of law.
+
+- **((3.))** Where sentence of death is passed the Judge may make an order commanding the Sheriff of the Sheriff’s district in which the place so ordered to be the place of punishment shall be to execute such sentence upon such convict within his district according to law, in the same manner as if he had been tried and received such sentence in such Sheriff’s district.
+
+  Every such Sheriff and gaoler respectively is hereby commanded to perform and execute according to law each and every thing which he shall be commanded to perform and execute by any such order.
+
+- **((4.))** The several Forms in the Second Schedule to this Act contained, or forms to the like effect, shall be deemed good, valid, and sufficient in law; and, in the case of any order directed to any Sheriff and commanding him to execute any sentence, it shall be sufficient to deliver such order either to such Sheriff or to his Deputy-Sheriff in his absence.

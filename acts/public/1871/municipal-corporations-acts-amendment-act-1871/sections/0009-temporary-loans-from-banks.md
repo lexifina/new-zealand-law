@@ -1,0 +1,3 @@
+# Section 9: Temporary loans from Banks.
+
+For the temporary accommodation of City and Borough Councils pending the receipt of rates endowments or other revenues it shall be lawful for such Councils for the purpose of carrying on or completing public works then in progress to obtain advances from Banks by overdrafts of the current account but no such overdraft or accommodation shall at any time under any circumstances exceed one fourth of the prior year’s income Provided also that such Bank overdraft shall be liquidated before the conclusion of each financial year and that neither the Provincial nor General Revenue shall be responsible in respect thereof.

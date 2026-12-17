@@ -1,0 +1,3 @@
+# Section 12: Every second offence of uttering &c after a previous conviction shall be felony. 24 and 25 Vict. c. 99. s﻿.﻿12.
+
+Whosoever having been convicted either before or after the passing of this Act of any such misdemeanor as in any of the last three preceding sections mentioned or of any felony against this or any former Act relating to the coin shall afterwards commit any of the misdemeanors in any of the said sections mentioned shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

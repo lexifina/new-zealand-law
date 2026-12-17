@@ -1,0 +1,3 @@
+# Section XI: Any person desirous of having his name omitted to give notice signed in the presence of a Justice of the Peace.
+
+If any person whose name shall be on any such list of voters shall be desirous of having his name removed therefrom or any of his qualifications therein stated struck out he shall in the month of April give notice in writing (to be signed by him in the presence of and attested by a Justice of the Peace) in the form or to the effect of the form numbered 3 in the Schedule hereto to the registration officer of the district and the said registration officer shall strike the name of such person out of the said list or shall strike out such qualification as he shall desire to have omitted accordingly.

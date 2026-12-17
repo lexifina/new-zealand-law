@@ -1,0 +1,13 @@
+# Section 297: Examining place, Customs containerbase, sufferance wharf, and wharf deemed to be Customs controlled area
+
+- **(1)** Any place that was, immediately before the commencement of this Act,—
+
+  - **(a)** an examining place appointed by the Comptroller of Customs in accordance with section 32 of the Customs Act 1966; or
+
+  - **(b)** a Customs containerbase appointed by the Comptroller of Customs in accordance with section 32A of the Customs Act 1966; or
+
+  - **(c)** a sufferance wharf appointed by the Comptroller of Customs in accordance with section 29 of the Customs Act 1966—
+
+  shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 for the purpose described in section 10(c).
+
+- **(2)** Any place that was, immediately before the commencement of this Act, a wharf appointed by the Comptroller of Customs in accordance with section 28 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under section 12 for the purpose described in section 10(d).

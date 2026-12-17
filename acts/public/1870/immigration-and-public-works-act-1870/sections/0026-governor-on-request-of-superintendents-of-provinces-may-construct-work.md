@@ -1,0 +1,3 @@
+# Section 26: Governor on request of Superintendents of Provinces may construct works for supply of water to Gold Field.
+
+The Governor may on the request of the Superintendent and Provincial Council of any Province in which any proclaimed Gold Field is cause to be constructed completed extended repaired or maintained such works for supplying water to such Gold Field as he may from time to time think fit and may enter into contracts for the construction completion or extension of such works or for purchasing or otherwise acquiring any drains dams water-races reservoirs or other works already constructed which may appear to the Governor suitable for any such purpose as aforesaid.

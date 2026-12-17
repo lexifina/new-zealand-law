@@ -1,0 +1,3 @@
+# Section 190: Breach of Act resulting in dangerous condition
+
+Where, in the opinion of an Inspector, a coal mine or any part thereof is immediately dangerous to life by reason of any breach of this Act or of any regulations thereunder, he may, in addition to taking proceedings as for an offence against this Act, require by notice in writing the withdrawal of the workmen from the coal mine or part thereof until the cause of danger is removed, and with respect to such withdrawal section 189 of this Act shall apply except the provisions regarding the lodging of an objection and the reference of the matter to the Magistrate’s Court.

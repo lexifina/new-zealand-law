@@ -1,0 +1,3 @@
+# Section 28: Case may be referred to Supreme Court on petition.
+
+Upon petition in that behalf presented to the Supreme Court by any member of the Board, or by any person showing to the satisfaction of the Court that he has an interest in any property for the time being administered by the Public Trustee, the said Court or any Judge thereof shall have power to summon the Public Trustee and require him to answer the allegations of the petition, and may thereupon, at a hearing to be appointed in that behalf, make such order in relation to the conduct of the Public Trustee as trustee guardian or committee in the matter giving rise to such petition as the said Court shall think fit.

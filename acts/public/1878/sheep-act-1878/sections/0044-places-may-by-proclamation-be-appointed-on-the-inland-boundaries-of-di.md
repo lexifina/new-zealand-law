@@ -1,0 +1,3 @@
+# Section 44: Places may, by Proclamation, be appointed on the inland boundaries of districts at which all sheep shall be introduced.
+
+The Governor may, from time to time, by Proclamation to be published in the *Gazette*, appoint one or more place or places, at or adjacent to the inland boundaries of any district, at some one or other of which places all sheep to be introduced by land into any such district shall be crossed over such boundaries, and no sheep shall be introduced by land into any district unless at some one of such places; and any person crossing sheep over any such boundary at any other place than the one which shall have been so appointed shall be liable to a penalty of one hundred pounds.

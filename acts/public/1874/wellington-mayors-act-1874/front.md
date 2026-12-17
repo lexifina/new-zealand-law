@@ -1,0 +1,7 @@
+# Wellington Mayors Act 1874: long title
+
+An Act to provide for the Election of Mayors of the City of Wellington.
+
+Preamble.WHEREAS it is expedient to make other provisions than those which by law now exist for the election of Mayors of the City of Wellington:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and By the authority of the same, as follows:—

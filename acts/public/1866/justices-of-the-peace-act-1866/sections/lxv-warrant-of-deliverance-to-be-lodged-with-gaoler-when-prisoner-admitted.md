@@ -1,0 +1,3 @@
+# Section LXV: Warrant of deliverance to be lodged with gaoler when prisoner admitted to bail.
+
+In all cases where a Justice of the Peace shall admit to bail any person who shall then be in any prison charged with the offence for which he shall be so admitted to bail such Justice shall send to or cause to be lodged with the keeper of such prison a warrant of deliverance (38) under his hand requiring the said keeper to discharge the person so admitted to bail if he be detained for no other offence and upon such warrant of deliverance being delivered to or lodged with such keeper he shall forthwith obey the same.

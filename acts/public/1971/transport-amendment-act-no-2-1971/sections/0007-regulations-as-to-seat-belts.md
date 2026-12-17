@@ -1,0 +1,5 @@
+# Section 7: Regulations as to seat belts
+
+Section 77 of the principal Act is hereby amended by adding to subsection (1) (as amended by section 17 of the Transport Amendment Act 1968) the following paragraph:
+
+- **(“(y))** Requiring motorcars and such other classes of motor vehicles as are specified in the regulations to be fitted with seat belts of a type approved by the Secretary by notice in the *Gazette*; requiring that in the case of vehicles first registered on or after the 1st day of July 1972 the seat belts shall be three-point lap and diagonal belts or harnesses of a type so approved; authorising the Secretary to approve the fitting of different types of seat belts for particular vehicles or classes of vehicles where it is not practicable to fit three-point lap and diagonal belts or harnesses; requiring persons 15 years of age or over occupying a seat for which a seat belt is provided to wear the seat belt while the motor vehicle is moving forward; and authorising the Secretary to exempt specified persons or classes of persons and specified vehicles or classes of vehicles from the requirements of the regulations.”

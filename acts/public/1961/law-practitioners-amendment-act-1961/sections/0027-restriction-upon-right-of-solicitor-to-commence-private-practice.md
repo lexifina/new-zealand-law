@@ -1,0 +1,5 @@
+# Section 27: Restriction upon right of solicitor to commence private practice
+
+- **((1))** Subsection (1) of section 22 of the principal Act is hereby amended by inserting, after the words Government Department, the words and unless during the three years immediately preceding the date of his so commencing practice he has received adequate instruction and examination to the satisfaction of the Council of the District Law Society in the duties of a solicitor under this Act and under any regulations or rules for the time being in force relating to the audit of the trust accounts of solicitors or to the receipt by solicitors of money on deposit or by way of loan without security.
+
+- **((2))** Subsection (2) of section 22 of the principal Act is hereby amended by adding the words A copy of every such application shall be served on the Secretary of the District Law Society for the district in which the application to the Court is made, and that Society shall be entitled to be heard on the application.

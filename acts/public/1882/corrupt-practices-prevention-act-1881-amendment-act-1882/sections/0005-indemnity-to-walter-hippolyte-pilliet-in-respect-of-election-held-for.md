@@ -1,0 +1,9 @@
+# Section 5: Indemnity to Walter Hippolyte Pilliet in respect of election held for Stanmore District in December, 1881.
+
+Whereas on the trial of an election petition regarding the election of a member for the House of Representatives for the Stanmore Electoral District, the Judges who tried the said petition found that Walter Hippolyte Pilliet had been guilty of an illegal practice, and declared the election void:
+And whereas such finding has been reported to the House of Representatives, and duly entered in the Journals of the House:
+And whereas it appears that the illegal act committed by the said Walter Hippolyte Pilliet was of a purely technical character, and that he should be relieved from the penalties or disqualifications imposed by the said Act:
+
+Be it therefore enacted that the said Walter Hippolyte Pilliet is hereby freed and discharged from and indemnified against all penalties, forfeitures, incapacities, and disabilities that he may have incurred by reason of anything he may have done in and about the election held in and for the Stanmore Electoral District in the month of December, one thousand eight hundred and eighty-one; and, notwithstanding anything he may have done or omitted to do, he shall be eligible for election to a seat in the House of Representatives, and shall hold the appointments he held prior to the said election, and possess the privileges he possessed prior to the said election, as if he had not committed any offence under The Corrupt Practices Prevention Act, 1881, and no proceedings for any offences under The Corrupt Practices Prevention Act, 1881, committed by him prior to the passing of this Act, shall be commenced against him in any Court.
+
+Provided that the foregoing provisions shall not be taken as altering or in any way affecting the certificate of the Judges that the said Stanmore election is void.

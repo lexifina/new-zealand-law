@@ -1,7 +1,0 @@
-# Section 45: Extension of term of Governor or Deputy Governor
-
-*[repealed]*
-
-## History
-
-- Section 45: repealed, on 1 July 2022, by section 299(2) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).

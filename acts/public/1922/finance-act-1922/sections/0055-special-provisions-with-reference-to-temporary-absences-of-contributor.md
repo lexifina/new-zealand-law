@@ -1,0 +1,13 @@
+# Section 55: Special provisions with reference to temporary absences of contributors from Education service.
+
+- **((1.))** Section twenty-eight of the Public Service Classification and Superannuation Amendment Act, 1908, is hereby amended by repealing the proviso to paragraph (*b*) of subsection three, and substituting the following proviso:—
+
+  “Provided that the Board may, if it thinks fit, for special reasons, on the application of the contributor made before the expiry of the said period of twelve months, extend the period herein prescribed for a further period not exceeding twelve months; or may, in any case where a contributor is the holder of a scholarship or bursary granted by the Government of New Zealand or by any university, or university college, or other educational institution within the British dominions, extend the first-mentioned period of twelve months for a further period not exceeding two years in the case of a scholarship or bursary held in New Zealand, and not exceeding three years in the case of a scholarship or bursary held out of New Zealand.”
+
+- **((2.))** In the case of any contributor who was on active service as a member of an Expeditionary Force under the Expeditionary Forces Act, 1915, the Board may, for the purposes of paragraph (*b*) of subsection three of section twenty-eight of the Public Service Classification and Superannuation Amendment Act, 1908, grant any extension of the period of unemployment it deems fit in respect of any interval elapsing between the date at which such contributor was discharged from the Expeditionary Force and the date on which he resumed employment in the Education service, notwithstanding that an application for such extension had not been made within the time prescribed.
+
+- **((3.))** In any case where the period of unemployment has been extended as aforesaid the contributor shall be deemed to have retired from the Education service at the end of the period as so extended unless he sooner obtains employment in the Education service.
+
+- **((4.))** In calculating any period of unemployment under paragraph (*b*) of the said section twenty-eight, as amended by this section, no account shall be taken of any period during which a contributor has been on active service as a member of an Expeditionary Force under the Expeditionary Forces Act, 1915, or has been employed by the Government of New Zealand as a teacher in Western Samoa.
+
+- **((5.))** Subsection two of section thirty-five of the War Legislation Amendment Act, 1916, and section thirty-one of the Finance Act, 1921–22, are hereby repealed.

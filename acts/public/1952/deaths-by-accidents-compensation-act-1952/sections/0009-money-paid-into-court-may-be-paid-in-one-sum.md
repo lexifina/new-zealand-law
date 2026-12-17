@@ -1,0 +1,3 @@
+# Section 9: Money paid into court may be paid in one sum
+
+If the defendant pays money into court, it shall be sufficient if he pays it in one sum for the benefit of all persons entitled under this Act as a compensation for his wrongful act, neglect, or default, without specifying the shares into which it is to be divided.

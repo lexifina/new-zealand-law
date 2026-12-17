@@ -1,0 +1,3 @@
+# Section 30: Penalty for insulting Chairman or member of Court, &c., or interrupting proceedings.
+
+If any person shall wilfully insult any Chairman of any Licensing Court or any member of such Court or the Clerk thereof, while any such Chairman or member of any Licensing Court or the Clerk thereof shall be sitting or acting in any proceedings under the said Act or this Act, or shall wilfully interrupt the proceedings of the Court, every such person shall be liable to a penalty not exceeding ten pounds for each offence, and in default of payment the offender may be committed to prison for any term not exceeding fourteen days, unless the fine shall be sooner paid.

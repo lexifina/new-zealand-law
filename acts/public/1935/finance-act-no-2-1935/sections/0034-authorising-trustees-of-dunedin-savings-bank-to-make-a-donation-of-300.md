@@ -1,0 +1,3 @@
+# Section 34: Authorising trustees of Dunedin Savings-bank to make a donation of £300 to Dunedin Branch of New Zealand Crippled Children's Society
+
+Notwithstanding anything contained in the Savings-banks Act 1908, the trustees of the Dunedin Savings-bank may, during the present financial year, pay out of the profits of the bank to the Dunedin Branch of the New Zealand Crippled Children's Society a sum or sums not exceeding in all the sum of 300 pounds, to be applied by the society for the objects thereof as set out in its rules, and any such payments heretofore so made shall be deemed to have been lawfully made.

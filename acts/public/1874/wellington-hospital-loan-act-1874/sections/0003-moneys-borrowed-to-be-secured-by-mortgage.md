@@ -1,0 +1,3 @@
+# Section 3: Moneys borrowed to be secured by mortgage.
+
+In respect of the moneys to be borrowed or taken up under this Act, the Trustees may grant to the person or persons lending the same one or more mortgages upon all or any part of the lands respectively described in the Crown grant dated the fifth day of November, one thousand eight hundred and fifty-one, referred to in the preamble to the said Act and in the Third Schedule to The Wellington City Reserves Act, 1872, in such form and subject to such conditions, and with such powers and provisions, as the said Trustees may think fit and expedient.

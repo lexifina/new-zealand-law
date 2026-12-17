@@ -1,0 +1,3 @@
+# Section 82: Deposit on application for lease.
+
+Any person applying for a lease of any waste lands not already included in any reserve lease or prospecting license, for the purpose of mining for any or all minerals other than gold, shall at the time of application deposit one shilling for every acre over which the application extends, which deposit shall be deducted from any future fees royalty or rent to be paid for or under the lease to be granted in respect of such application, and a further payment of one shilling for every acre shall at the same time be made for the survey of the land applied for.

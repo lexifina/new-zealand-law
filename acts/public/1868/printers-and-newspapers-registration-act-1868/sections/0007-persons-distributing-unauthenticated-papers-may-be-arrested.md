@@ -1,0 +1,3 @@
+# Section 7: Persons distributing unauthenticated papers may be arrested.
+
+If any person sell or offer for sale or gratuitously deliver or offer so to deliver or leave in any public place or otherwise expose to public view any printed paper upon which the name and place of abode of the printer is not printed in the manner hereinbefore directed or upon which a fictitious or false name or place of abode is so printed any person in whose presence any such act is done may seize and detain such first-mentioned person and may take him or deliver him to some constable or other peace-officer to be taken before a Justice of the Peace that such Justice may hear and determine whether the person so taken had been guilty of an offence against this Act.

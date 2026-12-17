@@ -1,0 +1,4 @@
+# Section 2: Governor, with advice of his Executive Council, may authorize Union Bank of Australia to issue paper money.
+
+It shall further be lawful for the Governor or other Officer Administering the Government for the time being of New Zealand, with the advice of his Executive Council, in like manner to proclaim and declare that the Joint Stock Company or Copartnership now carrying on the business of a banker in New Zealand under the style of The Union Bank of Australia, may lawfully issue and circulate within the Colony the promissory notes of the Company payable to bearer on demand, any Law or Ordinance to the contrary thereof notwithstanding:
+Provided that all such notes bear date at the place of issue and be there payable in coin of the realm or other coin lawfully current in the said Colony.

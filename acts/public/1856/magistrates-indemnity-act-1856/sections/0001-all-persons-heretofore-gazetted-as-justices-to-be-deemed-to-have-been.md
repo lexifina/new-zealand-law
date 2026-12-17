@@ -1,0 +1,3 @@
+# Section 1: All persons heretofore gazetted as Justices to be deemed to have been duly appointed.
+
+All persons whose appointments as Justices of the Peace for the Colony or Islands of New Zealand, or for any Province of the said Colony, have at any time heretofore been notified in the New Zealand Government *Gazette*, by the direction of the Governor of the said Colony, or of the Officer lawfully Administering the Government thereof, shall be deemed to have been duly appointed as such Justices, notwithstanding such persons may not have been appointed by Commission under the Public Seal of the Colony, and notwithstanding any other defect or informality in their appointments.

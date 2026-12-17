@@ -1,0 +1,7 @@
+# Section 57: Evidence of offences.
+
+- **((1))** In any case where under section fifty-four of this Act wilful intent must be shown, that intent shall be presumed until the contrary is shown.
+
+- **((2))** If within the Park or in its vicinity any person is found in possession of any wood, tree, shrub, fern, plant, bird, egg, nest, or animal, or any part of any such thing, and, upon being thereunto required by any park ranger or constable or by any person employed in the Park or by any ranger appointed under the Animals Protection and Game Act 1921–22 or by any person in the employment of the Crown duly authorized by the Authority in writing in that behalf, fails or refuses to give a satisfactory account of the manner in which he became possessed of the same, he shall be deemed to have wilfully removed or taken the same in breach of this Act unless he satisfies the Court to the contrary.
+
+- **((3))** In any proceedings for an offence against this Act or any regulations or by-laws under this Act the averment that any lands in question form part of a National Park or of a special area or a wilderness area shall be sufficient without proof of that fact, unless the defendant proves to the contrary, and all plans and maps and copies certified as true under the hand of the Commissioner of Crown Lands or the Chief Surveyor of the Land District in which the land is situated shall be sufficient evidence of their contents without production of the original records, and without the personal attendance of those officers or proof of their signatures.

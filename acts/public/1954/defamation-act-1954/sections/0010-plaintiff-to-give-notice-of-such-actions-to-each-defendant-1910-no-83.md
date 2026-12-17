@@ -1,0 +1,5 @@
+# Section 10: Plaintiff to give notice of such actions to each defendant. 1910, No. 83, s. 5
+
+- **((1))** When two or more actions have been commenced by the same person in respect of the publication of the same or substantially the same defamatory matter in different newspapers, the plaintiff shall as soon as practicable give to the defendant in each of the actions such notice of the existence of the other actions as is reasonably sufficient to enable each defendant to make application for the consolidation of the actions under the provisions hereinafter contained.
+
+- **((2))** If the plaintiff makes default in giving notice as aforesaid to any defendant, that defendant may apply to the Court to dismiss or stay the action, and the Court may, if in its discretion it thinks fit to do so, dismiss or stay the action accordingly.

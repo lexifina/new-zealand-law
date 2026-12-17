@@ -1,0 +1,3 @@
+# Section 34: Goods and chattels to be considered the property of in-coming Trustee.
+
+On the death resignation or removal of the Public Trustee, or of the successor in office of any such Public Trustee, the successor of the Public Trustee so dying resigning or removed shall immediately on his appointment, and by virtue thereof, become administrator of all and singular the goods chattels and credits of every such deceased person as herein mentioned left unadministered by his predecessor; and all the estates goods chattels moneys and effects whatsoever, vested in the Public Trustee so dying resigning or removed, shall vest in such successor immediately upon his appointment to such office.

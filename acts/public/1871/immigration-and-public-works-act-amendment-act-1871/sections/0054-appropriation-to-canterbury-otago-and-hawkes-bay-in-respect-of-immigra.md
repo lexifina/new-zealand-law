@@ -1,0 +1,3 @@
+# Section 54: Appropriation to Canterbury Otago and Hawke’s Bay in respect of Immigration.
+
+Out of any moneys for the time being standing to the credit of the Public Works Account on account of immigration there may be issued and applied any sums not exceeding the sum of twenty-one thousand pounds in recouping to the Province of Canterbury a sum not exceeding seven thousand four hundred pounds and the Province of Otago a sum not exceeding eleven thousand eight hundred pounds and the Province of Hawke’s Bay a sum not exceeding one thousand eight hundred pounds being money expended by such Provinces respectively in and about the introduction of immigrants since the twelfth day of September one thousand eight hundred and seventy.

@@ -1,0 +1,3 @@
+# Section 3: Money to be borrowed under The City of Dunedin Borrowing Act, 1871, limited to £30,000, and to be expended on gasworks.
+
+The amount authorized to be borrowed under The City of Dunedin Borrowing Act, 1871, is hereby limited to a sum not exceeding in the whole thirty thousand pounds, and all moneys so borrowed shall be expended solely for the purchase or construction of gasworks for the supply of the City of Dunedin with gas; and the fifth section of the said Act shall be read as if the sum of thirty thousand pounds had been set forth therein, in place of the sum of one hundred thousand pounds therein contained.

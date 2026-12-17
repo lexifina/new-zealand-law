@@ -1,0 +1,3 @@
+# Section XXIV: Examiner may make special report to the Court.
+
+It shall be lawful for every Judge or Registrar named in any such rule or order as aforesaid for taking examinations under this Act and he is hereby required to make if need be a special report to the Court in which such proceedings are pending touching such examination and the conduct or absence of any witness or other person thereon or relating thereto and the Court is hereby authorized to institute such proceedings and make such order or orders upon such report as justice may require and as may be instituted and made in any case of contempt of the Court.

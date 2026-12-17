@@ -1,0 +1,5 @@
+# Section 52: Laying totalisator odds or dealing in totalisator tickets an offence.
+
+### Ibid, sec. 4
+
+Any person who makes or enters into a bet upon the result of a horse-race, whereby he agrees to pay to the other party to the said bet, if the latter should win the same, a sum of money the amount of which is dependent upon the result of the working of the totalisator on the said horse-race, and any person (not being a person lawfully conducting or employed in the working of a totalisator) who sells or offers for sale, and any person who purchases from him, any ticket, card, or thing entitling or purporting to entitle the purchaser or holder thereof to any interest in the result of the working of the totalisator on any horse-race, or makes any contract or bargain of any kind to pay or receive money upon an event determined or to be determined by the result of the working of the totalisator on any horse-race, is guilty of an offence, and is liable on summary conviction to imprisonment with or without hard labour for a term not exceeding three months, or to a fine not exceeding twenty pounds, or to both fine and imprisonment.

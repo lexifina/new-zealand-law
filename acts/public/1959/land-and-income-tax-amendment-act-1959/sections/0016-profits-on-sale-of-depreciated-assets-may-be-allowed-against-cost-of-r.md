@@ -1,0 +1,7 @@
+# Section 16: Profits on sale of depreciated assets may be allowed against cost of replacement assets
+
+Section one hundred and seventeen of the principal Act is hereby further amended by inserting, after subsection one, the following subsection:
+
+- **(“(1a))** Where the asset is not a building or any part of, or any share or interest in, a building, then, instead of carrying out the provisions of subsection one of this section, or carrying out those provisions to the full extent provided in that subsection, the Commissioner, upon application made in writing by or on behalf of the taxpayer not later than six months after the end of the income year in which the taxpayer sells or otherwise disposes of the asset, or within such further period as the Commissioner in his discretion may allow in any case or class of cases, may permit an amount equal to the total of the deductions which would otherwise be disallowed under that subsection, or such portion of that total as he thinks fit, to be applied in reduction of the cost, for the purpose of calculating depreciation allowable under this Act, of any property which the Commissioner is satisfied has before the making of the application been acquired by the taxpayer to replace the asset so sold or otherwise disposed of:
+
+  “Provided that any amount by which the cost of any property has been reduced under this subsection shall, for the purposes of subsection one of this section, be deemed to be a deduction allowed in respect of the depreciation of that property.”

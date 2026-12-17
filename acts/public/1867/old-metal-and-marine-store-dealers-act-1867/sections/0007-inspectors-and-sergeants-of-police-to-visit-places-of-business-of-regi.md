@@ -1,0 +1,3 @@
+# Section 7: Inspectors and Sergeants of Police to visit places of business of registered dealers in old metals. Ib. s. 7.
+
+It shall be lawful for two Justices by order in writing to authorize one or more Inspectors or Sergeants of Police to visit at any time the place of business and inspect the goods and books of dealers in old metals who are subject to the regulations of this Act as aforesaid and every such Inspector or Sergeant shall and is hereby empowered to record in the book hereinafter required to be kept by every such, dealer in old metals the day and hour of his visit and place opposite the entry of every article examined by him his initials or name in attestation of the same.

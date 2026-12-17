@@ -1,0 +1,11 @@
+# Section 53D: Purpose of secure exports scheme
+
+The purpose of a secure exports scheme is to help to ensure that goods to be exported under the scheme are—
+
+- **(a)** packaged securely and with no other goods; and
+
+- **(b)** conveyed securely and without interference to the place of shipment and shipped.
+
+## History
+
+- Section 53D: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).

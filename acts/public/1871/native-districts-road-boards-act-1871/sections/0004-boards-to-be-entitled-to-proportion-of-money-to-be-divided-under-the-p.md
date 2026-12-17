@@ -1,0 +1,3 @@
+# Section 4: Boards to be entitled to proportion of money to be divided under The Payments to Provinces Act 1871.
+
+On the division of any Province under section number thirteen of The Payments to Provinces Act 1871 every district constituted under this Act is hereby placed in class three of the said section and the Board thereof shall be entitled accordingly to the same proportion of the money to be divided amongst Road Boards under the said Act as the Road Boards of other Districts of that class And the Colonial Treasurer shall pay over to the Boards constituted under this Act the several sums to which they may be respectively entitled.

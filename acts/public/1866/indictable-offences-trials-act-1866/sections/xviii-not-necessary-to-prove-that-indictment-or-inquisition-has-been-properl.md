@@ -1,0 +1,3 @@
+# Section XVIII: Not necessary to prove that indictment or inquisition has been properly transmitted.
+
+It shall not be necessary for any purpose whatsoever to prove that any indictment or inquisition has been duly transmitted or removed into such Substituted Court under the provisions of this Act but every such indictment and inquisition shall be presumed to have been duly removed and transmitted under the provisions of this Act upon production of the same in such Substituted Court by the proper officer having the custody of the records of such Substituted Court and no evidence or proof to the contrary shall be admitted.

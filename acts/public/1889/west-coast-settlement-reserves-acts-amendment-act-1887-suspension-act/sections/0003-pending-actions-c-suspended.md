@@ -1,0 +1,3 @@
+# Section 3: Pending actions, &c., suspended.
+
+All actions, suits, and other proceedings now pending for the enforcement of or setting aside of or for restraining the carrying into effect of awards are hereby suspended until three months after the end of the next-ensuing session of the General Assembly, and the interval of time to elapse between the passing of this Act and the end of such three months shall not be reckoned in computing any period of time within which by the provisions of The Supreme Court Act, 1882, or rules made thereunder, any act is to be done or any proceeding taken; and between the passing of this Act and the end of such session no party to any such act, suit, or other proceeding shall take any step or do any act in the course thereof.

@@ -1,0 +1,10 @@
+# Section 521: Minister of Finance may make advances to Native Trustee.
+
+- **((1))** For the purpose of development, improvement, and settlement of any land the administration whereof is vested in the Native Trustee, or for discharging any liability, mortgage, or charge thereon, or for such other purpose as the Native Minister may approve, the Minister of Finance (on the recommendation of the Native Minister) may, in his discretion, from time to time make to the Native Trustee advances out of moneys appropriated for that purpose out of the Native Land Settlement Account.
+
+- **((2))** All moneys so advanced shall, together with the interest thereon at such rate as the Minister of Finance shall determine, be repaid by the Native Trustee into the Native Land Settlement Account, or such other account, and in such instalments as the Minister of Finance shall direct.
+  Every such instalment shall consist partly of principal and partly of interest, and shall be calculated and payable in accordance with regulations to be made in that behalf, but the full amount of every such advance, together with the interest thereon at the rate aforesaid, shall be repayable within a period not exceeding twenty-five years after the making of the advance.
+
+- **((3))** The provisions of this section shall apply to expenditure made by the Native Trustee prior to the commencement of this Act as well as that made hereafter, and liability to the Consolidated Fund shall be deemed a liability for the discharge of which advances may be made.
+
+- **((4))** All advances made to the Native Trustee under this section for the benefit of any land shall, together with interest thereon as aforesaid, be a charge on the land for the benefit of which the moneys advanced may have been expended, and shall be repayable by the Native Trustee out of the revenue and proceeds of that land accordingly, and the liability therefor shall be apportioned by the Native Trustee, with the approval of the Native Minister, between the various areas of that land in proportion to the benefit derived from the expenditure of those advances.

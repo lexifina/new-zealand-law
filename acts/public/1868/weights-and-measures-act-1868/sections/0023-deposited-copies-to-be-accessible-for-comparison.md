@@ -1,0 +1,5 @@
+# Section 23: Deposited copies to be accessible for comparison.
+
+### 5 and 6 Wm. IV. c. 63 s. 24.
+
+All persons who are desirous of adjusting any weights measures scales balances steelyards beams or other weighing machines shall have access to all such authorized copies deposited as aforesaid at such times as the Colonial Secretary shall from time to time for each place direct upon payment of the fees hereinafter mentioned and it shall be the duty of the Inspector in whose charge the said authorized copies shall be upon payment as aforesaid to compare with such authorized copies as aforesaid and stamp if found correct all such weights measures scales balances steelyards beams or other weighing machines as are brought to him for that purpose by any person keeping or using the same within the limits for which such Inspector is appointed and such Inspector shall demand and receive for every such comparison such fee or fees as set forth and fixed for that purpose in the fourth Schedule hereto.

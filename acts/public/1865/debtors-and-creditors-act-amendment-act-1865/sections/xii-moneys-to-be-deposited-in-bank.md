@@ -1,0 +1,3 @@
+# Section XII: Moneys to be deposited in bank.
+
+Every sequestrator and trustee under the said Act shall deposit all moneys which he shall receive on account of every estate in such bank as the majority of the creditors in number and value present at any meeting shall appoint and in default of such appointment in such bank as shall be appointed by the Governor in Council and such moneys shall be deposited in the name of the sequestrator or trustee in his official character and in each estate there shall be a separate account and such account shall be intituled In the estate of A. B. a bankrupt C. D. sequestrator.

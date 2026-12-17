@@ -1,0 +1,3 @@
+# Section 5: Special loan may be raised.
+
+For the purpose of providing the amount necessary to enable any local authority (including the constructing local authority) to bear its proportion of the moneys expended in constructing, reconstructing, or maintaining the said road, such local authority may, by special order, raise a special loan for the said amount or any lesser amount without taking the steps provided by sections seven to thirteen of The Local Bodies’ Loans Act, 1901, and such loan shall be deemed to be for the purpose of undertaking a public work within the meaning of section fourteen, subsection three, of the said last-mentioned Act.

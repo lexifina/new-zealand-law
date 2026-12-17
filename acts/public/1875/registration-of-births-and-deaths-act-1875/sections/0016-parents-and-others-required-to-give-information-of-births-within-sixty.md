@@ -1,0 +1,7 @@
+# Section 16: Parents and others required to give information of births within sixty-two days. Schedule A.
+
+The father or mother of every child born alive in the colony, or in case of the death absence or inability of the father or the mother the occupier of the house or tenement in which such child shall have been born, and each person present at the birth of such child, shall within sixty-two days (inclusive of the day of birth) give information to the Registrar of the district within which such child shall have been born, according to the best of his or her knowledge and belief, of the several particulars mentioned in Schedule A, and hereby required to be known and registered touching the birth of such child; and every person hereby required who shall refuse or without reasonable cause neglect to give such notice aforesaid, either himself or by an agent duly authorized in writing, and becoming responsible under the provisions and penalties of this Act for the truth of the particulars, shall for every such offence forfeit a sum not exceeding ten pounds.
+
+### Saving for father of illegitimate child.
+
+In the case of an illegitimate child, no person shall, as father of such child, be required to give information under this Act concerning the birth of such child; and the Registrar shall not enter in the register the name of any person as father of such child unless at the joint request of the mother and the person acknowledging himself to be the father of such child; and such person shall in such case sign the register together with the mother.

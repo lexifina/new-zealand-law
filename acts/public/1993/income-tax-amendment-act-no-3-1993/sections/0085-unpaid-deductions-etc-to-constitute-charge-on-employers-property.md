@@ -1,0 +1,5 @@
+# Section 85: Unpaid deductions, etc., to constitute charge on employer’s property
+
+Section 367 of the principal Act is hereby amended by repealing subsection (2), and substituting the following subsection:
+
+- **(“(2))** Where an employer fails wholly or in part to make any tax deduction or combined tax and earner premium deduction in accordance with the employer’s obligations under this Part of this Act and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992, or is liable to pay any sum to the Commissioner under this Part of this Act and, where applicable, the said section 115, an amount equal to the total for the time being unpaid to the Commissioner in respect of that deduction or sum (including any additional tax or penal tax), and in respect of any judgment obtained for that deduction or sum (including any costs, fees, or expenses included in the judgment or otherwise payable by the employer to the Commissioner in respect of the judgment) shall be a charge on all the real and personal property of the employer.”

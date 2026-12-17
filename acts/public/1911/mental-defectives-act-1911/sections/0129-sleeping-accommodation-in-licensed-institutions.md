@@ -1,0 +1,3 @@
+# Section 129: Sleeping-accommodation in licensed institutions.
+
+No order shall be made under section nineteen hereof for the reception of a single patient in any house, and no license shall be granted under section forty-five hereof in respect of any institution, unless the Magistrate (in the first-mentioned case) or the Inspector-General (in the last-mentioned case) is satisfied that the sleeping-accommodation to be set apart for the patient or patients in that house or institution is such as will admit of not less than six hundred cubic feet of measurement space for each patient occupying the same.

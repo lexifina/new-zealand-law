@@ -1,0 +1,5 @@
+# Section 10: Service of notice on mortgagor or mortgagee.
+
+- **((1.))** Where a notice or other proceeding under the principal Act or this Act is required to be served upon a mortgagor or a mortgagee, and the person upon whom such service is required is dead or is absent from New Zealand or his address is unknown, and no sufficient provision is made by the principal Act or this Act for such service, the Court may, upon application of a person desiring to effect such service, direct such substituted or alternative service by advertisement or otherwise as the Court thinks fit.
+
+- **((2.))** Service of any such notice or proceeding required by the principal Act upon the mortgagor who executed the mortgage, and also upon such other person (if any) as appears by any duly registered deed or instrument to be the owner of the property subject to the mortgage, shall operate as service upon all the persons defined by the principal Act as amended by this Act to be mortgagors in respect of that mortgage.

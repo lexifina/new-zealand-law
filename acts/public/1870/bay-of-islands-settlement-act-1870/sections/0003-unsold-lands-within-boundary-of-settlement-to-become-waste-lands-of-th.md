@@ -1,0 +1,3 @@
+# Section 3: Unsold, lands within boundary of Settlement to become Waste Lands of the Crown in the Province of Auckland.
+
+Subject as hereinafter mentioned all the lands comprised within the boundaries of the said Settlement as set forth in the Schedule to the said Act shall from and after the passing of this Act be deemed to be Waste Lands of the Crown within the Province of Auckland to be henceforth dealt with and disposed of in manner provided by the Waste Lands Acts for the time being in force within the said Province Provided that no such lands shall be proclaimed under the second section of The Auckland Waste Lands Act 1870.

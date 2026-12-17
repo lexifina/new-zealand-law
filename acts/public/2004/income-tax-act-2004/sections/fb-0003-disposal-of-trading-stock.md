@@ -1,0 +1,8 @@
+# Section FB 3: Disposal of trading stock
+
+Where in any income year the whole or any part of the assets of a business owned or carried on by any taxpayer is sold or otherwise disposed of (whether by way of exchange, or otherwise, other than by a disposition of property that is not at market value because of the operation of any of sections FI 4 to FI 6, and whether or not in the ordinary course of the business of the taxpayer or for the purpose of putting an end to that business or any part of it), and the assets sold or otherwise disposed of consist of or include any trading stock, the consideration received or receivable for the trading stock or, as the case may be, the price which under this Act the trading stock is deemed to have realised is taken into account in determining the taxpayer's assessable income for that income year, and the person acquiring the trading stock is, for the purpose of calculating the person's taxable income for that income year or for any subsequent income year, deemed to have purchased it at the amount of that consideration or price.
+This section, with any necessary modifications, applies in any case where a share or interest in any trading stock is sold or otherwise disposed of by any taxpayer.
+
+## History
+
+- Section FB 3 was amended, as from 1 October 2005, by section 50 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting (whether by way of exchange, or otherwise, other than by a disposition of property that is not at market value because of the operation of any of sections FI 4 to FI 6 for (whether by way of exchange, or gift, or distribution in terms of a will or on an intestacy, or otherwise with application as from the 2005–06 income year.

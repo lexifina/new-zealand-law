@@ -1,0 +1,13 @@
+# Section 146: Powers of Council.
+
+### Ibid, sec. 203 1906, No. 56. sec. 13(i)
+
+The Council shall have power—
+
+- **((a.))** To enter, by itself or its officers, agents, or servants, without being deemed to commit trespass, upon any unoccupied land or buildings, or upon any occupied land or buildings after giving to the occupier thereof twenty-four hours previous notice of such intended entry, for the purpose of making any surveys or doing anything which the Council is empowered to do under the provisions of this Act:
+
+- **((b.))** To make surveys or inspections for or in connection with any proposed public work, or with a view to carrying out any of the purposes of this Act, and for any such purpose to exercise all or any of the powers given by Part V of The Public Works Act, 1908, for the purposes of that Act, all of the provisions of which shall, subject to the last preceding paragraph apply to any survey or inspection made hereunder, and to any survey-mark or other thing made, fixed, or set up in connection therewith:
+
+- **((c.))** To take, purchase, or otherwise acquire, in the manner provided by The Public Works Act, 1908, and hold, any land, whether within or without the borough, which may be necessary or convenient for the purposes of or in connection with any public work which the Council is empowered to undertake, construct, or provide, or for carrying out any of the purposes of this Act:
+
+- **((d.))** To erect, construct, and maintain within the borough any public works which, in the opinion of the Council, may be necessary or beneficial to the borough, whether such works are to be or have been constructed within or without the borough; and in carrying out or executing any such works the Council, on behalf of the Corporation, shall have and may exercise all the powers and authorities given to local authorities by The Public Works Act, 1908.

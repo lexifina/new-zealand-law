@@ -1,0 +1,3 @@
+# Section 3: Governor in Council to appoint a Medical Board.
+
+It shall and may be lawful for the Governor by Order in Council to nominate and appoint a Board consisting of not less than five nor more than ten members of whom not less than two thirds shall be members of the medical profession and qualified to be registered under this Act one of whom shall be nominated by the Governor to be President of the said Board and such Board shall be called The Medical Board and it shall be lawful for the Governor with the advice and consent of the Executive Council at any time and from time to time to remove the said members or any of them and upon the removal death or resignation of the said members or any of them to appoint such other person or persons as he shall think fit.

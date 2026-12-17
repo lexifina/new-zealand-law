@@ -1,0 +1,10 @@
+# Section 23: Compensation to be paid or secured before any land is entered upon.
+
+- **((1))** No person shall enter upon any land pursuant to this Act or shall commence or carry on any mining operations on any land unless he has first, in respect of the owner of the land and of every person having any registered estate or interest therein and of every person holding any coal-mining right or mining privilege (not being a miner’s right) in respect of the land, paid or tendered to him the amount of the compensation (if any) payable to him under this Act in respect of the proposed entry or mining operations, or entered into an agreement in writing with him as to the compensation and as to the payment thereof (if any) or given security to the satisfaction of a Stipendiary Magistrate for payment of the compensation (if any).
+
+- **((2))** Nothing in the last preceding subsection shall apply with respect to entry upon any land for the purpose of making any geological survey or for the purpose of making any geophysical survey that does not involve a risk of damage to the land or the improvements thereon, or to any stock or other chattels for the time being thereon.
+
+- **((3))** Where the land or any registered estate or interest therein is held by or on behalf of His Majesty, an agreement under this section may be entered into on behalf of His Majesty by the Minister for the time being charged with the administration of the land, or with the administration of the enactment (if any) to which the land is subject, or, if there is no such Minister, by the Minister of Mines.
+  If any question arises as to who is the appropriate Minister to enter into any agreement under this section, it shall be determined by the Governor-General in Council, whose decision shall be final.
+
+- **((4))** The foregoing provisions of this section shall be in addition to and not in derogation of any other provisions of this Act restricting the right to enter upon any land or to commence or carry on any mining operations.

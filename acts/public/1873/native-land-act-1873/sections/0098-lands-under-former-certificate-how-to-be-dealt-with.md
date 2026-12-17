@@ -1,0 +1,4 @@
+# Section 98: Lands under former certificate how to be dealt with.
+
+All lands comprised in any such certificate issued as last aforesaid, respecting which no conveyance lease mortgage or contract has been made, may be dealt with in the like manner as land held under Memorial of ownership under this Act:
+Provided that land comprised in any such certificate respecting which any dealings may have heretofore been had, may be dealt with in the like manner as land held under Memorial of ownership under this Act, but only in the case that in every dealing with such land the parties to such transactions shall satisfy the Court that they have the assent of all the persons whose names are indorsed on the certificate, as well as the assent of those named on the face of the certificate, to any such transaction.

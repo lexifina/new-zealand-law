@@ -1,3 +1,0 @@
-# Section 3: Principal Act
-
-This Part amends the Unit Titles Act 2010.

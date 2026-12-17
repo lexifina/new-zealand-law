@@ -1,0 +1,3 @@
+# Section 35: Expenses of maintaining a destitute person to be recoverable as a debt.
+
+If any deserted and destitute wife or child, or any destitute person, is maintained wholly or in part by the Government of the colony, or by any local authority, or by the trustees of any benevolent institution, the expense thereby incurred shall be deemed to be a debt due from such person to Her Majesty, the local authority, or trustees, and shall bear interest at the rate of six pounds per centum per annum, computed from the time or respective times from which such expenses were incurred; and such debt and costs may be recovered in any Court of competent jurisdiction at the suit of the Minister or local authority or trustees, or by any person authorised in writing by him or them.

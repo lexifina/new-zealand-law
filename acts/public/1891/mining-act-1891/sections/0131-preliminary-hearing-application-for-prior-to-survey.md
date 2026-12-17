@@ -1,0 +1,4 @@
+# Section 131: Preliminary hearing, application for, prior to survey.
+
+At the option of the applicant, prior to the survey of any licensed holding, or special claim applied for, the Warden shall hold a preliminary inquiry as to the reasonableness or otherwise of granting such licensed holding or special claim; and if, on the day fixed for such preliminary hearing, there be no objections, or if there be objections and the said objections be overruled, the survey shall proceed, and the application be thereinafter dealt with as provided by the regulations made in that behalf.
+And no objection after the preliminary hearing, unless in case of encroachment, shall be entertained unless accompanied by a deposit of five pounds, and unless the same be lodged at least two days prior to the day fixed for the final hearing of the said application, and a copy thereof served upon the applicant by the objector.

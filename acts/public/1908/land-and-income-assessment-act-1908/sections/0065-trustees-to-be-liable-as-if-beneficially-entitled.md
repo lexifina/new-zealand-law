@@ -1,0 +1,7 @@
+# Section 65: Trustees to be liable as if beneficially entitled.
+
+### Ibid, sec. 19
+
+- **((1.))** Any person in whom land is vested as a trustee, executor, or administrator shall be assessed and liable in respect of the graduated land-tax as if he were beneficially entitled to such land, save that when he is the owner of different lands in severalty in trust for different beneficial owners who are not, by reason of joint occupation or otherwise, liable to be jointly assessed for graduated land-tax in respect of the same, the said tax so payable by him shall be separately calculated and assessed in respect of each of those lands; and save also that when a trustee is also the beneficial owner of other land, he shall be separately assessed in respect of that land, and of the land of which he is a trustee, unless by reason of joint occupancy or for any other reason he is liable to be jointly assessed independently of this section.
+
+- **((2.))** Notwithstanding anything in this section, a trustee, executor, or administrator may be assessed for graduated land-tax in respect of the interest of any beneficiary in the land owned by the trustee, executor, or administrator at the rate at which the beneficiary himself is liable to be assessed, when by reason of the ownership of other land or for any other reason the beneficiary is liable to be assessed at a higher rate than that at which the trustee, executor, or administrator would be assessed independently of this section.

@@ -1,0 +1,3 @@
+# Section 10: Governor may proclaim that animals or birds cease to come within provisions of this Act.
+
+It shall be lawful for the Governor in Council from time to time by order published in the *New Zealand Gazette* to proclaim that any of the animals or birds mentioned in the several Schedules to this Act or which may have been proclaimed to come within the provisions of this Act shall cease to come within the provisions of this Act and that any of the animals or birds declared by this Act to be game or native game or which shall hereafter be proclaimed to be game within the provisions of this Act shall cease to be deemed game or native game within the provisions of this Act.

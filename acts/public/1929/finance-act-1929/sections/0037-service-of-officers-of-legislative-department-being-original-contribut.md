@@ -1,0 +1,3 @@
+# Section 37: Service of officers of Legislative Department being original contributors to Public Service Superannuation Fund not deemed to have been interrupted by intervals between sessions.
+
+For the purposes of the Public Service Superannuation Fund, the service of any officer of the Legislative Department who, being an original contributor to that fund, is a contributor thereto at the time of the passing of this Act, shall be deemed to have been continuous as from the date of his first appointment, notwithstanding that his service may have been interrupted from time to time by intervals between sessions of Parliament.

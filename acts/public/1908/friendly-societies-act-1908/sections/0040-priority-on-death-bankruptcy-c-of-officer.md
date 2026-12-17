@@ -1,0 +1,5 @@
+# Section 40: Priority on death, bankruptcy, &c., of officer.
+
+### Ibid, sec. 13(9)
+
+Where any officer of a society or registered branch, having in his possession by virtue of his office any money or property belonging to the society or registered branch, dies, or becomes bankrupt, or where any execution, attachment, or other process is issued or action is brought against such officer or against his property, in any such case his executors or administrators, or the Official Assignee, or the Sheriff or other person executing such process, or the party bringing such action, shall, upon demand in writing of the trustees of the society or of the registered branch, or of any two of them, or of any person authorised to make such demand by the society or registered branch, or by the committee of management of the same, pay such money and deliver over such property to the trustees of the society or registered branch in preference to any other debts or claims against the estate of such officer.

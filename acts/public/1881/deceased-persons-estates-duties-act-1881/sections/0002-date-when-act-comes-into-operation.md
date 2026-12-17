@@ -1,0 +1,3 @@
+# Section 2: Date when Act comes into operation.
+
+This Act shall come into operation on and from the first day of October, one thousand eight hundred and eighty-one, and shall apply only to the estates of persons dying on and after the said first day of October, one thousand eight hundred and eighty-one, and to the estates of persons who died upon or since the first day of January, one thousand eight hundred and seventy-six, and of whose estates no statements under the Acts hereby repealed, or the Acts by them repealed, shall have been filed before the thirtieth day of June, one thousand eight hundred and eighty-two.

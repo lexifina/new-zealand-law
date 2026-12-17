@@ -1,3 +1,0 @@
-# Section 3: Principal Act
-
-This Act amends the Bail Act 2000.

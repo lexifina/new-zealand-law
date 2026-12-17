@@ -1,0 +1,15 @@
+# Section 51: Transitional provisions relating to Council
+
+- **((1))** This section shall apply, notwithstanding the provisions of this Act, to any member, associate member, or deputy of a member (as the case may be) of the Vocational Training Council established by the Vocational Training Council Act 1968 in office immediately before the commencement of this Act.
+
+- **((2))** Every member of the Vocational Training Council to whom this section applies, being a member appointed or holding office under the provisions respectively of paragraphs (a), (b), (c), (d), (e), (f), (g), and (h) of section 4(1) of the Vocational Training Council Act 1968, shall be deemed to have been duly appointed, or to hold office (as the case may be) as a member of the Council under the provisions respectively of paragraphs (a), (j), (k), (b), (c), (d), (f), and (g) of section 4(1) of this Act.
+
+- **((3))** Every associate member of the Vocational Training Council to whom this section applies, being an associate member holding office under the provisions respectively of paragraphs (a), (b), and (c) of section 5(1) of the Vocational Training Council Act 1968, shall be deemed to hold office as a member of the Council under the provisions respectively of paragraphs (h), (i), and (1) of section 4(1) of this Act.
+
+- **((4))** Every member of the Vocational Training Council to whom this section applies, being a member appointed under section 4(2) of the Vocational Training Council Act 1968, shall be deemed to have been appointed as a member of the Council under the corresponding provisions of section 4(3) of this Act.
+
+- **((5))** Every deputy of a member of the Vocational Training Council to whom this section applies, being a person appointed under section 6(2) of the Vocational Training Council Act 1968 as the deputy of any member appointed under the provisions respectively of paragraphs (d), (e), (f), (g), and (h) of section 4(1) of that Act, shall be deemed to have been appointed under section 5 of this Act as the deputy of each member deemed, under subsection (2) of this section to have been appointed as a member of the Council under the provisions respectively of paragraphs (b), (c), (d), (f), and (g) of section 4(1) of this Act.
+
+- **((6))** The term of office of every person deemed under this section to have been appointed to the Council as a member or deputy member thereof, shall expire on the date on which, but for the passing of this Act, that term would have expired under the provisions of the Vocational Training Council Act 1968.
+
+- **((7))** Notwithstanding the provisions of this Act, every advisory committee, technical committee, and committee appointed to deal with the problems of particular industries or occupations, in existence immediately before the commencement of this Act and appointed by the Vocational Training Council established by the Vocational Training Council Act 1968 under section 15 of that Act shall be deemed to have been appointed by the Council under section 14 of this Act.

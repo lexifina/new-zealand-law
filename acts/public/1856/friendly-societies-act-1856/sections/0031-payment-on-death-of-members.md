@@ -1,0 +1,4 @@
+# Section 31: Payment on death of members.
+
+From and after the passing of this Act it shall not be lawful for any Society to grant any assurance whereby the sum assured on the death of the member shall be payable to any nominee, or to any other person than the widower or widow of a member (as the case may be), or the child, or the executors administrators or assigns of such member, or in case the member shall die intestate and the sum payable on his death shall not exceed fifty pounds, to the person whom the Trustees shall consider entitled to the goods and effects of the member so dying intestate:
+Provided always that it shall be lawful for any such Society to add to its rules a rule or rules whereby any sum payable on the death of a member may be made payable to the executors administrators or assigns of such member.

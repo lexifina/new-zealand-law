@@ -1,0 +1,3 @@
+# Section 9: Application of moneys.
+
+All moneys received by the Commissioners for the rents issues and profits of the said parcels of land shall, after deducting therefrom all necessary expenses incurred in the management thereof, be applied in and towards the erection and maintenance of a building to be used as a drill-shed and other necessary buildings upon the said parcels of land, and generally in and towards the support and encouragement of the Volunteer corps in the Province of Otago, and for such other purposes connected with the Volunteer force as the Commissioners may from time to time determine to apply the same.

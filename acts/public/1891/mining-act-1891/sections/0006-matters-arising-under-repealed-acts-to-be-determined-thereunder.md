@@ -1,0 +1,5 @@
+# Section 6: Matters arising under repealed Acts to be determined thereunder.
+
+All questions arising in relation to any Act or part of any Act repealed by this Act or by The Mining Act, 1886, or by any Act in force previously to the last-mentioned Act, or any title acquired thereunder respectively, shall, unless where otherwise is specially provided, and notwithstanding such repeal, be determined under such Act, and not under this Act; and any such repealed Act, so far as may be necessary for the determination of such questions, or for the purpose of continuing and perfecting any matter or thing commenced or in progress thereunder, shall be deemed to be unrepealed and in full force.
+
+Provided, however, that all mining leases authorised to be granted under The Mines Act, 1877, or under any Act repealed thereby, and remaining unexecuted by any of the parties thereto on or before the twenty-third of December in the year one thousand eight hundred and eighty-seven, are hereby cancelled, and no such lease shall be capable of execution after the said day, and if so executed shall be absolutely null and void.

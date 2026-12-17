@@ -1,0 +1,3 @@
+# Section VII: Commissioners’ nonattendance toexamine Grants not to vitiate Attorney-General’s notice.
+
+If the Commissioners shall have been, or be unable to attend at the time and place specified in any Notice of the Attorney-General, calling in Grants for examination, such nonattendance shall not vitiate the Attorney-General’s notice, and it shall be sufficient for the Commissioners, by notice in the Government Gazette, to appoint some other time or place for the production and examination of the Grants, and they may proceed thereupon as if they had attended at the time and place named by the Attorney-General.

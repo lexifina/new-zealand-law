@@ -1,0 +1,3 @@
+# Section 17: Creditors not affected by alteration of county or by union of counties
+
+Neither the alteration of the boundaries of a county nor the constitution of any county by the union of two or more counties shall in any way affect the rights or interests of any debenture holder or other creditor of any county from which a part is thereby severed, or of any county united with any other county, or shall relieve the ratepayers for the time being in any such part, or of any county united with any other county, from their liability to pay any special or other rate made under this or any other Act.

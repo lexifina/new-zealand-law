@@ -1,0 +1,3 @@
+# Section 233: Occupier not to take possession of certain attributes of land.
+
+If any person shall be found on any Crown lands whatever, or on any reserve, or on any lands subject to The New Zealand State Forests Act, 1885, having in his possession any live or dead timber, bark, flax, clay, gravel, stone, guano, kauri gum, or other substance whatever, be shall, for the purposes of this Act, be deemed, in the absence of proof to the contrary, to have cut, stripped, dug, or removed the same from Crown lands, and it shall lie on such person to prove that he did not so do, or that lie had authority so to do.

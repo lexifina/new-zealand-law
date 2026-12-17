@@ -1,0 +1,3 @@
+# Section 14: Grants already made to Trustees, and not accepted or acted on before 1st January, 1855, to be void.
+
+In case any grant shall have been made by the Governor of the said Colony of any land which, but for such grant, would have come within the provisions of this Act, to any Trustee or Trustees for any purpose of public utility within the said Colony, if such grant shall not be accepted or acted on by such Trustee or Trustees on or before the first of January, one thousand eight hundred and fifty-five, such grant shall be and is hereby declared to be void and of no effect, and the lands included therein may be granted and disposed of according to the provisions of this Act in like manner as if no such grant had been made.

@@ -1,0 +1,3 @@
+# Section 65: Where two bodies rating in same district, only one valuation roll.
+
+Unless it is otherwise expressly provided, where two or more bodies are empowered to make and levy rates in the same district, the term local body, in so much of this Act as relates to the making of the valuation roll, shall mean the Municipal Council, Road Board, or other body having the control and management of the roads of the district; and the rates authorized to be made and levied therein by any other body shall be made upon the valuation rolls made as provided by this Act, and shall be levied and recovered under the provisions of this Act and not otherwise, any Act or Ordinance to the contrary notwithstanding.

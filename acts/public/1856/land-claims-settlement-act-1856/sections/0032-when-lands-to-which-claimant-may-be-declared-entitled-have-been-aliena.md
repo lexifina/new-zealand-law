@@ -1,0 +1,4 @@
+# Section 32: When lands to which claimant may be declared entitled have been alienated, Commissioners may direct compensation in other lands ; quantity to be given; how to be estimated.
+
+In any case of claim or grant, when the particular lands which would otherwise have been directed to be granted shall have been alienated by Government, the Commissioners may direct a grant to be made of other lands, being part of the demesne lands of the Crown in the Province in which the claim arises, by way of compensation for the original claim.
+In estimating the quantity of compensation land to be given as last aforesaid, the Commissioners shall estimate the same by the amount realized upon such alienation of the land comprised in the original claim, but in no case shall the original land be estimated as having realized more than one pound per acre.

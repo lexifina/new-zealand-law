@@ -1,0 +1,5 @@
+# Section 20: Procedure.
+
+- **((1.))** The procedure for the institution, hearing, and determination of such proceedings in the Magistrate’s Court shall be in accordance with regulations to be made by the Governor in Council, and, subject to such regulations or so far as they do not extend, shall be in accordance with the Magistrates’ Courts Act, 1908.
+
+- **((2.))** No objection to an assessment of income-tax shall be heard by a Magistrate in open Court.

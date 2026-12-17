@@ -1,0 +1,3 @@
+# Section 6: Appointment of Registrar.
+
+The Board shall appoint a Registrar who shall act also as Secretary of the Board and who may act also as Treasurer until the Board shall appoint another person the Board shall also appoint so many clerks and servants as shall be necessary for the purposes of this Act and every person so appointed shall be removable at the pleasure of the Board and shall be paid such salary as the Board shall think fit out of the fees received by it and it shall be lawful for a member of the Board to hold all or any of the said offices of Registrar Secretary and Treasurer.

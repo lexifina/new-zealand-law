@@ -1,0 +1,3 @@
+# Section 2: Repeal of 4th and 5th sections of The Drawbacks Act, 1872.
+
+The fourth and fifth sections of The Drawbacks Act, 1872, (hereinafter referred to as the said Act,) together with the Schedules to the said Act, shall not apply to drawback of duty allowed on goods imported into the Colony on and after the thirtieth day of July, one thousand eight hundred and seventy-three, but the said sections and Schedules shall remain in force so far as they relate to drawback of duty allowed on goods imported and on which duty was paid before the thirtieth day of July, one thousand eight hundred and seventy-three, for one year from the date of the passing of this Act, after which they shall be and are hereby repealed.

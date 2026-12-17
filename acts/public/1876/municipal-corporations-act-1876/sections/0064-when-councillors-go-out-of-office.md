@@ -1,0 +1,3 @@
+# Section 64: When Councillors go out of office.
+
+On the second Thursday in September in each year, in the case of an undivided borough the three Councillors who have then been longest in office without re-election, and in the case of a divided borough the Councillor for each ward who has then been longest in office without re-election, shall go out of office; and if any two or more Councillors have been in office for equal periods, those who at their election received a lesser number of votes shall be deemed to have been longer in office than those who received a higher number; *and if any* such Councillors have received an equal number of votes, the Mayor shall decide the matter by lot in the presence of the Council.

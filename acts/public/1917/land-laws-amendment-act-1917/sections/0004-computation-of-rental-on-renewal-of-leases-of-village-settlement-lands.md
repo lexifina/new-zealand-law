@@ -1,0 +1,3 @@
+# Section 4: Computation of rental on renewal of leases of village-settlement lands, &c.
+
+Where the holder of a perpetual lease issued under section one hundred and sixty-one, or section one hundred and sixty-three, or section one hundred and sixty-seven of the Land Act, 1885, duly elects to accept a renewal of his lease, or when a transfer of such lease is applied for and approved by the Minister, there shall be added to and deemed to form part of the annual rental that would otherwise be chargeable in respect of such renewed lease or transfer an amount equal to five per centum of the amount (if any) outstanding at the date of such renewal in respect of any advance theretofore made without security by the Crown to the lessee.

@@ -1,0 +1,3 @@
+# Section XXIV: Publication of lands open for selection.
+
+The Chief Commissioner shall cause a statement specifying the area and locality of all the surveyed lands of the Province (excepting town and village lands) for the time being open for selection to be published in the Provincial Government *Gazette* and circulated once in every three months and every such statement shall exhibit as near as may be the distance and direction of such lands respectively from the nearest town village navigable river or public road and shall specify as near as may be the quality of the land whether bush or open land and if open the distance from bush.

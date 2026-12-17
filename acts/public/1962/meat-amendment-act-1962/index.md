@@ -1,0 +1,35 @@
+# Meat Amendment Act 1962
+
+- Act 1962 No 30
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Inspected meat areas](sections/0002-inspected-meat-areas.md)
+- [Section 3: Establishment of abattoirs by certain local authorities](sections/0003-establishment-of-abattoirs-by-certain-local-authorities.md)
+- [Section 4: Renewal of registration](sections/0004-renewal-of-registration.md)
+- [Section 5: Exemption from certain fees](sections/0005-exemption-from-certain-fees.md)
+- [Section 6: Cost of abattoir](sections/0006-cost-of-abattoir.md)
+- [Section 7: Plans and specifications for new meat export slaughterhouses](sections/0007-plans-and-specifications-for-new-meat-export-slaughterhouses.md)
+- [Section 8: Meat export slaughterhouse licence](sections/0008-meat-export-slaughterhouse-licence.md)
+- [Section 9: Pooling of hides, wool, and pelts](sections/0009-pooling-of-hides-wool-and-pelts.md)
+- [Section 10: Slaughter of stock on behalf of licensees of meat export packing houses](sections/0010-slaughter-of-stock-on-behalf-of-licensees-of-meat-export-packing-house.md)
+- [Section 11: Structural alterations to meat export slaughterhouse](sections/0011-structural-alterations-to-meat-export-slaughterhouse.md)
+- [Section 12: Rural slaughterhouses](sections/0012-rural-slaughterhouses.md)
+- [Section 13: Cleanliness of piggeries](sections/0013-cleanliness-of-piggeries.md)
+- [Section 14: Notification to Inspector](sections/0014-notification-to-inspector.md)
+- [Section 15: Export of meat slaughtered in abattoir](sections/0015-export-of-meat-slaughtered-in-abattoir.md)
+- [Section 16: Renewal of meat exporters’ licences](sections/0016-renewal-of-meat-exporters-licences.md)
+- [Section 17: Penalty for offences](sections/0017-penalty-for-offences.md)
+- [Section 18: Regulations](sections/0018-regulations.md)
+- [Section 19: Interpretation](sections/0019-interpretation.md)
+- [Section 20: Meat-packing house licences](sections/0020-meat-packing-house-licences.md)
+- [Section 21: Licensing of premises used for packaging of meat for sale in New Zealand](sections/0021-licensing-of-premises-used-for-packaging-of-meat-for-sale-in-new-zeala.md)
+- [Section 22: New premises for meat export packing houses](sections/0022-new-premises-for-meat-export-packing-houses.md)
+- [Section 23: Special provisions as to new premises proposed to be used for packaging meat for sale in New Zealand](sections/0023-special-provisions-as-to-new-premises-proposed-to-be-used-for-packagin.md)
+- [Section 24: Meat-packing house licence](sections/0024-meat-packing-house-licence.md)
+- [Section 25: Structural alterations to meat export packing houses](sections/0025-structural-alterations-to-meat-export-packing-houses.md)
+- [Section 26: Structural alterations to meat-packing houses used for packaging meat for sale in New Zealand](sections/0026-structural-alterations-to-meat-packing-houses-used-for-packaging-meat.md)
+- [Section 27: Conditions with respect to meat export packing houses](sections/0027-conditions-with-respect-to-meat-export-packing-houses.md)
+- [Section 28: Sale or disposition of meat export packing houses](sections/0028-sale-or-disposition-of-meat-export-packing-houses.md)
+- [Section 29: Other Acts not affected](sections/0029-other-acts-not-affected.md)

@@ -1,0 +1,3 @@
+# Section 11: Penalty on bakers using any other than the avoirdupois weight. 6 and 7 Wm. IV. c. 37 s. 5.
+
+The several bakers or sellers of bread respectively in the sale of bread shall use the avoirdupois weight of sixteen ounces to the pound according to the legal standard in New Zealand and the several gradations of the same for any less quantity than a pound and in case any such baker or seller of bread shall at any time use any other than the avoirdupois weight and the several gradations of the same he shall for every such offence forfeit and pay any sum not exceeding five pounds nor less than five shillings.

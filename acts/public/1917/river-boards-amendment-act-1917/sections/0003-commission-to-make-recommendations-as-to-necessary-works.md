@@ -1,0 +1,3 @@
+# Section 3: Commission to make recommendations as to necessary works.
+
+- **((1.))** If a Commission appointed under this Act is of opinion, with respect to any Board, that it has failed to provide or maintain any works as aforesaid, or that any such works provided by the Board are not sufficient for the purpose for which they have been provided, or that any such works proposed to be constructed by the Board will not be sufficient for the purposes for which they are intended, it shall report to the Governor-General accordingly, and shall in its report make such recommendations as it thinks proper with respect to the construction or maintenance of such works.

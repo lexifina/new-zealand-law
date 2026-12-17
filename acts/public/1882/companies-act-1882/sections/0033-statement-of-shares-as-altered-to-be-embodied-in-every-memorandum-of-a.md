@@ -1,0 +1,3 @@
+# Section 33: Statement of shares as altered to be embodied in every memorandum of association subsequently issued.
+
+The statement of the number and amount of the shares into which the capital of the company is divided, contained in every copy of the memorandum of association issued after the passing of any such special resolution, shall be in accordance with such resolution; and any company which makes default in complying with the provisions of this section shall incur a penalty not exceeding one pound for each copy in respect of which such default is made; and every director and manager of the company who knowingly or wilfully authorizes or permits such default shall incur the like penalty.

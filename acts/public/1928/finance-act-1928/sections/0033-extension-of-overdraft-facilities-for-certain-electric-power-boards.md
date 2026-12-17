@@ -1,0 +1,3 @@
+# Section 33: Extension of overdraft facilities for certain electric-power Boards.
+
+Where any loan or portion of a loan raised by an Electric-power Board has been guaranteed by the Government, and it appears in any year that the Board will not be able to meet its liabilities, including interest and sinking-fund charges, for that year if required to restrict the amount borrowed or owing by it by way of bank overdraft within the limits laid down by the Local Bodies’ Finance Act, 1921–22, as varied by section seventy of the Electric-power Boards Act, 1925, the Governor-General may by Order in Council authorize the Board to borrow or owe money by way of bank overdraft in excess of the limits laid down as aforesaid to the extent and on the conditions set out in such Order.

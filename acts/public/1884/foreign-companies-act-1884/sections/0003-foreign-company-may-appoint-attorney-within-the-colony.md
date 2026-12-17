@@ -1,0 +1,3 @@
+# Section 3: Foreign company may appoint attorney within the colony.
+
+Any foreign company may from time to time, by any instrument in writing under its common seal, or executed in such manner as to be binding on the company, empower any person in New Zealand, either generally or in respect of any specified matters, as its attorney, to sue and be sued, or otherwise appear or be impleaded in any court of judicature in any civil or criminal proceedings whatsoever, or before any arbitrator or person having by law or consent of parties authority to hear evidence, and generally on behalf of such company to do all acts and to execute deeds and instruments on its behalf within the colony.

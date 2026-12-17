@@ -1,0 +1,3 @@
+# Section 71: Selection to be made in same manner as by private persons.
+
+When the said Company is desirous of selecting any land under the provisions hereof, application shall be made for the same to the Waste Lands Board of the district, in the same manner as persons desirous of purchasing rural land are required to make application; and the said Board shall hear and determine all such applications, and upon being satisfied of the right of such Company to receive such land, as against any other applicant, if any, the said Board shall issue to the said Company a license to occupy in the form in the Third Schedule to The Westland Waste Lands Act, 1870, which license shall be given up when the Crown grant of the land therein referred to is issued.

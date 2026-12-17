@@ -1,0 +1,3 @@
+# Section 11: Ministers to appoint inspectors.
+
+It shall be the duty of the Minister administering each department for the service of which any public stores shall be kept from time to time to appoint Inspectors to inspect the stores belonging to such department provided that such Inspectors shall be in no way concerned in the custody or expenditure of such stores or in providing or contracting to provide the same or any part thereof And every such Inspector shall at such times as the Minister shall direct inspect the stores of such department or so much thereof as he shall have been instructed to inspect by the Minister Provided always that a complete inspection of all the public stores in each department shall be held during the month of June in each year.

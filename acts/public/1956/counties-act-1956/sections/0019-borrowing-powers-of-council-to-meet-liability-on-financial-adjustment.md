@@ -1,0 +1,3 @@
+# Section 19: Borrowing powers of Council to meet liability on financial adjustment
+
+Where, pursuant to any adjustment made under section eighteen of this Act on the severance or addition of any area from or to a county, any liability is imposed upon the Corporation of the county or of any road district, it shall be lawful for the Council or the Board, as the case may be, to raise a special loan under the Local Authorities Loans Act 1956 by special order and, notwithstanding anything in section thirty-four of that Act, without the consent of the ratepayers, for the purpose of meeting the liability so imposed.

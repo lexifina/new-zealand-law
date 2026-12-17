@@ -1,0 +1,5 @@
+# Section 14: Works authorized or anything commenced under Acts or Ordinances repealed by The Public Works Act, 1876, may be completed under those Acts or Ordinances, or with consent of Minister may be completed under that Act.
+
+Any public work authorized, and any land required to be taken, purchased, or acquired for such work, or anything commenced under the authority of any of the Acts or Ordinances repealed by the said Act, may, notwithstanding such repeal, be continued, taken, purchased or acquired, executed, carried out, enforced and completed under the authority of the Acts or Ordinances repealed, and for such purposes the said repealed Acts and Ordinances shall be deemed to be in full force and operation:
+Provided nevertheless that such public work, land, or thing may be continued, taken, purchased, acquired, executed, carried out, enforced, and completed under the provisions of the said Act.
+This section shall be deemed to have been contained in the said Act as on and from the date the said Act came into operation.

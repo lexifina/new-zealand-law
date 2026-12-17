@@ -1,0 +1,9 @@
+# Section 7: Enforcement of certain judgments of the Auckland District Court at the Thames and Waikato.
+
+Whereas by two Proclamations dated respectively the twentieth day of May, one thousand eight hundred and eighty-four, a portion of the district within which the Auckland District Court exercised jurisdiction was severed from such district as from the fourteenth day of June in the year aforesaid, and the portion of the district so severed was constituted a new district under the name of the District of Waikato and Thames:
+And whereas, prior to such alteration and constitution as aforesaid, certain proceedings had been instituted in the Auckland District Court holden at Hamilton and at the Thames respectively, and judgments obtained therein:
+And whereas by reason of the aforesaid alteration of districts the persons who obtained such judgments are unable to prosecute the same and have the benefit thereof; and it is desirable to make provision for such cases:
+
+Be it therefore farther enacted as follows:—
+
+In all cases where, prior to the fourteenth day of June, in the year one thousand eight hundred and eighty-four, civil proceedings had been initiated in the Auckland District Court holden at Hamilton or at the Thames, and judgments therein had been obtained which now remain unsatisfied, such judgments may be prosecuted and all proceedings may be had for obtaining satisfaction thereof in the District Court now exercising jurisdiction at the respective places where such judgments were obtained; and the last-mentioned Court and the Judge thereof shall have and may exercise the like jurisdiction and make such orders and enforce such judgments, or alter or vary any orders already made in the premises in the same manner as such Court or Judge could do if such proceedings had been regularly initiated, and such judgments been obtained in the said Court,

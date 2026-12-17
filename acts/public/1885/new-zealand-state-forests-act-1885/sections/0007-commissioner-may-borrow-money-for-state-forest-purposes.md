@@ -1,0 +1,3 @@
+# Section 7: Commissioner may borrow money for State-forest purposes.
+
+The Commissioner may borrow from any person or persons willing to lend the same, or from the Treasurer, and the Treasurer may lend out of any Trust Funds under the control of the General Government of New Zealand, or out of any other funds available for investment, the sum of ten thousand pounds and such further sums as the General Assembly shall from time to time authorize, and such moneys shall be paid into The State Forests Account, and shall be applied in the management, improvement, and development of all or any State forests under the control of the Commissioner, or in the execution of any works authorized by this Act in or in connection with any State forest.

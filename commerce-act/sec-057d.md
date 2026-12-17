@@ -1,2 +1,0 @@
-# 57D Interpretation
-[Repealed]

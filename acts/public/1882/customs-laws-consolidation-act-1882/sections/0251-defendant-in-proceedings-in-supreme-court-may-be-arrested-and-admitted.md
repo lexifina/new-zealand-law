@@ -1,0 +1,3 @@
+# Section 251: Defendant in proceedings in Supreme Court may be arrested and admitted to bail.
+
+In every action in the Supreme Court, at the suit or on behalf of the Crown, for the recovery or enforcement of any duty, penalty, or forfeiture incurred under or imposed by this or any other Act relating to Customs, a writ of arrest shall issue as of course on the application of the Commissioner at the time of taking out the writ of summons whereby such action shall be commenced, or at any time thereafter for the purpose of holding the defendant to hail in like manner as a defendant who is about to quit the colony may be held to bail.

@@ -1,0 +1,3 @@
+# Section 107: Substitution of arbitrators in case of death, &c.
+
+If, before the making of such determination as aforesaid, any arbitrator die, or refuse or become incapable to act, the party or Judge by whom such arbitrator was appointed, as the case may be, shall appoint another in his stead; and, if such party fail to do so for the space of fourteen days after notice from the other party in that behalf, such other party may appoint an arbitrator in his stead; and every arbitrator so appointed shall have the same powers and authorities as were vested in the arbitrator in whose stead such' appointment shall have been made.

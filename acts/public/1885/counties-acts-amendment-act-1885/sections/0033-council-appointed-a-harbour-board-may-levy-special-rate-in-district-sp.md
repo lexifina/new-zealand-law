@@ -1,0 +1,3 @@
+# Section 33: Council appointed a Harbour Board may levy special rate in district specially benefited by harbour works, with consent of ratepayers.
+
+Any Council appointed a Harbour Board under the provisions of this Act may, by special order declare and define the part of the County that will be specially benefited by any harbour works, and may levy a special rate in such district for the constructing or maintaining of harbour works, but no such rate shall be levied save by consent of the ratepayers, as provided in case of separate rates, and on such rate shall exceed in any one year three-eighths of a penny in the pound.

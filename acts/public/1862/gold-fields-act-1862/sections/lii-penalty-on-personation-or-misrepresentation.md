@@ -1,0 +1,3 @@
+# Section LII: Penalty on Personation or Misrepresentation.
+
+If any person shall use or exhibit any forged Miner’s Right License or Lease issued or purporting to be issued under the authority of this Act knowing the same to be forged or if any person shall fraudulently personate the holder of any such Miner’s Right License or Lease or shall falsely and fraudulently represent that any servant or other person is an authorised person within the meaning of this Act or shall fraudulently use or exhibit as his own any Miner’s Right License or Lease belonging to or granted to any other person or shall use or exhibit as valid a Miner’s Right License or Lease which shall have expired he shall be liable to a penalty for every such offence not exceeding Fifty Pounds.

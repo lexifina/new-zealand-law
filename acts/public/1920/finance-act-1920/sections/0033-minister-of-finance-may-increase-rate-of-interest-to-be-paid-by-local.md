@@ -1,0 +1,3 @@
+# Section 33: Minister of Finance may increase rate of interest to be paid by local authorities in respect of certain loans.
+
+Notwithstanding anything to the contrary in any Act or in any rule of law, where a local authority or public body has been authorized before the passing of this Act or is hereafter authorized to borrow money, whether pursuant to a poll of ratepayers or otherwise howsoever, at a specified rate of interest, and such money or any part thereof has not been borrowed, the local authority may, with the precedent consent of the Minister of Finance, borrow such money, or such part thereof as has not been borrowed, at such rate of interest as may be prescribed by the Governor-General in Council.

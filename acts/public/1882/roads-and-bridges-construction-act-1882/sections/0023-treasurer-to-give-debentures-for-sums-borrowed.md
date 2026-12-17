@@ -1,0 +1,3 @@
+# Section 23: Treasurer to give debentures for sums borrowed.
+
+For all sums so borrowed the Treasurer shall give a debenture in the form or to the effect set forth in the Second Schedule hereto, to be signed by the Treasurer and countersigned by the Controller and Auditor-General, for the repayment of the same on such date as may be arranged and stated in such debenture, with interest thereon at a rate not exceeding five pounds per centum per annum, payable on such days as may be arranged and stated in such debenture, which debenture shall entail no personal liability whatsoever on the Treasurer or Controller and Auditor-General.

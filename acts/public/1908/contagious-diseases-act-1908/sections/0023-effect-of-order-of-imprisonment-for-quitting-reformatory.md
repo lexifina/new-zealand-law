@@ -1,0 +1,5 @@
+# Section 23: Effect of order of imprisonment for quitting reformatory.
+
+### Ibid, sec. 23
+
+Where any woman is convicted of and imprisoned for the offence of quitting a reformatory without being discharged, or of refusing or neglecting while in such reformatory to conform to the regulations thereof as aforesaid, the certificate of the Visiting Surgeon under which she was detained in the reformatory shall continue in force; and on the expiration of the term of imprisonment she shall be detained in such reformatory under that certificate as if it had been given on the day of the expiration of her term of imprisonment, unless the surgeon or other medical officer of the prison or a Visiting Surgeon certifies in writing, in the form numbered (9) in the Second Schedule hereto, that she is then free from a contagious disease, and in that case she shall be discharged, and the certificate under which she was detained and the order subjecting her to periodical medical examination shall on her discharge from imprisonment cease to operate.

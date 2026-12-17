@@ -1,0 +1,5 @@
+# Section 39: Annual report of Board
+
+- **((1))** The Legal Aid Board shall, in every year, furnish to the Minister a report with respect to the operation of this Act; and every such report shall indicate, in relation to the previous year ending with the thirty-first day of March, the total amount paid by the Crown during that year in respect of the provision of legal aid under this Act, the total of all other amounts paid during that year to give effect to the provisions of this Act out of money appropriated by Parliament, and the total of all amounts received under this Act by the Crown during that year in respect of contributions by persons who receive legal aid under this Act or otherwise.
+
+- **((2))** A copy of the report shall be laid before Parliament within twenty-eight days after the date on which it is furnished to the Minister if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the date of the commencement of the next ensuing session.

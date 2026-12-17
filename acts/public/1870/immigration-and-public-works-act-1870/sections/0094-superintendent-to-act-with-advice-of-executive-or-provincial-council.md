@@ -1,0 +1,3 @@
+# Section 94: Superintendent to act with advice of Executive or Provincial Council.
+
+Where in this Act any power or authority is conferred on a Superintendent of a Province every such power and authority shall unless it be expressed to be exercisable with the consent or concurrence of the Provincial Council of a Province be exercisable only with the advice and consent of his Executive Council and if in the affairs of such Province the Superintendent is empowered to act without the advice and consent of an Executive Council then every such power and authority as aforesaid shall be exercisable only with the advice and consent of the Provincial Council of such Province.

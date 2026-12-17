@@ -1,0 +1,3 @@
+# Section 57: Vacancies not filled up at any election to be deemed extraordinary vacancies occurring on day of election.
+
+If at any election of members of the Council or of any Road Board whether the same be an annual ordinary election or be for supplying extraordinary vacancies in the Council or Board as the case may be no seats or vacancies or a number of seats or vacancies less than the whole number which should have been filled up at such election shall be filled up then the seats and vacancies which shall not be so filled up shall severally be deemed extraordinary vacancies and to have occurred on the day appointed for such election or to which the same may have been or may stand adjourned as before provided.

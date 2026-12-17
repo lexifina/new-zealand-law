@@ -1,0 +1,3 @@
+# Section 7: How assignments registered.
+
+An assignment shall be registered by leaving the same, with the policy, at the office of the company; whereupon the secretary shall, if the assignment be in his opinion in due form and properly executed, indorse on such policy a memorandum, in the form or to the effect set forth in the Third Schedule hereto, and shall retain the assignment in the office of the company, and return the policy, with the said indorsement thereon signed by himself, to the person leaving the same, unless such assignment be by way of surrender to the company liable under the policy, in which case he shall retain the policy.

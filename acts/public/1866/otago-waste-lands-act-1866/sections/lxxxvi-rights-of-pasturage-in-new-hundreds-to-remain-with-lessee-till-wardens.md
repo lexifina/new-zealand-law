@@ -1,0 +1,3 @@
+# Section LXXXVI: Rights of pasturage in new hundreds to remain with lessee till wardens appointed.
+
+As to all hundreds proclaimed or to be proclaimed by the Governor at any time after the coming into operation of The Otago Waste Lands Act 1863 (No. 1) the right of pasturage over any such lands as at the time of such proclamation were or shall be held under lease or license for depasturing purposes and have been or shall be by such proclamation included within such hundred shall remain with the leaseholder or licenseholder until the appointment of wardens for such hundreds by the persons to whom licenses shall be granted as provided by section ninety-six of this Act.

@@ -1,0 +1,3 @@
+# Section 16: Provisions of section 11 of Discharged Soldiers Settlement Act, 1915, not to limit authority conferred by section 5 of that Act.
+
+Nothing in section eleven of the Discharged Soldiers Settlement Act, 1915, imposing restrictions on the transfer of lands disposed of by sale or lease under that Act, shall be construed to limit the authority conferred on the Governor-General by section five of that Act to make regulations prescribing, *inter alia*, conditions as to the transfer of lands disposed of by way of lease under that Act, and all regulations heretofore made imposing restrictions on the transfer of lands leased under the said Act are hereby declared to have been validly made and to be in addition to the restrictions imposed by the said section eleven.

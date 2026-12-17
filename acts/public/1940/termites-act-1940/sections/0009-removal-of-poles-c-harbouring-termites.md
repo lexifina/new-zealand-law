@@ -1,0 +1,10 @@
+# Section 9: Removal of poles, &c., harbouring termites.
+
+- **((1))** Subject to the provisions of this section, if any pole, post, stump, tree, or other timber (not being part of a building) situated on any premises, road, street, or private street within the district of a local authority to which this Act applies is harbouring termites, it shall be the duty of the owner of that pole, post, stump, tree, or other timber, and of the person having control of the premises, road, street, or private street whereon it is situated to remove it and to destroy it immediately thereafter by burning and to take such other steps as may be necessary to control and destroy the termites.
+
+- **((2))** The local authority may by notice require any such owner or person to remove and destroy any such pole, post, stump, tree, or other timber as aforesaid and to take such other steps as the local authority considers necessary to control and destroy the termites within such time as may be specified in the notice.
+
+- **((3))** If any such owner or person fails to comply with any notice under the last preceding subsection within the time specified in the notice, the local authority may remove and destroy the pole, post, stump, tree, or other timber and take such other steps as it considers necessary to control and destroy the termites, and the local authority may also make such repairs to any structure affected by the removal as it considers necessary or expedient.
+  The costs, charges, and expenses incurred by the local authority under this subsection and interest thereon calculated up to the date of payment thereof at the authorized rate shall be recoverable in any Court of competent jurisdiction as a debt due to the local authority by the owner or person failing to comply with the notice.
+
+- **((4))** Nothing in this section shall apply with respect to any telegraph, electric-power, electric-light, or tramway pole, or with respect to any part of a wharf or any railway-sleeper or tramway-sleeper.

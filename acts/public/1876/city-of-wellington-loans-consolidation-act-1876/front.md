@@ -1,0 +1,14 @@
+# City of Wellington Loans Consolidation Act 1876: long title
+
+An Act to authorize the Municipal Corporation of the City of Wellington to consolidate certain Loans and to borrow further Sums of Money.
+
+Preamble.WHEREAS by The Wellington Reclaimed Land Act, 1871, the Corporation of the City of Wellington were authorized to raise the sum of twenty thousand pounds by the issue of debentures, for the purpose of purchasing from the Superintendent of the Province of Wellington a certain wharf known as the Queen’s Wharf, in the Harbour of Wellington, and a store known as the Queen’s Bonded Store, in the said city:
+And whereas by virtue of such authority the said Corporation caused debentures to be issued under the said Act for the purpose of raising, and did raise and pay over to the said Superintendent, the said sum of twenty thousand pounds:
+And whereas the said debentures are now outstanding:
+And whereas under other provisions contained in the said Act certain lands mentioned and described in the First Schedule thereto became vested in the Governor of New Zealand and his successors, by way of mortgage, for securing the payment by the said Corporation of the sum of thirty-one thousand pounds, and, subject to such mortgage, became vested in the said Corporation and their successors, for the use and benefit of the said City of Wellington:
+And whereas, under the provisions of The Wellington Waterworks Act, 1871, and pursuant to authority in that behalf thereby given to them, the said Corporation caused debentures to be issued for sums amounting in the whole to the sum of twenty-five thousand pounds, and such debentures are now outstanding:
+And whereas under the provisions of The Wellington Waterworks Loan Act, 1874, and pursuant to authority in that behalf thereby given to them, the said Corporation caused debentures to be issued for sums amounting in the whole to the sum of twenty-five thousand pounds, and such debentures are now outstanding:
+And whereas, under the provisions of The Wellington Drainage and Sewerage Works Loan Act, 1873, the said Corporation are authorized to borrow the sum of fifty thousand pounds, but no moneys have yet been raised under the provisions or for the purposes of the said Act:
+And whereas the said Corporation are desirous of having power to borrow as hereinafter mentioned moneys necessary as well for paying off the debts already contracted as aforesaid as for raising the said sum of fifty thousand pounds authorized by The Drainage and Sewerage Act, 1873, and also for raising further sums as hereinafter mentioned, and it is expedient that power should be given to them for that purpose as hereinafter mentioned:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—

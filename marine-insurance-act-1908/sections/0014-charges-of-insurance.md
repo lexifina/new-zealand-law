@@ -1,3 +1,0 @@
-# Section 14: Charges of insurance
-
-The assured has an insurable interest in the charges of any insurance which he or she may effect.

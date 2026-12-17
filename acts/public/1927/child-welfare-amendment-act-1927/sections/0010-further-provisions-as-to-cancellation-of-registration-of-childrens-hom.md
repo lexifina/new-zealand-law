@@ -1,0 +1,3 @@
+# Section 10: Further provisions as to cancellation of registration of children’s home.
+
+If at any time it appears to the Minister for any other reason that satisfactory provision is not being made for the welfare of any children maintained in a children’s home, or that the conduct of the home is in any way unsatisfactory, he may, with the concurrence of the Governor-General in Council, after giving to the manager sixty days’ notice in writing of his intention so to do, cancel the registration of the children’s home, and it shall not thereafter be lawful to use the premises as a children’s home.

@@ -1,0 +1,5 @@
+# Section 38: Certificate of title to be in duplicate and to be bound up in register.
+
+### If issued to person under disability such disability to be stated.
+
+The registered proprietor of an estate of freehold in possession in land under the provisions of this Act not being a lease for a life or lives shall be entitled to receive a certificate of title for the same which certificate of title shall be in duplicate in the form C of the Schedule hereto and shall set forth the nature of the estate of freehold in respect to which it is issued and the District Land Registrar shall note thereon in such manner as to preserve their priority the particulars of all unsatisfied mortgages or other encumbrances and of any dower lease or rent charge to which the land may be subject and if such certificate of title be issued to a minor or to a person otherwise under disability he shall state the age of such minor or the nature of the disability so far as known to him and shall cause one original of each certificate of title to be bound up in the Register Book and deliver the other to the proprietor entitled to the land described therein.

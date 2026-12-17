@@ -1,0 +1,3 @@
+# Section 3: Titles may be surrendered and brought under the said Act without loss of priority of right.
+
+The owner of any claim, race, residence area, business site, or other mining tenement or easement under any Act repealed by the said Act, or under any regulations made under such Act so repealed, may surrender the same and obtain a similar title to such claim, water-race, residence area, business site, or other mining tenement or easement under the said Act, and such similar title so obtained shall not prejudice the rights enjoyed by the owner immediately prior to such surrender, but shall be of the same force and effect as if no such surrender had been made.

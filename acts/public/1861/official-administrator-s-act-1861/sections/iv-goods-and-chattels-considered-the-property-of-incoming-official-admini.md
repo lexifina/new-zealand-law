@@ -1,0 +1,3 @@
+# Section IV: Goods and chattels considered the property of incoming Official Administrator.
+
+In every such case all such goods chattels monies and estate may be sued for and recovered as the proper goods chattels monies and estate of such incoming official administrator and all rights of action duties powers and liabilities whatsoever (except as hereinafter provided) of the outgoing official administrator shall *toties quoties* devolve upon vest in and be exercised by the incoming official administrator as effectually as if such incoming official administrator had been the original official administrator.

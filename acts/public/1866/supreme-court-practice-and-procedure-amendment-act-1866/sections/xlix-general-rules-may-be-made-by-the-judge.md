@@ -1,0 +1,3 @@
+# Section XLIX: General rules may be made by the Judge.
+
+It shall be lawful for the Judges of the said Court or any three or more of them from time to time to make all such general rules or orders for the effectual execution of this Act and of the intention and object thereof and for fixing the costs to be allowed for and in respect of the matters herein contained and the performance thereof as in their judgment shall be necessary or proper and for that purpose to meet from time to time as occasion may require Provided that nothing herein contained shall be construed to restrain the authority or limit the jurisdiction of the said Court or of the Judges thereof to make rules or orders or otherwise to regulate and dispose of the business therein.

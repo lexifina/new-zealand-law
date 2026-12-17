@@ -1,0 +1,5 @@
+# Section 18: Deduction of certain expenditure on land used for farming or agricultural purposes
+
+- **((1))** Section 119D of the principal Act (as inserted by section 16(1) of the Land and Income Tax Amendment Act (No. 2) 1963) is hereby amended by omitting from paragraph (b) of subsection (1)﻿(as amended by section 17(1) of the Land and Income Tax Amendment Act (No. 2) 1967), and also from paragraph (c) of that subsection (as inserted by section 22(2) of the Land and Income Tax Amendment Act 1965 and amended by section 17(1) of the Land and Income Tax Amendment Act (No. 2) 1967), and also from paragraph (d) of that subsection (as inserted by section 21(2) of the Land and Income Tax Amendment Act 1966 and amended by section 17(1) of the Land and Income Tax Amendment Act (No. 2) 1967), the words nineteen hundred and sixty-nine, and substituting in each case the words nineteen hundred and seventy.
+
+- **((2))** Section 17 of the Land and Income Tax Amendment Act (No. 2) 1967 is hereby consequentially amended by repealing subsection (1).

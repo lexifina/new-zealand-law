@@ -1,0 +1,3 @@
+# Section 78: Annual practising certificates issued under Veterinary Surgeons Act 1956 to continue in full force
+
+Every current annual practising certificate issued under section 32a of the Veterinary Surgeons Act 1956 to any person who, immediately before the commencement of this Act, was registered as a veterinary surgeon under that Act shall be deemed to be an annual retention certificate issued to that person pursuant to section 7 of this Act, and shall continue in full force and effect until the 31st day of March 1995, except in so far as it is cancelled pursuant to any provision of this Act.

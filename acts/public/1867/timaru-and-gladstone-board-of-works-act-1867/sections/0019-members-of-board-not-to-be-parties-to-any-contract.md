@@ -1,0 +1,3 @@
+# Section 19: Members of board not to be parties to any contract.
+
+No member of the board shall hold any office of profit under the board nor shall any member of the board whilst he is such member or for a period of six calendar months after he shall have ceased to be a member enter into a contract with the board nor shall any person for the time being holding any contract with the board accept a seat as member of the board and any person infringing this provision shall be liable to forfeit the sum of two hundred pounds to be recovered before any Resident Magistrate at the suit of any person who shall sue for the same and every such contract shall be *ipso facto* void and of none effect except as against the party so contracting with the board.

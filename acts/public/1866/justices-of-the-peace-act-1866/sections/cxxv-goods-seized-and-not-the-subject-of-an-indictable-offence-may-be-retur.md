@@ -1,0 +1,3 @@
+# Section CXXV: Goods seized and not the subject of an indictable offence may be returned.
+
+If goods be seized under any search warrant and it does not appear to the Justice before whom such warrant is returned that such goods were stolen or the subject of any such offence as aforesaid the said Justice shall order such goods to be returned to the person in whose possession the same were found but if it appear that such goods were stolen or the subject of any such offence as aforesaid the said Justice may order them to be delivered into the custody of the constable or sheriff to the end that the owner thereof by indictment and conviction of the offender may obtain restitution thereof.

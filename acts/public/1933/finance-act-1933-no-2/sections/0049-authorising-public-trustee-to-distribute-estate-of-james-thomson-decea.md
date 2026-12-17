@@ -1,0 +1,3 @@
+# Section 49: Authorising Public Trustee to distribute estate of James Thomson, deceased
+
+The Public Trustee as administrator of the estate of James Thomson, late of Waihi, engine driver, who died intestate on 10 September 1929, is hereby authorised and directed to distribute the residue of the estate, after payment of all debts and death duties, as to one-third thereof to Catherine Thomson, and as to two-thirds thereof equally between James Silaci Thomson, of Waihi, electrician, Alexander Thomson, of Ellerslie, engineer, Archibald Thomson, of Dunedin, electrician, and Roy Maxwell Thomson, of Waihi, iron turner.

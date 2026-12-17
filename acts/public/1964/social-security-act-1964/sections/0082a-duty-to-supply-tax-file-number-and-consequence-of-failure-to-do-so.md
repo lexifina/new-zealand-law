@@ -1,0 +1,16 @@
+# Section 82A: Duty to supply tax file number and consequence of failure to do so
+
+- **(1)** The chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may in writing request an applicant for a benefit or a beneficiary to provide evidence, to the satisfaction of the chief executive, of the tax file number of the applicant or beneficiary.
+
+- **(2)** The chief executive may refuse to grant a benefit and must suspend payment of a benefit if satisfactory evidence of the tax file number of the applicant or the beneficiary is not received within 10 working days after the date on which the chief executive requests the evidence.
+
+- **(3)** The chief executive may extend to a date to be specified in writing the time for delivery of the evidence referred to in subsection (1) if an applicant or a beneficiary provides a reasonable explanation for not providing the evidence within the time prescribed in subsection (2).
+
+- **(4)** This section does not apply to a beneficiary who is unable to provide satisfactory evidence of the beneficiary's tax file number within the time specified because of sickness, injury, or disability.
+
+- **(5)** In this section, **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
+
+## History
+
+- Section 82A: replaced, on 7 October 1998, by section 2(1) of the Social Security Amendment Act (No 3) 1998 (1998 No 104).
+- Section 82A(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

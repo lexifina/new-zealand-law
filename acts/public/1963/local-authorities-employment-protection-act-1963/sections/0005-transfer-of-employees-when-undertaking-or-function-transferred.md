@@ -1,0 +1,11 @@
+# Section 5: Transfer of employees when undertaking or function transferred
+
+- **((1))** Where any undertaking or function of any local authority is transferred to another local authority otherwise than on the abolition or dissolution of the first-mentioned local authority, whether that other local authority is of the same kind or not, such of the persons who immediately before the date of the transfer were permanent employees of the first-mentioned local authority and were engaged wholly or principally on work connected with that undertaking or function as are specified in an agreement between the local authorities made before or within one month after the date of the transfer of that undertaking or function shall on that date be deemed to have been transferred to the service of that other local authority.
+
+- **((2))** If no such agreement is made before or within one month after that date, such of those employees as the Minister, after consultation with the Minister charged with the administration of the Act under which the local authorities or any of them are constituted and after making such other inquiries as he thinks fit, determines by notice in writing to the local authorities shall be deemed to have been transferred to the service of the local authority to which the undertaking or function was transferred, and the other permanent employees engaged wholly or principally on work connected with that undertaking or function shall continue to be employed by the local authority from which the undertaking or function was transferred.
+
+- **((3))** The provisions of paragraphs (b) to (d) of subsection (2) and subsections (3) to (6) of section 3 of this Act, with the necessary modifications, shall apply—
+
+  - **((a))** With respect to every employee transferred to the service of another local authority under this section as if he had been so transferred under the said section 3:
+
+  - **((b))** With respect to every employee who pursuant to subsection (2) of this section continues to be employed by the local authority from which the undertaking or function was transferred, as if he had been transferred to the service of that local authority on the date of the transfer of that function or undertaking.

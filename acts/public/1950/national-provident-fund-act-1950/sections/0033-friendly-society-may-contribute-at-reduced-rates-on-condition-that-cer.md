@@ -1,0 +1,5 @@
+# Section 33: Friendly society may contribute at reduced rates on condition that certain of its sick benefit funds are paid to Fund.
+
+### 1926, No. 16, s. 49
+
+Any approved friendly society may provide in its rules that, instead of paying contributions in accordance with section thirty-two of this Act, it may pay at such reduced rate as may be approved by the Board, and in any such case as soon as any member of that society becomes entitled to a pension under section thirty-two of this Act the society or branch to which the member belongs shall, out of its money available for the payment of allowances in cases of sickness, pay into the Fund in respect of the member an amount to be ascertained by actuarial computation made pursuant to regulations under this Act, and thereupon the society or branch shall, to such extent as may be determined pursuant to regulations, be relieved from liability to make payments in respect of any sickness of that member that may occur after the date when he became entitled to a pension as aforesaid.

@@ -1,0 +1,3 @@
+# Section 3: Validation of Order in Council fixing basis of computation of grants to be made to Education Boards out of public moneys.
+
+The Order in Council dated the twenty-seventh day of March, nineteen hundred and thirty-six, and published in the *Gazette* of the second day of April, nineteen hundred and thirty-six, at page six hundred and seventy-six (purporting to be made under the authority of the principal Act and relating to the computation of average attendances at schools during the year nineteen hundred and thirty-five), is hereby declared to be, and at all times since the making thereof to have been, valid.

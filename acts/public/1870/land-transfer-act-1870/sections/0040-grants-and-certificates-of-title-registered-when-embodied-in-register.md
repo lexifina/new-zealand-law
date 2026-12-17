@@ -1,0 +1,5 @@
+# Section 40: Grants and certificates of title registered when embodied in register book.
+
+### Instruments registered when memorial thereof has been entered in register book. Definition of registered proprietor.
+
+Every grant and certificate of title shall be deemed and taken to be registered under the provisions and for the purposes of this Act so soon as the same shall have been marked by the District Land Registrar of the district within which the land to which the same relates is with the folium and volume as embodied in the register book and every memorandum of transfer or other instrument purporting to transfer or in any way to affect land under the provisions of this Act shall be deemed to be so registered so soon as a memorial thereof as hereinafter described shall have been entered in the register book of the district within which such land is upon the folium constituted by the existing grant or certificate of title of such land and the person named in any grant certificate of title or other instrument so registered as seized of or taking any estate or interest shall be deemed to be the registered proprietor thereof.

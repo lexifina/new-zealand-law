@@ -1,0 +1,3 @@
+# Section 3: Rights acquired under such license.
+
+An extended prospecting license shall, so long as it continues in force, give to the holder thereof the exclusive right to prospect and search for gold, silver, and all other metals and minerals (excepting coal) on all the land comprised therein, and to mark out, apply for, and, when it is intended to mine for gold, to obtain licensed holdings and special claims, not exceeding three in number, and, when it is intended to mine for minerals other than gold, to make out and apply for mineral leases, not exceeding three in number, in accordance with the provisions of the principal Act.

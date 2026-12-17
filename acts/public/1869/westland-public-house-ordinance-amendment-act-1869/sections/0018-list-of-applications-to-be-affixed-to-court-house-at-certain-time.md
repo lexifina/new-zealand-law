@@ -1,0 +1,3 @@
+# Section 18: List of applications to be affixed to Court House at certain time.
+
+On or before the seventh day after the last day on which such application may be delivered as aforesaid the Resident Magistrate of each of the said towns shall cause a list of all applications for licenses received by him as such Resident Magistrate setting forth the names and descriptions of the applicants and the houses proposed to be licensed to be affixed to the door of the Court House or Police Office in such town there to remain for public information until the Licensing Meeting following after receipt of such applications and the Resident Magistrate of each district shall transmit on or before the above-mentioned day a copy of the said list to the Chairman of the County Council.

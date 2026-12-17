@@ -1,0 +1,5 @@
+# Section 110: How claim for unliquidated damages assessed.
+
+### Ibid, sec. 110
+
+Where the bankrupt is at the time of adjudication liable, under a contract or promise, to a demand in the nature of unliquidated damages, then, notwithstanding that such contract or promise has not been broken before the adjudication, the Assignee may agree with the person claiming as to the amount to be allowed as assessed damages; and if the Assignee and such person do not agree, the Court may direct the damages to be assessed before the Court itself, without the intervention of a jury, and may give all necessary directions for that purpose, and the damages so agreed on or assessed may be proved under the bankruptcy.

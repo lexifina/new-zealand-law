@@ -1,0 +1,3 @@
+# Section XII: Provisions of this Act not to be enforced except by desire of Consul, &c., of nations to which Foreign ships may belong.
+
+Provided always, that none of the provisions of this Act shall be enforced in respect of the Masters and Seamen of any Foreign Ships, until it shall have been signified in writing, to the Governor of New Zealand, by a Consul, or some other proper Officer of the Government of the Nation or State to which any such ship shall belong, that it is the desire of such Government that this Act shall be enforced in respect of the Master and Seamen of the ships of such Nation or State.

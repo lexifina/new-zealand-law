@@ -1,0 +1,3 @@
+# Section 8: Further exemptions.
+
+The Aboriginal Inhabitants of New Zealand and every person descended from an Aboriginal Native and living as a member of a Native tribe or community shall also be exempt from training and service in the New Zealand Militia Provided always that the Governor in Council by Proclamation in the *New Zealand Gazette* may suspend the exemption of any persons mentioned in this section who shall be resident in any district in such Proclamation mentioned in which case no person of such class in such district shall be entitled to exemption by reason only of this section until such Proclamation shall be revoked by the Governor in Council.

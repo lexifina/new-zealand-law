@@ -1,0 +1,3 @@
+# Section 33: Liability of employer or principal in respect of offences by servant or agent.
+
+The liability of an employer or principal to any fine or pecuniary penalty (whether by way of action or by way of summary proceedings) for offences against this Act or any Board of Trade regulations committed by a servant or agent in the course of his employment shall be determined by the same principles as those which determine the liability of that employer or principal for civil injuries done by that servant or agent, and such offences shall be deemed to have been committed by the employer or principal accordingly.

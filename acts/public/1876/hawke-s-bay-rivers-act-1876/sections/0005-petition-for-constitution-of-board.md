@@ -1,0 +1,3 @@
+# Section 5: Petition for constitution of Board.
+
+Upon the petition of the owners or occupiers of not less than two-thirds of the acreage of any district therein defined, any part of the province intersected or bounded by any river or rivers from the overflow of which damage may be apprehended, the Superintendent shall, by Proclamation in the Provincial Gazette, declare that this Act shall come into operation within such part of the province, and shall by such Proclamation define the boundaries of the same, and declare the same to be a district under this Act, and shall also fix the name by which such district shall be known.

@@ -1,0 +1,3 @@
+# Section VI: Mode of voting salaries.
+
+In the message transmitting the Estimates for the current financial year the Governor may recommend to the House of Representatives the rates of salaries of the officers of the first class and also a maximum and a minimum limit of salary for each class except the first and the rates and the limits of salary thereupon adopted by the House of Representatives for each such respective class shall be the rates and limits of salary as the case may be for that class during that financial year and in any subsequent financial year the Governor may recommend by message to the House of Representatives a rateable reduction or increase if any such be required according to a specified rate in or to the salaries of all classes.

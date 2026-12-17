@@ -1,0 +1,3 @@
+# Section 28: Form of memorials.
+
+Every such memorial shall be signed by the party in whose favour such judgment, decree, rule, or order was obtained, or his attorney or solicitor, and shall contain the following particulars, that is to say, the names and additions of the parties, the form or nature of the action or suit, or other proceeding, and, when commenced, the date of the signing or entering-up of the judgment, or of passing the decree, or of making the rule or order, and the amount recovered, or the decree pronounced, or rule or order made, and, if there was a trial, the date of such trial and amount of verdict given.

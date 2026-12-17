@@ -1,0 +1,3 @@
+# Section CCXXIV: Ordinances Repealed.
+
+The several Ordinances set forth in the tenth Schedule to this Act, shall be and the same are hereby repealed, except as to anything done before the commencement of this Act, and except so far as relates to any arrears of Duty, or to any Drawback, which shall have become due or payable, and except so far as may be necessary for the purpose of supporting or continuing any proceeding, taken before the commencement of this Act, and except as to the recovery or application of any penalty, for any offence which shall have been committed, or any forfeiture which shall have been incurred before the commencement of this Act.

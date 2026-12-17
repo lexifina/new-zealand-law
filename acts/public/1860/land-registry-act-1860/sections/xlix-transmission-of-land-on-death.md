@@ -1,0 +1,3 @@
+# Section XLIX: Transmission of land on death.
+
+On the death of the sole registered proprietor, or of the survivor of several joint registered proprietors, of any lands, such person shall be registered in the place of the deceased proprietor or proprietors, as may, on the application of any person interested in the land, be proved to the satisfaction of the Registrar-General, to be the proprietor of the land in his own right or to be a fit person capable of protecting and giving effect to the rights of ail parties interested, and for the like purpose such Inhibitions shall be registered as the Registrar-General shall think fit.

@@ -1,0 +1,3 @@
+# Section 163: Penalty on master for excessive deficiency of stores.
+
+In the event of any ship having cleared for any foreign voyage from any port in the colony with stores on board, returning to that or any other port in the colony, if any deficiency in such stores be discovered which in the opinion of the Commissioner shall be deemed to be in excess of the quantity which might fairly have been consumed, having regard to the length of time between such departure and return as aforesaid, whether such ship shall have been driven into port by stress of weather, want of repair, or other cause, the master shall be liable, besides the duties on such excess at the rate chargeable on the importation of goods the subject of such excess, to a penalty not exceeding twenty pounds.

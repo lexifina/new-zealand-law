@@ -1,0 +1,3 @@
+# Section 61: In Provinces where no railways are constructed Waste Lands may be taken for immigration.
+
+In any Province in which there are not at any time in the opinion of the Governor Waste Lands of the Crown set apart or taken under the provisions of this or any other Act for the purpose of furnishing means for defraying the costs of railways or other like purposes connected with railways sufficient in quantity and suitable in quality and situation for settling immigrants the Governor on the recommendation of the Minister may from time to time by Proclamation published in the *New Zealand Gazette* reserve and set apart any Waste Lands of the Crown within such Province for the purposes of immigration and to be dealt with under this Act.

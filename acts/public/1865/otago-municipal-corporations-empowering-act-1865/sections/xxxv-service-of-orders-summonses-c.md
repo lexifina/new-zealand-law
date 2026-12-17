@@ -1,0 +1,3 @@
+# Section XXXV: Service of orders summonses &c.
+
+It shall be deemed sufficient personal service of all summonses notices orders and requisitions which by this Act or the said Ordinance are directed to be served upon the owner lessee occupier or other person if the same be left within the time hereby or by the said Ordinance prescribed at the usual or last known residence or place of business within the city of any such persons respectively and as respects summonses or notices to be served upon any member of the Council or officer of the Corporation it shall be deemed sufficient personal service if such notices be forwarded by post addressed to his last known residence or place of business.

@@ -1,0 +1,37 @@
+# Land Transfer Act 1870 Amendment Act 1871
+
+- Act 1871 No 12
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Act to be read as part of Land Transfer Act 1870.](sections/0003-act-to-be-read-as-part-of-land-transfer-act-1870.md)
+- [Section 4: Repeal.](sections/0004-repeal.md)
+- [Section 5: Amendments.](sections/0005-amendments.md)
+- [Section 6: Lands contracted to be alienated in fee to be subject to Act.](sections/0006-lands-contracted-to-be-alienated-in-fee-to-be-subject-to-act.md)
+- [Section 7: Explanation of clause 21 of Land Transfer Act 1870.](sections/0007-explanation-of-clause-21-of-land-transfer-act-1870.md)
+- [Section 8: Provisional Register for land not Crown-granted.](sections/0008-provisional-register-for-land-not-crown-granted.md)
+- [Section 9: No certificate of title to be issued while land on Provisional Register but memorial to be entered on receipt.](sections/0009-no-certificate-of-title-to-be-issued-while-land-on-provisional-registe.md)
+- [Section 10: Receipts filed under clause 105 of Land Transfer Act 1870 to be placed on Provisional Register.](sections/0010-receipts-filed-under-clause-105-of-land-transfer-act-1870-to-be-placed.md)
+- [Section 11: As to the issue of grants of land contracted to be alienated after The Land Transfer Act 1870 was brought into operation.](sections/0011-as-to-the-issue-of-grants-of-land-contracted-to-be-alienated-after-the.md)
+- [Section 12: On receipt of grants District Land Registrar to transfer entries from Provisional Register.](sections/0012-on-receipt-of-grants-district-land-registrar-to-transfer-entries-from.md)
+- [Section 13: Certificates to bear even date with registration of grants.](sections/0013-certificates-to-bear-even-date-with-registration-of-grants.md)
+- [Section 14: No dealing to be registered till fees paid.](sections/0014-no-dealing-to-be-registered-till-fees-paid.md)
+- [Section 15: Dealings affecting less than the whole area of land included in receipt not to be entered on Provisional Register unless certified as correct.](sections/0015-dealings-affecting-less-than-the-whole-area-of-land-included-in-receip.md)
+- [Section 16: Governor may appoint Examiner of Titles to be Deputy to the District Land Registrar and *vice versa*.](sections/0016-governor-may-appoint-examiner-of-titles-to-be-deputy-to-the-district-l.md)
+- [Section 17: District Land Registrar not to register instruments except on printed forms.](sections/0017-district-land-registrar-not-to-register-instruments-except-on-printed.md)
+- [Section 18: District Land Registrar not to register instruments insufficiently stamped.](sections/0018-district-land-registrar-not-to-register-instruments-insufficiently-sta.md)
+- [Section 19: Transfer.](sections/0019-transfer.md)
+- [Section 20: Unnecessary to issue fresh certificate of title to transferree in certain cases.](sections/0020-unnecessary-to-issue-fresh-certificate-of-title-to-transferree-in-cert.md)
+- [Section 21: As to interest in land outstanding when land first brought under the Act.](sections/0021-as-to-interest-in-land-outstanding-when-land-first-brought-under-the-a.md)
+- [Section 22: Registrar of Deeds not to register dealings with land under Act.](sections/0022-registrar-of-deeds-not-to-register-dealings-with-land-under-act.md)
+- [Section 23: Governor may alter boundaries of districts.](sections/0023-governor-may-alter-boundaries-of-districts.md)
+- [Section 24: Boundaries of Southland District.](sections/0024-boundaries-of-southland-district.md)
+- [Section 25: Boundaries of Otago District.](sections/0025-boundaries-of-otago-district.md)
+- [Section 26: Mortgages to Building Societies.](sections/0026-mortgages-to-building-societies.md)
+- [Section 27: District Land Registrar not responsible for improper exercise of power of sale in mortgage.](sections/0027-district-land-registrar-not-responsible-for-improper-exercise-of-power.md)
+- [Section 28: Unnecessary to register Crown grants in Deeds Registry in certain cases.](sections/0028-unnecessary-to-register-crown-grants-in-deeds-registry-in-certain-case.md)
+- [Section 29: Fees.](sections/0029-fees.md)
+- [Section 30: Registrar-General may make regulations.](sections/0030-registrar-general-may-make-regulations.md)
+- [Section 31: Time of coming into operation.](sections/0031-time-of-coming-into-operation.md)

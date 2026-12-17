@@ -1,0 +1,3 @@
+# Section 22: Land orders to be granted according to scale order for children to be granted to parent for servant to master.
+
+Such land orders shall be granted according to the following scale namely for any person eighteen years of age and upwards forty acres and for any person upwards of five years and under eighteen years of age twenty acres Provided always that in any case in which a child under eighteen years of age shall accompany a parent the order shall be granted to the parent and not to the child And in case in which a servant shall be brought into the Province at the sole expense of a master the allowance shall be made to the master and not to the servant.

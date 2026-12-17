@@ -1,0 +1,3 @@
+# Section XVII: Description of trade marks or forged trade marks in indictments &c.
+
+In every indictment pleading proceeding and document whatsoever in which any trade mark shall be intended to be mentioned it shall be sufficient to mention or state the same to be a trade mark without further or otherwise describing such trade mark or setting forth any copy or fac-simile thereof and in every indictment pleading proceeding and document whatsoever in which it shall be intended to mention any forged or counterfeit trade mark it shall be sufficient to mention or state the same to be a forged or counterfeit trade mark without further or otherwise describing such forged or counterfeit trade mark or setting forth any copy or fac-simile thereof.

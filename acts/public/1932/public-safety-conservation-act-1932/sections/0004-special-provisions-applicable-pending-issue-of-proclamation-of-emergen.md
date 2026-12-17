@@ -1,0 +1,6 @@
+# Section 4: Special provisions applicable pending issue of Proclamation of Emergency.
+
+- **((1))** In any case of public emergency, whether arising from earthquake, fire, flood, public disorder, or otherwise howsoever, in which, owing to the suddenness of the occurrence, the interruption of communications, or any other cause, the foregoing provisions of this Act cannot be put into operation immediately, the senior officer of the Police Force present in the locality shall assume responsibility for the issuing of all orders and instructions necessary in his opinion for the preservation of life, the protection of property, and the maintenance of order.
+  The authority conferred by this section shall cease and determine on the issue of a Proclamation of Emergency under section two hereof.
+
+- **((2))** Every person who obstructs or interferes with any officer of police or other person in the execution of any orders or instructions given by or with the authority of the senior officer of the Police Force as aforesaid commits an offence against this Act and shall be liable to the same penalty as if he had committed an offence against regulations made under the authority of the last preceding section.

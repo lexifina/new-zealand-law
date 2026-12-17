@@ -1,0 +1,3 @@
+# Section 2: Power to issue post-cards for transmission to foreign countries.
+
+Subject to any regulations made or to be made in pursuance of the Post Office Acts, the Postmaster-General, with the consent of the Governor in Council, may from time to time make arrangements with the constituted authorities in England, or in any of Her Majesty’s colonies or possessions, or in any foreign country, for the reciprocal transmission of post-cards by means of the Post Office, subject to the payment of such rate of postage in respect of the same as may be mutually arranged in each case, but subject in all other respects to the provisions of the principal Act in relation to postcards sent by post within the colony.

@@ -1,0 +1,3 @@
+# Section XII: To mother.
+
+If such officer non-commissioned officer or private leave no widow or child an annual allowance equal to the ordinary rate of widow’s pension attached to the regimental rank of the deceased may be granted to his mother provided she be a widow and in distressed circumstances and was mainly dependent upon the deceased for support but if the mother shall be herself in receipt of a pension from the Government or shall have any other provision of any kind from the public no allowance under this regulation shall be made to her on account of her son unless she relinquish such pension or provision in the event of her re-marrying any allowance that may have been granted to her shall cease.

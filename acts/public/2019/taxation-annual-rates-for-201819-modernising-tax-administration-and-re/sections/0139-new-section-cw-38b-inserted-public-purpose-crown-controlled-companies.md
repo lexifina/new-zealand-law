@@ -1,0 +1,43 @@
+# Section 139: New section CW 38B inserted (Public purpose Crown-controlled companies)
+
+After section CW 38, insert:
+
+## CW 38B: Public purpose Crown-controlled companies
+
+### Exempt income
+
+- **(1)** An amount of income derived from sinking funds relating to the debt of a public purpose Crown-controlled company is exempt income.
+
+### Exempt income
+
+- **(2)** Any other amount of income derived by a public purpose Crown-controlled company is exempt income.
+
+### Exclusion: amounts received in trust
+
+- **(3)** Subsection (2) does not apply to an amount of income that a public purpose Crown-controlled company derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
+
+### Orders in Council
+
+- **(4)** The Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, amend schedule 35—
+
+  - **(a)** to add the name of a company that meets the following criteria:
+
+    - **(i)** the company is listed in schedule 4A of the Public Finance Act 1989 or 100% of the voting interests in the company are held by the group of persons that holds 100% of the voting interests in a company listed in schedule 4A of that Act; and
+
+    - **(ii)** Ministers of the Crown hold, on behalf of the Crown, more than 50% of the voting interests in the company; and
+
+    - **(iii)** all other voting interests, if any, in the company are held by local authorities; and
+
+    - **(iv)** the company’s primary purpose is the carrying out of a public policy objective of the Government of New Zealand:
+
+  - **(b)** to substitute the name of a company in recognition of a change in its name:
+
+  - **(c)** to remove the name of a company.
+
+### When Minister of Revenue must recommend Order in Council under subsection (4)﻿(c)
+
+- **(5)** The Minister of Revenue must recommend that an Order in Council be made to remove the name of a company from schedule 35 if the Minister is satisfied that—
+
+  - **(a)** the company has been removed from the register of companies kept under the Companies Act 1993; or
+
+  - **(b)** the company no longer meets the criteria set out in subsection (4)﻿(a).

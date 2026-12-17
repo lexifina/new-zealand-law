@@ -1,0 +1,3 @@
+# Section 73: Proceedings where defendant is absent from New Zealand or cannot be found.
+
+When any complaint has been made under this Act and it is proved to the satisfaction of a Magistrate that the defendant is absent from New Zealand, or that his residence is unknown, or that he keeps himself concealed or away from his usual place of residence so that he cannot be found, the Magistrate may, if he thinks fit, whether a summons or warrant has been issued on the complaint or not, proceed *ex parte* to hear and determine the complaint in the same manner as if the defendant had been duly served with a summons.

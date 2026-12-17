@@ -1,0 +1,7 @@
+# Section 1: Short Title and commencement
+
+- **((1))** This Act may be cited as the Occupational Therapy Amendment Act 1994, and shall be read together with and deemed part of the Occupational Therapy Act 1949 (hereinafter referred to as the principal Act).
+
+- **((2))** Except as provided in subsection (3) of this section, this Act shall come into force on the day after the date on which it receives the Royal assent.
+
+- **((3))** Sections 2 and 4 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.

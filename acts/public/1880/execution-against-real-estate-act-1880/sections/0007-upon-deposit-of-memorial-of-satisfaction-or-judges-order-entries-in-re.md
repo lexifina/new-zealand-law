@@ -1,0 +1,3 @@
+# Section 7: Upon deposit of memorial of satisfaction, or Judge’s order, entries in registers to be made.
+
+Upon depositing with the District Land Registrar, or the District Registrar of Lands, or the Registrar of Deeds, as the case may be, of the district within which the lands are situate, a memorial of the satisfaction of any such judgment, or other sufficient evidence of such satisfaction, or an order of a Judge of the Supreme Court, the appropriate entries in the respective registers shall be made, and thereupon such judgment and any writ of *fieri facias* issued thereupon shall be deemed to be satisfied as regards such lands.

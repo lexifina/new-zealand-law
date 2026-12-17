@@ -1,0 +1,3 @@
+# Section 23: Validating certain expenditure incurred by Rotorua City Council in connection with city celebrations
+
+The expenditure by the Rotorua City Council during the financial year ended on 31 March 1962, of 38 pounds 17 shillings and 3 pence, during the financial year ended on 31 March 1963, of 6,220 pounds 7 shillings and 8 pence, during the financial year ended on 31 March 1964, of 2,384 pounds 9 shillings and 6 pence, during the financial year ending on 31 March 1965, of 191 pounds 11 shillings and 7 pence in connection with celebrating the attainment of city status is hereby validated and declared to have been lawfully incurred.

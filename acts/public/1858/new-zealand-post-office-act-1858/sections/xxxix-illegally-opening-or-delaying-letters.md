@@ -1,0 +1,4 @@
+# Section XXXIX: Illegally opening or delaying letters.
+
+Every person who shall contrary to his duty, open, or procure, or suffer to be opened, a Post Letter, or shall wilfully delay or detain or procure or suffer to be detained or delayed, a Post Letter, shall be guilty of a misdemeanour, and being convicted thereof, shall suffer such punishment by fine or imprisonment, or by both, as to the Court shall seem meet:
+Provided always, that nothing herein contained shall extend to the opening or detaining or delaying of a Post Letter returned for want of true direction, or of a Post Letter returned by reason that the person to whom the same shall be directed is dead, or cannot be found, or shall have refused the same, or shall have refused or neglected to pay the postage thereof, nor to the opening, or detaining, or delaying of a Post Letter in obedience to an express warrant in writing, under the hand of the Governor of New Zealand.

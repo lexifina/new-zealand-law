@@ -1,0 +1,3 @@
+# Section 15: Documents in contravention of Act not to be registered.
+
+The District Land Registrar or Registrar of Deeds shall not deposit any survey plan or register any document in any case where he is of opinion that the approval of the Minister to a scheme plan is required under the foregoing provisions of this Act unless the Registrar is satisfied that a scheme plan has been so approved, that the survey plan or document is in accordance with the scheme plan, and that the whole of the roads, access-ways, public reserves, and Crown land shown on the scheme plan are, or by the deposit of the survey plan or the registration of the document will become, public roads or vested in His Majesty as access-ways, public reserves, or Crown land as the case may be.

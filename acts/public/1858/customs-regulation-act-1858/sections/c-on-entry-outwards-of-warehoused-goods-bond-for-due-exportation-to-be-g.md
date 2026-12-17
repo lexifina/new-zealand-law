@@ -1,0 +1,3 @@
+# Section C: On entry outwards of warehoused goods, bond for due exportation to be given.
+
+Before any Warehoused goods, or goods entitled to any drawback of Customs on exportation, shall be permitted to be exported, the Exporter or his Agent shall deliver to the Collector a Bond-note or Account of such goods, and give security by Bond in double the amount of duty payable by law upon the Importation of such goods, with one or more sufficient surety or sureties that such goods shall be duly shipped and exported, and shall be landed at the place for which they are entered Outwards, or otherwise accounted for to the satisfaction of the Commissioner, and such Bond-note when certified by the proper Officer shall be the Export Entry for such goods.

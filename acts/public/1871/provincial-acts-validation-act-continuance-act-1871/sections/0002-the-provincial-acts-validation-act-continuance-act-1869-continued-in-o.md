@@ -1,0 +1,3 @@
+# Section 2: The Provincial Acts Validation Act Continuance Act 1869 continued in operation for six months.
+
+The Provincial Acts Validation Act Continuance Act 1869 hereinafter referred to as the said Act shall continue in operation for six months after the passing of this Act Provided that the Act set forth in the Second Part of the Fifth Schedule to The Provincial Acts Validation Act 1867 be excluded from the operation of this Act and that the Acts described in the First Schedule to The Provincial Acts Validation Act Continuance Act 1870 be read as if it were contained in and formed part of Schedule B to the said Act.

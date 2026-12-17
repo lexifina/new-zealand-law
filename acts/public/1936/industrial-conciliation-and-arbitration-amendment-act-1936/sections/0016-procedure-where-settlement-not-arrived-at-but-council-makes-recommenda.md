@@ -1,0 +1,9 @@
+# Section 16: Procedure where settlement not arrived at but Council makes recommendation for settlement.
+
+- **((1))** When notification is given to the Clerk of Awards, in accordance with section fifty-three of the principal Act, that a settlement of an industrial dispute has not been arrived at, and the Council has made a recommendation for the settlement of the dispute in accordance with the provisions of section fifty-four of that Act, the Clerk of Awards shall, as soon as practicable, give notice in the prescribed form to the parties to the dispute of the filing of the recommendation and of the place where it may be seen, and shall require them, if they disagree with the recommendation, to signify their disagreement within one month, and, if they so desire, to state reasons for their disagreement.
+
+- **((2))** If within the time aforesaid no notice of disagreement has been filed, the Clerk shall as soon as possible thereafter give to the parties notice in the prescribed form of the fact that no notice of disagreement has been filed, and the recommendation shall, as from seven days after the date of that notice, operate and be enforceable in the same manner as if it were an industrial agreement; and the Clerk shall endorse the recommendation accordingly.
+
+- **((3))** If any party to the dispute duly signifies his disagreement with the recommendation the dispute shall be referred by the Clerk to the Court for settlement, and thereupon the dispute shall be before the Court, and the Court may, after hearing any of the parties that have signified their disagreement, incorporate the terms of the recommendation in an award.
+
+- **((4))** If it appears to the Court that any reason given for disagreement with the recommendation is trivial or frivolous it may disregard such disagreement, and the parties so disagreeing shall be deemed to have concurred in the recommendation.

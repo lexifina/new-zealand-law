@@ -1,0 +1,3 @@
+# Section XLVIII: Form and particulars of Entry.
+
+The Importer of any goods intended to be Warehoused without payment of Duty on the first Entry thereof, or his Agent, shall deliver to the Collector a Bill of Entry of such goods in the same manner and form, and containing the same particulars, as are hereinbefore required on the Entry of goods to be delivered for Home Use on the landing thereof, so far as the same shall be applicable; and the name and description of the Warehouse in which such goods are intended to be Warehoused, and the name of person in whose name they are to be so Warehoused; and such Bill of Entry, when signed by the Collector shall be transmitted to the proper Officer of Customs, and be the warrant for the due Warehousing of such goods.

@@ -1,0 +1,3 @@
+# Section 28: Indices to be kept by Deputy Registrar.
+
+Every Deputy Registrar shall cause indices of the register books in his office to be made and kept with the other records of his office, and any person shall be entitled at all reasonable hours to search the said indices and to have a certified copy of any entry or entries in the said register books under the hand of the Deputy Registrar on payment of the fees hereinafter mentioned, that is to say,—For any general search, the sum of five shillings; and for any particular search, the sum of one shilling; and for every certified copy, the sum of two shillings and sixpence.

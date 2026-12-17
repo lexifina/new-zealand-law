@@ -1,0 +1,3 @@
+# Section 35: Not necessary in proceedings to formally charge person with being an habitual inebriate, &c.
+
+For the purposes of any order to be made under this Act for the detention of any person in an institution, on the trial and conviction of that person for an offence it shall not be necessary that the defendant should be formally charged in the information or indictment or otherwise with being an habitual inebriate, or a common prostitute, or with habitually leading an immoral life, or with any other fact or circumstance necessary to give the Judge or Magistrate jurisdiction under this Act.

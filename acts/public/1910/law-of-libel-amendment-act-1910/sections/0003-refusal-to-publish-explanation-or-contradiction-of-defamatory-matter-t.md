@@ -1,0 +1,3 @@
+# Section 3: Refusal to publish explanation or contradiction of defamatory matter to exclude defence of privilege.
+
+In the case of a publication in any newspaper of a report of any such proceedings as are mentioned in paragraph (*d*) of the last preceding section, the protection intended to be afforded by that section shall not be available in any civil or criminal proceedings if it is proved that the defendant has been requested by the person defamed to publish in that newspaper a reasonable letter or statement by way of contradiction or explanation of the defamatory matter, and has without reasonable justification refused or neglected to publish the same within a reasonable time.

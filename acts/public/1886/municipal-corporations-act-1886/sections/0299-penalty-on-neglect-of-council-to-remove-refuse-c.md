@@ -1,0 +1,3 @@
+# Section 299: Penalty on neglect of Council to remove refuse, &c.
+
+If a Council which has itself undertaken or contracted for the removal of house refuse from premises, or the cleansing of earth-closets, privies, ashpits, and cesspools, fail, without reasonable excuse, after notice in writing from the occupier of any house within its borough requiring it to remove any house refuse or to cleanse any earth-closet, privy, ashpit, or cesspool belonging to such house or used by the occupiers thereof, to cause the same to be removed or cleansed, as the case may be, within seven days, the Council shall be liable to pay to the occupier of such house a penalty not exceeding ten shillings for every day during which such default continues after the expiration of the said period.

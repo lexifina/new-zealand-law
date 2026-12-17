@@ -1,0 +1,3 @@
+# Section XIX: Revising Officer to hold Courts.
+
+The Revising Officer appointed to revise the List of Voters for any Electoral District shall hold an open Court for that purpose at such times and places, either within or without such District, or both, as he may think fit, between the 1st day of June and the 1st day of August in every year, and he shall give at least 15 days notice in one or more Newspapers, as the Revising Officer shall deem best adapted to give full publicity to the same, of the time and place of holding any Court, and specifying as nearly as may be the business to be transacted thereat.

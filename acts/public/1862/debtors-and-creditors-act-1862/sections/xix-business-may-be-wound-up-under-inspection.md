@@ -1,0 +1,3 @@
+# Section XIX: Business may be wound up under inspection.
+
+If in any proceedings under this Act it shall appear to the Court expedient and for the benefit of the estate of a Debtor that the same shall be wound up under inspection or that the trade or business of a Debtor shall be carried on wholly or in part or that the final closing of such trade or business shall be suspended for any defined period of time the Court may upon the recommendation of the Creditors at any meeting to be convened in pursuance of this Act make an order accordingly and such estate trade or business shall thereupon be managed wound up carried on suspended or finally closed in accordance with such order.

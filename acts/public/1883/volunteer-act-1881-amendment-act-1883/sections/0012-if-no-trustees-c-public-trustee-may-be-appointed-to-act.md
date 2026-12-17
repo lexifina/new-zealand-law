@@ -1,0 +1,3 @@
+# Section 12: If no Trustees, &c., Public Trustee may be appointed to act.
+
+If there shall, in any case coming within the provisions of this Act, be no Trustees, or no Trustees willing to act hereunder, or who shall refuse or neglect so to act for one month after being required to do so by the Colonial Treasurer or by any person entitled in that behalf, the Governor in Council may appoint the Public Trustee to perform and discharge all such duties and functions and do execute, and sign all such acts, things, deeds, and instruments as would have devolved upon or could have been done, executed, or signed under this Act by Trustees or a quorum or majority thereof.

@@ -1,0 +1,7 @@
+# Section 4: Effect of pledges of documents of title
+
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

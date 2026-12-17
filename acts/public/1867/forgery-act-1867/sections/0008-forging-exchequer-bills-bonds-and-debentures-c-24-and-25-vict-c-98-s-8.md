@@ -1,0 +1,3 @@
+# Section 8: Forging Exchequer bills bonds and debentures &c. 24 and 25 Vict. c. 98 s. 8.
+
+Whosoever shall forge or alter or shall offer utter dispose of or put off knowing the same to be forged or altered any Exchequer bill or Exchequer bond or Exchequer debenture or any endorsement on or assignment of any Exchequer bill or Exchequer bond or Exchequer debenture or any receipt or certificate for interest accruing thereon with intent to defraud shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

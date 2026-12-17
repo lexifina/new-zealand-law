@@ -1,7 +1,0 @@
-# Section 60GAB: Independent youth benefits: obligations
-
-*[repealed]*
-
-## History
-
-- Section 60GAB: repealed, on 20 August 2012, by section 13 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

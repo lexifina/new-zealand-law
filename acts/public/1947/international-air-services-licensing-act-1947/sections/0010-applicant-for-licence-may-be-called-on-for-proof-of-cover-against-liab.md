@@ -1,0 +1,3 @@
+# Section 10: Applicant for licence may be called on for proof of cover against liability for damages.
+
+The Minister may, before granting any licence, or the renewal of any licence, under this Act, call upon the applicant for the licence or renewal (whether or not at the time of making the application he was actually carrying on the service to which it relates) to furnish to the satisfaction of the Minister proof that his liability in respect of the death of or bodily injury to passengers and in respect of loss of or damage to any goods that might be conveyed by the service is covered by insurance or otherwise to such extent as the Minister deems reasonable, having regard to the nature and extent of the service.

@@ -1,0 +1,16 @@
+# Section 31: Charge on wages to be deducted by employers.
+
+### Ibid., s. 22
+
+- **((1))** The employment charge payable as hereinbefore provided in respect of any salary or wages shall be deducted therefrom at the time of payment by the employer or other person by whom the salary or wages are paid, and the employer or other person as aforesaid shall thereupon affix to the wages-sheet or other prescribed document the requisite employment stamps and shall cancel them in the prescribed manner, or shall indicate in such other manner as may be prescribed that the charge has been deducted.
+
+- **((2))** Except in cases where the amount deducted as aforesaid is represented by employment stamps duly affixed and cancelled, the amount so deducted shall be deemed to be held in trust for the Crown, and shall be paid at the time and in the manner prescribed by regulations under this Act.
+
+- **((3))** Every employer or other person by whom any salary or wages are paid who fails to deduct the charge payable in respect thereof in accordance with the foregoing provisions of this section, and every person who knowingly applies or permits to be applied the amount of any charge so deducted, or any part thereof, for any purpose other than the payment of the charge, commits an offence, and shall be liable on summary conviction to a fine of twenty pounds, and to a further fine of three times the amount of the charge or part thereof in respect of which the offence is committed.
+
+- **((4))** Every person who has committed an offence under the last preceding subsection, or who, having deducted the charge, fails, within the prescribed time and in the prescribed manner, to affix and cancel the requisite employment stamps or to pay over the amount deducted to the proper collecting authority, shall, unless the Commissioner is satisfied that he has not been guilty of wilful neglect or default, be liable, without conviction, in addition to any other penalty to which he may be liable, to a penalty equal to ten per centum of the charge or part thereof in respect of which the offence is committed.
+
+- **((5))** In any case where the employment charge deducted from any salary or wages, or any part thereof, is not held by the employer or other person paying the salary or wages in such manner as to be distinguishable from any other moneys held by him, the amount of the employment charge or part thereof, as the case may be, and of any penalties incurred in respect thereof, shall, until payment thereof, be a charge on all the real and personal property of the employer or other person as aforesaid.
+
+- **((6))** Every charge created by virtue of the last preceding subsection shall, save as hereinafter provided, have priority over all existing or subsequent mortgages, instruments by way of security, charges, assignments, or encumbrances howsoever created.
+  Notwithstanding anything to the contrary in any other Act, if any property subject to a charge created by the last preceding subsection is also subject to a charge created by that other Act, the charges shall rank equally with each other unless by virtue of that other Act the charge created thereby would be deferred to the charge created by the last preceding subsection.

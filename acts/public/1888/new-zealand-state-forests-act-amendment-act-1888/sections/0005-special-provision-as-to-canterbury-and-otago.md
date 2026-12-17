@@ -1,0 +1,3 @@
+# Section 5: Special provision as to Canterbury and Otago.
+
+No land order which before the passing of this Act could lawfully be issued in relation to plantation of forest trees made within the Land Districts of Canterbury and of Otago at any time subsequent to the coming into force of the regulations made under an Order in Council of the first day of February, one thousand eight hundred and seventy-seven, shall be refused to be issued to any person by reason solely of such person not having complied with Regulation No. 6 of the aforesaid regulations, if the Commissioner shall think the said person has sufficiently complied with the said regulations in other respects to entitle him to such land order.

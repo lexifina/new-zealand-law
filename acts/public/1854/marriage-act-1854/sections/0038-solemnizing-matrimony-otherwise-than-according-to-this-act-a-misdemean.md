@@ -1,0 +1,3 @@
+# Section 38: Solemnizing matrimony otherwise than according to this Act a misdemeanour.
+
+Every person who, on or after the said first day of January, one thousand eight hundred and fifty-five, shall knowingly and wilfully solemnize matrimony in any other place than the church office or place specified in the certificate required by this Act, and every person who shall knowingly and wilfully solemnize matrimony on or after the said first day of January, one thousand eight hundred and fifty-five, without a certificate from the Registrar as required by this Act, shall be deemed and adjudged to be guilty of a misdemeanour.

@@ -1,0 +1,6 @@
+# Section 36: Further preamble.
+
+### Notices to be given to persons entering into recognizances, and the sureties.
+
+And whereas, in order to avoid doubts and difficulties which might arise as to the recovery and application of all penalties forfeitures or fines, and the enforcement of forfeited recognizances imposed and entered into by and before any Justice or Justices of the Peace acting as such within and for the said Colony of New Zealand, it is expedient to make special provision in that behalf adapted to the present circumstances of the Colony:
+Be it therefore further enacted and ordained, That each and every Justice of the Peace before whom any recognizance shall be entered into or taken shall and is hereby required to give, at the time of taking such recognizance, to the person or persons surety or sureties so entering into the same and to each of them, a written paper or notice in the form or to the effect stated in the Schedule E to this Ordinance annexed, adapting the same to the particular circumstances of the case; and each such Justice shall in such recognizance state and particularly specify not only the profession art mystery or trade of every person so entering into such recognizance, together with his Christian name and surname, but also his place of residence.

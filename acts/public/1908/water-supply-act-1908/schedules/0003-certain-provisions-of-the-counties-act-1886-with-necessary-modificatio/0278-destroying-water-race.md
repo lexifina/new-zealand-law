@@ -1,0 +1,3 @@
+# Clause 278: Destroying water-race.
+
+If any person wilfully or maliciously destroys or does or suffers to be done any damage or injury to a water-race, or does any act whereby any reservoir, dam, weir, or sluice for storing a supply of water is destroyed, broken, or injured, he shall be guilty of an indictable offence, and shall be liable on conviction to imprisonment for any term not exceeding three years, with or without hard labour, or to such a penalty as the Court imposes not exceeding five hundred pounds, and, in addition, to pay the whole cost of restoring or repairing such damage or injury.

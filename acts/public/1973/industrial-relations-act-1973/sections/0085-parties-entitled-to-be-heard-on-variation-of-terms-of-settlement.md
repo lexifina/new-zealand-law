@@ -1,0 +1,3 @@
+# Section 85: Parties entitled to be heard on variation of terms of settlement
+
+When a partial settlement of a dispute of interest has been arrived at by the parties in the course of an inquiry held before a conciliation council, and has been duly referred to the Commission, and the Commission proposes to make an award containing a variation of any of the terms of the settlement, the applicants and respondents shall, before the award is made, be entitled to appear before and be heard by the Commission on the issue, unless the assessors who signed the memorandum of settlement have on behalf of the applicants and respondents notified to the Registrar of the Commission their consent to the variation.

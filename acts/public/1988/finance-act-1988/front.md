@@ -1,0 +1,3 @@
+# Finance Act 1988: long title
+
+An Act to make provision with respect to public finances and other matters

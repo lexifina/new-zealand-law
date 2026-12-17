@@ -1,0 +1,5 @@
+# Section 41: Justices at Quarter Sessions to hear and determine appeals.
+
+### Court may award costs.
+
+And be it further enacted and ordained, That the Court of General or Quarter Sessions before whom any person so committed to gaol or hound to appear shall be brought is hereby authorized and required to inquire into the circumstances of the case, and shall at its discretion be empowered to order the discharge of the whole of the forfeited recognizance or sum of money to be paid in lieu or satisfaction thereof or of any part thereof, and such order shall be made in the form or to the effect of the Schedule marked G to this Ordinance annexed and shall be signed by the Clerk of the Peace, which said order shall be a discharge to such Sheriff or other officer as aforesaid on the passing of his accounts before any auditor or other proper officer duly authorized to pass the same; and it shall and may be lawful for the said Court of General or Quarter Sessions to award such costs charges and expenses to be paid by either party to the other as to the said Court shall seem just and reasonable.

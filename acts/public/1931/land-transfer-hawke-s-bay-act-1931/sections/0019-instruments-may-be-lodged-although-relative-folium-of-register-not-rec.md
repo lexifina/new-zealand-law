@@ -1,0 +1,4 @@
+# Section 19: Instruments may be lodged although relative folium of register not reconstructed
+
+Until a folium of the new register is made in respect of any parcel of land the Registrar shall accept for registration or lodgement every instrument or document relating to such parcel of land that appears to be in order and that could have been registered or lodged if the old register had not been destroyed.
+He shall file and index every such instrument or document, and upon the making of a folium of the new register for such parcel of land he shall deal in the usual manner with all such instruments or documents that are then found to be in order affecting such parcel of land, in such a manner as to preserve their relative priorities in accordance with the provisions of the principal Act and of this Act.

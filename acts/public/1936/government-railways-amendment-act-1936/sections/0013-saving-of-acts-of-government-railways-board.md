@@ -1,0 +1,3 @@
+# Section 13: Saving of acts of Government Railways Board.
+
+All acts of authority of any nature done by the Government Railways Board before the commencement of this Act in exercise or performance of any powers, duties, or functions heretofore conferred or imposed on it shall, in so far as they are subsisting at the commencement of this Act, enure for all purposes in all respects as if they had been done by the authority on whom the corresponding powers, duties, or functions are respectively conferred or imposed by this Act, and accordingly shall, where necessary, be deemed to have been so done.

@@ -1,0 +1,3 @@
+# Section 73: Purchase money of lease, how to be paid.
+
+It shall be lawful for the Board, if they shall think fit, to offer for sale by public auction the unexpired term of any lease forfeited by reason of non-fulfilment of conditions, or made void by nonpayment of rent, and there shall be paid by the purchaser a deposit of ten pounds per centum of the annual rent reserved, and of the premium, if any, and the remaining nine-tenths shall be paid within one month after the day of sale, or the one-tenth deposited will be forfeited and the sale null and void, in which case it shall be lawful for the Board again to put up such lease for sale by auction for such a term of years not exceeding fourteen as the Board shall determine.

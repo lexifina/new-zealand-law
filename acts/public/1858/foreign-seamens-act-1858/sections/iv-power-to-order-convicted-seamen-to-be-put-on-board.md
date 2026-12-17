@@ -1,0 +1,3 @@
+# Section IV: Power to order convicted Seamen to be put on board.
+
+It shall be lawful for any Justice of the Peace, at the instance of the Master of any such ship, to order any such Seaman, at or after the expiration or earlier determination of his sentence of imprisonment, or at any time during the continuance thereof, to be put forcibly or otherwise on board the ship to which he may belong, and in all such cases it shall be lawful for any Justice of the Peace to grant an order to any Gaoler or Keeper of any prison to discharge such Seaman from prison, into such custody as such Justice shall direct, which shall be a sufficient warrant to such Gaoler or Keeper to deliver such Seaman into such custody and for such purpose as aforesaid.

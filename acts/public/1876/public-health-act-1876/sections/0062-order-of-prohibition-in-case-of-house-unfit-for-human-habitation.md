@@ -1,0 +1,3 @@
+# Section 62: Order of prohibition in case of house unfit for human habitation.
+
+Where the nuisance proved to exist is such as to render a house or building, in the judgment of the Court, unfit for human habitation, the Court may prohibit the using thereof for that purpose until, in its judgment, the house or building is rendered fit for that purpose; and on the Court being satisfied that it has been rendered fit for that purpose the Court may determine its previous order by another declaring the house or building habitable, and from the date thereof such house or building may be let or inhabited.

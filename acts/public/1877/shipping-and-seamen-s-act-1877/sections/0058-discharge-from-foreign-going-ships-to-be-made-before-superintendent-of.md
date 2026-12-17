@@ -1,0 +1,3 @@
+# Section 58: Discharge from foreign-going ships to be made before Superintendent of Mercantile Marine.
+
+In the case of all foreign-going ships all seamen shall be discharged and receive their wages in the presence of a Superintendent of Mercantile Marine duly appointed under this Act, except in cases where some competent Court otherwise directs; and any master or owner of any such ship who discharges any seaman belonging thereto or, except as aforesaid, pays his wages within the colony in any other manner, shall incur a penalty not exceeding ten pounds; and, in the case of home-trade ships, seamen may, if the owner or master so desires, be discharged and receive their wages in like manner.

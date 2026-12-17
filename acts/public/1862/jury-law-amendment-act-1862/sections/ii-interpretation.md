@@ -1,0 +1,5 @@
+# Section II: Interpretation.
+
+The term Police Magistrate in the said Ordinances respectively shall mean and imply the Resident Magistrate for the time being of the Principal City or Town in each Province and also the Resident Magistrate acting in any District or place which may be from time to time specified in any Proclamation to be issued in that behalf by or under the authority of the Governor in Council.
+
+The Term Police Office in the said Ordinances respectively shall mean and imply the office or place at which the business of such Resident Magistrate shall be transact within such District The term Maori in the Acts? include all persons of the Aboriginal New Zealand rac? Aboriginal Polynesian Melanesian and Australasian Natives and all persons one of whose parents was a Native of such race and which persons are herein designated half-caste Provided that no half-caste shall be deemed to be a Maori for the purposes of this Act unless he shall be living as a member of some Native tribe or community.

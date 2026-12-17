@@ -1,0 +1,9 @@
+# Section 5: Special provisions with respect to Kaitaia Drainage Area constituted under principal Act.
+
+- **((1.))** The capital expenditure chargeable against the Kaitaia Drainage Area constituted under the principal Act shall, as from the first day of April, nineteen hundred and twenty-seven, be the sum of one hundred and twenty-five thousand pounds, and that sum shall, for the purposes of any special rate to be made and levied in that area under section five of the principal Act, be deemed to be the amount of loan-moneys expended on that area.
+
+- **((2.))** The said drainage area shall be deemed to be divided into two subdivisions, of which the Kaitaia Town District forms one and the balance of the said area the other, and the said capital sum of one hundred and twenty-five thousand pounds shall be allocated between the two subdivisions in the proportion of fifteen thousand pounds to the subdivision consisting of the Kaitaia Town District and one hundred and ten thousand pounds to the other subdivision, and any special rate to be made and levied under section five of the principal Act over the said drainage area shall be made and levied separately for each subdivision as if it were a separate drainage area.
+
+- **((3.))** For the purpose of any general rate to be made and levied over the Kaitaia Drainage Area for administration and maintenance purposes under section three of this Act, the Minister shall estimate what amount of the total cost of administration and maintenance is properly chargeable to each subdivision, and separate general rates shall then be made and levied for each subdivision as if it were a separate drainage area.
+
+- **((4.))** Nothing in subsections three to seven of section five of the principal Act shall apply to any rate made and levied on any lands in the subdivision of the said area consisting of the Kaitaia Town District, and every such rate shall be a uniform rate on all such lands.

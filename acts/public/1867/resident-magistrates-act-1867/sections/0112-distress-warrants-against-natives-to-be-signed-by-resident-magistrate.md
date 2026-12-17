@@ -1,0 +1,3 @@
+# Section 112: Distress warrants against Natives to be signed by Resident Magistrate of district where executed.
+
+Except within the chief towns of provinces it shall not be lawful to make distraint of the goods of any person of the native race under any warrant of distress issued under the authority of this Act unless such warrant shall be signed or indorsed by the Resident Magistrate or Chairman of Petty Sessions of the district in which distraint is made or if distraint is made at any place not comprised within the limits of any such district by some Resident Magistrate being or residing at or near such place.

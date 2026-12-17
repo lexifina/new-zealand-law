@@ -1,0 +1,3 @@
+# Section XXVI: Persons charged with felony may be tried in New Zealand, also accessories before and after the fact.
+
+Every person Who shall be charged with committing any felony under this Act may be dealt with, indicted, tried, and if convicted, sentenced, and his offence may be laid and charged to have been committed in any place within the Colony in which he shall be apprehended or be in custody; and every accessory before or after the fact to any such offence may be dealt with, indicted, tried, and if convicted, sentenced, and his offence may be laid and charged to have been committed in any place in which the principal offender may be tried.

@@ -1,0 +1,3 @@
+# Section XI: Forgery of declaration or Certificate to be a misdemeanor.
+
+Every person who knowingly and wilfully makes or assists in making a false or fraudulent Declaration or Certificate with respect to any vessel requiring a Certificate under this Act or who knowingly and wilfully forges counterfeits or fraudulently alters or assists in forging counterfeiting or fraudulently altering any Declaration or Certificate required by this Act or any words or figures in any such Declaration or Certificate shall be deemed guilty of a misdemeanor and shall be liable on summary conviction to a penalty not exceeding fifty pounds or to imprisonment with or without hard labour in any Gaol or House of Correction in the Colony for any period not exceeding six months.

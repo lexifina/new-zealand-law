@@ -1,0 +1,3 @@
+# Section XCV: Justices may upon sufficient cause require persons to give sureties of the peace where no complaint is made.
+
+Whenever any person shall within the view or hearing of any Justice of the Peace use any threat or other language or do any act upon proof of which and complaint made in that behalf he might be required to enter into recognizances of the peace it shall be lawful for such Justice forthwith and without further proof to require such person to enter into such recognizance of the peace as to such Justice shall seem sufficient and in default of his so doing to commit him to prison in like manner as hereinbefore provided.

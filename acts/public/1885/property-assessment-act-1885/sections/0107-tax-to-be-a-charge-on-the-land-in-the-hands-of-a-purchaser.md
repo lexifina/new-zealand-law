@@ -1,0 +1,3 @@
+# Section 107: Tax to be a charge on the land in the hands of a purchaser.
+
+Every person in whom any such land shall be vested by alienation or other derivative title, after the date upon which notice of the payment of tax was given as hereinbefore provided, shall be liable to the payment of such tax, and the same shall be a charge on the land affected thereby, and shall have priority over any charge, encumbrance, or interest created by the owner or any person interested therein; and, in the event of the non-payment thereof, every person hereby made accountable shall be deemed to be a debtor to Her Majesty in the amount of the tax for which he is go made accountable.

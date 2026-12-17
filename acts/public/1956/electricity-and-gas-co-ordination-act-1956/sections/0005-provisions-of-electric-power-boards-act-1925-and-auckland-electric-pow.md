@@ -1,0 +1,9 @@
+# Section 5: Provisions of Electric Power Boards Act 1925 and Auckland Electric Power Board Act 1921–22 to apply in certain circumstances
+
+- **((1))** The provisions of the Electric Power Boards Act 1925, as far as they are applicable, and with the necessary modifications, shall apply to the purchase, acquisition, construction, and carrying on of any gas undertaking, the distribution, supply, and sale of gas, and the conduct of any business incidental thereto by an Electric Power Board under this Act to the same extent as those provisions apply with respect to the electric works and undertakings of the Power Board; and the gas undertaking shall be deemed to form part of the undertaking of the Power Board:
+
+  Provided that it shall not be necessary for the Electric Power Board to obtain the authority of the Governor-General in Council under section seventy-six of the Electric Power Boards Act 1925 to purchase, add to, or alter the construction of any gas undertaking or part thereof under the control of the Power Board.
+
+- **((2))** The provisions of the Auckland Electric Power Board Act 1921–22, as far as they are applicable, and with the necessary modifications, shall apply to the purchase, acquisition, construction, and carrying on of any gas undertaking, the distribution, supply, and sale of gas, and the conduct of any business incidental thereto by the Auckland Electric Power Board under this Act to the same extent as those provisions apply with respect to the electric works and undertakings of that Power Board, and the gas undertaking shall be deemed to form part of the undertaking of that Power Board:
+
+  Provided that it shall not be necessary for the Auckland Electric Power Board to obtain the authority of the Governor-General in Council under section fifty-one of the Auckland Electric Power Board Act 1921–22 to purchase, add to, or alter the construction of any gas undertaking or part thereof under the control of that Power Board.

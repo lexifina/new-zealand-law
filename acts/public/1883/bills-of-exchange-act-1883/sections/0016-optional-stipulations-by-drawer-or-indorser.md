@@ -1,0 +1,7 @@
+# Section 16: Optional stipulations by drawer or indorser.
+
+The drawer of a bill, and any indorser, may insert therein an express stipulation—
+
+- **((1.))** Negativing or limiting his own liability to the holder:
+
+- **((2.))** Waiving as regards himself some or all of the holder’s duties.

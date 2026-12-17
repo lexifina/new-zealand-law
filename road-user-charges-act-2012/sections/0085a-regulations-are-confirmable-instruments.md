@@ -1,7 +1,0 @@
-# Section 85A: Regulations are confirmable instruments
-
-*[repealed]*
-
-## History
-
-- Section 85A: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

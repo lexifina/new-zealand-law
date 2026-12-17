@@ -1,0 +1,5 @@
+# Section 8: Revenue from gold-mining leases to be paid as provided in section 20 of Act of 1876.
+
+Notwithstanding anything in the said Act to the contrary, all revenue arising from leases or letting for gold-mining purposes shall be and be deemed to have been, on and as from the day the said Act came into operation, revenue payable as by the twentieth section of the said Act is provided.
+Revenue arising under The Gold Fields Act, 1866, or any Act amending the same, or any Act for the time being relating to mining for gold in force within the boundaries of any borough, and all revenue arising under The Gold Duties Act, 1870, or any Act amending the same, from gold obtained within such borough, may, by order of the Governor in Council, be paid over to the Council of any such borough, and shall form part of the ordinary revenue thereof.
+But nothing herein contained shall affect rents or moneys payable to the Native owners of land within any such borough from which any such revenue has arisen, but all such rents or moneys shall be paid in the manner authorized by law.

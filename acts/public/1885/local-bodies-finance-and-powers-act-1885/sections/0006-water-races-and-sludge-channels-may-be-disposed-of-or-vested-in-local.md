@@ -1,0 +1,3 @@
+# Section 6: Water-races and sludge-channels may be disposed of or vested in local bodies.
+
+The Governor may, by Order in Council, dispose of by public tender any water-races or sludge-channels now vested in the Crown, or may vest in any local body, or in any number of local bodies united for that purpose, any water-race or sludge-channel vested in the Crown, with all the revenues and other rights and benefits accruing from or annexed to the same; but so that every such water-race or sludge-channel shall continue to be liable to all conditions as to uses and otherwise howsoever as shall be declared and directed in that behalf by such Order.

@@ -1,0 +1,3 @@
+# Section II: Administering poison &c. with intent to endanger life or inflict grievous bodily harm to be felony.
+
+Whoever shall unlawfully and maliciously administer or cause or procure to be administered to or taken by any other person any poison or other destructive or noxious thing so as thereby to endanger the life of such person or so as thereby to inflict upon such person any grievous bodily harm shall be guilty of felony and being convicted thereof shall be liable to be sentenced to penal servitude for any period not exceeding ten years and not less than three years or to imprisonment for any term not more than three years with or without hard labour at the discretion of the Court.

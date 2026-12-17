@@ -1,0 +1,3 @@
+# Section 5: Her Majesty the Queen to be registered proprietor of lands vested iu Her Majesty under this Act.
+
+For the purpose of completing the title of Her Majesty to any land or any estate or interest therein vested in Her Majesty by this Act, the District Land Registrar of the land district in which such land is situated shall, upon the production of a statutory declaration by the Minister to the effect that the land or the estate or interest described therein is subject to the provisions of this Act, cause the name of Her Majesty to be entered as registered proprietor of such land, estate, or interest respectively, and may make and issue all instruments necessary for that purpose or consequent thereon.

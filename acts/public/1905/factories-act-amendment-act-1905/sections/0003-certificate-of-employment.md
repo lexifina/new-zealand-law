@@ -1,0 +1,9 @@
+# Section 3: Certificate of employment.
+
+- **((1.))** The occupier shall, on the request of any person leaving employment in the factory, give to such person a certificate under his hand in the prescribed form stating correctly the period during which such person has been so employed.
+
+- **((2.))** Such person shall not be entitled to demand any increased rate of payment under the last preceding section, in respect of any period of employment after the passing of this Act in any factory other than that in which he is employed, unless he produces to the occupier of the factory in which he is employed the certificate or certificates verifying such employment.
+
+- **((3.))** The occupier shall keep a book in the prescribed form showing the period or periods of employment of each person employed by him, and this book shall be produced at the request of the Inspector.
+
+- **((4.))** If any occupier refuses or neglects to give any such certificate on the request of any person employed by him, or gives any such certificate knowing the same to be false, or fails to keep correctly or to produce the said book, he shall be liable to a fine not exceeding twenty pounds.

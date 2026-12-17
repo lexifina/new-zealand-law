@@ -1,0 +1,4 @@
+# Section 12: Provision for reviving former title on winding-up of corporate body.
+
+Section three hundred and twenty-four of the principal Act is hereby amended by adding to subsection three the following words: or may make an order cancelling any title issued to the corporate body, and direct that the original title shall take effect with such amendments as may be necessary, and thereupon so much (if any) of such title as has been affected shall be revived, and in such case the former title shall become valid and effectual in favour of the persons beneficially entitled thereto as if no such incorporation order had been made.
+Upon production of a duplicate of such order the District Land Registrar may make any consequential amendment required in the Land Transfer Register, but so as not to take away or prejudicially affect any rights or interests already acquired.

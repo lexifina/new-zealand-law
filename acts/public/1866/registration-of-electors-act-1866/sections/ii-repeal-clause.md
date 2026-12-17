@@ -1,0 +1,3 @@
+# Section II: Repeal clause.
+
+The Registration of Electors Act 1858 and The Registration of Electors Act 1858 Amendment Act 1861 are hereby repealed Provided always that the Electoral Rolls which at the time of the passing of this Act are and but for the passing of this Act would be or be in the course of becoming in force shall continue and come into force respectively until new electoral rolls completed under this Act shall come into force under this Act and all persons holding offices under such repealed Acts shall continue to hold and exercise such offices until the appointment under this Act of other persons to offices the duties whereof shall be similar or analogous to those of the offices so held as aforesaid.

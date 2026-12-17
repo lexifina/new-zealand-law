@@ -1,0 +1,3 @@
+# Section 9: Incorporation of town districts. 1908, No. 195, s. 13(2)
+
+The inhabitants of every town district shall, under the name of The Chairman, Councillors, and Citizens of the Town District of [*Name of town district*], be a body corporate, with perpetual succession and a common seal, with power for the Council by special order to alter and change the seal; and shall, for the purposes and subject to the provisions of this Act, be capable of purchasing, holding, disposing of, and alienating real and personal property, and of doing and suffering all such other acts and things as bodies corporate may by law do and suffer.

@@ -1,0 +1,3 @@
+# Section 18: Children born out of the colony.
+
+In every case of the arrival in the colony of a child under the age of eighteen months, at the time of such arrival, born at sea or in any place out of the colony, whose parents or other persons having lawful charge of such child are about to take up their abode in the colony, it shall be lawful for the Registrar, at any time within six months next following the day of such child’s arrival, on a solemn declaration by one of the parents or by a person having lawful charge as aforesaid of such child, of the particulars required to be registered, to register without fee or reward the birth of such child in the manner provided for the registration of births taking place within the colony.

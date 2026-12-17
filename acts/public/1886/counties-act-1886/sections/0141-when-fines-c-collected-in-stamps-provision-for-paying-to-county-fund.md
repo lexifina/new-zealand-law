@@ -1,0 +1,3 @@
+# Section 141: When fines, &c., collected in stamps, provision for paying to County Fund.
+
+Whenever any fines or penalties which ought to be paid over to the County Fund under the last-preceding section are by law required to be paid in stamps, and have been so paid, the Clerk of the Court, or such officer as specified in the said section, shall certify to the Colonial Treasurer the amount of the same, that they have been so paid, and the name of the Council entitled to receive the same; and thereupon the Colonial Treasurer, without the necessity of any appropriation by Parliament, shall pay the same out of the Consolidated Fund to the County Fund of the said county.

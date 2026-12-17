@@ -1,0 +1,3 @@
+# Section V: No person to sell game unless licensed under this Act.
+
+Every person before he shall sell game in New Zealand shall take out a license which shall be in the form in the second Schedule to this Act and be signed by the Superintendent of the Province and shall be in force for a period ending on the thirty-first day of December next following and shall in respect of every such license or renewal of license pay to the Treasurer of the Province in which such license shall be issued the sum of five pounds and if any person shall sell any game without having duly taken out and having in force such license as aforesaid he shall for every such act forfeit and pay the sum of twenty pounds.

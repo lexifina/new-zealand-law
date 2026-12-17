@@ -1,0 +1,5 @@
+# Section 26: Provision for further revaluation of lands that have been revalued under the Discharged Soldiers Settlement Act.
+
+- **((1))** Notwithstanding anything to the contrary in subsection nine of section two hundred and sixteen of the principal Act, as amended by subsection one of section twenty-one of the Land Laws Amendment Act, 1926, the restrictions imposed by that subsection with respect to land that has been revalued under Part I of the Discharged Soldiers Settlement Amendment Act, 1923, shall not apply in any case to which the said section is made applicable by resolution of the Board constituted under section thirteen of the Land Laws Amendment Act, 1927.
+
+- **((2))** Every application made for the revaluation of any land referred to in the last preceding subsection shall be submitted to the Board therein mentioned, and the said Board shall deal with the same in all respects as if it were an application to which section thirteen of the Land Laws Amendment Act, 1927, relates, and all the provisions of subsection seven of that section shall, with the necessary modifications, apply in respect of such application accordingly.

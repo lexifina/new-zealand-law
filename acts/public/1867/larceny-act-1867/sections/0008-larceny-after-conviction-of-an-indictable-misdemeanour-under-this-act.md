@@ -1,0 +1,3 @@
+# Section 8: Larceny after conviction of an indictable misdemeanour under this Act. 24 and 25 Vict. c. 96 s. 8.
+
+Whosoever shall commit the offence of simple larceny or any offence hereby made punishable like simple larceny after having been previously convicted of any indictable misdemeanour punishable under this Act shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding seven years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

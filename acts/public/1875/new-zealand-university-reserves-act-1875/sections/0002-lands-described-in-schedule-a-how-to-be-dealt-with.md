@@ -1,0 +1,3 @@
+# Section 2: Lands described in Schedule A, how to be dealt with.
+
+The blocks of land in the Province of Auckland described in Schedule A to this Act shall be deemed to have been reserved from the eighth day of January, one thousand eight hundred and seventy-three, under the New Zealand Settlements Acts, for the purposes of a Colonial University, and shall be dealt with in the manner prescribed in the last paragraph of the thirtieth section of The New Zealand University Act, 1874, for promoting higher education in the province in which such reserves are situate, in such manner as the General Assembly may from time to time determine.

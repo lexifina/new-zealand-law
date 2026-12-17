@@ -1,0 +1,3 @@
+# Section 17: Minister to establish Mercantile Marine Offices.
+
+In any seaport in the colony, the Minister may establish a Mercantile Marine Office or Offices, and may for that purpose, subject as herein mentioned, procure the requisite premises, and appoint, and from time to time remove and reappoint, Superintendents of such offices, to be called Superintendents of Mercantile Marine, with any necessary deputies, clerks, and servants, and regulate the mode of conducting business at such offices, and shall, subject as herein mentioned, have complete control over the same; and every act done by or before any deputy duly appointed shall have the same effect as if done by or before a Superintendent of Mercantile Marine.

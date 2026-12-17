@@ -1,0 +1,3 @@
+# Section 16: Ratification of settlement
+
+Where a person, group, or organisation is authorised to represent any employer or employee in negotiations for an employment contract, that person, group, or organisation and the employer or employee being represented, as the case may be, shall, before entering into the negotiations, agree, within the 3 months preceding the commencement of negotiations, on a procedure in relation to the ratification of any settlement negotiated later by that person, group, or organisation and any such agreed procedure shall for the purpose of concluding the negotiations, be binding on the employer or employee being represented, from the time a proposed settlement is first reached on their behalf by that person, group, or organisation.

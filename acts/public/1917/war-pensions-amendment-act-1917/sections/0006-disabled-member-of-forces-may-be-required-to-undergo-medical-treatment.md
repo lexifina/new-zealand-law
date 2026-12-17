@@ -1,0 +1,3 @@
+# Section 6: Disabled member of Forces may be required to undergo medical treatment.
+
+If the Board has reason to believe, on the advice of a Medical Board consisting of not less than two registered medical practitioners to be appointed by the Minister of Defence, that any member of the Forces in receipt of or entitled to a pension under the principal Act should, in his own interests, undergo medical or curative treatment, whether in a hospital or elsewhere, it may reduce by one-half the amount of the pension to which the member would be otherwise entitled if and so long as the member, without good and sufficient cause, refuses or wilfully fails to undergo such treatment.

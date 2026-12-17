@@ -1,0 +1,7 @@
+# Section 8: Time for bringing proceedings
+
+- **((1))** No action against a carrier’s servant or agent which arises out of damage to which the Convention relates shall, if he was acting within the scope of his employment, be brought after more than two years, reckoned from the date of arrival at the destination or from the date on which the aircraft ought to have arrived, or from the date on which the carriage stopped.
+
+- **((2))** Article 29 of the Convention shall not be read as applying to any proceedings for contributions between tortfeasors, but no action shall be brought by a tortfeasor to obtain a contribution from a carrier in respect of a tort to which the said Article 29 applies after the expiration of two years from the time when judgment is obtained against the person seeking to obtain the contribution.
+
+- **((3))** The foregoing provisions of this section and the provisions of the said Article 29 shall have effect as if references in those provisions to an action included references to an arbitration; and subsections (3) and (4) of section 29 of the Limitation Act 1950 (which determine the time at which an arbitration is deemed to have commenced) shall apply for the purposes of this subsection.

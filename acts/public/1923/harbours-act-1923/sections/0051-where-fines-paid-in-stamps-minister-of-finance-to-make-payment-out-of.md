@@ -1,0 +1,3 @@
+# Section 51: Where fines paid in stamps, Minister of Finance to make payment out of Consolidated Fund.Ibid., sec. 49
+
+Where any fines payable to the Harbour Fund are by law required or permitted to be paid in stamps, and have been so paid, the Clerk or other proper officer aforesaid shall certify to the Minister of Finance the amount of the same, that they have been so paid, and the name of the Board entitled to receive the same; and thereupon the said Minister, without further appropriation by Parliament than this Act, shall pay the amount of such fines out of the Consolidated Fund to the Harbour Fund.

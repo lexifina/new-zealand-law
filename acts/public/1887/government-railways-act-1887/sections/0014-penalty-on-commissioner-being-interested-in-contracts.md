@@ -1,0 +1,3 @@
+# Section 14: Penalty on Commissioner being interested in contracts.
+
+If any Commissioner shall become in any way concerned or interested in any contract or agreement made by or on behalf of the Commissioners, or shall in anywise participate or claim to be entitled to participate in the profit thereof or in any benefit or emolument arising therefrom, he shall be guilty of a misdemeanour, and be liable, at the discretion of the Court, to a penalty not exceeding five hundred pounds, or to imprisonment for any term not exceeding three years, or to both such punishments; and he shall also be deemed to have vacated his office as such Commissioner.

@@ -1,0 +1,3 @@
+# Clause 5: Superintendent may enter upon lands and form drains.
+
+It shall be lawful for the Superintendent and any other person or persons appointed by him to enter into and upon any land proclaimed as aforesaid to widen straighten deepen divert scour or cleanse any river stream ditch or drain and to alter or remove any bank sluice flood-gate weir dam or other construction and to make or erect any bank sluice flood-gate ditch drain tunnel or other works necessary or convenient for drainage or for warping and to dam bar or stop up any river or dam any river or watercourse and to erect and maintain on such lands engines and machinery.

@@ -1,0 +1,3 @@
+# Section 2: Service certificates.
+
+Notwithstanding the repeal of The Inspection of Machinery Act Amendment Act, 1900, and The Inspection of Machinery Act, 1901, the Board may cause service certificates of the appropriate class to be granted, without examination, to any person of good repute who, on or before the first day of January, one thousand nine hundred and three, had applied for the same and produced a testimonial from his former employer or employers of his having been actually engaged and in charge of an engine, or of a boiler, whether on land or at sea, as mentioned in section forty-two of the principal Act, for a period of twelve months prior to the date of his application.

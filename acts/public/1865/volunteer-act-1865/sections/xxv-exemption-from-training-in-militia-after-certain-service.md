@@ -1,0 +1,3 @@
+# Section XXV: Exemption from training in militia after certain service.
+
+Every officer of the Volunteer Force and every efficient volunteer after three years service or upwards in any Volunteer Corps except in case of dismissal from the force shall be exempt from liability to be trained in the militia of New Zealand for a like period as he may have served in any Volunteer Corps Provided that the period of service of every volunteer enrolled and now serving under The Militia Act 1858 shall be reckoned for the purpose of this section and every such volunteer shall for the same purpose be deemed to be an efficient volunteer.

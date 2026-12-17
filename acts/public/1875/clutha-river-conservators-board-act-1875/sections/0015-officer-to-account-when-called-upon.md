@@ -1,0 +1,3 @@
+# Section 15: Officer to account when called upon.
+
+Every officer appointed or employed by the Board by virtue of this Act shall from time to time, when required by the Board, make out and deliver to the Board, or to any person appointed by it for that purpose, a true and perfect account in writing under his hand of all moneys received by him on behalf of the Board, and such account shall state how and to whom and for what purpose such moneys have been applied or disposed of, and together with such account such officer shall deliver the vouchers and receipts for such payments, and every such officer shall pay to the Board, or to any person appointed by it to receive the same, all moneys which shall appear to be owing from him upon the balance of such accounts.

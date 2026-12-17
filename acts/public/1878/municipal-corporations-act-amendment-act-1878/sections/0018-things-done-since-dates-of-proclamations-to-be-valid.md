@@ -1,0 +1,3 @@
+# Section 18: Things done since dates of Proclamations to be valid.
+
+All acts and things done, and all proceedings taken, and all contracts entered into since the respective dates of the said Proclamations, which would have been lawful and valid if all the formalities mentioned in the last clause had been duly complied with, are declared to be valid and effectual to all intents and purposes; and all debts, liabilities, or penalties incurred or accrued and now subsisting since the said dates shall remain and may be recovered and enforced of and from all persons liable thereto or affected thereby.

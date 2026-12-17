@@ -1,0 +1,15 @@
+# Section 10: Reservations and exceptions in leases.
+
+Every lease granted under the authority of this Act for coal mining purposes shall be deemed to have been granted subject to the following reservations and conditions:—
+
+- **((1.))** The surface of the soil shall be and be deemed to have been excepted from any demise thereby made, and such surface shall be and be deemed to have been and continue to be vested in Her Majesty, except in so far as may be necessary for the construction by the lessee of any tramways or the erection of buildings, machinery, and plant, or the storing coal, or as spoil-banks for waste coal or other refuse.
+
+- **((2.))** There shall be and be deemed to have been excepted out of any such demise unto Her Majesty, her successors and assigns, all timber trees and trees likely to be timber, standing, growing, or being, or which at any time during the term of any such lease shall stand, grow, or be in or upon the demised premises or any part thereof, together with free liberty of ingress, egress and regress to and for Her Majesty, her successors and assigns, the Governor and the Minister of Lands, and all persons having her, his, or their authority so to do, to fell, cut, and carry away the same at fit and reasonable times:
+  Provided, nevertheless, that every lessee of a coal-mining lease shall and may cut down any timber trees for the purpose of constructing any tramway or railway thereon, or rolling stock for such railway or tramway, or any buildings, or for prop-wood or firewood, or other necessary purposes incidental to the proper working of any coal mine, railway, or tramway.
+
+- **((3.))** There shall be and be deemed to have been excepted out of any such demise unto Her Majesty, her successors and assigns, all metals and minerals other than coal that are, shall, or may be found upon the demised premises, with leave for Her Majesty, her successors and assigns, the Governor and the Minister, and all persons authorized by her, him, or them, at all reasonable times to enter into and upon the demised premises to search, dig, get, have, take, and carry away the same.
+
+- **((4.))** That the lessees shall and will permit the Queen, or the Governor, or the Minister, or his or their agents, inspectors, viewers, workmen, servants, or any other person or persons whom she, he, or they may appoint, to enter upon the demised land, naines, and premises at all reasonable times, and to survey and inspect and make plans of the said mines and works, and to see whether the said mines and works are in good and substantial order, condition, and repair, and are ventilated, worked, managed, and carried on in a proper and workmanlike manner, according to the true intent and meaning of such lease.
+  And that the lessees shall and will help and assist such person or persons so entering as aforesaid by means of their agents and other workmen, and permit them to have the use of the engines, implements, and utensils for the purpose of such inspection as aforesaid.
+
+  And every such lease shall be read and construed as if such exceptions, reservations, and conditions were set out in such lease in words at length.

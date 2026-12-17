@@ -1,0 +1,5 @@
+# Section 6: Section 216 of principal Act extended.
+
+- **((1))** Notwithstanding anything to the contrary in subsection nine of section two hundred and sixteen of the principal Act, that section shall apply with respect to land acquired by the Governor-General under section forty-one of the Land Laws Amendment Act, 1914, or the corresponding provisions of any later enactment, in any case to which the said section two hundred and sixteen is made applicable by resolution of the Board constituted under section thirteen of the Land Laws Amendment Act, 1927.
+
+- **((2))** Every application for the revaluation of any land referred to in the last preceding subsection shall be submitted to the Board therein mentioned, and that Board shall deal with the application in all respects as if it were an application to which section thirteen of the Land Laws Amendment Act, 1927, relates, and all the provisions of subsection seven of that section shall, with the necessary modifications, apply in respect of the application accordingly.

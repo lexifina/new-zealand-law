@@ -1,0 +1,5 @@
+# Section 32: Crown may act if District Authority defaults
+
+- **((1))** If, in the opinion of the Council, a District Authority fails to effectively carry out the provisions of this Part of this Act or of any programme within its district or any part of its district, the Minister may, on the recommendation of the Council, do all such acts and things as he thinks fit to correct that failure, and the costs and expenses thereof shall be recoverable from the District Authority as a debt due to the Crown, or may be deducted from any subsidy or other money that may from time to time be payable to the District Authority out of public money.
+
+- **((2))** If a District Authority to which this section applies consists of 2 or more local authorities, any debt due to the Crown shall be apportioned among those local authorities in the same manner as if the debt was an estimate of the net annual expenditure of the District Authority, and the provisions of section 33 of this Act, including the objection provisions, shall apply accordingly with any necessary modifications.

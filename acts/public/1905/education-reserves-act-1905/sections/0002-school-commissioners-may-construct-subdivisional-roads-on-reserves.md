@@ -1,0 +1,3 @@
+# Section 2: School Commissioners may construct subdivisional roads on reserves.
+
+The expenses of management and administration of reserves mentioned in section twenty-one of The Education Reserves Act, 1877, shall be deemed to include the whole or any part of the cost of surveying, constructing, or improving any road, bridge, ferry, or ford necessary, in the opinion of the School Commissioners, to the leasing or subdivision of any land now or hereafter vested in them, and the construction or improvement of which has been approved by the Minister; and the School Commissioners are hereby empowered to pay or contract to pay such cost in any manner they think fit.

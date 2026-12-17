@@ -1,0 +1,3 @@
+# Section 29: Securities to which this Part applies.1908, No. 17, s. 2
+
+This Part of this Act applies to all bonds, debentures, scrip, inscribed stock, Treasury bills, and other securities heretofore or hereafter created or issued on behalf of the Government of New Zealand, and secured by or charged upon the public revenues or Consolidated Fund of New Zealand, or forming part of the public debt of New Zealand, whether issued under this Act or under any other Act heretofore or hereafter passed by the General Assembly, each and all of which securities are hereinafter in this Part of this Act referred to as New Zealand Government securities.

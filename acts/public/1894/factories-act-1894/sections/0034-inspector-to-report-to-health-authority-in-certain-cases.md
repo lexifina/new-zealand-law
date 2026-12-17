@@ -1,0 +1,3 @@
+# Section 34: Inspector to report to health authority in certain cases.
+
+Where it appears to an Inspector that any act, neglect, or default in relation to any drain, water-closet, earth-closet, privy, ashpit, water-supply, nuisance, or other matter in a factory or work-room is punishable or remediable under any law relating to the public health or any other law, but not under this Act, such Inspector shall give notice in writing to the Board or other local authority in whose district the factory or work-room is situate; and it shall be the duty of such Board or authority to make such inquiry into the subject of the notice, and take such action thereon, as to such Board or authority may seem proper for the purpose of enforcing the law.

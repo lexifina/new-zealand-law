@@ -1,0 +1,3 @@
+# Section 66: Protection from liability
+
+Except as provided in sections 65 and 75 of this Act, no action or proceeding shall be brought against the Crown, or any organisation, local authority, regional or united council or territorial authority, or any officer or employee of them, or any member of a regional or united council or territorial authority, or against any other person whatsoever, to recover damages for any loss of or damage to property that is due directly or indirectly to a state of national emergency or civil defence emergency, whether the loss or damage is caused by any person taking any action, or failing to take any action, in the exercise or performance in good faith of his functions, duties, or powers under this Act.

@@ -1,3 +1,0 @@
-# Section 9: Partial interest
-
-A partial interest of any nature is insurable.

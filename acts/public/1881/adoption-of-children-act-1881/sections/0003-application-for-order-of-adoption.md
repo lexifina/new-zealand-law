@@ -1,0 +1,6 @@
+# Section 3: Application for order of adoption.
+
+### Proviso.
+
+Upon the application in writing of any married person of good repute, or who, being of the same sex as the child proposed to be adopted, is desirous of adopting any child, and upon hearing such evidence, upon oath or otherwise, as he shall think fit to require, any District Judge may, with the consent in writing of the parents of such child, or such one of them as shall be living at the date of such application, or, if both parents be dead, then of its legal guardian, or, if one of such parents has deserted and ceased to care for and maintain such child, then with the consent of the other of such parents, and, in the case of a deserted child, without such consent, and on being satisfied that the applicant is of sufficient ability to bring up the child, and that the interests of such child will be promoted by the adoption, make an order authorizing such person making the application to adopt such child:
+Provided that such applicant shall be at least eighteen years older than such child, and also provided that nothing herein contained shall be deemed to prohibit the adoption of any child by any person of good repute who is forty years older than such child, subject, nevertheless, to the said evidence and consent, and to the satisfaction of the District Judge in manner aforesaid.

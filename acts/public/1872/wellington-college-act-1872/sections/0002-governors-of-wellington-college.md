@@ -1,0 +1,3 @@
+# Section 2: Governors of Wellington College.
+
+The Governors of the Wellington College shall consist of the Superintendent for the time being of the Province of Wellington, the Speaker for the time being of the Provincial Council of the Province of Wellington, the Mayor of the City of Wellington for the time being, and five other persons, two to be appointed by the Governor and three to be appointed by the said Superintendent, with the advice of his Executive Council if there is for the time being under the laws of the said Province an Executive Council of the Province, and if there be none, then without such advice; and every person so appointed shall, subject to the provisions hereinafter contained, continue in office for the term of ten years from his appointment.

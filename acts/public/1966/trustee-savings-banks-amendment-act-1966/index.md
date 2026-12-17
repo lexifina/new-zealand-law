@@ -1,0 +1,8 @@
+# Trustee Savings Banks Amendment Act 1966
+
+- Act 1966 No 92
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Power to invest money](sections/0002-power-to-invest-money.md)

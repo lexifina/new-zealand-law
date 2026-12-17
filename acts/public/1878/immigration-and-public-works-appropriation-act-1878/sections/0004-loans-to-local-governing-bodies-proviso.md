@@ -1,0 +1,4 @@
+# Section 4: Loans to local governing bodies.Proviso.
+
+The sum of fifty thousand pounds appropriated in the Fifth Schedule For loans to be made to local governing bodies to enable them to repair damages caused by the recent floods may be lent in such sums and to such local governing bodies as the Minister for Public Works may determine, and on such terms and conditions as may be agreed on between the Minister for Public Works and the Council or Board of the local body concerned:
+Provided that in any such terms and conditions it shall, in addition to any other terms, be expressly stipulated that the sum lent shall be repayable by deduction from any moneys payable by the Colonial Treasurer to any such local bodies by instalments extending over a period of not more than five years from the date of issue of the money hereby authorized.

@@ -1,0 +1,3 @@
+# Section 26: Resumption may be revoked and area restored to run.
+
+In any case where land has been resumed as aforesaid the Governor may at any time, by notice in the *Gazette*, revoke the resumption, and thereupon a pastoral license of the land shall be offered to the original licensee or his successor in title for the remainder of the term of his license at a rent to be determined by the Board, and if he does not within two months after the date of such offer accept the same the land shall be held and disposed of under such of the provisions of the Land Acts as the Board with the approval of the Minister thinks fit.

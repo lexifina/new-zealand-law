@@ -1,0 +1,3 @@
+# Section 17: Issue of certificates may be forbidden.
+
+Any person whose consent is required as aforesaid may forbid the issue of the Deputy Registrar’s certificate, by writing at any time in the presence of the Deputy Registrar before the issue of such certificate the word Forbidden, opposite to the entry of the notice of such intended marriage in the Marriage Notice Book, and by subscribing thereto his or her name and place of abode and his or her character in respect of either of the parties by reason of which he or she is so authorized; and in case the issue of any such certificate shall have been so forbidden, the notice and all proceedings thereupon shall be utterly void.

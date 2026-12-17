@@ -1,0 +1,3 @@
+# Section 141: On change of masters, documents hereby required to be handed over to successor.
+
+If during the progress of a voyage the master is superseded, or for any other reason quits the ship, and is succeeded in the command by some other person, he shall deliver to his successor the various documents relating to the navigation of the ship and to the crew thereof which are in his custody, and shall, in default, incur a penalty not exceeding one hundred pounds; and such successor shall, immediately on assuming the command of the ship, enter in the official log a list of the documents so delivered to him.

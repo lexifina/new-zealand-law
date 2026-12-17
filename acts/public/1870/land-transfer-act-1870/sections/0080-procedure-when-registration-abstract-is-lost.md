@@ -1,0 +1,3 @@
+# Section 80: Procedure when registration abstract is lost.
+
+Upon proof at any time to the satisfaction of the District Land Registrar of the district within which the land is that any registration abstract is lost or so obliterated as to be useless and that the powers thereby given have never been exercised or if they have been exercised then upon proof of the several matters and things that have been done thereunder it shall be lawful for the District Land Registrar as circumstances may require either to issue a new registration abstract as the case may be or to direct such entries to be made in the register book or such other matter or thing to be done as might have been made or done if no such loss or obliteration had taken place.

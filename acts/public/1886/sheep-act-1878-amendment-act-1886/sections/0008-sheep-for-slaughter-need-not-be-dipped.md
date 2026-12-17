@@ -1,0 +1,5 @@
+# Section 8: Sheep for slaughter need not be dipped.
+
+### Penalty if not slaughtered.
+
+The owner of any sheep infected with lice who has been required to dip the same, or the purchaser of such sheep from the said owner, or any subsequent purchaser thereof, may at any time before the expiration of twenty-eight days from the giving of such notice deposit with the Inspector a statutory declaration made by such owner or purchaser, under The Justices of the Peace Act, 1882, that the sheep so infected are intended for sale and slaughter, and thereupon he shall be exempted from any penalty to which he might be liable in respect of not dipping such sheep as required; but if at the end of twenty-one days after the making of such declaration aforesaid the said sheep are not slaughtered, then and in such case the then owner thereof shall be deemed to have neglected to comply with a notice to dip such sheep, and shall be liable to the penalties provided in section four, notwithstanding that he may not be the person upon whom any notice to dip such sheep has been actually served,

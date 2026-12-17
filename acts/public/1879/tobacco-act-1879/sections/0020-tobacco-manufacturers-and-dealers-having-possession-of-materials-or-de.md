@@ -1,0 +1,3 @@
+# Section 20: Tobacco manufacturers and dealers having possession of materials or deleterious ingredients for mixing with tobacco liable to penalty of £50.
+
+No tobacco manufacturer, tobacconist, or retailer of tobacco shall cut, colour, manufacture, or prepare, or have in his possession any leaves, wood, herb, vegetable, or other material to imitate or to be mixed with tobacco; and any tobacco found on the premises or in the possession of any tobacco manufacturer or retailer of tobacco having any such vegetable or material or any deleterious ingredient mixed therewith may be seized, and the person in whose possession the same may be found shall be liable to a penalty of fifty pounds.

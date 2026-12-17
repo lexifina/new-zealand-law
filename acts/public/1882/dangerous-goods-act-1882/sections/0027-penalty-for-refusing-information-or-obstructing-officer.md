@@ -1,0 +1,3 @@
+# Section 27: Penalty for refusing information or obstructing officer.
+
+Any dealer in petroleum or other inflammable oil who refuses to show to any officer authorized by the local authority every or any place or all or any of the receptacles in which petroleum or inflammable oil in his possession is kept, or to furnish him with such light and assistance as he may require for examining the same, or to give to such officer samples of such petroleum or oil on payment of the value of such samples, or who wilfully obstructs the local authority or any officer of the local authority in the execution of this Act, shall incur a penalty not exceeding twenty pounds.

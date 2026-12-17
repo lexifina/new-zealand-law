@@ -1,0 +1,3 @@
+# Section XXXI: Provision in case of purchase by another person of the land surveyed by applicant.
+
+If the land so surveyed be purchased by any other person than the original applicant the purchaser shall in addition to the amount bid for the same at the sale pay to the Commissioner to be paid by him to the original applicant as the cost of the survey such sum not exceeding one shilling per acre as may be assessed by the Commissioner and if the land so surveyed be not sold at auction the Commissioner shall add a sum limited and assessed as aforesaid to the upset price of the land before the same is placed on the schedule of land for sale at fixed prices and such sum shall be paid to the original applicant if and when such land is sold.

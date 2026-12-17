@@ -1,0 +1,3 @@
+# Section 4: Superintendent on recommendation of the Provincial Council empowered to make reserves.
+
+It shall be lawful for the Superintendent of every Province on the recommendation of the Provincial Council of such Province to except from sale and to reserve any of the waste lands of the Crown in such Province for the purposes hereinafter mentioned And every such exception and reservation shall be deemed to have been made whenever it shall be notified by the Superintendent in the Government *Gazette* of the Province in which the land so excepted is situated that the same is excepted from sale and reserved for the purposes of this Act.

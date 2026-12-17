@@ -1,0 +1,3 @@
+# Section 6: Provision as to assessment of income derived from sales by agents.
+
+Where an agent, directly or indirectly (whether by sample, price-list, negotiation, or otherwise howsoever), sells or disposes of property of his principal, or is instrumental in procuring the sale or disposition thereof (whether the contract for the sale or disposition of the property is made in New Zealand or elsewhere), the principal shall in respect of such sale or disposition be deemed to be carrying on business in New Zealand; and the income derived from such business shall be deemed to be derived from New Zealand, and shall be subject to income-tax in accordance with the provisions of the principal Act and this Act, and the agent shall make returns and pay tax accordingly.

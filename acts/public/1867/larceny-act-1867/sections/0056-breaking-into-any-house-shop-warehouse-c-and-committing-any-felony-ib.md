@@ -1,0 +1,3 @@
+# Section 56: Breaking into any house shop warehouse &c. and committing any felony. Ib. s. 56.
+
+Whosoever shall break and enter any dwelling-house schoolhouse shop warehouse or counting-house and commit any felony therein or being in any dwelling-house schoolhouse shop warehouse or counting- house shall commit any felony therein and break out of the same shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

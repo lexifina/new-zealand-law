@@ -1,0 +1,5 @@
+# Section 3: How Trustees elected.
+
+When such power is so delegated to any such Council, it may, if it sees fit, convene a meeting of the owners of allotments in any cemetery within its jurisdiction, in order that a specified number of Trustees shall be elected to manage such cemetery.
+If no Trustees, or if a fewer number of Trustees than the number specified in the notice convening such meeting, shall be elected at such meeting, the Council shall appoint the requisite number, and such Trustees, whether appointed or elected, shall continue to hold office for a period of seven years from the date of election, and thereafter the Chairman of such Trustees shall, one month before their term of office expires, convene a meeting of the owners of allotments in such cemetery, for the purpose of electing the same number of new Trustees.
+If a sufficient number of Trustees shall not be elected at such meeting, the outgoing Trustees shall, at a special meeting to be held for the purpose before their term of office expires, elect the requisite number of Trustees to hold office during the succeeding seven years.

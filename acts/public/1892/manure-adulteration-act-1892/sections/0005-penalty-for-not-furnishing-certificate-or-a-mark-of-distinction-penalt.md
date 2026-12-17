@@ -1,0 +1,3 @@
+# Section 5: Penalty for not furnishing certificate or a mark of distinction. Penalty for misrepresentation. Penalty for second or subsequent offence.
+
+Every person who sells any manure in any quantity not less than ten hundredweight and fails to deliver to any purchaser thereof an invoice-certificate as provided in section three of this Act, or who fails to stamp upon or affix to every package of such manure a mark of identification as provided in section four of this Act, is guilty of an offence against this Act, and is liable, on summary conviction, for the first offence to a penalty not exceeding ten pounds and not less than one pound, and for the second or any subsequent offence to a penalty not exceeding twenty-five pounds.

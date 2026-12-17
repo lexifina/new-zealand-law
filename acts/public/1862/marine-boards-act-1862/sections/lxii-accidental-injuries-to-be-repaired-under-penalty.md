@@ -1,0 +1,3 @@
+# Section LXII: Accidental Injuries to be repaired under Penalty.
+
+Any person who makes any vessel boat timber or other article fast to any buoy beacon or sea-mark and any master or owner of a vessel being navigated without having a Pilot on board or the owner of any boat by which any such buoy beacon or sea-mark is accidentally removed injured or destroyed who does not forthwith and either with or without demand make good such damage or pay to the Collector of Customs at the Port for the purposes of this Act a sum in the judgment of the Board sufficient to cover the expense of so doing shall for every such offence forfeit a penalty not exceeding One Hundred Pounds.

@@ -1,0 +1,3 @@
+# Section 98: Court to make order as to payment of costs of inquisition.
+
+The Supreme Court may order the costs, charges, and expenses of the presentation of any petition for an inquisition under this Act, and of the execution of such inquisition, and of any proceedings consequent on any such inquisition, and of any application for the appointment of a committee, to be paid either by the party or parties presenting the petition or making such application, or by the party or parties opposing the same, or out of the estate of the person in respect of whom the inquisition is held or sought or application made, or partly in one way and partly in another, as the said Court in each case thinks proper.

@@ -1,0 +1,3 @@
+# Section 37: Societies may engage licensed promoters
+
+Notwithstanding anything in Part III or Part IV of this Act, any society that proposes to conduct a prize competition or a lottery pursuant to a licence issued to it under section 26 or section 35 of this Act may engage for reward a licensed promoter to promote the lottery or prize competition on its behalf; and in such a case the fact that any remuneration is paid to the promoter for promoting the prize competition or lottery shall not of itself render the prize competition or lottery illegal unless, at the time of the payment, the society knows that the promoter no longer holds a licence under this Part of this Act, or that his licence has been suspended.

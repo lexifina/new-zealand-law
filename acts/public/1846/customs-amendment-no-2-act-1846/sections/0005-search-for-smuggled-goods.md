@@ -1,0 +1,3 @@
+# Section 5: Search for smuggled goods.
+
+Upon an information on oath made before any Justice of the peace by any officer of Customs, that he believes (on certain reasonable grounds to be set forth therein) that any goods liable to forfeiture under any Ordinance relating to the Customs are in any particular house building or place, it shall be lawful for such Justice to grant a warrant to such officer of Customs to enter and search such house building or place, and thereupon it shall be lawful for such officer, taking with him a constable, to enter such house building or place in the day time, and to search for and to seize and secure any goods so liable to forfeiture, and in case of necessity to break open any doors chests or package for that purpose.

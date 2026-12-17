@@ -1,0 +1,4 @@
+# Section 6: Former duties in arrear.
+
+Upon every amount of duty payable to Her Majesty in respect of any transaction that has at any time heretofore taken place, and where such duty shall be in arrear and still remain unpaid, there shall be payable to Her Majesty, over and above such amount of duty, a further sum by way of interest, calculated at the rate of ten pounds per centum per annum upon the amount of such duty in arrear, from the day on which any such duty became due and payable.
+Upon the payment of such duty, with interest as aforesaid, the particular transaction in respect of which such duty shall have become due and payable shall, on and from the day of such payment, be validated, and no other penalty in respect of the non-payment of such duty at the time it became due shall, after the coming into operation of this Act, be payable or paid to Her Majesty.

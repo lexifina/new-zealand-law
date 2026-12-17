@@ -1,0 +1,7 @@
+# Section 124: Local authorities to collect rates within their respective jurisdictions.
+
+- **((1))** Where the Board, instead of itself making and levying any rate, by special resolution directs the rate to be made and levied, and fixes the amount in the pound of the rate, it shall cause a copy of the special resolution to be forwarded separately to each local authority within the limits of whose jurisdiction the Board’s rating area or any part thereof affected by the rate is situate.
+
+- **((2))** Every such local authority shall forthwith proceed to make, levy, and collect the rate in the part or parts of the Board’s rating area within its jurisdiction in such manner, as nearly as may be, and with such powers, and the rate shall be payable by and recoverable from such persons and in such manner in every respect, as if the limits of the jurisdiction of the local authority were coincident with that part or parts of the Board’s rating area, and as if the rate were to be levied by the local authority for its own purposes under the powers of rating then by law vested in it.
+
+- **((3))** Where any person is liable to be rated in respect of property lying partly within and partly without the Board’s rating area, the local authority within whose jurisdiction the property is situate shall deduct from the amount of the rates that would be levied on the property if it were wholly within the rating area such part as it, in its absolute discretion, thinks fit.

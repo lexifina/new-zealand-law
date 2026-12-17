@@ -1,0 +1,3 @@
+# Section 58: New rolls on redivision of county or alteration of riding
+
+Where a county or any part thereof is redivided into new ridings, or where the boundaries of any existing riding or ridings are altered so as to render it desirable to make up new rolls, the County Clerk shall forthwith make up from the rolls of electors in force in the several ridings of the county new rolls of electors for each such new riding, or for each riding affected by any alteration as aforesaid, and shall enter on the new roll of each such riding the name of each elector who appears from the respective rolls in force to be entitled to be placed thereon, and the number of votes to which he is entitled under this Act.

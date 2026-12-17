@@ -1,0 +1,3 @@
+# Section 21: Transfer by indorsement.
+
+Such transfer, or the registration thereof, shall not prevent such debenture from subsequently passing by delivery alone, or affect the right of the holder thereof for the time being to demand from the local authority payment of the moneys secured thereby in terms thereof, or his right to receive any conversion or other new debenture, or compensation in exchange therefor under any scheme for such exchange, or otherwise to deal as the owner thereof with the local authority; nor shall such transfer or registration preclude the local authority from so dealing with such holder.

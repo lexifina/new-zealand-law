@@ -1,0 +1,3 @@
+# Section 9: When formal investigation held certificated officers to be supplied with copy of the report. Merchant Shipping Act 1862 s. 23.
+
+In the event of such officer or person as aforesaid making application for a formal investigation as aforesaid it shall be his duty to furnish a copy of the report or a statement of the case upon which he has made such application to all such officers of the vessel or vessels with regard to which such investigation is to be held as hold or are by law required to hold certificates either of competence or service and such copy of the report or statement of the case must be furnished to such officers aforesaid before the commencement of such formal investigation.

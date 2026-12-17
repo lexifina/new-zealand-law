@@ -1,0 +1,3 @@
+# Section 35: Suspected persons in possession of wood &c. not satisfactorily accounting for it. 24 and 25 Vict. c. 96 s. 35.
+
+If the whole or any part of any tree sapling or, shrub or any underwood or any part of any live or dead fence or any post pale wire rail stile or gate or any part thereof being of the value of one shilling at the least shall be found in the possession of any person or on the premises of any person with his knowledge and such person being taken or summoned before a Justice of the Peace shall not satisfy the Justice that he came lawfully by the same he shall on conviction by the Justice forfeit and pay over and above the value of the article or articles so found any sum not exceeding two pounds.

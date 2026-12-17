@@ -1,0 +1,5 @@
+# Section 40: Payments from Government funds to certain superannuated public servants not to affect rights of superannuation.
+
+Notwithstanding anything to the contrary in section thirty-three of the Public Service Superannuation Act, 1927, it shall be and be deemed to have been lawful to pay out of the Public Service Superannuation Fund to each of the persons hereinafter mentioned the full amount of his retiring-allowance under that Act in respect of the periods during the present financial year for which he receives (whether before or after the passing of this Act) payment from Government funds for special services rendered to the Government.
+The persons to whom this section refers are the following, that is to say:
+Andrew Duncan Thomson, Esquire, in respect of special services rendered as Acting Public Service Commissioner, and George Craig, Esquire, in respect of special services rendered in connection with the furnishing of a report on the staff of the High Commissioner’s Office in London and its organization.

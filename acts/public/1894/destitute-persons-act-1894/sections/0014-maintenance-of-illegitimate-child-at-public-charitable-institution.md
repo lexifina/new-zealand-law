@@ -1,0 +1,3 @@
+# Section 14: Maintenance of illegitimate child at public charitable institution.
+
+The putative father of any illegitimate child who is maintained at the public cost at any charitable institution shall be liable to pay the whole cost of maintaining such child at the said institution, or so much of such cost as shall not be paid, notwithstanding that such putative father has previously, under the provisions of this Act or of any Act hereby repealed, or otherwise, paid to the mother of the child or to any other person or persons any sum or sums for the maintenance of such child, or made any composition with any person in respect of such maintenance.

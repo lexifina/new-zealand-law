@@ -1,0 +1,4 @@
+# Section VI: Rights and liabilities of wife deserted and having obtained Order of protection.
+
+The wife shall, during the continuance of the Order, be considered during such desertion as a *Feme Sole* with respect to property of every description which she may acquire, or which may come to or devolve upon her, and such property may be disposed of by her in all respects as a *Feme Sole*; and on her Decease, the same shall, in case she shall die intestate, go as the same would have gone, if her husband had been then dead:
+Provided that if the Order shall be reversed or discharged and the wife shall again cohabit with her husband all such property as she may be entitled to when such cohabitation shall take place, shall be held to her separate use, subject, however, to any agreement in writing made between herself and her husband before such renewed cohabitation.

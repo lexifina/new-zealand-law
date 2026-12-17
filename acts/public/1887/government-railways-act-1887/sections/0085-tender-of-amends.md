@@ -1,0 +1,3 @@
+# Section 85: Tender of amends.
+
+If any person shall have committed any irregularity, trespass, or other wrongful proceeding in the execution of this Act, or by virtue of any power or authority hereby given, and if before action brought in respect thereof such person make tender of sufficient amends to the person injured, such last-mentioned person shall not recover in any such action; and if no such tender shall have been made the defendant may, by leave of the Court where such action shall be pending, at any time before issue joined, pay into Court such sum of money as he shall think fit, and thereupon such proceedings shall be had as in other cases where defendants are allowed to pay money into Court.

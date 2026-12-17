@@ -1,0 +1,9 @@
+# Section 14: Trusts for Mangaotane Trust Estate and Compensation Fund
+
+- **(1)** The Commissioner shall hold the assets of the Mangaotane Trust Estate, subject to the charge created pursuant to paragraph (b) of subsection (4) of section 12, in trust for the persons, to be determined in manner hereinafter provided, who would have been on 10 September 1951 the owners, according to Maori custom and usage, of the blocks of land referred to in the first column of Part 1 of Schedule 1 if those blocks of land had continued to be Maori customary land and had not been sold, and in the shares allocated to those persons in accordance with the provisions of section 17.
+
+- **(2)** The Commissioner shall hold the Compensation Fund in trust to pay the moneys therein to the persons, to be determined in manner hereinafter provided, who would have been on 10 September 1951 the owners, according to Maori custom and usage, of the blocks of land referred to in the first column of Part 2 of Schedule 1 if those blocks of land had continued to be Maori customary land and had not been sold.
+
+- **(3)** The amount payable from the Compensation Fund to the persons who would have been the owners as aforesaid of each such block of land shall be the amount set out in the second column of Part 2 of Schedule 1 opposite the description of that block, and the relative share or interest of each of those persons in that amount shall be the relative share or interest of that person in the land of which he is determined to be an owner in accordance with the provisions of this Part.
+
+- **(4)** The persons whose ownership as on 10 September 1951 of each block of land referred to in subsection (1) or subsection (2) is determined in accordance with this Part, are hereinafter in this Part, unless the context otherwise requires, referred to as the owners of that block of land.

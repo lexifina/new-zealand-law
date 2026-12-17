@@ -1,0 +1,8 @@
+# Section 15: Imposing additional export duty on uncoined gold.1932–33, No. 35
+
+- **((1))** In addition to the duty imposed by section thirteen of the Customs Acts Amendment Act, 1932–33, on gold exported from New Zealand there shall be payable in respect of all gold to which that section applies that is exported from New Zealand after the passing of this Act, a duty equal to seventy-five per centum of the excess of the London market value of that gold (expressed in New Zealand currency), as on the date when the gold is laden upon the exporting ship or when it is posted to an overseas address, as the case may be, over the value of that gold if the value were computed at the rate of nine pounds five shillings and eightpence (New Zealand currency) for every ounce troy weight of gold of the fineness of twenty-four carats.
+
+- **((2))** For the purposes of this section one hundred pounds sterling shall, as at the passing of this Act, be deemed to be the equivalent of one hundred and twenty-five pounds in New Zealand currency.
+  If, after the passing of this Act, any question arises as to the relationship between the currency of New Zealand and sterling, it shall, for the purposes of this section, be determined by the Minister, whose decision shall be final.
+
+- **((3))** Any Order in Council under section fourteen of the Customs Acts Amendment Act, 1932–33, whether issued before or after the passing of this Act, by virtue whereof any gold that is exported after the passing of this Act is exempt from the duty imposed by section thirteen of that Act, shall apply so as to exempt such gold from the duty imposed by this section.

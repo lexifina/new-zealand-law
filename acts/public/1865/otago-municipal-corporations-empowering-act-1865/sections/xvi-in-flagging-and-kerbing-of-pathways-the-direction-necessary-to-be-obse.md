@@ -1,0 +1,3 @@
+# Section XVI: In flagging and kerbing of pathways the direction necessary to be observed.
+
+If any person shall be desirous of flagging paving gravelling or putting a kerbstone to any footpaths he shall leave notice in writing of such his intention at the office of the City Engineer who is hereby required within three days after the receipt thereof to furnish such person with written instructions as to length breadth height and inclination of such footway and if any person shall commence any such intended work without giving the notice herein directed or shall refuse or neglect to conform to the directions of the City Engineer in that behalf any two Justices may order the removal of such work executed contrary to such directions.

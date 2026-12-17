@@ -1,0 +1,3 @@
+# Clause 4: Payments in other cases
+
+From every payment of salary or wages not included in clauses 5 to 7 of this Schedule, where neither clause 2 nor clause 3 of this Schedule applies, the basic tax deduction shall, in respect of so much of the payment as is for the services of the employee during any week ending with a Saturday (calculated in accordance with section 15 of this Act where that section applies), be the amount of the tax deduction that would be made under clause 2 of this Schedule if the payment or, as the case may be, the part of the payment were for a weekly pay period ending with that Saturday.

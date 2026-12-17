@@ -1,0 +1,3 @@
+# Section 2: Application of Companies Act 1955 to Offshore Mining Company Limited
+
+It is hereby declared that none of the provisions of the Companies Act 1955 specified in the Schedule to this Act shall apply to any loan raised outside New Zealand, or to any prospectus, report, invitation, advertisement, or other document, issued or executed in connection with the raising of any such loan, after the commencement of this Act and before the 1st day of February 1977, by Offshore Mining Company Limited, a company duly incorporated under the Companies Act 1955 and having its registered office in Wellington.

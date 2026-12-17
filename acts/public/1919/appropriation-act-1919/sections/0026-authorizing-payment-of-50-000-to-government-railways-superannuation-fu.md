@@ -1,0 +1,3 @@
+# Section 26: Authorizing payment of £50,000 to Government Railways Superannuation Fund in assistance thereof.
+
+In addition to the sum of twenty-five thousand pounds payable out of the Consolidated Fund into the Government Railways Superannuation Fund pursuant to section nineteen of the Public Service Classification and Superannuation Amendment Act, 1909, there shall be payable out of the Consolidated Fund, without further appropriation than this section, into the said Superannuation Fund, the sum of fifty thousand pounds, and the said sum shall for all purposes form part of that fund and be dealt with accordingly.

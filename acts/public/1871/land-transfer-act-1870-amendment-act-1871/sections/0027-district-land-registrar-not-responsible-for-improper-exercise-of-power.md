@@ -1,0 +1,3 @@
+# Section 27: District Land Registrar not responsible for improper exercise of power of sale in mortgage.
+
+When any memorandum of transfer shall be presented for registration purporting to be in exercise of any power of sale contained or implied in any registered mortgage or encumbrance it shall not be necessary for the District Land Registrar to inquire whether such power of sale has been improperly exercised and the Assurance Fund shall in no case be liable by reason of the improper exercise of any such power of sale and the registration of any memorandum of transfer consequent upon such improper exercise.

@@ -1,7 +1,0 @@
-# Section 62: Mandatory amendments
-
-*[repealed]*
-
-## History
-
-- Section 62: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

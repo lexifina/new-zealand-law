@@ -1,0 +1,3 @@
+# Section 85: Special jury in criminal cases on application on behalf of Crown or accused.
+
+For the trial of any indictment or any criminal information in the Supreme Court, or at any Circuit Court thereof, it shall be lawful for the Supreme Court, on application made on behalf of Her Majesty, or by or on behalf of any prosecutor, or by or on behalf of any defendant or person accused of any indictable offence, whether any indictment shall have been found or any information exhibited or filed or not, to order that the trial of any issues joined or to be joined upon any indictment or information against the person to be named in such order, shall be by a special jury of twelve men, and the proper officer shall issue a jury precept accordingly.

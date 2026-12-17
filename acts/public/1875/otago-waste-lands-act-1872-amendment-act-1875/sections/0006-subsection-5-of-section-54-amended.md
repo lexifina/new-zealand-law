@@ -1,0 +1,3 @@
+# Section 6: Subsection 5 of section 54 amended.
+
+Subsection five of section fifty-four of the said Act is hereby amended, and wherever in the said subsection five the words seventeen shillings and sixpence appear, the said subsection shall be read as if the words twenty-one shillings were inserted in lieu thereof; and wherever the words two shillings and sixpence appear, the said subsection shall be read as if the words three shillings were inserted in lieu thereof; and wherever the words twenty-five shillings and the words one pound five shillings appear, the said subsection shall be read as if the words thirty shillings were inserted in lieu thereof.

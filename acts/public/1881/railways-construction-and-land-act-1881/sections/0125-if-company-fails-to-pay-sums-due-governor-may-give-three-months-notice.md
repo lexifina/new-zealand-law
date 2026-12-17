@@ -1,0 +1,3 @@
+# Section 125: If company fails to pay sums due. Governor may give three months' notice, and if not paid retain railway.
+
+If the company, for the space of one year after the Governor has taken possession as aforesaid, shall fail to repay all sums of public money which have been expended in or towards completing the said railway and the equipment thereof, and all sums of public money which shall have been expended on the repair or management of the railway or in connection therewith in excess of the receipts therefrom, it shall be lawful for the Governor, at any time after the expiration of the one year, to give three months’ notice to the company that he intends to retain the said railway as Government property.

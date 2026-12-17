@@ -1,0 +1,3 @@
+# Section III: Governor to appoint and remove registration officer for each district.
+
+It shall be lawful for the Governor as soon as conveniently may be after this Act shall come into operation by warrant under his hand to appoint a registration officer for each of the electoral districts within the Colony for the election of members of the House of Representatives and from time to time by warrant as aforesaid to remove any such registration officer and fill up any vacancy that may at any time occur by death removal resignation or otherwise in the office of such Registration officer for any such electoral district.

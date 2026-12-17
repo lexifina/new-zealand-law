@@ -1,0 +1,3 @@
+# Section 13: Protection of members of the Board, etc.
+
+A member (including a temporary member) of the Board, or a member of any advisory or technical committee, or an officer of the Department of Health or the Department of Agriculture, who does any act in pursuance or intended pursuance of the provisions of this Act, or omits to do any act required by this Act, shall not be under any civil or criminal liability as a result of that act or omission, whether on the ground of want of jurisdiction or mistake of law or fact, or any other ground, unless he has acted or omitted to act in bad faith or without reasonable care.

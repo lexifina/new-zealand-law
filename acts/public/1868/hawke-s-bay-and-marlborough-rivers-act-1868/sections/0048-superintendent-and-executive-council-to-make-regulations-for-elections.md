@@ -1,0 +1,3 @@
+# Section 48: Superintendent and Executive Council to make regulations for elections.
+
+In order to provide for the registration of electors under this Act and for the due and orderly conduct of elections of Conservators after the first election as aforesaid the Superintendent acting with the advice of the Executive Council shall make and publish in the *Gazette* of the Province and in some newspaper in general circulation in the district all such regulations as may be necessary for that purpose but so nevertheless that such regulations shall not be repugnant to or inconsistent with the provisions of this Act.

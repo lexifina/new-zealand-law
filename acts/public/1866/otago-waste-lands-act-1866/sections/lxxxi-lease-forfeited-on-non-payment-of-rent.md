@@ -1,0 +1,3 @@
+# Section LXXXI: Lease forfeited on non-payment of rent.
+
+If at any time during the currency of any pastoral lease granted hereunder the annual rent payable in respect thereof shall not have been paid or the covenants or conditions therein contained or implied or the provisions of this Act shall not have been performed or observed by the holder of such lease then and in that case the said lease shall cease and determine and the Board shall thereupon be empowered to notify in the Provincial *Gazette* the forfeiture of such lease and to let the land comprised in such lease by public auction to the highest bidder for the residue of the term subject to the provisions contained in the seventy-eighth and seventy-ninth sections of this Act.

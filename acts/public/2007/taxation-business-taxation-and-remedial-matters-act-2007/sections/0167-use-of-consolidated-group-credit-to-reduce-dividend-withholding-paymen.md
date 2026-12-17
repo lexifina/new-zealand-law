@@ -1,0 +1,19 @@
+# Section 167: Use of consolidated group credit to reduce dividend withholding payment, or use of group or individual debit to satisfy income tax liability
+
+- **(1)** After section MF 10(4), the following is inserted:
+
+  - **(4B)** An election made for a consolidated group under section MF 10(3) by any company described in section MF 10(3)(a) to (c) for an income year is invalid to the extent to which the total of all those elections is greater than an amount calculated for the consolidated group for the year using the formula in section MF 8(2)(a) (but treating item *e* as zero).
+
+  - **(4C)** An election made for a company (the **first company**) by any consolidated group under section MF 10(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 5(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)(a) (but treating item *e* as zero).
+
+  - **(4D)** An amount of election that is invalid under subsections (4B) or (4C)—
+
+    - **(a)** is not recorded as a credit in the branch equivalent tax account of the company or consolidated group, as the case may be, that makes the election:
+
+    - **(b)** is not an amount of debit balance for which the election is made:
+
+    - **(c)** does not relate to the election.
+
+- **(2)** Subsection (1) applies for a person for the 2005–06 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection (1).
+
+- **(3)** If subsection (1) does not apply to a person for an income year because of subsection (2), the person may treat subsection (1) as not existing.

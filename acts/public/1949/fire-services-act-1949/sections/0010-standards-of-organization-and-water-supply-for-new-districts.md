@@ -1,0 +1,5 @@
+# Section 10: Standards of organization and water-supply for new districts.
+
+- **((1))** The Council may from time to time determine standards of fire service organization and reticulated fire-fighting water-supply which shall be the minimum requirement for the formation of a united urban fire district or an urban fire district; and may also determine lesser standards of fire-protection service, whether or not involving a reticulated water-supply, which shall be the minimum requirement for the formation of a secondary urban fire district.
+
+- **((2))** Where the Council is of opinion with respect to any secondary urban fire district that the standard of the water-supply, the value of the property which the Urban Fire Authority is under an obligation to protect, or other conditions existing in the district warrant an annual expenditure by the Authority of more than three hundred pounds, and that the subsidy payable by the Council to the Authority should exceed one hundred and fifty pounds, it shall report accordingly to the Minister.

@@ -1,0 +1,3 @@
+# Section 5: Licensee required to furnish to lessor inventory of stock-in-trade as on 1st December, 1917.
+
+Every lessee, being a licensee of licensed premises, who desires to take advantage of the provisions of section four hereof shall, within twenty-one days from the first day of December, nineteen hundred and seventeen, lodge with the Clerk of the Licensing Committee for the district in which his licensed premises are situate an account or inventory, verified by statutory declaration, showing the amount, quantity, and description of liquor, cordials, aerated waters, and groceries held by him in stock on the morning of the said first day of December, nineteen hundred and seventeen.

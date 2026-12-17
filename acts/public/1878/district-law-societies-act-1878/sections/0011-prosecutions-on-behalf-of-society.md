@@ -1,0 +1,3 @@
+# Section 11: Prosecutions on behalf of Society.
+
+It shall be lawful for the President, Vice-President, or any other officer of any District Law Society duly authorized by the Society in that behalf, to institute prosecutions and other proceedings in his own name as such President, Vice-President, or other officer, for the breach of any statute or rules relating to the practice of the law or the preparation of deeds or instruments relating to real or personal estate; and, unless otherwise proved to the contrary, every such prosecution or other proceeding shall be deemed to be instituted by and on behalf of such Society.

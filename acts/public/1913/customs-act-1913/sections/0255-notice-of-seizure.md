@@ -1,0 +1,3 @@
+# Section 255: Notice of seizure.
+
+When any goods have been seized as forfeited the Collector of the port at which they are seized or of the port nearest to the place of seizure, or the Comptroller, shall, except when the goods are seized in the presence of some person having or claiming an interest therein, give immediate notice of the seizure in writing in the prescribed form to the importer or some other person known or believed to have an interest in the goods, either by delivering such notice personally or by letter addressed to him and delivered at or transmitted by post to his last known place of abode or business, but no seizure shall be invalidated or rendered illegal by any failure to give such notice.

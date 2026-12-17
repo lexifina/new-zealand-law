@@ -1,0 +1,3 @@
+# Section 7: If contractee fail to pay workman may sue for and recover moneys due to contractor.
+
+If the contractee shall fail to pay as aforesaid the workman may sue for and recover in his own name the moneys assigned as aforesaid as if the assignment of the debt due to the contractor were valid at law and by any proceeding which the contractor might have taken had there been no assignment under this Act subject to any defence which would have been available against the contractor in such proceeding except a defence founded on the act of the contractee after service upon him of the copy certificate and notice aforesaid.

@@ -1,0 +1,3 @@
+# Section 1: Damages to be recovered in a summary way.
+
+Whenever any cattle shall trespass upon the land of any person which shall be substantially fenced, and shall do any damage thereon, it shall be lawful for the Police Magistrate of the district, or for any two Justices of the Peace having jurisdiction therein, upon the application of the person suffering such damage, to hear and determine the case in a summary way, and on being satisfied by the oath of a credible witness as to the amount of such damage, to award to the party sustaining the same any sum not exceeding twenty pounds by way of compensation for the same.

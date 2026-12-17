@@ -1,0 +1,3 @@
+# Section 31: Provision for payment of balance of grant of £12,000 out of Education Loans Account.
+
+There may be paid out of the Education Loans Account established under the Education Purposes Loans Act, 1919, to be applied in accordance with the approval of the Minister of Agriculture towards the erection, structural alteration, improvement, and equipment of buildings required for the purposes of the College, an amount not exceeding the amount by which twelve thousand pounds exceeds the sum of all moneys so paid under the authority of section six of the Canterbury College and the Canterbury Agricultural College Amendment Act, 1927, as amended by section fifty-six of the Finance Act, 1929.

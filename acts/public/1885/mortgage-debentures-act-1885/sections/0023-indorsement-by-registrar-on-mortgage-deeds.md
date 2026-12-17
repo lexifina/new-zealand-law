@@ -1,0 +1,6 @@
+# Section 23: Indorsement by Registrar on mortgage deeds.
+
+The Registrar, on payment and receipt of the sums of money payable under the provisions of sections eighteen, nineteen, twenty, twenty-one, and twenty-two, shall indorse on the mortgage deed, or other instrument under which the security was created or given, a receipt in the form or to the effect following:—
+
+I hereby acknowledge to have received the sum of £ ______, being [*or* the sum of £ ______, being part of] the money intended to be secured by the within written deed or instrument; and shall deliver to the person entitled to redeem the several deeds and instruments to which the security relates, or which exclusively relates to the part so discharged, and which were delivered to the Registrar for registration under the provisions in that behalf contained in this Act.
+Such receipt shall be under the hand of the Registrar, and any such receipt so endorsed as aforesaid shall vacate the mortgage or further charge or debt, or so much or such part thereof respectively, and shall vest the estate and interest of the mortgagee or company of and in the property therein comprised in the persons for the time being entitled to the equity of redemption without any re-conveyance.

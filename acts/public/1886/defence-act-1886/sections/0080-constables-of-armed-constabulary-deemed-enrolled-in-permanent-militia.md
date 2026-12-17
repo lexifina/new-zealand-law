@@ -1,0 +1,3 @@
+# Section 80: Constables of Armed Constabulary deemed enrolled in permanent Militia.
+
+All officers and constables of the Armed Constabulary who at the commencement of this Act may be serving in any engineer, artillery, mounted infantry, or torpedo corps, or other corps forming part of the reserve force of the aforesaid Constabulary, shall be deemed to have been duly appointed to the permanent Militia, established under this Act, and to such corps therein respectively, and shall continue therein respectively without being resworn until the expiration of the term for which they respectively were enrolled under The Armed Constabulary Act, 1867, or any Act amending the same, or until released therefrom before such time in due form or by competent authority.

@@ -1,0 +1,3 @@
+# Section XIII: Suits relating to land or goods.
+
+The possession of land belonging to Her Majesty shall and may be recovered and obtained by proceedings in an action for possession of land in the same form as nearly as may be as in an action to recover possession of land between subject and subject and the possession of goods or damages for detaining taking damaging or converting them or for trespassing upon land shall and may be recovered in the same manner as is hereinbefore directed with respect to any debt duty or sum of money due to Her Majesty otherwise than upon or by virtue of a recognizance.

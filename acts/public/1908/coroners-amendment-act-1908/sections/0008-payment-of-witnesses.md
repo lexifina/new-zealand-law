@@ -1,0 +1,3 @@
+# Section 8: Payment of witnesses.
+
+When any person other than a medical practitioner has attended as a witness at any inquest in pursuance of a summons in that behalf, or has given evidence at any inquest, whether in pursuance of a summons or not, the Coroner may, if he thinks fit, order any sum to be paid to that witness on account of his expenses in attending at that inquest not exceeding the sum prescribed by regulations, or if no sum is so prescribed, then not exceeding the sum of ten shillings for every day on which he has so attended, together with any travelling-expenses actually incurred by him in respect of his attendance.

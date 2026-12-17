@@ -1,2 +1,0 @@
-# 70C Estimates
-[Repealed]

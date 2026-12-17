@@ -1,0 +1,3 @@
+# Section 9: Penalties for offences against this Act.
+
+Every person who commits or attempts to commit, or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit, or conspires with any other person to commit, any offence against this Act or against any regulations made under the authority of this Act, for which no penalty is otherwise expressly provided in this Act or in such regulations, shall be liable on summary conviction, in the case of an individual, to a fine of two hundred pounds, and in the case of a company or other corporation, to a fine of one thousand pounds.

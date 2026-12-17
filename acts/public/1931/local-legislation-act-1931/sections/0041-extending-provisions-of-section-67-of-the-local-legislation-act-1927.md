@@ -1,0 +1,3 @@
+# Section 41: Extending provisions of section 67 of the Local Legislation Act 1927
+
+Notwithstanding anything to the contrary in section 67 of the Local Legislation Act 1927 or in the River Boards Act 1908 or in any other Act, the special rate required to be made and levied as security for the loan authorised to be raised by subsection (1) of the said section 67 may be made and levied on a uniform scale on all the lands within the several special rating areas mentioned and referred to in subsection (2) of the said section 67, and in the same manner as a special rate of a County Council is made and levied.

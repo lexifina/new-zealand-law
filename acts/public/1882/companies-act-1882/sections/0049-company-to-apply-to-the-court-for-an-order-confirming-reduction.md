@@ -1,0 +1,3 @@
+# Section 49: Company to apply to the Court for an order confirming reduction.
+
+A company which has passed a special resolution for reducing its capital may apply to the Court by petition for an order confirming the reduction, and on the hearing of the petition the Court, if satisfied that, with respect to every creditor of the company who, under the provisions of this Act, is entitled to object to the reduction, either his consent to the reduction has been obtained, or his debt or claim has been discharged or has determined or has been secured as hereinafter provided, may make an order confirming the reduction on such terms and subject to such conditions as it deems fit.

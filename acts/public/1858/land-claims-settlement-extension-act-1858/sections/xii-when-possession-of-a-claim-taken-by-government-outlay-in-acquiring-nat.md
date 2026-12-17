@@ -1,0 +1,3 @@
+# Section XII: When possession of a Claim taken by Government, outlay in acquiring Native Title may be allowed.
+
+Wherever possession has been or shall hereafter be taken on behalf of Her Majesty of any land the Native Title to which shall be proved to have been extinguished prior to 14th January 1840, but in respect whereof no Claim can be heard under the Act of 1856, it shall be lawful for the Commissioners in their discretion, to estimate the actual outlay of the Original Claimant in extinguishing the Native Title, and thereupon to direct a Grant to be issued to him in respect of such outlay at the rate of one acre of Rural Land for every five shillings of such outlay.

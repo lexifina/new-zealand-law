@@ -1,0 +1,51 @@
+# Section 57: New section EW 46D inserted (Consideration when insolvent company’s debt repaid with consideration received for issuing shares)
+
+After section EW 46C, insert:
+
+## EW 46D: Consideration when insolvent company’s debt repaid with consideration received for issuing shares
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a company is a debtor; and
+
+  - **(b)** the debtor or a person (*person A*) associated with the debtor enters into an arrangement with another person (*person B*); and
+
+  - **(c)** under the arrangement, the debtor or person A issues shares to person B for consideration; and
+
+  - **(d)** the debtor does not satisfy the solvency test set out in section 4 of the Companies Act 1993 at either or both of the following times:
+
+    - **(i)** immediately before the arrangement is entered into:
+
+    - **(ii)** immediately before the issue of the shares; and
+
+  - **(e)** the terms of the arrangement require the debtor or person A to use some or all of the consideration to pay, directly or indirectly, an amount of the debtor’s debt to the creditor; and
+
+  - **(f)** section EW 46C would not apply if the amount of the debtor’s debt is remitted; and
+
+  - **(g)** the debtor or person A uses some or all of the consideration to pay, directly or indirectly, the amount of the debtor’s debt to the creditor.
+
+### Consideration
+
+- **(2)** The debtor or person A, as applicable, is treated as—
+
+  - **(a)** not having paid, directly or indirectly, the amount of the debtor’s debt to the creditor; and
+
+  - **(b)** having made a payment, at the time the shares were issued, of an amount of the debtor’s debt to the creditor equal to the amount calculated using the formula in subsection (3).
+
+### Formula
+
+- **(3)** The formula is—
+
+> shares’ market value × repayment ÷ total consideration.
+
+### Definition of items in formula
+
+- **(4)** In the formula,—
+
+  - **(a)** *shares’ market value* is the market value of the shares issued to person B at the time they were issued:
+
+  - **(b)** *repayment* is the amount of the debtor’s debt to the creditor that is paid, directly or indirectly, using consideration received for the issue of the shares to person B:
+
+  - **(c)** *total consideration* is the total amount of consideration paid by person B for the issue of the shares.

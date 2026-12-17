@@ -1,0 +1,3 @@
+# Section 5: To improve the borough.
+
+The Council shall have power to make and keep in repair all roads streets squares causeways and bridges within the limits of the borough; to excavate construct and maintain wells waterworks conduits sewers and other like works; and to provide for the prevention of fires, the prevention and abatement of nuisances, the establishment of markets, the construction of market-places, the watching paving lighting and cleansing of the said borough, and for all such purposes as they may deem necessary for the good order health and convenience of the inhabitants thereof.

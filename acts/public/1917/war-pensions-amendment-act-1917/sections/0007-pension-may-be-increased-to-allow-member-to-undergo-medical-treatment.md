@@ -1,0 +1,7 @@
+# Section 7: Pension may be increased to allow member to undergo medical treatment.
+
+- **((1.))** If, for the purpose of undergoing any medical or curative treatment as aforesaid, it is necessary, in the opinion of the Board, that a partially disabled member of the Forces should be obliged to live away from home, the Board may increase the pensions payable to that member and his dependants, or any of them, in respect of the period of such treatment, but so that the total amount payable shall not in any case exceed the amount that would be payable in ease of the total disablement of the member or the amount that would be payable under section four hereof, whichever is the greater.
+
+- **((2.))** If any such member as aforesaid, not being obliged to live away from home, is obliged, for the purposes of any such medical or curative treatment, to be absent from work for one or more days in any week, the Board may grant him a special allowance, in addition to his pension, of an amount not exceeding in any case the rate of one pound a week in consideration of any loss of wages and any incidental expenses that the member may suffer or be obliged to incur by reason of or in connection with such treatment:
+
+  Provided that in no such case shall the pension, with the allowance, exceed the rate of pension that would be payable in case of the total disablement of the member or the amount that would be payable under section four hereof, whichever is the greater.

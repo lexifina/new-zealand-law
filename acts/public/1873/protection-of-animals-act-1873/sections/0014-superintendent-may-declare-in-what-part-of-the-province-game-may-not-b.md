@@ -1,0 +1,3 @@
+# Section 14: Superintendent may declare in what part of the Province game may not be killed.
+
+It shall be lawful for the Superintendent, by Proclamation published in the *Gazette*, from time to time to declare in which part or parts of the Province game shall not be hunted shot taken or killed, and by such order further to declare the particular species of game which shall not be so hunted shot taken or killed; and it shall be lawful for the Superintendent, by Proclamation published in the *Gazette*, from time to time to declare that any description of imported bird is established in any district, and is to be considered as native game.

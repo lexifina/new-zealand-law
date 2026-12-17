@@ -1,0 +1,3 @@
+# Section 9: Date of commencement of pensions in respect of disablement of members of Forces while in New Zealand.
+
+In any case where a pension is payable in respect of the disablement of a member of the Forces who is discharged from camp in New Zealand with indefinite leave from the Expeditionary Force without pay, the date of his discharge from camp shall, for the purposes of section seventeen of the principal Act, be deemed to be the date of his discharge, and all pensions payable in respect of his disablement shall, subject to the provisions of section ten of the War Pensions Amendment Act, 1916, be payable as from that date accordingly.

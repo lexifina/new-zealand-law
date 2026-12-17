@@ -1,0 +1,5 @@
+# Section 437: Board may enforce covenants of lease.
+
+### 1920, No. 63, s. 5
+
+Whenever the rent or any part thereof payable under any lease issued under this Part of this Act, whether the same shall have been legally demanded or not, is in arrear for any period exceeding one month from the due date thereof, the Board shall have power to sue for and recover such arrears of rent in any Court of competent jurisdiction; and whenever the lessee has failed to perform or observe any of the covenants, conditions, or stipulations contained or implied in such lease, and on the part of the lessee to be observed and performed, the Board shall have power, subject to the provisions of sections ninety-three to ninety-six of the Property Law Act, 1908, to re-enter upon the demised premises (or any part thereof in the name of the whole) and thereby determine the estate therein of the lessee, his executors, administrators, or assigns, but without releasing him or them from liability in respect of the breach or non-observance of any such covenant, condition, or stipulation.

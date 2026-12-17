@@ -1,0 +1,3 @@
+# Section 97: Bankrupt refusing to quit may be brought before Court.
+
+If the bankrupt or any member of his family shall refuse when required by the Assignee to quit and deliver up possession of any tenement forming part of the property vested in the Assignee under the bankruptcy, the Assignee may apply to the Court for a summons calling upon such person to show cause why be should not forthwith quit and deliver up possession of the premises, and on the hearing of the said summons the Court may make such order as the case may require, and such order shall be enforceable as any other order of the Court.

@@ -1,3 +1,0 @@
-# Section 1: Short title
-
-This Act may be cited as the Housing Act 1955.

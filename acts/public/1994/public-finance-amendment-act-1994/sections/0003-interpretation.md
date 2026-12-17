@@ -1,0 +1,223 @@
+# Section 3: Interpretation
+
+- **((1))** The principal Act is hereby amended by repealing section 2, and substituting the following section:
+
+## “2
+
+- **((1))** In this Act, unless the context otherwise requires,—
+
+  “‘Annual financial statements of the Crown’ means the annual financial statements of the Crown prepared under section 27 of this Act:
+
+  “‘Audit Office’ has the same meaning as in section 14 of the Public Finance Act 1977:
+
+  “‘Bank’, in relation to a bank operating within New Zealand, means the Reserve Bank of New Zealand or a registered bank under the Reserve Bank of New Zealand Act 1989:
+
+  “‘Benefit’ means an amount of public money provided by the Crown for the benefit of some person:
+
+  “‘Borrowing expenses’ means any interest or other financing expenses in respect of any loan or under any public security, including any guarantee or indemnity given under any Act:
+
+  “‘Capital contribution’ means—
+
+  - **(“(a))** The amount of money to be provided to increase the Crown’s net asset holding in a department or Office of Parliament:
+
+  - **(“(b))** The liability to be incurred by the Crown for any capital investment by way of equity or loan in another person or organisation (other than an Office of Parliament):
+
+  “‘Chief Executive’ means,—
+
+  - **(“(a))** In the case of a department, the head of the department and includes a Chief Executive appointed under the State Sector Act 1988:
+
+  - **(“(b))** In the case of a Crown entity, the chief executive officer of the Crown entity:
+
+  - **(“(c))** In the case of an Office of Parliament, the head of the Office concerned:
+
+  “‘Class of outputs’ or ‘class’ means a grouping of similar outputs:
+
+  “‘Commitment’ means future expenses and liabilities to be incurred on contracts that have been entered into at balance date:
+
+  “‘Company’ means a company within the meaning of the Companies Act 1955, or the Companies Act 1993, as the case may be:
+
+  “‘Contingent liability’, in relation to any person,—
+
+  - **(“(a))** Means a liability that, by reason of something done by a person, will necessarily arise or come into being in relation to that person if one or more certain events occur or do not occur; but
+
+  - **(“(b))** Does not include a liability, or category of liabilities, described in the Third Schedule to this Act:
+
+  “‘Cost’ means the full cost of producing outputs measured in accrual accounting terms; and includes the full allocation of overhead and non-cash costs:
+
+  “‘Crown’ or ‘Her Majesty’—
+
+  - **(“(a))** Means Her Majesty the Queen in right of New Zealand; and
+
+  - **(“(b))** Includes all Ministers of the Crown and all departments; but
+
+  - **(“(c))** Does not include—
+
+    - **(“(i))** An Office of Parliament; or
+
+    - **(“(ii))** A Crown entity; or
+
+    - **(“(iii))** A State enterprise named in the First Schedule to the State-Owned Enterprises Act 1986:
+
+  “‘Crown Bank Account’ means a bank account established under section 18 of this Act:
+
+  “‘Crown entity’—
+
+  - **(“(a))** Means a body or statutory officer named or described in the Fourth Schedule to this Act; and
+
+  - **(“(b))** Where a body named or described in the Fourth Schedule to this Act is a company, includes any subsidiary of that body; and
+
+  - **(“(c))** Where a body or statutory officer or trust named or described in the Fourth Schedule to this Act is a member of a company that would, if that body or statutory officer or trust were a company, be a subsidiary of that body or statutory officer or trust, includes that company and every subsidiary of that company; and
+
+  - **(“(d))** Means—
+
+    - **(“(i))** Any company where other Crown entities directly or indirectly own, or control the exercise of, more than 50 percent of the voting rights attaching to the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
+
+    - **(“(ii))** Any company where other Crown entities are in a position to exercise, or control the exercise of, more than one-half the maximum number of votes that can be exercised at a meeting of the company; or
+
+    - **(“(iii))** Any company where other Crown entities hold more than one-half of the issued shares of the company, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+
+  “‘Crown entity group’ means a group comprising a Crown entity and its subsidiaries and any companies or subsidiaries of companies that are Crown entities by virtue of paragraph (c) of the definition of the term ‘Crown entity’:
+
+  “‘Department’ means any department or instrument of the Government, or any branch or division thereof; but does not include a body corporate or other legal entity that has the power to contract, or an Office of Parliament, or the Public Trust Office, or the Export Guarantee Office:
+
+  “‘Departmental Bank Account’ means a bank account established under section 19 of this Act:
+
+  “‘Departmental revenue’ means revenue generated by a department or an Office of Parliament resulting from the supply by the department or Office of goods, services, rights, or money to other parties, including the Crown:
+
+  “‘Estimates’ means a statement of the proposed expenses and liabilities to be incurred by the Crown or the Crown’s proposed expenditure of public money prepared in accordance with section 9 of this Act:
+
+  “‘Expenses’ means expenses measured in accordance with generally accepted accounting practice; and includes costs:
+
+  “‘Financial year’ means a period of 12 months commencing on the 1st day of July and ending with the 30th day of June:
+
+  “‘Generally accepted accounting practice’ means—
+
+  - **(“(a))** Approved financial reporting standards (within the meaning of section 2 of the Financial Reporting Act 1993) so far as those standards apply to the Crown or the department or the Office of Parliament or the Crown entity, as the case may be:
+
+  - **(“(b))** In relation to matters for which no provision is made in approved financial reporting standards (within the meaning of section 2 of the Financial Reporting Act 1993) and which are not subject to any applicable rule of law, accounting policies that—
+
+    - **(“(i))** Are appropriate in relation to the Crown or the department or the Office of Parliament or the Crown entity, as the case may be; and
+
+    - **(“(ii))** Have authoritative support within the accounting profession in New Zealand:
+
+  “‘Government’ means the Executive Government of New Zealand:
+
+  “‘Liability’ means, in relation to appropriation, a liability measured in accordance with generally accepted accounting practice:
+
+  “‘Local authority’ means a local authority within the meaning of the Local Government Act 1974, whether by virtue of section 2(1) of that Act or any other Act; and includes all persons or organisations, or classes of persons or organisations, that by any Act, or by the Governor-General by Order in Council, are from time to time declared to be local authorities for the purposes of this Act:
+
+  “‘Minister’ means the Minister of Finance or any member of the Executive Council acting on behalf of the Minister of Finance:
+
+  “‘Mode B’ means an appropriation for the costs to be incurred by a department or Office of Parliament in the supply of a specified class of outputs:
+
+  “‘Mode C’ means an appropriation for the expenses to be incurred on a specified class of outputs produced by a department and purchased by the Crown or by another person:
+
+  “‘Office of Parliament’ means the Parliamentary Commissioner for the Environment (and that Commissioner’s office), the Office of Ombudsmen, and the Audit Office (including the Audit Department):
+
+  “‘Operating surplus’ means the amount by which departmental revenue exceeds the expenses of a department:
+
+  “‘Other expenses’ means—
+
+  - **(“(a))** Any expenses incurred by a department or Office of Parliament other than as costs; and
+
+  - **(“(b))** Any expenses incurred by the Crown (other than by a department or Office of Parliament) by disposing of or extinguishing an asset for less than fair market value; and
+
+  - **(“(c))** Any expenses incurred by the Crown (other than by a department or Office of Parliament), other than expenses to which paragraph (a) or paragraph (b) or paragraph (c) of section 4(3) of this Act applies, which result directly in the expenditure of public money:
+
+  “‘Outcomes’ means the impacts on, or the consequences for, the community of the outputs or activities of the Government:
+
+  “‘Outputs’ means the goods or services that are produced by a department, Crown entity, Office of Parliament, or other person or body:
+
+  “‘Public money’ means all money received by the Crown, including the proceeds of all loans raised on behalf of the Crown, and any other money that the Minister or the Secretary directs to be paid into a Crown Bank Account or Departmental Bank Account and any money held by an Office of Parliament; but does not include money held in trust as trust money or money received and held by Crown entities:
+
+  “‘Public security’ means any security issued under section 53 of this Act or any provision of any other Act; and includes any loan or credit agreement, guarantee, indemnity, bond, note, debenture, bill of exchange, Treasury bill, Government stock, and any other security representing part of the public debt of New Zealand:
+
+  “‘Raising a loan’ includes—
+
+  - **(“(a))** Borrowing:
+
+  - **(“(b))** Entering into hire purchase agreements:
+
+  - **(“(c))** Entering into financing lease arrangements:
+
+  - **(“(d))** Accepting debt on assignment from other persons:
+
+  “‘Responsible Minister’ means,—
+
+  - **(“(a))** In relation to a department, the Minister or Ministers for the time being responsible for the financial performance of the department:
+
+  - **(“(b))** In relation to a Crown entity in respect of which there are shareholding Ministers, those shareholding Ministers:
+
+  - **(“(c))** In relation to a Crown entity (other than one of the kind described in paragraph (b) of this definition), the Minister or Ministers for the time being responsible for the financial performance of the Crown entity:
+
+  - **(“(d))** In relation to an Office of Parliament, the Speaker:
+
+  “‘Secretary’ means the Secretary to the Treasury, being the Chief Executive of the Treasury:
+
+  “‘Speaker’ means—
+
+  - **(“(a))** The Speaker of the House of Representatives; or
+
+  - **(“(b))** On the dissolution or expiration of Parliament until the first meeting of the new Parliament, the person holding the office of Speaker of the House of Representatives at the time of the dissolution or expiration, or, if there was at that time a vacancy in the office of Speaker of the House of Representatives or if the person holding that office at that time dies, the person holding the office of Deputy Speaker at the time of the dissolution or expiration:
+
+  “‘Subsidiary’ has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may require:
+
+  “‘Supplementary Estimates’, in relation to a financial year,—
+
+  - **(“(a))** Means Estimates that are supplementary to Estimates relating to the same financial year; and
+
+  - **(“(b))** Includes Estimates that are supplementary to Estimates that are Supplementary Estimates by virtue of paragraph (a) of this definition:
+
+  “‘Trading revenue’ means departmental revenue, other than revenue generated in circumstances where—
+
+  - **(“(a))** The department has a statutory right to be the sole supplier of the goods, services, rights, or money; and
+
+  - **(“(b))** There are no independently competing sources of supply for the goods, services, rights, or money within the department:
+
+  “‘Treasury’ means the department of that name and, in relation to any particular function, duty, or power, means the Secretary; and includes any person for the time being authorised, by the Secretary or otherwise, to exercise that function, duty, or power:
+
+  “‘Treasury instructions’ means Treasury instructions issued under section 80 of this Act:
+
+  “‘Trust Bank Account’ means a Trust Bank Account established under Part VII of this Act:
+
+  “‘Trust money’ means trust money within the meaning of section 66(1) of this Act:
+
+  “‘Vote’ means a grouping of one or more appropriations for—
+
+  - **(“(a))** Classes of outputs; or
+
+  - **(“(b))** Categories of benefits or other unrequited expenses; or
+
+  - **(“(c))** Categories of borrowing expenses; or
+
+  - **(“(d))** Categories of other expenses; or
+
+  - **(“(e))** Capital contributions; or
+
+  - **(“(f))** Purchase or development of assets by the Crown; or
+
+  - **(“(g))** Repayment of debt,—
+
+  which are the responsibility of one Minister of the Crown and which are administered by one department.
+
+- **(“(2))** Where any subsidiary of a company is a Crown entity by virtue of paragraph (b) of the definition of the term ‘Crown entity’ in subsection (1) of this section, that subsidiary shall, so long as that company continues to be a Crown entity, be deemed to be named or described in the same Schedules to this Act as that company.
+
+- **(“(3))** Where any company or subsidiary of a company is a Crown entity by virtue of paragraph (c) of the definition of the term ‘Crown entity’ in subsection (1) of this section, that company or subsidiary of a company shall, so long as the body or statutory officer or trust referred to in that paragraph in relation to that company or subsidiary of a company continues to be a Crown entity, be deemed to be named or described in the same Schedules to this Act as that body or statutory officer or trust.
+
+- **(“(4))** Where any company is a Crown entity by virtue of paragraph (d) of the definition of the term ‘Crown entity’ in subsection (1) of this section, that company shall, so long as the other Crown entities referred to in that paragraph in relation to that company continue to be Crown entities, be deemed to be named or described in the same Schedules to this Act as those other Crown entities.
+
+- **(“(5))** Notwithstanding any other provision of this Act, where this Act provides that a power may be exercised by both the Minister and the Secretary, the power may be exercised by the Secretary only in so far as the Minister has not otherwise directed.”
+
+- **((2))** The following enactments are hereby consequentially repealed:
+
+  - **((a))** Section 3AA of the principal Act (as inserted by section 48(2) of the Financial Reporting Act 1993):
+
+  - **((b))** So much of the First Schedule to the State Insurance Act as relates to the principal Act:
+
+  - **((c))** Section 11 of the Export Guarantee Amendment Act (No. 2) 1990:
+
+  - **((d))** Section 3 of the Public Finance Amendment Act 1992:
+
+  - **((e))** So much of the Sixth Schedule to the Privacy Act 1993 as relates to the principal Act:
+
+  - **((f))** Subsections (1) and (2) of section 48 of the Financial Reporting Act 1993.

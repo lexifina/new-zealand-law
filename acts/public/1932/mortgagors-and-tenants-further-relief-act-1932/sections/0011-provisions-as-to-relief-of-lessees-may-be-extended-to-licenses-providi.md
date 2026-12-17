@@ -1,0 +1,7 @@
+# Section 11: Provisions as to relief of lessees may be extended to licenses providing for payment of royalties.
+
+- **((1))** The Governor-General may by Order in Council extend the provisions of section six of the Mortgagors and Tenants Relief Act, 1932, to apply to licenses or other instruments for the cutting and removal of timber or flax, or for the extraction of coal, as if such licenses or instruments were leases and as if the royalties or other payments reserved thereunder were rent; and may further extend the said provisions to apply to any way-leaves or other easements granted in relation to the rights conferred by any such license or instrument as aforesaid and to the payments reserved thereunder.
+
+- **((2))** Any Order in Council under this section may relate to any specified license or instrument, or to any specified class or classes of licenses or instruments, and may further relate to any assignment or other disposition of the rights or of any of the rights conferred by any such instrument.
+
+- **((3))** Notwithstanding anything to the contrary in subsection seven of section six of the Mortgagors and Tenants Relief Act, 1932, or in section ten of that Act, applications for relief from the conditions of any license or other instrument to which this section relates may be made only to the Supreme Court, and it shall not be necessary for the Court to refer any such application to an Adjustment Commission.

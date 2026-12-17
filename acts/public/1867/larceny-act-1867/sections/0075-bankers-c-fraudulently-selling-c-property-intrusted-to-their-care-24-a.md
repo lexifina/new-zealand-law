@@ -1,0 +1,3 @@
+# Section 75: Bankers &c. fraudulently selling &c. property intrusted to their care. 24 and 25 Vict. c. 96 s. 76.
+
+Whosoever being a banker merchant broker or auctioneer attorney or agent and being intrusted either solely or jointly with any other person with the property of any other person for safe custody shall with intent to defraud sell negotiate transfer pledge or in any manner convert or appropriate the same or any part thereof to or for his own use or benefit or the use or benefit of any person other than the person by whom he was so entrusted shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to any of the punishments which the Court may award as hereinbefore last mentioned.

@@ -1,0 +1,4 @@
+# Section CXV: Where landlord has a lawful Title be shall not be deemed a trespasser.
+
+Where the landlord at the time of applying for such Warrant as aforesaid had lawful right to the possession of the premises, or of the part thereof so held over as aforesaid, neither the said landlord nor his agent, nor any other person acting in his behalf shall be deemed to be a trespasser by reason merely of any irregularity or informality in the mode of proceeding for obtaining possession under the authority of this Act, but the party aggrieved may if he think fit bring an action and recover for special damage:
+Provided always if the special damage be not proved the Defendant shall be entitled to a Verdict and if proved but assessed by the Jury at a sum not exceeding forty shillings the Plaintiff shall recover no more costs than damages, unless the Judge before whom the trial shall have been held shall certify that in his opinion full costs ought to be allowed.

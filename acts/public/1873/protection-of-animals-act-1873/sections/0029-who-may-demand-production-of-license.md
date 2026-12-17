@@ -1,0 +1,3 @@
+# Section 29: Who may demand production of license.
+
+It shall be the duty of every person in pursuit of game to produce his license to any authorized person demanding such production, and the term authorized person shall include all magistrates and constables and all rangers appointed under this Act, and the proprietors or occupier of the land on which any person may be found in pursuit of game, and all holders of licenses issued under this Act; and any such person in pursuit of game or native game who shall refuse or neglect so to produce such license or to give his name or place of residence or address, or give a false name or place of residence or address, shall be liable to a penalty not exceeding twenty pounds.

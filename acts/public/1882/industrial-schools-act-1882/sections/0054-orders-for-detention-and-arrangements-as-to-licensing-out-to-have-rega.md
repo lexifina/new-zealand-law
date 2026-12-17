@@ -1,0 +1,3 @@
+# Section 54: Orders for detention and arrangements as to licensing out to have regard to provisions as to religion, and also to regulations as to classification.
+
+The Governor or any Judge or Resident Magistrate when ordering any child to he sent to a school, and the Minister when licensing out any inmate, except as a servant, shall, in fixing the school to which such child is to be sent, or the person to whom such inmate is to be licensed, have regard to and comply with all the provisions of this Act as to religious education, and also to any regulations which are made hereunder with respect to the classification of inmates.

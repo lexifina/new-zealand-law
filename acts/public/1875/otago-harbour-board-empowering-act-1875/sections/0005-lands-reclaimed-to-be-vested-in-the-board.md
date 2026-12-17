@@ -1,0 +1,4 @@
+# Section 5: Lands reclaimed to be vested in the Board.
+
+All lands which the Board may from time to time reclaim from the sea, under any lawful authority, may in the name and on behalf of Her Majesty, be granted by the Governor to the said Board, and, when so granted to the said Board, shall be held and may be dealt with, subject to the provisions of this Act, in like manner as the Board is authorized to deal with lands hereby vested in them:
+Provided that no such lands shall be so reclaimed from the sea, or be granted, to the Board under this Act, unless the plans and specifications of such reclamation shall first have been submitted to and approved of by the Governor in Council, in the manner prescribed by the thirty-third section of the The Marine Act, 1867, as amended by The Harbour Works Act, 1874.

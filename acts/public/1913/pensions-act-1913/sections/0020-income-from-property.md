@@ -1,0 +1,7 @@
+# Section 20: Income from property.
+
+- **((1.))** If a widow or any of her children to whom this Part of this Act applies is the owner of any property which produces no income, or which produces an income less than five per centum per annum of the value of that property, the widow or child shall for the purposes of this Part of this Act be deemed to be in receipt from that property of an annual income equal to five per centum of the value thereof after deducting the value of any property upon which the widow and her children permanently reside, not exceeding the sum of three hundred and forty pounds, and also the value of any furniture and other personal effects.
+
+- **((2.))** In estimating, for the purposes of the last preceding subsection, the value of property upon which a widow and her children permanently reside, the value shall not be deemed to exceed the capital value of that property as appearing on the district valuation roll under the Valuation of Land Act, 1908, at the date of the establishment of the applicant’s original claim.
+
+- **((3.))** If a widow or any of her children to whom this Part of this Act applies is in receipt of any income which is partly derived from property and is partly personal earnings in respect of that property, the Magistrate to whom the application for a pension-certificate is made shall apportion that income in such manner as he thinks just between the income derived from such property and such personal earnings.

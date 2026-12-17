@@ -1,0 +1,4 @@
+# SECOND SCHEDULE: Description of Pariroa Native-school Site
+
+All that parcel of land in the Taranaki Land District, situated in Block III., Carlyle Survey District, being part of Section 503 (Pariroa Native Reserve), Patea District, and containing by ad measurement 4 acres 1 rood, more or less.
+Bounded towards the north-west by part of Section 503 (Pariroa Native Reserve), Patea District, 578 links; towards the north-east by the Patea River; and towards the southwest by Section 76, Patea District aforesaid, 740 links, and by the Pariroa Road, 157·4 links, 467·6 links, and 248·8 links: subject to a right-of-way, 15 links wide, leading to the canoe-landing on the Patea River: be all the aforesaid linkages more or less: as the same is delineated on the Plan 1278, deposited in the Lands and Survey Office, New Plymouth.

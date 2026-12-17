@@ -1,0 +1,3 @@
+# Section 39: Grant of patent to two or more persons.
+
+Where, after the commencement of this Act, a patent is granted to two or more persons jointly, they shall, unless otherwise specified in the patent, be treated for the purpose of the devolution of the legal interest therein as joint tenants; but, subject to any contract to the contrary, each of those persons shall be entitled to use the invention for his own profit without accounting to the others, but shall not be entitled to grant a license without their consent; and if any such person dies, his beneficial interest in the patent shall devolve on his personal representatives.

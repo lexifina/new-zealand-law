@@ -1,0 +1,11 @@
+# Section 16: Husbands, fathers, or mothers deserting or leaving wife or children without maintenance.
+
+### 1894, No. 22, sec. 16
+
+- **((1.))** Where a husband unlawfully deserts his wife, or refuses, neglects, or fails to provide her with adequate means of maintenance, or where a wife who has been deserted by her husband, or a mother who is a widow, deserts her children under the age of fourteen years, or refuses, neglects, or fails to provide them or any of them with adequate means of maintenance, or where any father deserts his children under the age of fourteen years, whether illegitimate or born in wedlock, or his wife’s children as referred to in section three hereof, or refuses, neglects, or fails to provide them or any of them with adequate means of maintenance, if complaint thereof be made on oath to any Justice by the wife or by any reputable person, or, in case of the children, by the mother or any reputable person, such Justice may issue his summons to such husband, wife, widow, or father to show cause why he or she should not maintain his wife or his or her children.
+
+- **((2.))** Whether the defendant appears or not, or has or has not been served with a summons, any Magistrate present shall, in a summary manner, inquire into the matter of the complaint; and, if he is satisfied that the wife or the children, as the case may be, are deserted, or are in fact without adequate means of maintenance, and that the husband, or the mother as aforesaid, or the father is able to maintain her or them, or to contribute to her or their maintenance, such Magistrate shall make an order, in writing, directing him or her to pay, either weekly or monthly, and to such person and in such manner for her or their maintenance as the Magistrate thinks fit, such moderate sum or allowance, not exceeding one pound per week, for such wife, or for any one child until such child arrives at fourteen years of age, as he considers fit.
+
+- **((3.))** In addition to making such order, the Magistrate may commit the defendant to prison for any period not exceeding six months, with or without hard labour.
+
+- **((4.))** Any such order may be made to include the cost of bringing a husband, wife, widow, or father as aforesaid back to the place where the said order is made from any other place where he or she may for the time being be residing.

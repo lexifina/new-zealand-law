@@ -1,0 +1,3 @@
+# Section 28: Authorizing certain payments to members of County Councils supervising administration of unemployment-relief schemes.
+
+In any case in which, at the request of the Unemployment Board, a County Council has appointed or may hereafter appoint one of its members to supervise the administration of any unemployment-relief scheme, neither the receipt by such member of an allowance for so doing, if such allowance was paid at the request of the Unemployment Board out of funds provided by the Board for that purpose, nor the provision by the County Council of motor fuel for use by such member in his work of supervision, shall be deemed to have rendered him at any time incapable of being a Councillor.

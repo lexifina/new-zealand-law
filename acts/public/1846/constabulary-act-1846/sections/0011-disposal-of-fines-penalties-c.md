@@ -1,0 +1,4 @@
+# Section 11: Disposal of fines penalties &c.
+
+All fines or penalties which may be recovered by virtue of this Ordinance shall be given and paid one-third to the informer or prosecutor, if demanded, and the residue for the use of Her Majesty, her heirs and successors, for the public uses of the Colony and the support of the Government thereof:
+Provided always that when any constable belonging to the said force shall be entitled to the whole or a proportion of any forfeiture penalty or seizure under this or any other Ordinance in force for the time being, the amount or proceeds thereof shall go to a general fund to be distributed at the end of every year among the officers and men belonging to the said force in such proportions and according to such regulations as the Governor shall direct and determine; and in default of any such regulations and directions, the same shall be paid to the person entitled thereto immediately upon the recovery thereof.

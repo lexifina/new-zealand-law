@@ -1,0 +1,3 @@
+# Section 14: Power to enter buildings to ascertain quantity of gas consumed.
+
+The clerk, engineer, or other officer duly appointed for the purpose by the Council, may at all reasonable times enter any building or place lighted with gas supplied by the Council in order to inspect the meters fittings and works for regulating the supply of gas, and for the purpose of ascertaining the quantity of gas consumed or supplied; and if any person hinder such officer as aforesaid from entering and making such inspection as aforesaid at any reasonable time, he shall for every such offence forfeit to the Council a sum not exceeding five pounds.

@@ -1,0 +1,5 @@
+# Section 6: Mangatu Nos. 1, 3, and 4.
+
+### Trusts of deeds irrevocable except with the consent of Governor-General in Council.
+
+Notwithstanding anything expressed or implied in the deed dated the eighteenth day of May, eighteen hundred and ninety-nine, and the resolutions relating to Mangatu No. 1 Block and referred to in section seven of the Native Land Amendment and Native Land Claims Adjustment Act, 1917 (hereinafter called the principal Act), or in the trust deeds or appointments of trustees in respect of Mangatu Nos. 3 and 4 Blocks, the trusts of each of the said deeds, or other the trusts of and concerning the said Mangatu Nos. 1, 3, and 4 Blocks, shall, as from the commencement of the principal Act, be deemed to have been and shall hereafter be irrevocable except with the authority and consent of the Governor-General in Council; and any purported revocation of the said deeds or any of them, or of the said trusts or any of them, heretofore made shall for all purposes be void and of no effect; and this section shall be read and deemed to be incorporated with section seven of the principal Act.

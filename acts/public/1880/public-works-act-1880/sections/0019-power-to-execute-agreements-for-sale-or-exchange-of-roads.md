@@ -1,0 +1,3 @@
+# Section 19: Power to execute agreements for sale or exchange of roads.
+
+Whenever it shall be made to appear to the satisfaction of the Governor that any contract has been entered into for the sale or exchange of any land for the purposes of a road, and whether such land consists wholly or in part of closed road lines, it shall be lawful for the purpose of completing and perfecting such agreement, sale, or exchange, to do execute and perform all acts, matters, and things contemplated by the twenty-sixth section of The Public Works Act 1876 Amendment Act, 1878, as is thereby provided with respect to roads stopped in pursuance of any Act or Ordinance.

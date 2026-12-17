@@ -1,0 +1,22 @@
+# Section 55: Schedule 5A amended
+
+- **(1)** After the Schedule 5A heading, insert:
+
+### 1: Exports other than exports under Trans-Pacific Partnership Agreement
+
+- **(2)** In Schedule 5A, after the item relating to the Dominican Republic, insert:
+
+### 2: Exports under Trans-Pacific Partnership Agreement
+
+  In the following table, a reference to a numbered paragraph is to that numbered paragraph of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016), Annex 2–D, United States Appendix A, Tariff Rate Quotas of the United States as that numbered paragraph may be amended, modified, or replaced (wholly or partly and with or without modifications) from time to time.
+
+| *Market* |  | *Product* |  | *Further product description* |
+| --- | --- | --- | --- | --- |
+| United States of America |  | Cheese |  | Product that falls within paragraph 28(e), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 28(b), and not including product that is destined for import into the United States of America under that tariff-rate quota but which will not count towards the quantities specified in paragraph 28(b) because of paragraph 28(d). |
+| United States of America |  | Skim milk powder |  | Product that falls within paragraph 29(d), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 29(b), and not including product that is destined for import into the United States of America after the Year 19 referred to in paragraph 29(b). |
+| United States of America |  | Whole milk powder |  | Product that falls within paragraph 30(d), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 30(b), and not including product that is destined for import into the United States of America after the Year 29 referred to in paragraph 30(b). |
+| United States of America |  | Concentrated milk |  | Product that falls within paragraph 31(d), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 31(b). |
+| United States of America |  | Creams |  | Product that falls within paragraph 32(d), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 32(b). |
+| United States of America |  | Butter and butter substitutes |  | Product that falls within paragraph 33(e), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 33(b) and (c). |
+| United States of America |  | Organic butter |  | Product that falls within paragraph 34(e), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 34(b) and (c). |
+| United States of America |  | Other dairy products |  | Product that falls within paragraph 35(d), only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product that is destined for import into the United States of America other than under the terms of the tariff-rate quota given by paragraph 35(b). |

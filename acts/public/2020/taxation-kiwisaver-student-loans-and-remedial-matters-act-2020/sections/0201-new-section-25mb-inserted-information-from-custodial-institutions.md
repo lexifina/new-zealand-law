@@ -1,0 +1,64 @@
+# Section 201: New section 25MB inserted (Information from custodial institutions)
+
+After section 25M, insert:
+
+## 25MB: Information from custodial institutions
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a person who is a custodial institution receives a payment of investment income; and
+
+  - **(b)** the institution pays on or transfers the amount received to an end investor.
+
+### Specified operators of designated settlement systems
+
+- **(2)** Despite subsection (1) and section 25E(1), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the Reserve Bank of New Zealand Act 1989.
+  The exclusion extends to a nominee or agent of the specified operator.
+
+### Providing investment income information
+
+- **(3)** The custodial institution must provide investment income information relating to the payment of investment income to the Commissioner under section 25E(1).
+
+### Agreements to transfer reporting obligations: outsourcing obligations
+
+- **(4)** The custodial institution may, before the date on which the payment is received by the institution, enter into an agreement with another person (*person B*) for person B to provide to the Commissioner the information referred to in subsection (3).
+  However, if person B does not provide the information to the Commissioner, the reporting obligation remains with the custodial institution.
+
+### Agreements to transfer reporting obligations: passing up information
+
+- **(5)** When a payment of investment income is paid on or transferred through interposed custodial institutions before being paid to an end investor, the custodial institution that is last in the chain may enter into an agreement with another custodial institution that precedes them in the chain, for the latter institution to provide to the Commissioner the information referred to in subsection (3).
+  In this case, the reporting obligation passes to the latter institution, and the final custodial institution’s obligation is discharged.
+
+### Limited information
+
+- **(6)** Despite subsection (3),—
+
+  - **(a)** when an end investor is a non-resident custodial institution, the information required under section 25E may be aggregated:
+
+  - **(b)** the investment income information set out in schedule 6, rows 9 (in relation to approved issuer levy), 17, and 20 that a custodial institution is required to provide is limited to information held by the institution.
+
+### Meaning of custodial institution
+
+- **(7)** For the purposes of this subpart, a **custodial institution** means an entity—
+
+  - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
+
+  - **(b)** whose activities,—
+
+    - **(i)** for a resident entity, are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989:
+
+    - **(ii)** for a non-resident entity, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand, are supervised or regulated under the corresponding legislation in the relevant jurisdiction, or under legislation that is substantially similar.
+
+### Meaning of end investor
+
+- **(8)** For the purposes of this subpart, an **end investor** —
+
+  - **(a)** means an investor to whom a payment of investment income is made who is—
+
+    - **(i)** a direct investor, whether resident or non-resident, who is the beneficial owner of the investment:
+
+    - **(ii)** a non-resident custodial institution, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand; and
+
+  - **(b)** includes a trustee, PIE, or PIE proxy if the person or entity has an obligation to provide investment income information to the Commissioner under this subpart.

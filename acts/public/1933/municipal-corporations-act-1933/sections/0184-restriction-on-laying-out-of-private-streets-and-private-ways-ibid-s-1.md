@@ -1,0 +1,7 @@
+# Section 184: Restriction on laying-out of private streets and private ways. Ibid., s. 181
+
+- **((1))** No person shall lay out or make any private street or private way, or grant or reserve a right of way over any private way in any borough, except by permission of the Council; and, subject to the provisions of this Act as to minimum of width in the case of private streets, the Council in granting any such permission may impose such conditions as to width, levels, entrances, course, formation of footways, cost of formation, maximum number of buildings to be erected fronting any such private street or private way, minimum distance between any two buildings if dwellinghouses, position of building-line, and otherwise in all respects whatsoever as the Council thinks fit.
+
+- **((2))** The permission to lay out or make any private street or private way as aforesaid, granted after the commencement of this Act, shall be deemed to lapse on the expiration of one year after the grant thereof, unless the work has then been completed to the satisfaction of the Council; but may from time to time be extended by the Council for a period or periods not exceeding one year at any one time.
+
+- **((3))** Any such permission granted before the commencement of this Act shall lapse on the expiration of one year after the commencement of this Act, unless the work has then been completed to the satisfaction of the Council; but may from time to time be extended by the Council for a period or periods not exceeding one year at any one time.

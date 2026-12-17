@@ -1,0 +1,3 @@
+# Section 66: Governor may reduce maximum of fares, &c., under certain conditions.
+
+If it shall be made to appear to the Governor that the railway is earning a clear profit exceeding ten per centum, he may, by warrant duly gazetted, reduce the maximum of such tolls, rates, fares, and rents as aforesaid in such manner and to such extent as shall provide that the said clear profit shall be not less than ten pounds per centum per annum, and thereupon the company shall alter their bylaws and regulations as may be necessary; but no such reduction shall be made till after one month’s notice in writing has been given to the company by the Minister for Public Works.

@@ -1,0 +1,3 @@
+# Section 12: Liability of Trustees.
+
+The Greytown Trustees shall not be answerable or accountable the one for the other or others of them but each and every of them only for his and their own acts receipts neglects or defaults respectively and the said Greytown Trustees or any of them shall not be answerable or accountable for any banker broker or other person with whom or in whose hands or custody any part of the moneys of such lands shall or may be deposited or lodged for safe custody or otherwise in execution of the trusts hereby in them reposed nor for any other misfortune loss or damage which may happen in the execution of the aforesaid trusts or in relation thereunto except the same shall happen by or through their own wilful default respectively.

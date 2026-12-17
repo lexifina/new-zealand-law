@@ -1,0 +1,5 @@
+# Section 8: Deputy Chairman
+
+- **((1))** The Minister may from time to time, after consultation with the Wool Board, appoint any member of the Authority, other than the Chairman, to be the Deputy Chairman of the Authority, to hold office as such during the pleasure of the Minister.
+
+- **((2))** During any vacancy in the office of Chairman, or in the absence of the Chairman from any meeting of the Authority, or in the event of the Chairman being incapacitated by illness or other cause from performing the duties of his office, the Deputy Chairman shall have and may exercise all the powers of the Chairman.

@@ -1,0 +1,33 @@
+# Section 292: Savings for proceedings and other matters
+
+- **(1)** The repeal of the Customs Act 1966 by section 290 of this Act does not affect—
+
+  - **(a)** proceedings commenced in any court before the commencement of this Act:
+
+  - **(b)** the laying of any information pursuant to section 259 of the Customs Act 1966 by any person who was a Collector under that Act in respect of an alleged offence committed before the commencement of this Act:
+
+  - **(c)** an application under subsection (1) of section 19A of the Customs Act 1966 made before the commencement of this Act:
+
+  - **(d)** any Tariff classification opinion given by a Collector of Customs under section 19A of the Customs Act 1966 on or after 1 May 1994 or by the Comptroller of Customs on or after 9 December 1994:
+
+  - **(e)** any referral under section 19B(2) of the Customs Act 1966 made before the commencement of this Act:
+
+  - **(f)** any appeal under section 19C(1) of the Customs Act 1966 made before the commencement of this Act or the right of appeal under that section where the initial application made under section 19A of that Act was made before the commencement of this Act:
+
+  - **(g)** any application under section 140(3) of the Customs Act 1966 made before the commencement of this Act:
+
+  - **(h)** any appeal under section 140A(1) of the Customs Act 1966 made before the commencement of this Act or the right to appeal under that section when the initial application for the determination was made before the commencement of this Act:
+
+  - **(i)** any application for a determination or any determination made under section 151C of the Customs Act 1966 before the commencement of this Act:
+
+  - **(j)** any appeal under section 151I of the Customs Act 1966 made before the commencement of this Act or the right to appeal under that section where the initial application under section 151C of that Act was made before the commencement of this Act:
+
+  - **(k)** any right or proceedings relating to a refund, remission, or drawback of duty under any of sections 171 to 177, and 183 of the Customs Act 1966 existing before the commencement of this Act:
+
+  - **(l)** any right to recover money under section 182 of the Customs Act 1966 whether paid before or after the commencement of this Act:
+
+  - **(m)** any application made to the Comptroller of Customs under section 287 of the Customs Act 1966 for the waiver by the Minister of any forfeiture:
+
+  - **(n)** the condemnation of any goods in accordance with section 283 of the Customs Act 1966.
+
+- **(2)** For the purposes of subsection (1), the provisions of the Customs Act 1966 referred to in that subsection shall continue in force as if that Act had not been repealed.
