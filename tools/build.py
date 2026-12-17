@@ -28,6 +28,7 @@ from zoneinfo import ZoneInfo
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import publish_marker  # noqa: E402
+import layout as L  # noqa: E402  (each act's folder: <kind>/<name> since 2026-12-17, see tools/layout.py)
 try:
     import private  # noqa: E402  (Lexifina's list of what stays off shared repos)
 except ImportError:  # a published copy of this builder runs without it
@@ -647,7 +648,7 @@ def act_files(act: dict, units: dict, prev: dict | None, keys: list[str] | None 
         u = units.get(k)
         if prev is not None and prev.get(k, {}).get('text') == (u or {}).get('text'):
             continue
-        files[f'{act["slug"]}/{k}.md'] = u['text'] if u else None
+        files[f'{L.folder(act["slug"], url=act.get("url"))}/{k}.md'] = u['text'] if u else None
     return files
 
 
@@ -743,7 +744,7 @@ def tables(c: dict, log: list[dict]) -> dict[str, str]:
                 '| Provision | File | Changes | Last changed |', '| --- | --- | ---: | --- |']
         for k in sorted(units):
             rows.append(f'| {units[k]["label"]} | [{k}.md]({k}.md) | {counts.get(k, 0)} | {last.get(k, "")} |')
-        out[f'{a["slug"]}/README.md'] = '\n'.join(rows) + '\n'
+        out[f'{L.folder(a["slug"], url=a.get("url"))}/README.md'] = '\n'.join(rows) + '\n'
     return out
 
 

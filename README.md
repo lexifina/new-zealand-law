@@ -11,7 +11,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** 14,478 Acts of Parliament from the Parliamentary Counsel Office's official texts and 27,897 dated versions, from 1841 to 2026. 50 Acts (45 in force, 5 repealed; 1,574 versions) are built provision by provision from archived official consolidations, among them the Constitution Act 1986, the New Zealand Bill of Rights Act 1990, the Crimes Act 1961 and the Employment Relations Act 2000. The other 14,428 Acts, with 26,323 versions, are copied from the open repository nz-acts, one commit per published version of the Act. Versions dated before 1970 are committed on 1 January 1970 with their real day in In-force. [`REPRODUCE.md`](REPRODUCE.md) lists the 50 provision-level Acts with their versions; [`data/laws.csv`](data/laws.csv) lists every law the history names.
 
-Each Act is a folder with one file per section or schedule (and its long title, where it has one), plus a `README.md` listing its provisions and their changes (`employment-relations-act/sec-067a.md` is section 67A of the Employment Relations Act 2000, 2000 No 24; `sch-01.md` is Schedule 1). Acts copied from nz-acts keep that repository's layout in their folder (`sections/`, `schedules/`, `front.md`, `index.md`, with the history notes under each provision).
+Each Act is a folder in `acts/<public, local, private or imperial>/<year>/`, as legislation.govt.nz addresses it (until 2026-12-17 every folder was at the top; see [`STRUCTURE.md`](STRUCTURE.md)), with one file per section or schedule (and its long title, where it has one), plus a `README.md` listing its provisions and their changes (`acts/public/2000/employment-relations-act/sec-067a.md` is section 67A of the Employment Relations Act 2000, 2000 No 24; `sch-01.md` is Schedule 1). Acts copied from nz-acts keep that repository's layout in their folder (`sections/`, `schedules/`, `front.md`, `index.md`, with the history notes under each provision).
 
 The text is in English, as the PCO publishes it; none of these Acts has a te reo Māori text.
 
@@ -19,9 +19,9 @@ The text is in English, as the PCO publishes it; none of these Acts has a te reo
 
 | Question | Command |
 | --- | --- |
-| Every change to section 67A of the Employment Relations Act (trial periods) | `git log -p --word-diff -- employment-relations-act/sec-067a.md` |
-| Which law wrote each line of section 67A? | `git blame employment-relations-act/sec-067a.md` |
-| Every change to the Act, with the day each took effect and the law that made it | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- employment-relations-act ':!*/README.md'` |
+| Every change to section 67A of the Employment Relations Act (trial periods) | `git log -p --word-diff -- acts/public/2000/employment-relations-act/sec-067a.md employment-relations-act/sec-067a.md` |
+| Which law wrote each line of section 67A? | `git blame acts/public/2000/employment-relations-act/sec-067a.md` |
+| Every change to the Act, with the day each took effect and the law that made it | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- acts/public/2000/employment-relations-act employment-relations-act ':!*/README.md'` |
 | Section 67A as it stood on 1 January 2019 | `python tools/on.py 2019-01-01 employment-relations-act sec-067a` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add new-zealand/national/acts
-python3 tools/law.py show 2026-01-01 new-zealand/national/acts/employment-relations-act/sec-067a.md
+python3 tools/law.py show 2026-01-01 new-zealand/national/acts/acts/public/2000/employment-relations-act/sec-067a.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

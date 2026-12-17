@@ -61,6 +61,7 @@ sys.path.insert(0, str(HERE))
 import build as B  # noqa: E402
 import check_repo as K  # noqa: E402
 import published_parts  # noqa: E402
+import layout as L  # noqa: E402  (where each act's folder sits; moved 2026-12-17)
 
 
 def git(repo: Path, *args: str) -> str:
@@ -103,7 +104,7 @@ def published_state(repo: Path, c: dict, verify: bool = True) -> dict[str, str]:
                 if i + 1 < len(act['versions']) and act['versions'][i + 1]['from'] == v['from']:
                     continue
                 files = rd.files(act['slug'], v['from']) or {}
-                want = {f'{act["slug"]}/{k}.md': K.blob_oid(u['text']) for k, u in v['units'].items()}
+                want = {f'{L.folder(act["slug"], repo)}/{k}.md': K.blob_oid(u['text']) for k, u in v['units'].items()}
                 if files != want:
                     bad = sorted(f for f in set(files) | set(want) if files.get(f) != want.get(f))
                     problems.append(f'{act["slug"]} {v["from"]}: main differs from the corpus in {len(bad)} file(s), '
@@ -194,7 +195,7 @@ def last_of_day(vs: list[dict]) -> list[dict]:
 
 
 def unit_oids(slug: str, v: dict | None) -> dict[str, str]:
-    return {f'{slug}/{k}.md': K.blob_oid(u['text']) for k, u in v['units'].items()} if v else {}
+    return {f'{L.folder(slug)}/{k}.md': K.blob_oid(u['text']) for k, u in v['units'].items()} if v else {}
 
 
 def day_before(day: str) -> str:
@@ -202,7 +203,16 @@ def day_before(day: str) -> str:
 
 
 def _ls(repo: Path, commit: str, path: str) -> dict[str, str]:
-    """{path: blob id} of every file at or under `path` in `commit` (none if it is not there)."""
+    """{path: blob id} of every file at or under `path` in `commit` (none if it is not there), found under the path's
+    name before or after the 2026-12-17 layout move and given by its name now."""
+    for p in L.both(path, repo):
+        out = _ls_raw(repo, commit, p)
+        if out:
+            return {L.modern(f, repo): o for f, o in out.items()}
+    return {}
+
+
+def _ls_raw(repo: Path, commit: str, path: str) -> dict[str, str]:
     out = {}
     for rec in git(repo, '-c', 'core.quotePath=false', 'ls-tree', '-r', '-z', commit, '--', path).split('\0'):
         meta, _, p = rec.partition('\t')
@@ -251,7 +261,7 @@ def corrections_on(repo: Path, ref: str = 'main') -> list[dict]:
             for a in acts:
                 mine = [p for p in listed if under(p, paths[a])]
                 if mine:
-                    have = _ls(repo, h, paths[a])
+                    have = _ls_raw(repo, h, paths[a])
                     files[a] = {p: have.get(p) for p in mine}
         else:
             raw = git(repo, '-c', 'core.quotePath=false', 'diff-tree', '-r', '-z', '--no-renames', '--no-commit-id',
@@ -262,6 +272,9 @@ def corrections_on(repo: Path, ref: str = 'main') -> list[dict]:
                     if under(path, paths[a]) and path.endswith('.md') and path != f'{paths[a]}/README.md':
                         m = meta.split()
                         files.setdefault(a, {})[path] = None if m[4] == 'D' else m[3]
+        # Paths as they are named now (a correction made before the layout move names the old ones).
+        paths = {a: L.modern(p, repo) for a, p in paths.items()}
+        files = {a: {L.modern(p, repo): o for p, o in fs.items()} for a, fs in files.items()}
         fixes.append({'commit': h, 'ranges': ranges, 'paths': paths, 'files': files})
     return fixes
 
@@ -281,14 +294,14 @@ class Reader:
         self.repo = repo
         self.fixes = corrections_on(repo, ref)
         skip = {f['commit'] for f in self.fixes}
-        self.path = {a: a for a in acts}
+        self.path = {a: L.folder(a, repo) for a in acts}
         for f in self.fixes:
             for a, p in f['paths'].items():
                 if a in self.path:
                     self.path[a] = p
         self.path.update(paths or {})
         # `rows` (by act name) is used only for acts read at their own name.
-        need = sorted({p for a, p in self.path.items() if rows is None or a not in rows or p != a})
+        need = sorted({p for a, p in self.path.items() if rows is None or a not in rows or p != L.folder(a, repo)})
         by_path = K.all_commits_by_act(repo, ref, need) if need else {}
         self.rows = {a: [(h, d) for h, d in (by_path[p] if p in by_path else rows[a]) if h not in skip]
                      for a, p in self.path.items()}
@@ -457,7 +470,7 @@ def correction_message(c: dict, x: dict) -> tuple[list[str], list[str]]:
     span = f'from {start} to {x["to"]}' if x['to'] else f'from {start} on'
 
     def label(path: str) -> str:
-        k = path[len(s) + 1:-3]
+        k = path[len(L.folder(s)) + 1:-3]
         u = v['units'].get(k) or next((w['units'][k] for w in reversed(act['versions']) if k in w['units']), None)
         return B.unit_label(u) if u and B.unit_label(u) else k
 
@@ -476,7 +489,7 @@ def correction_message(c: dict, x: dict) -> tuple[list[str], list[str]]:
             if how[key]:
                 msg += B.wrap(f'{name}: {", ".join(how[key])}.')
         msg += ['']
-        credits = sorted({l for f in x['bad'] if f in want for l in text_credits(c, act, v, f[len(s) + 1:-3])})
+        credits = sorted({l for f in x['bad'] if f in want for l in text_credits(c, act, v, f[len(L.folder(s)) + 1:-3])})
         if credits:
             msg += B.wrap(f'The corrected text was made by {", ".join(credits)}.') + ['']
     else:
@@ -495,7 +508,7 @@ def correction_message(c: dict, x: dict) -> tuple[list[str], list[str]]:
                   (f' It supersedes {x["supersedes"][:12]} ("{x["sup_subject"]}").' if x['sup_subject'] else '')) + ['']
     msg += B.pre_1970(a)
     trailers = ['Kind: correction', f'In-force: {a}', f'Corrects: {s} {start}..{x["to"] or ""}',
-                f'Supersedes: {x["supersedes"]}', f'Reason: {x["reason"]}', f'Act-path: {s}']
+                f'Supersedes: {x["supersedes"]}', f'Reason: {x["reason"]}', f'Act-path: {L.folder(s)}']
     trailers += [f'Files: {f}' for f in sorted(x['files'])]
     trailers += [f'{key}: {value}' for key, value in metadata_trailers(act, v, x.get('metadata', {})).items()]
     return msg, trailers

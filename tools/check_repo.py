@@ -20,6 +20,9 @@ import sys
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import layout as L  # noqa: E402  (where each law's folder sits; moved 2026-12-17, old paths still read)
+
 
 def git(repo: Path, *args: str) -> str:
     return subprocess.run(['git', *args], cwd=repo, capture_output=True, text=True, encoding='utf-8', check=True).stdout
@@ -48,23 +51,30 @@ class Cat:
 
 
 def commits_by_act(repo: Path, branch: str, act: str) -> list[tuple[str, str]]:
-    out = git(repo, 'log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', act)
-    return [(h, d.strip()) for h, d in (l.split('\t', 1) for l in out.splitlines()) if d.strip()]
+    out = git(repo, 'log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)'
+              '%x09%(trailers:key=Kind,valueonly,separator=)%x09%s', branch, '--', *L.both(act, repo))
+    rows = [(l.split('\t', 3) + ['', '', ''])[:4] for l in out.splitlines()]
+    return [(h, d.strip()) for h, d, k, s in rows if d.strip() and not L.is_move(k, s)]
 
 
 def all_commits_by_act(repo: Path, branch: str, acts: list[str]) -> dict[str, list[tuple[str, str]]]:
     """commits_by_act() for every act from one `git log --name-only` walk instead of one walk per act (a corpus of a
     few thousand acts spent most of its check time there). Same commits, same order: a commit belongs to an act when
     it touches a path at or under it; --no-renames lists both sides of a move, as the per-act path filter sees it."""
-    want = set(acts)
+    # An act is found under its folder now and under its top-level name before the 2026-12-17 layout move; the move
+    # itself (L.is_move) changes no text and is no version.
+    want = {p: a for a in acts for p in L.both(a, repo)}
     rows: dict[str, list[tuple[str, str]]] = {a: [] for a in acts}
     out = git(repo, 'log', '--no-merges', '--no-renames', '--name-only',
-              '--format=%x00%H%x09%(trailers:key=In-force,valueonly,separator=)', branch)
+              '--format=%x00%H%x09%(trailers:key=In-force,valueonly,separator=)'
+              '%x09%(trailers:key=Kind,valueonly,separator=)%x09%s', branch)
     for rec in out.split('\x00')[1:]:
         head, _, names = rec.partition('\n')
-        h, _, d = head.partition('\t')
+        h, _, rest = head.partition('\t')
+        d, _, rest = rest.partition('\t')
+        kind, _, subject = rest.partition('\t')
         d = d.strip()
-        if not d:
+        if not d or L.is_move(kind, subject):
             continue
         hit = set()
         for name in names.splitlines():
@@ -72,7 +82,7 @@ def all_commits_by_act(repo: Path, branch: str, acts: list[str]) -> dict[str, li
             for i in range(1, len(parts) + 1):
                 p = '/'.join(parts[:i])
                 if p in want:
-                    hit.add(p)
+                    hit.add(want[p])
         for a in hit:
             rows[a].append((h, d))
     return rows
@@ -86,8 +96,13 @@ def state_on(rows: list[tuple[str, str]], day: str) -> str | None:
 
 
 def tree_files(repo: Path, commit: str, act: str) -> list[str]:
-    return [f for f in git(repo, 'ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n')
-            if f.endswith('.md') and f != f'{act}/README.md']
+    """The act's .md files (README.md excepted) at commit, by their names now (old top-level folder before the move)."""
+    for p in L.both(act, repo):
+        got = [f for f in git(repo, 'ls-tree', '-r', '--name-only', commit, f'{p}/').split('\n')
+               if f.endswith('.md') and f != f'{p}/README.md']
+        if got:
+            return [L.modern(f, repo) for f in got]
+    return []
 
 
 def blob_oid(text: str) -> str:
@@ -119,8 +134,14 @@ def tree_oids(cat: 'Cat', commit: str, act: str, cache: dict) -> dict[str, str]:
                     walk(oid, path)
                 elif mode != b'160000':
                     out[path] = oid
-        walk(f'{commit}:{act}', act)
-        cache[key] = {f: o for f, o in out.items() if f.endswith('.md') and f != f'{act}/README.md'}
+        # The folder now, or its top-level name in a commit before the 2026-12-17 layout move; paths as named now.
+        for p in L.both(act):
+            walk(f'{commit}:{p}', p)
+            if out:
+                break
+        now = L.folder(act)
+        cache[key] = {L.modern(f): o for f, o in out.items()
+                      if f.endswith('.md') and L.modern(f) != f'{now}/README.md'}
     return cache[key]
 
 
@@ -170,7 +191,7 @@ def check(repo: Path, corpus: Path) -> dict:
                     continue
                 if not rd.fixes:
                     files = tree_oids(cat, h, slug, trees)
-                expect ={f'{slug}/{k}.md': blob_oid(u['text']) for k, u in want['units'].items()}
+                expect = {f'{L.folder(slug, repo)}/{k}.md': blob_oid(u['text']) for k, u in want['units'].items()}
                 for f in sorted(set(files) | set(expect)):
                     if files.get(f) != expect.get(f):
                         mismatches += 1

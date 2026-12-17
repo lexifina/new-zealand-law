@@ -17,6 +17,8 @@ import re
 import subprocess
 import sys
 
+import layout as L  # where each law's folder sits (moved 2026-12-17; old paths still read)
+
 
 def git(*args: str) -> str:
     return subprocess.run(['git', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
@@ -39,12 +41,14 @@ def branches() -> tuple[str, str | None]:
 
 def history(branch: str, path: str, repo=None) -> list[tuple[str, str, str]]:
     """(commit, in-force day, author) for every commit touching path, newest first."""
-    args = ('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', path)
+    # The path before and after the 2026-12-17 layout move; the move itself changes no text and is no version.
+    args = ('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an'
+            '%x09%(trailers:key=Kind,valueonly,separator=)%x09%s', branch, '--', *L.both(path, repo))
     out = git(*args) if repo is None else _g(repo, *args)
     rows = []
     for line in out.splitlines():
-        h, d, a = (line.split('\t') + ['', ''])[:3]
-        if d.strip():
+        h, d, a, k, s = (line.split('\t', 4) + ['', '', '', ''])[:5]
+        if d.strip() and not L.is_move(k, s):
             rows.append((h, d.strip(), a))
     return rows
 
@@ -70,7 +74,16 @@ def _under(p: str, base: str) -> bool:
 
 
 def _ls(repo, commit: str, path: str) -> dict[str, str]:
-    """{path: blob id} of every file at or under `path` in `commit`."""
+    """{path: blob id} of every file at or under `path` in `commit`, found under the path's name before or after the
+    2026-12-17 layout move and given by its name now."""
+    for p in L.both(path, repo):
+        out = _ls_raw(repo, commit, p)
+        if out:
+            return {L.modern(f, repo): o for f, o in out.items()}
+    return {}
+
+
+def _ls_raw(repo, commit: str, path: str) -> dict[str, str]:
     out = {}
     for rec in _g(repo, '-c', 'core.quotePath=false', 'ls-tree', '-r', '-z', commit, '--', path).split('\0'):
         meta, _, p = rec.partition('\t')
@@ -114,7 +127,7 @@ def corrections(ref: str, repo=None) -> list[dict]:
             for a in acts:
                 mine = [p for p in listed if _under(p, paths[a])]
                 if mine:
-                    have = _ls(repo, h, paths[a])
+                    have = _ls_raw(repo, h, paths[a])
                     files[a] = {p: have.get(p) for p in mine}
         else:
             f = _g(repo, '-c', 'core.quotePath=false', 'diff-tree', '-r', '-z', '--no-renames', '--no-commit-id',
@@ -124,6 +137,9 @@ def corrections(ref: str, repo=None) -> list[dict]:
                     if _under(path, paths[a]) and path.endswith('.md') and path != f'{paths[a]}/README.md':
                         m = meta.split()
                         files.setdefault(a, {})[path] = None if m[4] == 'D' else m[3]
+        # Paths as they are named now (a correction made before the layout move names the old ones).
+        paths = {a: L.modern(p, repo) for a, p in paths.items()}
+        files = {a: {L.modern(p, repo): o for p, o in fs.items()} for a, fs in files.items()}
         fixes.append({'commit': h, 'day': day.strip(), 'ranges': ranges, 'paths': paths, 'files': files})
     return fixes
 
@@ -143,11 +159,12 @@ class Reader:
 
     def name(self, act: str) -> str:
         """The act's name in Corrects, for an act given by name or by path."""
-        return self.alias.get(act.rstrip('/'), act)
+        act = act.rstrip('/')
+        return self.alias.get(act) or self.alias.get(L.folder(act, self.repo), act)
 
     def path(self, act: str) -> str:
         n = self.name(act)
-        return next((f['paths'][n] for f in self.fixes if n in f['paths']), act)
+        return next((f['paths'][n] for f in self.fixes if n in f['paths']), L.folder(act, self.repo))
 
     def rows(self, act: str) -> list[tuple[str, str, str]]:
         """(commit, in-force day, author), newest first, of the act's ordinary commits (corrections left out)."""
@@ -198,6 +215,35 @@ def commit_on(day: str, path: str) -> tuple[str, str, str] | None:
     return None
 
 
+def at(commit: str, path: str) -> str:
+    """The path as `commit` names it: its name now, or the old one in a commit before the 2026-12-17 layout move."""
+    return next((p for p in L.both(path) if git('ls-tree', '--name-only', commit, '--', p).strip()), path)
+
+
+def law_names() -> list[str]:
+    """Every law on main, by its short name: the old top-level name of each folder the layout move put elsewhere
+    (data/folders.json), the law folders left at the top, and each law added in a kind folder since."""
+    names = set(L.folders())
+    groups = set(L.groups())  # the folders that hold law folders
+    tops = {g.split('/', 1)[0] for g in groups}
+    moved = set(L.folders().values())
+    for p in git('ls-tree', '-r', '--name-only', 'main').split('\n'):
+        parts = p.split('/')
+        if len(parts) < 2 or parts[0] in ('data', 'tools'):
+            continue
+        if parts[0] not in tops:
+            names.add(parts[0])
+            continue
+        for i in range(1, len(parts) - 1):
+            if '/'.join(parts[:i]) in groups:
+                if '/'.join(parts[:i + 1]) not in moved:
+                    names.add(parts[i])
+                break
+        else:
+            names.add(parts[0])  # a folder the move left as it was (as `legal-notices` was read before)
+    return sorted(names)
+
+
 def resolve(commit: str, act: str, unit: str, files: list[str] | None = None) -> str | None:
     if files is None:
         files = git('ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n')
@@ -209,13 +255,13 @@ def resolve(commit: str, act: str, unit: str, files: list[str] | None = None) ->
         want = re.compile(rf'{re.escape(act)}/[a-z-]*0*{int(m.group(1))}{re.escape(m.group(2))}\.md$')
         hits = [f for f in files if want.match(f)]
         # A bare number means the article: "19" is art-019, not a transitional provision numbered 19.
-        arts = [f for f in hits if f.split('/', 1)[1].startswith(('art-', 'art'))]
+        arts = [f for f in hits if f[len(act) + 1:].startswith(('art-', 'art'))]
         if len(arts) == 1:
             return arts[0]
         if len(hits) == 1:
             return hits[0]
         if hits:
-            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h.split("/", 1)[1][:-3] for h in hits)}. Give the file name.')
+            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h[len(act) + 1:-3] for h in hits)}. Give the file name.')
     return None
 
 
@@ -236,17 +282,16 @@ def main():
     if any(rd.fixes for rd in readers.values()):
         return corrected(day, args, show_law, readers[main_ref], readers.get(future))
     if len(args) == 1:
-        acts = sorted({p.split('/')[0] for p in git('ls-tree', '-r', '--name-only', 'main').split('\n')
-                       if '/' in p and p.split('/')[0] not in ('data', 'tools')})
-        for act in acts:
-            hit = commit_on(day, act)
+        for act in law_names():
+            hit = commit_on(day, L.folder(act))
             print(f'{act}\t' + (f'{hit[1]}\t{hit[0][:10]}\t{hit[2]}' if hit else 'not in force yet'))
         return
-    act = args[1]
+    act = L.folder(args[1])
     hit = commit_on(day, act)
     if not hit:
-        sys.exit(f'{act} is not in the record on {day}: it took effect later, or the name is wrong (see `python tools/on.py {day}`).')
+        sys.exit(f'{args[1]} is not in the record on {day}: it took effect later, or the name is wrong (see `python tools/on.py {day}`).')
     commit = hit[0]
+    act = at(commit, act)
     if len(args) > 2:
         path = resolve(commit, act, args[2])
         if not path:
@@ -274,9 +319,7 @@ def corrected(day: str, args: list[str], show_law: bool, rd_main: Reader, rd_fut
         return f'\tcorrected by {used[-1]["commit"][:10]}' if used else ''
 
     if len(args) == 1:
-        acts = sorted({p.split('/')[0] for p in git('ls-tree', '-r', '--name-only', 'main').split('\n')
-                       if '/' in p and p.split('/')[0] not in ('data', 'tools')})
-        for act in acts:
+        for act in law_names():
             files, hit, used = reader(act).files(act, day)
             if files is None:
                 print(f'{act}\tnot in force yet')
@@ -291,7 +334,7 @@ def corrected(day: str, args: list[str], show_law: bool, rd_main: Reader, rd_fut
     if not files:
         sys.exit(f'{act} is not in the record on {day}: it took effect later, or the name is wrong (see `python tools/on.py {day}`).')
     if len(args) > 2 or rd.path(act).endswith('.md'):
-        path = rd.path(act) if len(args) == 2 else resolve('', act, args[2], sorted(files))
+        path = rd.path(act) if len(args) == 2 else resolve('', rd.path(act), args[2], sorted(files))
         if not path or path not in files:
             sys.exit(f'{act}/{args[2]} was not in the text on {day} (it may have been inserted later or removed earlier).')
         if show_law:
