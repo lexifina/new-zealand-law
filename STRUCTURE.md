@@ -15,7 +15,8 @@ legislation.govt.nz addresses it. The Employment Relations Act 2000 is `acts/pub
   `acts/imperial/1688/bill-of-rights-1688/`; one each).
 - `regulations/public/<year>/`: secondary legislation (`regulations/public/2016/high-court-rules/`).
 - `data/`: tables the tools read (`laws.csv`, `versions.json`, `commits.csv`, `repo.json`, and `folders.json`, which maps
-  each Act folder's name before 2026-12-17 to its path now).
+  each Act folder's name before 2026-12-17 to its path now; `paths.json` holds the same map,
+  with the rules for a new law's folder, in the form the shared publisher reads).
 - `tools/`: the build, append, check and reading scripts (`on.py` reads a law on a given day; `layout.py` says where
   each law's folder sits).
 - `vulnerabilities/` and `visualisations/`: each holds only a `README.md`.
